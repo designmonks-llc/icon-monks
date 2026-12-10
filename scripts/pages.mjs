@@ -204,12 +204,27 @@ ${HEADER_JS}
         ? [`What is the difference between the ${t} and ${title(base).toLowerCase()} icons?`, `The ${t} icon is ${modifier(i.name.slice(base.length + 1), title(base).toLowerCase())}. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.`]
         : [`Which weight of the ${t} icon should I use?`, `Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.`];
     const brandName = i.category === 'Brands' && i.name.endsWith('-logo') ? T.replace(/ Logo$/, '') : null;
+    // Other names, concrete uses and a Unicode twin, so pages built from one template still differ in substance.
+    const lowBrand = brandName && brandName.toLowerCase();
+    const aka = [...new Set((brandName
+      ? [`${brandName} logo SVG`, `${brandName} icon`, `${brandName} symbol`, ...tags.filter((g) => !['logo', 'brand', lowBrand].includes(g))]
+      : [...Object.entries(WORD_SYNONYMS).filter(([k]) => i.name === k || `-${i.name}-`.includes(`-${k}-`)).flatMap(([, v]) => v), ...tags]
+    ).filter((w) => w && !parts.includes(w.toLowerCase()) && w.toLowerCase() !== t))].slice(0, 8);
+    const sparkleBase = parts.includes('sparkle') && base ? base : null;
+    const uses = [...new Set([
+      ...(brandName ? BRAND_USES.filter(([k]) => k.some((g) => i.tags.includes(g))).map(([, u]) => u).slice(0, 2) : []),
+      ...(sparkleBase ? SPARKLE_USES[sparkleBase] || [`AI features that work on ${title(sparkleBase).toLowerCase()} content: generate, suggest and auto-fill`] : []),
+      ...(i.tags.includes('ai') && !brandName && !sparkleBase ? ['AI features, assistants and “powered by AI” labels'] : []),
+      ...(brandName ? ['“Sign in with” and “connect” buttons, footers and integration lists'] : CATEGORY_USES[i.category] || []),
+    ])].slice(0, 4);
+    const uni = unicodeOf(i.name);
     const qa = [
       brandName
         ? [`Is this the official ${brandName} logo?`, `No. It is a single-color icon drawn by Icon Monks in the proportions of the ${brandName} mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ${brandName}'s own brand assets and follow its guidelines. The drawing is MIT licensed; the ${brandName} name and logo stay trademarks of their owner.`]
         : [`Is the ${t} icon free for commercial use?`, `Yes. The ${t} icon is released under the MIT license, so you can use it in personal, client and commercial projects without paying or adding credit in your interface.`],
       [`How do I change the color and size of the ${t} icon?`, `The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.`],
       third,
+      ...(uni ? [[`Is there a Unicode symbol for the ${t} icon?`, `Yes. The closest Unicode character is ${uni.ch} (${uni.cp}), written ${uni.ent} in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.`]] : []),
     ];
     const path = `icon/${i.name}/`;
     // Topic pages this icon appears on, smallest (most specific) first, so link equity reaches the topic hubs.
@@ -253,9 +268,14 @@ ${HEADER_JS}
   <h2>About the ${esc(t)} icon</h2>
   ${ICON_NOTES[i.name] ? `<p>${esc(ICON_NOTES[i.name])}</p>` : ''}
   <p>${describe(up)}</p>
+  ${aka.length ? `<p>Also searched for as ${esc(list(aka.map((w) => `“${w}”`)))}.</p>` : ''}
   ${pairNote(up)}
   <h2>When to use the ${esc(t)} icon</h2>
+  ${uses.length ? `<ul>${uses.map((u) => `<li>${esc(u[0].toUpperCase() + u.slice(1))}</li>`).join('')}</ul>` : ''}
   <p>It belongs to the <a href="${up}categories/${slug(i.category)}/">${esc(i.category.toLowerCase())} set</a>, made for ${esc(blurb)}. Pair it with the related icons below so a screen stays in one visual style.</p>
+  ${uni ? `<h2>Unicode equivalent</h2>
+  <p class="unicode"><span class="uchar">${esc(uni.ch)}</span> <code>${uni.cp}</code> <code>${esc(uni.ent)}</code></p>
+  <p>Copy ${esc(uni.ch)} to type the ${esc(t)} symbol in plain text, chats or spreadsheets. In a product, use the SVG above: Unicode symbols change shape from font to font, while the icon stays the same everywhere.</p>` : ''}
   <h2>Use the ${esc(t)} icon in your code</h2>
   <div class="codes">${Object.entries(SNIP).map(([k, f]) => `<div class="code"><h3>${k}</h3><pre><code>${esc(f(i.name, 'regular'))}</code></pre></div>`).join('')}</div>
   <p>Need setup steps? See the <a href="${up}getting-started/">getting started guide</a> or the setup page for ${list(PLATFORMS.map((p) => `<a href="${up}${p.path}">${p.short.replace(/ icons$/, '')}</a>`))}.</p>
@@ -713,6 +733,74 @@ const TOPIC_SKIP = new Set(['brand', 'logo', 'disabled', 'off', 'hidden', 'remov
 // Words too common to say two icons are alike.
 const STOP = new Set(['and', 'the', 'for', 'with', 'icon', 'icons', 'line', 'simple', 'circle', 'square', 'slash', 'fill', 'outline', 'main', 'new', 'one', 'two', 'three']);
 
+// Icon page enrichment: other names people search with, concrete use cases and Unicode equivalents, so each of the
+// ~6,000 icon pages says something its neighbours do not. Keyed by name part (or full name for UNICODE).
+const WORD_SYNONYMS = {
+  sparkle: ['AI', 'magic', 'generate', 'smart'], 'ai': ['artificial intelligence', 'machine learning'], agent: ['AI agent', 'agentic AI', 'autonomous assistant'],
+  robot: ['bot', 'automation', 'android'], chatbot: ['AI assistant', 'bot', 'virtual assistant'], brain: ['mind', 'intelligence', 'thinking'],
+  envelope: ['mail', 'email', 'letter', 'message'], trash: ['bin', 'delete', 'garbage', 'remove'], 'magnifying-glass': ['search', 'find', 'zoom', 'lookup'],
+  house: ['home', 'homepage', 'dashboard'], gear: ['settings', 'cog', 'preferences', 'options'], user: ['person', 'profile', 'account', 'avatar'],
+  bell: ['notification', 'alert', 'reminder'], heart: ['like', 'favorite', 'love'], star: ['favorite', 'rating', 'bookmark'], x: ['close', 'cancel', 'dismiss'],
+  check: ['tick', 'done', 'confirm', 'success'], plus: ['add', 'new', 'create'], minus: ['subtract', 'remove', 'collapse'], pencil: ['edit', 'write', 'compose'],
+  lock: ['secure', 'private', 'locked'], key: ['password', 'access', 'credential'], download: ['save', 'export'], upload: ['import', 'send'],
+  chat: ['message', 'conversation', 'comment', 'speech bubble'], phone: ['call', 'telephone', 'contact'], calendar: ['date', 'schedule', 'event'],
+  clock: ['time', 'history', 'recent'], camera: ['photo', 'capture', 'picture'], image: ['photo', 'picture', 'gallery'], cursor: ['pointer', 'mouse'],
+  warning: ['caution', 'alert', 'error'], info: ['information', 'help', 'details'], question: ['help', 'faq', 'support'], eye: ['view', 'show', 'visible', 'preview'],
+  folder: ['directory', 'files'], file: ['document', 'page'], 'shopping-cart': ['cart', 'basket', 'checkout'], wallet: ['payment', 'money', 'balance'],
+  globe: ['world', 'web', 'language', 'internet'], link: ['url', 'hyperlink', 'chain'], share: ['send', 'forward', 'export'], 'arrow-right': ['next', 'forward', 'continue'],
+  gizmo: ['3D transform', 'axis', 'move tool'], squircle: ['superellipse', 'rounded square', 'app icon shape'], circle: ['circled', 'round'], square: ['boxed', 'squared'],
+};
+const SPARKLE_USES = {
+  envelope: ['an AI email writer or “help me write” button', 'AI inbox summaries and smart replies', 'a magic compose action in a mail client'],
+  'magnifying-glass': ['AI search and semantic search boxes', 'an “ask AI” entry point in a search bar'], chat: ['an AI chat assistant or copilot button', 'AI-suggested replies'],
+  image: ['AI image generation', 'an “enhance photo” or upscale action'], text: ['AI writing and rewrite tools', 'summarize and improve-text actions'],
+  pencil: ['AI writing assistants', 'a “rewrite with AI” action'], code: ['AI code completion and copilots', 'explain or generate code actions'],
+  file: ['AI document summaries', 'chat with a PDF or file'], microphone: ['AI voice input and transcription', 'voice cloning tools'], user: ['AI avatars and personas'],
+};
+const BRAND_USES = [
+  [['ai', 'assistant'], 'model and provider pickers in AI apps, “powered by” badges and AI integration lists'],
+  [['payment', 'payments', 'fintech', 'bank', 'finance'], 'checkout payment-method rows, invoices and billing settings'],
+  [['crypto', 'cryptocurrency', 'blockchain'], 'wallet connect screens, token lists and exchange dashboards'],
+  [['social media', 'messaging', 'chat', 'community'], 'social links in footers, share menus and “sign in with” buttons'],
+  [['programming language', 'framework', 'web framework', 'javascript', 'python', 'database', 'devops', 'ide', 'code', 'coding', 'open source', 'hosting', 'cloud'], 'tech-stack sections, docs, integration lists and developer portfolios'],
+  [['streaming', 'video', 'music', 'audio'], 'listen-on and watch-on buttons, media embeds and creator link pages'],
+  [['design', 'adobe'], 'tool stacks in portfolios, design system docs and import or export menus'],
+  [['productivity', 'office', 'notes', 'collaboration'], 'integration directories, import menus and workspace connectors'],
+  [['game', 'gaming'], 'platform badges, game launchers and community links'],
+  [['airline', 'travel'], 'booking results, loyalty program lists and travel itineraries'],
+  [['car', 'automotive'], 'vehicle pickers, dealer listings and car comparison tables'],
+  [['browser', 'operating system', 'ios', 'linux'], 'download pages, system requirements and compatibility tables'],
+  [['shopping', 'store'], 'marketplace links, “available on” badges and store locators'],
+];
+const CATEGORY_USES = {
+  Interface: ['toolbar and menu buttons', 'empty states and settings rows'], Arrows: ['navigation and pagination controls', 'sort, expand and move actions'],
+  Communication: ['inbox, chat and notification UIs', 'contact buttons'], Commerce: ['carts, product cards and checkout', 'pricing and order pages'],
+  Development: ['developer docs and dashboards', 'CI, git and terminal tooling'], Files: ['file pickers, upload areas and document lists'],
+  Media: ['player controls and playlists', 'streaming and recording apps'], Editor: ['rich-text toolbars and writing apps'], Design: ['design tool panels and canvas toolbars'],
+  Security: ['sign-in, privacy and permission screens'], Health: ['medical, fitness and wellness apps'], Time: ['scheduling, reminders and history views'],
+  'Letters & Numbers': ['step indicators, numbered lists and badges', 'avatars, labels and monograms'], Charts: ['analytics dashboards and reports'],
+  Maps: ['location pins, directions and travel apps'], People: ['profiles, teams and account menus'], Devices: ['device settings, pairing and hardware lists'],
+  Weather: ['forecast widgets and climate apps'], Food: ['menus, recipes and delivery apps'], Transport: ['transit, delivery and logistics apps'],
+  Home: ['smart home controls and real estate listings'], Business: ['finance, HR and admin dashboards'], Education: ['courses, quizzes and learning apps'],
+  Symbols: ['status marks, legends and signage'], Emoji: ['reactions, feedback and ratings'], Sports: ['fitness tracking, scores and sports apps'],
+  Science: ['lab, research and education tools'], Nature: ['outdoor, garden and eco-friendly features'], Animals: ['pet apps and playful illustrations'], Objects: ['illustrations and feature highlights'],
+};
+// Unicode characters that mean the same thing, for people who search for a symbol to copy rather than an image.
+const UNICODE = {
+  'arrow-up': '↑', 'arrow-down': '↓', 'arrow-left': '←', 'arrow-right': '→', check: '✓', 'check-circle': '✅', x: '✕', 'x-circle': '⊗', star: '★', heart: '♥',
+  plus: '+', minus: '−', divide: '÷', equals: '=', infinity: '∞', percent: '%', asterisk: '*', hash: '#', at: '@', ampersand: '&', paragraph: '¶',
+  copyright: '©', registered: '®', trademark: '™', warning: '⚠', info: 'ℹ', question: '?', envelope: '✉', phone: '☎', scissors: '✂', pencil: '✏', gear: '⚙',
+  lock: '🔒', key: '🔑', hourglass: '⌛', watch: '⌚', clock: '🕒', airplane: '✈', anchor: '⚓', flag: '⚑', house: '⌂', 'magnifying-glass': '🔍', 'music-note': '♪',
+  sun: '☀', moon: '☾', cloud: '☁', umbrella: '☂', snowflake: '❄', lightning: '⚡', recycle: '♻', peace: '☮', 'yin-yang': '☯',
+  'currency-dollar': '$', 'currency-euro': '€', 'currency-pound': '£', 'currency-yen': '¥', 'currency-yuan': '¥', 'currency-rupee': '₹', 'currency-won': '₩',
+  'currency-ruble': '₽', 'currency-lira': '₺', 'currency-bitcoin': '₿', 'currency-naira': '₦', 'currency-peso': '₱', 'currency-shekel': '₪', 'currency-taka': '৳',
+  'currency-baht': '฿', 'currency-cent': '¢', 'currency-dong': '₫', 'currency-hryvnia': '₴', 'currency-tenge': '₸', 'currency-tugrik': '₮', 'currency-kip': '₭',
+  'currency-lari': '₾', 'currency-manat': '₼', 'currency-guarani': '₲', 'currency-florin': 'ƒ', 'currency-franc': '₣', 'currency-dram': '֏', 'currency-afghani': '؋',
+};
+for (let d = 0; d <= 9; d++) UNICODE[`number-${d}-circle`] = d ? String.fromCodePoint(0x2460 + d - 1) : '⓪';
+for (let c = 0; c < 26; c++) UNICODE[`letter-${String.fromCharCode(97 + c)}-circle`] = String.fromCodePoint(0x24b6 + c);
+const unicodeOf = (n) => UNICODE[n] ? { ch: UNICODE[n], cp: [...UNICODE[n]].map((c) => 'U+' + c.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')).join(' '), ent: [...UNICODE[n]].map((c) => `&#x${c.codePointAt(0).toString(16).toUpperCase()};`).join('') } : null;
+
 const POPULAR = ['house', 'magnifying-glass', 'gear', 'user', 'bell', 'heart', 'star', 'envelope', 'shopping-cart', 'calendar', 'trash', 'plus', 'x', 'check', 'arrow-right', 'download', 'lock', 'camera'];
 
 const CATEGORY_BLURBS = {
@@ -977,6 +1065,7 @@ table{border-collapse:collapse;width:100%;max-width:720px;background:var(--sheet
 .codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.code{min-width:0}
 .tiles{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}.tiles a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 6px 10px;background:var(--sheet);border:1px solid transparent;border-radius:12px;text-decoration:none}.tiles a:hover{border-color:var(--saffron)}.tiles span{font:11px/1.2 var(--mono);color:var(--muted);text-align:center;overflow-wrap:anywhere}
 .tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}.tags a,.tags span{display:inline-block;font-size:13px;text-decoration:none;border:1px solid var(--rule);border-radius:99px;padding:4px 12px;background:var(--sheet)}.tags span{color:var(--muted)}
+.unicode{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.uchar{font-size:40px;line-height:1;min-width:56px;text-align:center;border:1px solid var(--rule);border-radius:12px;padding:8px;background:var(--sheet)}
 .cats{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}.cats a{display:flex;justify-content:space-between;gap:8px;text-decoration:none;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;font-weight:500}.cats a:hover{border-color:var(--saffron)}.cats span{font:12px var(--mono);color:var(--muted);align-self:center}
 .catcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.catcard{display:grid;gap:6px;padding:18px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;text-decoration:none}.catcard:hover{border-color:var(--saffron)}.catcard .row{display:flex;gap:10px;margin-bottom:8px;overflow:hidden}.catcard .n{font-size:13px;color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.card{display:grid;gap:6px;align-content:start;padding:18px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;text-decoration:none;min-width:0}a.card:hover{border-color:var(--saffron)}.card p{margin:0;color:var(--muted);font-size:14px}.card code{font-size:12px;overflow-x:auto;white-space:nowrap;display:block;color:var(--muted)}
