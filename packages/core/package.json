@@ -4,7 +4,7 @@
   "description": "Icon Monks: raw SVG assets, sprites, metadata and a toSvg() helper.",
   "license": "MIT",
   "author": "Design Monks (https://www.designmonks.co)",
-  "homepage": "https://www.iconmonks.co/",
+  "homepage": "https://www.iconmonks.co/svg-icons/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/designmonks-llc/icon-monks.git"

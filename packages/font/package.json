@@ -4,7 +4,7 @@
   "description": "Icon Monks as icon fonts (OTF + WOFF2) with CSS classes.",
   "license": "MIT",
   "author": "Design Monks (https://www.designmonks.co)",
-  "homepage": "https://www.iconmonks.co/",
+  "homepage": "https://www.iconmonks.co/icon-font/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/designmonks-llc/icon-monks.git"

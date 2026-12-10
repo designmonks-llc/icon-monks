@@ -4,7 +4,7 @@
   "description": "Icon Monks as a <icon-monks> custom element. Works in any framework or plain HTML.",
   "license": "MIT",
   "author": "Design Monks (https://www.designmonks.co)",
-  "homepage": "https://www.iconmonks.co/",
+  "homepage": "https://www.iconmonks.co/web-components/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/designmonks-llc/icon-monks.git"
