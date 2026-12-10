@@ -101,12 +101,24 @@ Icon(IconMonks.Regular.HardDrivesGear, contentDescription = null)</code></pre></
 <script>window.imTrack = (n, p) => { (window.imTrackQ = window.imTrackQ || []).push([n, p]); };</script>
 <script type="module">
 try {
+  // Skip automated browsers (headless Chrome, Selenium/Puppeteer, crawlers) so bots do not pollute GA.
+  const ua = navigator.userAgent || '';
+  const bot = navigator.webdriver || /HeadlessChrome|PhantomJS|Puppeteer|Playwright|bot|crawl|spider|slurp|Lighthouse/i.test(ua)
+    || !navigator.languages || navigator.languages.length === 0;
+  if (bot) throw 0;
   const sdk = 'https://www.gstatic.com/firebasejs/11.0.2/';
   const { initializeApp } = await import(sdk + 'firebase-app.js');
   const { getAnalytics, logEvent, isSupported } = await import(sdk + 'firebase-analytics.js');
   if (await isSupported()) {
     const a = getAnalytics(initializeApp({"apiKey":"AIzaSyBAORnGxq82Ze07vWr5Ruyr_p2Evyc_Hrg","authDomain":"icon-monks.firebaseapp.com","projectId":"icon-monks","storageBucket":"icon-monks.firebasestorage.app","messagingSenderId":"659314514263","appId":"1:659314514263:web:86bc5574d67b1e1c08c612","measurementId":"G-7W7FBSFGMZ"}));
-    window.imTrack = (n, p) => { try { logEvent(a, n, p); } catch (e) {} };
+    // GA starts a new session after 30 idle minutes. If the next hit on an open tab is an event like
+    // search or copy_svg, that session has no page_view and its landing page shows as "(not set)".
+    // Re-send page_view first whenever the tab has been idle that long.
+    let last = Date.now();
+    const pv = () => logEvent(a, 'page_view', { page_location: location.href, page_path: location.pathname, page_title: document.title });
+    const touch = () => { if (Date.now() - last > 29 * 60 * 1000) pv(); last = Date.now(); };
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') touch(); });
+    window.imTrack = (n, p) => { try { touch(); logEvent(a, n, p); } catch (e) {} };
     (window.imTrackQ || []).forEach(([n, p]) => window.imTrack(n, p));
   }
 } catch (e) {}
