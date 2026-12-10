@@ -39,7 +39,7 @@
 - [Android icons](https://www.iconmonks.co/jetpack-compose-icons/): Jetpack Compose ImageVectors and XML VectorDrawables.
 - [Get started](https://www.iconmonks.co/getting-started/)
 - [Categories](https://www.iconmonks.co/categories/)
-- [Topics](https://www.iconmonks.co/topics/): 262 themed sets such as money, code, document, layout, music
+- [Topics](https://www.iconmonks.co/topics/): 264 themed sets such as money, code, document, layout, music
 - [License](https://www.iconmonks.co/license/)
 - [About Icon Monks](https://www.iconmonks.co/about/)
 - [Full icon list](https://www.iconmonks.co/llms-full.txt): every icon name with its category and tags

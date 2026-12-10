@@ -50,6 +50,8 @@ export function buildPages({ root, data, SITE, REPO, count, version, released, u
   };
 
   // depth = how many directories below the site root the page sits, for relative links that work on any host.
+  // A short facts table near the top of a page, the plain numbers search and AI engines quote.
+  const factTable = (rows) => `<table class="facts">${rows.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</table>`;
   const page = ({ path, depth, title: t, description, h1, lede, crumbs, body, jsonld = [], image, square = false, type = 'website' }) => {
     const up = '../'.repeat(depth);
     const url = SITE + path;
@@ -156,6 +158,12 @@ ${HEADER_JS}
     if (topics.some((t) => members.filter((m) => t.set.has(m)).length >= 0.8 * members.length)) continue;
     topics.push({ tag: g, name: g.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/\bAi\b/, 'AI').replace(/\b3d\b/i, '3D'), slug: `${slug(g)}-icons`, members: members.sort(topicOrder(g)), set });
   }
+  // Hand-picked collections for searches no single tag covers, such as "2 in a circle" or "adobe logos".
+  for (const c of CURATED) {
+    const members = c.names.filter((n) => byName[n]).map((n) => byName[n]);
+    if (members.length < 4 || topics.some((t) => t.slug === c.slug)) continue;
+    topics.push({ ...c, members, set: new Set(members) });
+  }
   const topicOf = new Map(topics.map((t) => [t.tag, t]));
   const topicLink = (t, up) => `<a href="${up}topics/${t.slug}/">${esc(t.name.toLowerCase().replace(/\bai\b/, 'AI'))} icons</a>`;
 
@@ -198,14 +206,31 @@ ${HEADER_JS}
         ? [`What is the difference between the ${t} and ${title(base).toLowerCase()} icons?`, `The ${t} icon is ${modifier(i.name.slice(base.length + 1), title(base).toLowerCase())}. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.`]
         : [`Which weight of the ${t} icon should I use?`, `Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.`];
     const brandName = i.category === 'Brands' && i.name.endsWith('-logo') ? T.replace(/ Logo$/, '') : null;
+    // Other names, concrete uses and a Unicode twin, so pages built from one template still differ in substance.
+    const lowBrand = brandName && brandName.toLowerCase();
+    const aka = [...new Set((brandName
+      ? [`${brandName} logo SVG`, `${brandName} icon`, `${brandName} symbol`, ...tags.filter((g) => !['logo', 'brand', lowBrand].includes(g))]
+      : [...Object.entries(WORD_SYNONYMS).filter(([k]) => i.name === k || `-${i.name}-`.includes(`-${k}-`)).flatMap(([, v]) => v), ...tags]
+    ).filter((w) => w && !parts.includes(w.toLowerCase()) && w.toLowerCase() !== t))].slice(0, 8);
+    const sparkleBase = parts.includes('sparkle') && base ? base : null;
+    const uses = [...new Set([
+      ...(brandName ? BRAND_USES.filter(([k]) => k.some((g) => i.tags.includes(g))).map(([, u]) => u).slice(0, 2) : []),
+      ...(sparkleBase ? SPARKLE_USES[sparkleBase] || [`AI features that work on ${title(sparkleBase).toLowerCase()} content: generate, suggest and auto-fill`] : []),
+      ...(i.tags.includes('ai') && !brandName && !sparkleBase ? ['AI features, assistants and “powered by AI” labels'] : []),
+      ...(brandName ? ['“Sign in with” and “connect” buttons, footers and integration lists'] : CATEGORY_USES[i.category] || []),
+    ])].slice(0, 4);
+    const uni = unicodeOf(i.name);
     const qa = [
       brandName
         ? [`Is this the official ${brandName} logo?`, `No. It is a single-color icon drawn by Icon Monks in the proportions of the ${brandName} mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ${brandName}'s own brand assets and follow its guidelines. The drawing is MIT licensed; the ${brandName} name and logo stay trademarks of their owner.`]
         : [`Is the ${t} icon free for commercial use?`, `Yes. The ${t} icon is released under the MIT license, so you can use it in personal, client and commercial projects without paying or adding credit in your interface.`],
       [`How do I change the color and size of the ${t} icon?`, `The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.`],
       third,
+      ...(uni ? [[`Is there a Unicode symbol for the ${t} icon?`, `Yes. The closest Unicode character is ${uni.ch} (${uni.cp}), written ${uni.ent} in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.`]] : []),
     ];
     const path = `icon/${i.name}/`;
+    // Topic pages this icon appears on, smallest (most specific) first, so link equity reaches the topic hubs.
+    const inTopics = topics.filter((o) => o.set.has(i)).sort((a, b) => a.members.length - b.members.length).slice(0, 8);
     // Brand logos: people searching "<brand> logo svg" want a download, so the title and copy say that first and
     // the page is honest that this is a monoline redrawing, not the official full-color mark.
     const logo = brandName !== null;
@@ -245,12 +270,19 @@ ${HEADER_JS}
   <h2>About the ${esc(t)} icon</h2>
   ${ICON_NOTES[i.name] ? `<p>${esc(ICON_NOTES[i.name])}</p>` : ''}
   <p>${describe(up)}</p>
+  ${aka.length ? `<p>Also searched for as ${esc(list(aka.map((w) => `“${w}”`)))}.</p>` : ''}
   ${pairNote(up)}
   <h2>When to use the ${esc(t)} icon</h2>
+  ${uses.length ? `<ul>${uses.map((u) => `<li>${esc(u[0].toUpperCase() + u.slice(1))}</li>`).join('')}</ul>` : ''}
   <p>It belongs to the <a href="${up}categories/${slug(i.category)}/">${esc(i.category.toLowerCase())} set</a>, made for ${esc(blurb)}. Pair it with the related icons below so a screen stays in one visual style.</p>
+  ${uni ? `<h2>Unicode equivalent</h2>
+  <p class="unicode"><span class="uchar">${esc(uni.ch)}</span> <code>${uni.cp}</code> <code>${esc(uni.ent)}</code></p>
+  <p>Copy ${esc(uni.ch)} to type the ${esc(t)} symbol in plain text, chats or spreadsheets. In a product, use the SVG above: Unicode symbols change shape from font to font, while the icon stays the same everywhere.</p>` : ''}
   <h2>Use the ${esc(t)} icon in your code</h2>
   <div class="codes">${Object.entries(SNIP).map(([k, f]) => `<div class="code"><h3>${k}</h3><pre><code>${esc(f(i.name, 'regular'))}</code></pre></div>`).join('')}</div>
-  <p>Need setup steps? See the <a href="${up}getting-started/">getting started guide</a> or the page for <a href="${up}react-icons/">React</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> or <a href="${up}jetpack-compose-icons/">Jetpack Compose</a>.</p>
+  <p>Need setup steps? See the <a href="${up}getting-started/">getting started guide</a> or the setup page for ${list(PLATFORMS.map((p) => `<a href="${up}${p.path}">${p.short.replace(/ icons$/, '')}</a>`))}.</p>
+  ${inTopics.length ? `<h2>Collections with the ${esc(t)} icon</h2>
+  <ul class="cats">${inTopics.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
   ${tags.length ? `<h2>Tags</h2><ul class="tags">${tags.map((g) => topicOf.has(g) ? `<li><a href="${up}topics/${topicOf.get(g).slug}/">${esc(g)}</a></li>` : `<li><span>${esc(g)}</span></li>`).join('')}</ul>` : ''}
   <h2>Related ${esc(i.category.toLowerCase())} icons</h2>
   <ul class="tiles">${related.map((r) => tile(r, up)).join('')}</ul>
@@ -304,15 +336,15 @@ ${HEADER_JS}
     const near = topics.filter((o) => o !== t).map((o) => [o, t.members.filter((m) => o.set.has(m)).length]).filter(([, k]) => k > 0)
       .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name)).slice(0, 12).map(([o]) => o);
     const top = t.members.slice(0, 3).map((i) => title(i.name).toLowerCase());
-    const qa = [
+    const qa = [...(TOPIC_FAQ[t.slug] || []),
       [`Are these ${low} icons free?`, `Yes. All ${n} ${low} icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.${t.members.some((i) => i.category === 'Brands') ? ' Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.' : ''}`],
       [`Can I download the ${low} icons as SVG and PNG?`, `Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.`],
       [`How do I use ${low} icons in React or Flutter?`, `Install the package for your platform and import the icon by name, for example ${pascal(t.members[0].name)} from @icon-monks/react or IconMonks.${camel(t.members[0].name)} in Flutter. Each icon page has copy-ready code for every platform.`],
     ];
     write(path, page({
       path, depth: 2,
-      title: `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`,
-      description: `${n} free ${low} icons in six weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
+      title: t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`,
+      description: t.description ? t.description(n) : `${n} free ${low} icons in six weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
       h1: `${esc(t.name)} icons`,
       lede: `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
       crumbs: [['Topics', 'topics/'], [`${t.name} icons`, path]],
@@ -322,6 +354,16 @@ ${HEADER_JS}
       body: (up) => `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
   <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>
+  <h2>At a glance</h2>
+  ${factTable([
+    ['Icons in this set', `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
+    ['Weights', 'Thin, light, regular, bold, fill and duotone'],
+    ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
+    ['License', `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
+    ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { ${pascal(t.members[0].name)} } from '@icon-monks/react'</code>`],
+    ['Version', `${VERSION}, released ${released}`],
+  ])}
+  ${TOPIC_EXTRA[t.slug] || ''}
   ${near.length ? `<h2>Related topics</h2>
   <ul class="cats">${near.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
   <h2>Categories with ${esc(low)} icons</h2>
@@ -373,12 +415,26 @@ ${HEADER_JS}
         about: { '@type': 'SoftwareSourceCode', name: p.pkg, codeRepository: REPO, license: 'https://opensource.org/licenses/MIT', programmingLanguage: p.lang, version } },
       faq(p.faq)],
       body: (up) => `
+  ${factTable([
+    ['Package', `<code>${esc(p.pkg)}</code>`],
+    ['Install', `<code>${esc(p.install)}</code>`],
+    ['Icons', `${unique} icons in ${cats.length} categories`],
+    ['Weights', 'Thin, light, regular, bold, fill and duotone'],
+    ['License', 'MIT: free for personal and commercial use, no attribution needed'],
+    ['Version', `${VERSION}, released ${released}`],
+  ])}
   ${p.sections.map(([h, html]) => `<h2>${h}</h2>${html}`).join('\n  ')}
   <h2>Popular icons</h2>
   <ul class="tiles">${POPULAR.filter((n) => byName[n]).map((n) => tile(byName[n], up)).join('')}</ul>
   <p class="actions"><a class="btn primary" href="${up}">Browse all ${count} icons</a><a class="btn" href="${up}categories/">Browse by category</a></p>
   <h2>Frequently asked questions</h2>
   <div class="faq">${p.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
+  ${p.compare ? `<h2>Compared with Lucide, Heroicons and Phosphor</h2>
+  <table class="compare"><thead><tr><th scope="col">Library</th><th scope="col">Icons</th><th scope="col">Styles</th><th scope="col">License</th></tr></thead><tbody>
+  <tr><th scope="row">Icon Monks</th><td>${unique}</td><td>Six weights: thin, light, regular, bold, fill and duotone</td><td>MIT</td></tr>
+  ${COMPARE.filter((c) => ['lucide', 'heroicons', 'phosphor'].includes(c.slug)).map((c) => `<tr><th scope="row"><a href="${up}compare/${c.slug}-alternative/">${esc(c.name)}</a></th><td>${c.icons.toLocaleString('en-US')}</td><td>${esc(c.styles)}</td><td>${esc(c.license.split(' (')[0])}</td></tr>`).join('\n  ')}
+  </tbody></table>
+  <p>Figures for the other libraries were counted in their npm packages on ${longDate(COMPARE_CHECKED)}. See <a href="${up}compare/">all ${COMPARE.length + 1} comparisons</a>, including ${COMPARE.filter((c) => !['lucide', 'heroicons', 'phosphor'].includes(c.slug)).slice(0, 3).map((c) => `<a href="${up}compare/${c.slug}-alternative/">${esc(c.name)}</a>`).join(', ')}.</p>` : ''}
   <h2>Other platforms</h2>
   <ul class="cats">${PLATFORMS.filter((o) => o !== p).map((o) => `<li><a href="${up}${o.path}">${o.short}</a></li>`).join('')}</ul>`,
     }));
@@ -572,6 +628,8 @@ SOFTWARE.</code></pre>`,
   <p>${esc(c.them)}</p>
   <h2>When Icon Monks is the better pick</h2>
   <p>${esc(us)} See <a href="${up}guides/choose-icon-weight/">how the six weights work</a> or <a href="${up}getting-started/">install it for your platform</a>.</p>
+  <h2>Switch from ${esc(c.name)} to Icon Monks</h2>
+  <p>Install the package for your stack and change imports one file at a time; both sets can run side by side while you migrate. Setup guides: <a href="${up}react-icons/">React</a>, <a href="${up}vue-icons/">Vue</a>, <a href="${up}svg-icons/">plain SVG</a>, <a href="${up}web-components/">web component</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose</a>.</p>
   <h2>Switching to Icon Monks</h2>
   <p>Install the package for your platform, then replace icons screen by screen. Search the <a href="${up}">icon browser</a> by the concept rather than the old name, because names differ between sets, and keep one weight per screen so the result looks consistent. Every icon has its own page with code for each platform, like the <a href="${up}icon/house/">house icon</a>.</p>
   <h2>Frequently asked questions</h2>
@@ -694,6 +752,74 @@ const TOPIC_SKIP = new Set(['brand', 'logo', 'disabled', 'off', 'hidden', 'remov
 // Words too common to say two icons are alike.
 const STOP = new Set(['and', 'the', 'for', 'with', 'icon', 'icons', 'line', 'simple', 'circle', 'square', 'slash', 'fill', 'outline', 'main', 'new', 'one', 'two', 'three']);
 
+// Icon page enrichment: other names people search with, concrete use cases and Unicode equivalents, so each of the
+// ~6,000 icon pages says something its neighbours do not. Keyed by name part (or full name for UNICODE).
+const WORD_SYNONYMS = {
+  sparkle: ['AI', 'magic', 'generate', 'smart'], 'ai': ['artificial intelligence', 'machine learning'], agent: ['AI agent', 'agentic AI', 'autonomous assistant'],
+  robot: ['bot', 'automation', 'android'], chatbot: ['AI assistant', 'bot', 'virtual assistant'], brain: ['mind', 'intelligence', 'thinking'],
+  envelope: ['mail', 'email', 'letter', 'message'], trash: ['bin', 'delete', 'garbage', 'remove'], 'magnifying-glass': ['search', 'find', 'zoom', 'lookup'],
+  house: ['home', 'homepage', 'dashboard'], gear: ['settings', 'cog', 'preferences', 'options'], user: ['person', 'profile', 'account', 'avatar'],
+  bell: ['notification', 'alert', 'reminder'], heart: ['like', 'favorite', 'love'], star: ['favorite', 'rating', 'bookmark'], x: ['close', 'cancel', 'dismiss'],
+  check: ['tick', 'done', 'confirm', 'success'], plus: ['add', 'new', 'create'], minus: ['subtract', 'remove', 'collapse'], pencil: ['edit', 'write', 'compose'],
+  lock: ['secure', 'private', 'locked'], key: ['password', 'access', 'credential'], download: ['save', 'export'], upload: ['import', 'send'],
+  chat: ['message', 'conversation', 'comment', 'speech bubble'], phone: ['call', 'telephone', 'contact'], calendar: ['date', 'schedule', 'event'],
+  clock: ['time', 'history', 'recent'], camera: ['photo', 'capture', 'picture'], image: ['photo', 'picture', 'gallery'], cursor: ['pointer', 'mouse'],
+  warning: ['caution', 'alert', 'error'], info: ['information', 'help', 'details'], question: ['help', 'faq', 'support'], eye: ['view', 'show', 'visible', 'preview'],
+  folder: ['directory', 'files'], file: ['document', 'page'], 'shopping-cart': ['cart', 'basket', 'checkout'], wallet: ['payment', 'money', 'balance'],
+  globe: ['world', 'web', 'language', 'internet'], link: ['url', 'hyperlink', 'chain'], share: ['send', 'forward', 'export'], 'arrow-right': ['next', 'forward', 'continue'],
+  gizmo: ['3D transform', 'axis', 'move tool'], squircle: ['superellipse', 'rounded square', 'app icon shape'], circle: ['circled', 'round'], square: ['boxed', 'squared'],
+};
+const SPARKLE_USES = {
+  envelope: ['an AI email writer or “help me write” button', 'AI inbox summaries and smart replies', 'a magic compose action in a mail client'],
+  'magnifying-glass': ['AI search and semantic search boxes', 'an “ask AI” entry point in a search bar'], chat: ['an AI chat assistant or copilot button', 'AI-suggested replies'],
+  image: ['AI image generation', 'an “enhance photo” or upscale action'], text: ['AI writing and rewrite tools', 'summarize and improve-text actions'],
+  pencil: ['AI writing assistants', 'a “rewrite with AI” action'], code: ['AI code completion and copilots', 'explain or generate code actions'],
+  file: ['AI document summaries', 'chat with a PDF or file'], microphone: ['AI voice input and transcription', 'voice cloning tools'], user: ['AI avatars and personas'],
+};
+const BRAND_USES = [
+  [['ai', 'assistant'], 'model and provider pickers in AI apps, “powered by” badges and AI integration lists'],
+  [['payment', 'payments', 'fintech', 'bank', 'finance'], 'checkout payment-method rows, invoices and billing settings'],
+  [['crypto', 'cryptocurrency', 'blockchain'], 'wallet connect screens, token lists and exchange dashboards'],
+  [['social media', 'messaging', 'chat', 'community'], 'social links in footers, share menus and “sign in with” buttons'],
+  [['programming language', 'framework', 'web framework', 'javascript', 'python', 'database', 'devops', 'ide', 'code', 'coding', 'open source', 'hosting', 'cloud'], 'tech-stack sections, docs, integration lists and developer portfolios'],
+  [['streaming', 'video', 'music', 'audio'], 'listen-on and watch-on buttons, media embeds and creator link pages'],
+  [['design', 'adobe'], 'tool stacks in portfolios, design system docs and import or export menus'],
+  [['productivity', 'office', 'notes', 'collaboration'], 'integration directories, import menus and workspace connectors'],
+  [['game', 'gaming'], 'platform badges, game launchers and community links'],
+  [['airline', 'travel'], 'booking results, loyalty program lists and travel itineraries'],
+  [['car', 'automotive'], 'vehicle pickers, dealer listings and car comparison tables'],
+  [['browser', 'operating system', 'ios', 'linux'], 'download pages, system requirements and compatibility tables'],
+  [['shopping', 'store'], 'marketplace links, “available on” badges and store locators'],
+];
+const CATEGORY_USES = {
+  Interface: ['toolbar and menu buttons', 'empty states and settings rows'], Arrows: ['navigation and pagination controls', 'sort, expand and move actions'],
+  Communication: ['inbox, chat and notification UIs', 'contact buttons'], Commerce: ['carts, product cards and checkout', 'pricing and order pages'],
+  Development: ['developer docs and dashboards', 'CI, git and terminal tooling'], Files: ['file pickers, upload areas and document lists'],
+  Media: ['player controls and playlists', 'streaming and recording apps'], Editor: ['rich-text toolbars and writing apps'], Design: ['design tool panels and canvas toolbars'],
+  Security: ['sign-in, privacy and permission screens'], Health: ['medical, fitness and wellness apps'], Time: ['scheduling, reminders and history views'],
+  'Letters & Numbers': ['step indicators, numbered lists and badges', 'avatars, labels and monograms'], Charts: ['analytics dashboards and reports'],
+  Maps: ['location pins, directions and travel apps'], People: ['profiles, teams and account menus'], Devices: ['device settings, pairing and hardware lists'],
+  Weather: ['forecast widgets and climate apps'], Food: ['menus, recipes and delivery apps'], Transport: ['transit, delivery and logistics apps'],
+  Home: ['smart home controls and real estate listings'], Business: ['finance, HR and admin dashboards'], Education: ['courses, quizzes and learning apps'],
+  Symbols: ['status marks, legends and signage'], Emoji: ['reactions, feedback and ratings'], Sports: ['fitness tracking, scores and sports apps'],
+  Science: ['lab, research and education tools'], Nature: ['outdoor, garden and eco-friendly features'], Animals: ['pet apps and playful illustrations'], Objects: ['illustrations and feature highlights'],
+};
+// Unicode characters that mean the same thing, for people who search for a symbol to copy rather than an image.
+const UNICODE = {
+  'arrow-up': '↑', 'arrow-down': '↓', 'arrow-left': '←', 'arrow-right': '→', check: '✓', 'check-circle': '✅', x: '✕', 'x-circle': '⊗', star: '★', heart: '♥',
+  plus: '+', minus: '−', divide: '÷', equals: '=', infinity: '∞', percent: '%', asterisk: '*', hash: '#', at: '@', ampersand: '&', paragraph: '¶',
+  copyright: '©', registered: '®', trademark: '™', warning: '⚠', info: 'ℹ', question: '?', envelope: '✉', phone: '☎', scissors: '✂', pencil: '✏', gear: '⚙',
+  lock: '🔒', key: '🔑', hourglass: '⌛', watch: '⌚', clock: '🕒', airplane: '✈', anchor: '⚓', flag: '⚑', house: '⌂', 'magnifying-glass': '🔍', 'music-note': '♪',
+  sun: '☀', moon: '☾', cloud: '☁', umbrella: '☂', snowflake: '❄', lightning: '⚡', recycle: '♻', peace: '☮', 'yin-yang': '☯',
+  'currency-dollar': '$', 'currency-euro': '€', 'currency-pound': '£', 'currency-yen': '¥', 'currency-yuan': '¥', 'currency-rupee': '₹', 'currency-won': '₩',
+  'currency-ruble': '₽', 'currency-lira': '₺', 'currency-bitcoin': '₿', 'currency-naira': '₦', 'currency-peso': '₱', 'currency-shekel': '₪', 'currency-taka': '৳',
+  'currency-baht': '฿', 'currency-cent': '¢', 'currency-dong': '₫', 'currency-hryvnia': '₴', 'currency-tenge': '₸', 'currency-tugrik': '₮', 'currency-kip': '₭',
+  'currency-lari': '₾', 'currency-manat': '₼', 'currency-guarani': '₲', 'currency-florin': 'ƒ', 'currency-franc': '₣', 'currency-dram': '֏', 'currency-afghani': '؋',
+};
+for (let d = 0; d <= 9; d++) UNICODE[`number-${d}-circle`] = d ? String.fromCodePoint(0x2460 + d - 1) : '⓪';
+for (let c = 0; c < 26; c++) UNICODE[`letter-${String.fromCharCode(97 + c)}-circle`] = String.fromCodePoint(0x24b6 + c);
+const unicodeOf = (n) => UNICODE[n] ? { ch: UNICODE[n], cp: [...UNICODE[n]].map((c) => 'U+' + c.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')).join(' '), ent: [...UNICODE[n]].map((c) => `&#x${c.codePointAt(0).toString(16).toUpperCase()};`).join('') } : null;
+
 const POPULAR = ['house', 'magnifying-glass', 'gear', 'user', 'bell', 'heart', 'star', 'envelope', 'shopping-cart', 'calendar', 'trash', 'plus', 'x', 'check', 'arrow-right', 'download', 'lock', 'camera'];
 
 const CATEGORY_BLURBS = {
@@ -749,7 +875,7 @@ const ICON_NOTES = {
 const TOPIC_NOTES = {
   'database-icons': 'Database icons cover the data layer of a product: databases, tables, storage, backups, queries and sync. Use them in admin panels, infrastructure dashboards, data source pickers and settings screens, and pair them with the server, cloud and file icons so the whole stack reads as one set.',
   'hand-icons': 'Hand icons show gestures and pointers: tap, swipe, grab, point, wave and hold. Use them in onboarding tours, tutorial overlays, cursor states and accessibility settings, where a hand explains an interaction faster than a sentence.',
-  'glass-icons': 'Glass icons cover drinking glasses, tumblers and glassware for water, wine, beer and cocktails. Use them in restaurant and delivery menus, hydration trackers, event planners and kitchen or home apps.',
+  'glass-icons': 'Glass icons come in two senses, and this page covers both. Glassware icons show drinking glasses, tumblers, wine, beer and cocktail glasses for menus, hydration trackers and event apps. Glass-style icons, the frosted look of glassmorphism and Apple\'s Liquid Glass, are made by placing a fill or duotone icon on a translucent, blurred surface; the CSS below turns any icon here into a glass icon.',
   'delete-icons': 'Delete icons cover removing, clearing and discarding: trash cans, crosses, erasers and slashed variants of common objects. Use the trash can for items that can be restored and a cross or slash for immediate removal, and keep one choice consistent across a product.',
   'animation-icons': 'Animation icons cover motion, keyframes, easing, playback and transitions. Use them in video and motion design tools, prototyping apps, animation settings and the reduce motion option in accessibility menus.',
   'office-icons': 'Office icons cover desks, documents, printers, meetings and the everyday objects of office work. Use them in productivity apps, HR and admin tools, booking systems and workplace dashboards.',
@@ -762,11 +888,46 @@ const TOPIC_NOTES = {
   'clock-icons': 'Clock icons cover time, schedules, history, timers and deadlines. Use them for timestamps, recent items, reminders and duration pickers, and pair them with the calendar and hourglass icons.',
   'focus-icons': 'Focus icons cover concentration modes, do not disturb, camera focus and target states. Use them in notification settings, camera controls and productivity timers.',
   'keyboard-icons': 'Keyboard icons cover keyboards, keys and shortcuts. Use them in settings, shortcut hints, input method switches and gaming or accessibility controls.',
+  'ai-icons': 'AI icons cover artificial intelligence features: AI agents, sparkles for generated content, brains, chips, chat assistants, an AI gateway and model marks. Use the sparkle for any AI-generated action, the agent icon for autonomous or agentic features, and keep one AI symbol consistent across a product.',
+  'accessibility-icons': 'Accessibility icons cover the universal access figure, wheelchairs, hearing, vision, captions and reduce motion. Use the accessibility figure for the accessibility menu or settings entry, and give every icon-only button an aria-label so screen readers announce what it does.',
   'wallet-icons': 'Wallet icons cover wallets, cards, cash and crypto balances. Use them in payment flows, account overviews and fintech dashboards next to the bank, coin and credit card icons.',
+};
+// Hand-picked topic pages: icons listed by name, with their own title and description.
+const CURATED = [
+  { tag: 'number circle', name: 'Circled Number', slug: 'circled-number-icons',
+    names: [...Array(10).keys()].map((k) => `number-${k}-circle`).concat([...Array(10).keys()].map((k) => `number-${k}-square`)),
+    title: (n) => `Numbers in a Circle: ① ② ③ Symbols & ${n} Free SVG Icons | Icon Monks`,
+    description: () => 'Copy circled number symbols ① to ⑳ and ⓪, or download 0 to 9 in a circle as free SVG and PNG icons in six weights. Includes Unicode codes, HTML entities and React code.' },
+  { tag: 'adobe', name: 'Adobe Logo', slug: 'adobe-logo-icons',
+    names: ['adobe-logo', 'adobe-creative-cloud-logo', 'adobe-photoshop-logo', 'adobe-illustrator-logo', 'adobe-indesign-logo', 'adobe-after-effects-logo', 'adobe-premiere-pro-logo', 'adobe-lightroom-logo', 'adobe-xd-logo', 'adobe-acrobat-logo'],
+    title: (n) => `Adobe Logos SVG: ${n} Free Photoshop, Illustrator & Acrobat Icons | Icon Monks`,
+    description: (n) => `${n} free Adobe logo icons: Photoshop, Illustrator, Acrobat, InDesign, After Effects, Premiere Pro, Lightroom, XD and Creative Cloud. SVG and PNG in six weights.` },
+];
+const CIRCLED = ['⓪', ...'①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'];
+const NEG = ['⓿', ...'❶❷❸❹❺❻❼❽❾❿'];
+const cp = (ch) => ch.codePointAt(0).toString(16).toUpperCase();
+// Extra sections under a topic page's icon grid, keyed by slug.
+const TOPIC_EXTRA = {
+  'circled-number-icons': `<h2>Copy circled number symbols</h2>
+  <p>Click to select a symbol, then copy it. These are Unicode characters, so they work in documents, spreadsheets and chat without an image.</p>
+  <table><tr><th>Number</th><th>Circled</th><th>Filled</th><th>Unicode</th><th>HTML</th></tr>${CIRCLED.map((c, k) => `<tr><td>${k}</td><td style="font-size:1.5em;user-select:all">${c}</td><td style="font-size:1.5em;user-select:all">${NEG[k] || ''}</td><td><code>U+${cp(c)}</code></td><td><code>&amp;#x${cp(c)};</code></td></tr>`).join('')}</table>
+  <p>For buttons, step indicators and lists in an app, use the SVG icons above instead: they scale cleanly, take any color and come in six weights, from thin to fill.</p>`,
+  'glass-icons': `<h2>Make a glass (glassmorphism) icon with CSS</h2>
+  <p>Put any icon on a translucent, blurred tile. The fill and duotone weights read best on glass.</p>
+  <pre><code>${'.glass-icon {\n  display: grid; place-items: center;\n  width: 64px; height: 64px; border-radius: 18px;\n  background: rgb(255 255 255 / .18);\n  border: 1px solid rgb(255 255 255 / .35);\n  backdrop-filter: blur(16px) saturate(160%);\n  box-shadow: inset 0 1px 0 rgb(255 255 255 / .5), 0 8px 24px rgb(0 0 0 / .15);\n  color: #fff;\n}'.replace(/</g, '&lt;')}</code></pre>
+  <pre><code>&lt;span class="glass-icon"&gt;&lt;img src="https://www.iconmonks.co/svg/fill/glass-water-fill.svg" width="32" alt=""&gt;&lt;/span&gt;</code></pre>`,
+};
+// Extra questions placed first in a topic page's FAQ, keyed by slug.
+const TOPIC_FAQ = {
+  'circled-number-icons': [['How do I type a number in a circle?', 'Copy it from the table on this page, or type its Unicode code: on Windows hold Alt and type the code after pressing Alt+X in Word (for example 2460 then Alt+X gives ①), and on Mac use the Character Viewer (Ctrl+Cmd+Space) and search for "circled digit".'],
+    ['What is the Unicode for 1 in a circle?', '① is U+2460 (HTML &#x2460;). The circled digits run from ① U+2460 to ⑳ U+2473, and ⓪ is U+24EA.']],
+  'glass-icons': [['How do I make liquid glass or glassmorphism icons?', 'Place a fill or duotone icon on a tile with a semi-transparent background, a thin light border and backdrop-filter: blur(). The CSS on this page does it for any Icon Monks icon.']],
+  'ai-icons': [['Which icon should I use for an AI agent?', 'Use the AI agent icon for autonomous or agentic features, the sparkle for generated content and the chat icons for assistants. All are free as SVG and as React, Vue and Flutter components.']],
+  'accessibility-icons': [['What is the accessibility icon?', 'It is the figure with outstretched arms in a circle, used for accessibility settings and menus. The wheelchair icon marks physical access, and both are free here as SVG in six weights.']],
 };
 // Topics the homepage lists first: the ones people search for most, ahead of the biggest sets.
 const FEATURED_TOPICS = ['database-icons', 'hand-icons', 'glass-icons', 'delete-icons', 'animation-icons', 'office-icons', 'gear-icons', 'bank-icons',
-  'browser-icons', 'cloud-icons', 'eye-icons', 'star-icons', 'clock-icons', 'focus-icons', 'keyboard-icons', 'wallet-icons', 'ai-icons', 'money-icons'];
+  'browser-icons', 'cloud-icons', 'eye-icons', 'star-icons', 'clock-icons', 'focus-icons', 'keyboard-icons', 'wallet-icons', 'ai-icons', 'money-icons', 'accessibility-icons', 'circled-number-icons', 'adobe-logo-icons'];
 
 const code = (t) => `<pre><code>${esc(t)}</code></pre>`;
 const SITE_URL = 'https://www.iconmonks.co/';
@@ -783,10 +944,15 @@ const PLATFORMS = [
       ['Use an icon', code(`import { House, Heart } from '@icon-monks/react';\n\nexport function Nav() {\n  return (\n    <>\n      <House />\n      <Heart size={32} color="crimson" weight="fill" />\n    </>\n  );\n}`)],
       ['Set defaults for a whole tree', code(`import { IconContext, House, Bell } from '@icon-monks/react';\n\n<IconContext.Provider value={{ size: 24, weight: 'duotone' }}>\n  <House /> <Bell />\n</IconContext.Provider>`)],
       ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>thin</code> <code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p>Any other SVG attribute, such as <code>aria-label</code> or <code>className</code>, passes through to the <code>&lt;svg&gt;</code>. Every icon is also exported with an <code>Icon</code> suffix (<code>HouseIcon</code>) and as a deep import (<code>@icon-monks/react/icons/House</code>).</p>'],
+      ['Accessibility', '<p>Every prop passes through to the <code>&lt;svg&gt;</code>, so you control what screen readers hear. Hide decorative icons with <code>aria-hidden</code>, label icon-only buttons on the button, and give a meaningful standalone icon <code>role="img"</code> and an <code>aria-label</code>.</p>' + code(`<House aria-hidden="true" /> Home\n<button aria-label="Delete"><Trash aria-hidden="true" /></button>\n<Warning role="img" aria-label="Warning" color="orange" />`)],
+      ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked <code>sideEffects: false</code> and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.</p>'],
     ],
+    compare: true,
     faq: [['Does it work with Next.js and server components?', 'Yes. They render to plain SVG on the server, in static exports and in client components. From version 0.4.3 they also work as React Server Components in the App Router; see the Next.js guide.'],
       ['Will importing one icon bundle all of them?', 'No. Each icon is its own ES module, so bundlers such as Vite, webpack and Next.js include only the icons you import.'],
-      ['Is it typed?', 'Yes. The package ships TypeScript declarations for every component and prop.']] },
+      ['Is it typed?', 'Yes. The package ships TypeScript declarations for every component and prop.'],
+      ['How do I switch from Lucide, Heroicons or Phosphor?', 'Install @icon-monks/react, then change your imports one file at a time; both libraries can live side by side while you migrate. Most icon names match the common ones (House, Gear, Trash, MagnifyingGlass), and the size and color props work the same way. See the comparison pages for each library.'],
+      ['Does it work with Vite, Remix and Astro?', 'Yes. It is a plain ES module package with React as a peer dependency, so it works in any React setup, including Vite, Remix, Astro islands and Gatsby.']] },
   { path: 'vue-icons/', short: 'Vue icons', pkg: '@icon-monks/vue', lang: 'TypeScript', install: 'npm i @icon-monks/vue',
     blurb: 'Vue 3 components with provide/inject defaults.',
     title: (n) => `Vue Icons: ${n} Free Vue 3 Icon Components | Icon Monks`,
@@ -796,11 +962,15 @@ const PLATFORMS = [
       ['Install', code('npm install @icon-monks/vue')],
       ['Use an icon', code(`<script setup>\nimport { House, Heart } from '@icon-monks/vue';\n</script>\n\n<template>\n  <House />\n  <Heart :size="32" color="crimson" weight="fill" />\n</template>`)],
       ['Set defaults', code(`<script setup>\nimport { provide } from 'vue';\nimport { IconContextKey } from '@icon-monks/vue';\n\nprovide(IconContextKey, { size: 24, weight: 'bold' });\n</script>`)],
-      ['Props', '<p><code>size</code>, <code>color</code>, <code>weight</code> (<code>thin</code>, <code>light</code>, <code>regular</code>, <code>bold</code>, <code>fill</code>, <code>duotone</code>) and <code>mirrored</code>. Other attributes fall through to the <code>&lt;svg&gt;</code>.</p>'],
+      ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>thin</code> <code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p>Other attributes, such as <code>class</code> and <code>aria-label</code>, fall through to the <code>&lt;svg&gt;</code>.</p>'],
+      ['Use with Nuxt', '<p>Import icons in any component; they render on the server and hydrate with no extra setup. To register a few icons globally, add a plugin:</p>' + code(`// plugins/icons.ts\nimport { House, Gear } from '@icon-monks/vue';\n\nexport default defineNuxtPlugin((app) => {\n  app.vueApp.component('IconHouse', House);\n  app.vueApp.component('IconGear', Gear);\n});`)],
+      ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked <code>sideEffects: false</code>, so Vite and webpack drop every icon you don\'t import.</p>'],
     ],
+    compare: true,
     faq: [['Does it work with Nuxt?', 'Yes. The components render on the server and in the browser, so they work in Nuxt pages, layouts and components.'],
       ['Does it support Vue 2?', 'The package targets Vue 3. For Vue 2 projects, use the web component or the SVG files.'],
-      ['Is it tree-shakeable?', 'Yes. Each icon is a separate module, so only the icons you import end up in your bundle.']] },
+      ['Is it tree-shakeable?', 'Yes. Each icon is a separate module, so only the icons you import end up in your bundle.'],
+      ['How do I switch from Lucide, Heroicons or Phosphor?', 'Install @icon-monks/vue and change imports one component at a time; both libraries can run side by side while you migrate. The size and color props work the same way. See the comparison pages for each library.']] },
   { path: 'web-components/', short: 'Web components', pkg: '@icon-monks/web', lang: 'JavaScript', install: 'npm i @icon-monks/web',
     blurb: 'An <icon-monks> element for plain HTML, Angular, Svelte, Astro and WordPress.',
     title: (n) => `Web Component Icons: ${n} Free Icons for HTML | Icon Monks`,
@@ -836,10 +1006,15 @@ const PLATFORMS = [
       ['Download or link a file', `<p>Open any icon's page to download it, or link the file directly:</p>` + code(`<img src="${SITE_URL}svg/regular/house.svg" alt="Home" width="24" height="24">`)],
       ['Install the package', code(`npm install @icon-monks/core\n\nimport { toSvg } from '@icon-monks/core';\ndocument.body.innerHTML = toSvg('house', { weight: 'bold', size: 32, color: '#6d28d9' });`)],
       ['Sprites and metadata', '<p>The package also includes one SVG sprite per weight (<code>&lt;use href="sprite/regular.svg#house"/&gt;</code>) and <code>icons.json</code> with names, categories and tags for building your own search.</p>'],
+      ['Inline SVG, img or sprite?', '<table><tr><th>Method</th><th>Best for</th><th>Color with CSS</th></tr><tr><td>Inline <code>&lt;svg&gt;</code></td><td>Interactive UI, hover states, theming</td><td>Yes, through <code>currentColor</code></td></tr><tr><td><code>&lt;img src&gt;</code></td><td>Static content, emails, CMS pages</td><td>No; download a recolored file</td></tr><tr><td>Sprite with <code>&lt;use&gt;</code></td><td>Many icons on one page, cached once</td><td>Yes</td></tr></table>'],
+      ['Accessibility', '<p>Decorative icons should be hidden from screen readers with <code>aria-hidden="true"</code>. For an icon that carries meaning on its own, add <code>role="img"</code> and an <code>aria-label</code>, or an <code>alt</code> text on an <code>&lt;img&gt;</code>.</p>' + code(`<svg aria-hidden="true" ...></svg>\n<svg role="img" aria-label="Warning" ...></svg>\n<img src="/svg/regular/warning.svg" alt="Warning">`)],
+      ['File size', '<p>A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.</p>'],
     ],
+    compare: true,
     faq: [['Are the SVGs optimized?', 'Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.'],
       ['Can I change the color?', 'Inline SVGs use currentColor and follow your CSS color. For <img> tags, pick a color in the icon browser and download a recolored file.'],
-      ['Can I use them in Figma?', 'Yes. Download the SVG or copy the markup from the icon browser and paste it onto your canvas.']] },
+      ['Can I use them in Figma?', 'Yes. Download the SVG or copy the markup from the icon browser and paste it onto your canvas.'],
+      ['Are the SVG icons free for commercial use?', 'Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.']] },
   { path: 'flutter-icons/', short: 'Flutter icons', pkg: 'icon_monks', lang: 'Dart', install: 'flutter pub add icon_monks',
     blurb: 'IconData constants backed by bundled fonts.',
     title: (n) => `Flutter Icons: ${n} Free IconData Icons | Icon Monks`,
@@ -909,6 +1084,7 @@ table{border-collapse:collapse;width:100%;max-width:720px;background:var(--sheet
 .codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.code{min-width:0}
 .tiles{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}.tiles a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 6px 10px;background:var(--sheet);border:1px solid transparent;border-radius:12px;text-decoration:none}.tiles a:hover{border-color:var(--saffron)}.tiles span{font:11px/1.2 var(--mono);color:var(--muted);text-align:center;overflow-wrap:anywhere}
 .tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}.tags a,.tags span{display:inline-block;font-size:13px;text-decoration:none;border:1px solid var(--rule);border-radius:99px;padding:4px 12px;background:var(--sheet)}.tags span{color:var(--muted)}
+.unicode{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.uchar{font-size:40px;line-height:1;min-width:56px;text-align:center;border:1px solid var(--rule);border-radius:12px;padding:8px;background:var(--sheet)}
 .cats{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}.cats a{display:flex;justify-content:space-between;gap:8px;text-decoration:none;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;font-weight:500}.cats a:hover{border-color:var(--saffron)}.cats span{font:12px var(--mono);color:var(--muted);align-self:center}
 .catcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.catcard{display:grid;gap:6px;padding:18px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;text-decoration:none}.catcard:hover{border-color:var(--saffron)}.catcard .row{display:flex;gap:10px;margin-bottom:8px;overflow:hidden}.catcard .n{font-size:13px;color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.card{display:grid;gap:6px;align-content:start;padding:18px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;text-decoration:none;min-width:0}a.card:hover{border-color:var(--saffron)}.card p{margin:0;color:var(--muted);font-size:14px}.card code{font-size:12px;overflow-x:auto;white-space:nowrap;display:block;color:var(--muted)}
