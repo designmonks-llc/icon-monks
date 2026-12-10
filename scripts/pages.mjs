@@ -50,6 +50,8 @@ export function buildPages({ root, data, SITE, REPO, count, version, released, u
   };
 
   // depth = how many directories below the site root the page sits, for relative links that work on any host.
+  // A short facts table near the top of a page, the plain numbers search and AI engines quote.
+  const factTable = (rows) => `<table class="facts">${rows.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</table>`;
   const page = ({ path, depth, title: t, description, h1, lede, crumbs, body, jsonld = [], image, square = false, type = 'website' }) => {
     const up = '../'.repeat(depth);
     const url = SITE + path;
@@ -352,6 +354,15 @@ ${HEADER_JS}
       body: (up) => `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
   <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>
+  <h2>At a glance</h2>
+  ${factTable([
+    ['Icons in this set', `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
+    ['Weights', 'Thin, light, regular, bold, fill and duotone'],
+    ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
+    ['License', `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
+    ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { ${pascal(t.members[0].name)} } from '@icon-monks/react'</code>`],
+    ['Version', `${VERSION}, released ${released}`],
+  ])}
   ${TOPIC_EXTRA[t.slug] || ''}
   ${near.length ? `<h2>Related topics</h2>
   <ul class="cats">${near.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
@@ -404,6 +415,14 @@ ${HEADER_JS}
         about: { '@type': 'SoftwareSourceCode', name: p.pkg, codeRepository: REPO, license: 'https://opensource.org/licenses/MIT', programmingLanguage: p.lang, version } },
       faq(p.faq)],
       body: (up) => `
+  ${factTable([
+    ['Package', `<code>${esc(p.pkg)}</code>`],
+    ['Install', `<code>${esc(p.install)}</code>`],
+    ['Icons', `${unique} icons in ${cats.length} categories`],
+    ['Weights', 'Thin, light, regular, bold, fill and duotone'],
+    ['License', 'MIT: free for personal and commercial use, no attribution needed'],
+    ['Version', `${VERSION}, released ${released}`],
+  ])}
   ${p.sections.map(([h, html]) => `<h2>${h}</h2>${html}`).join('\n  ')}
   <h2>Popular icons</h2>
   <ul class="tiles">${POPULAR.filter((n) => byName[n]).map((n) => tile(byName[n], up)).join('')}</ul>
