@@ -73,6 +73,9 @@ export function buildPages({ root, data, SITE, REPO, count, version, released, u
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${og}">
+<meta property="og:image:width" content="${image && square ? 400 : 1200}">
+<meta property="og:image:height" content="${image && square ? 400 : 630}">
+<meta property="og:image:alt" content="${h1.replace(/<[^>]*>/g, '')}">
 <meta name="twitter:card" content="${square ? 'summary' : 'summary_large_image'}">
 <meta name="twitter:title" content="${esc(t)}">
 <meta name="twitter:description" content="${esc(description)}">
@@ -228,6 +231,13 @@ ${HEADER_JS}
       image: cardImage, square: true,
       jsonld: [...imageLd, faq(qa)],
       body: (up) => `
+  <figure class="hero-icon">
+    <img src="${up}${svgFile(i.name, 'regular')}" alt="${esc(logo ? `${brand} logo` : `${T} icon`)} SVG, regular weight" width="192" height="192" fetchpriority="high">
+    <figcaption>
+      <a class="btn primary" href="${up}${svgFile(i.name, 'regular')}" download>Download SVG</a>
+      <a class="btn" href="${up}?icon=${i.name}">PNG, WebP or PDF</a>
+    </figcaption>
+  </figure>
   <section class="weights" aria-label="Weights">
     ${data.weights.map((w) => `<figure><img src="${up}${svgFile(i.name, w)}" alt="${esc(T)} icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption><a class="dl" href="${up}${svgFile(i.name, w)}" download>SVG</a></figure>`).join('\n    ')}
   </section>
@@ -893,6 +903,7 @@ pre{margin:0 0 12px;background:var(--sheet);border:1px solid var(--rule);border-
 table{border-collapse:collapse;width:100%;max-width:720px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden;font-size:14px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule)}
 .btn{display:inline-flex;align-items:center;font:600 14px var(--body);text-decoration:none;border-radius:10px;padding:10px 16px;border:1px solid var(--rule);background:var(--sheet)}.btn.primary{background:var(--fill);border-color:var(--fill);color:var(--on-fill)}
 .actions{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;max-width:none}.hint{font-size:14px;color:var(--muted)}
+.hero-icon{margin:8px 0 20px;background:var(--sheet);border:1px solid var(--rule);border-radius:18px;padding:32px 16px 20px;display:grid;justify-items:center;gap:20px}.hero-icon img{width:192px;height:192px}.hero-icon figcaption{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .weights{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:8px 0 20px}.weights figure{margin:0;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:20px 12px 12px;display:grid;justify-items:center;gap:8px}.weights figcaption{font-size:13px;color:var(--muted)}
 .dl{font:500 12px var(--mono);color:var(--saffron);text-decoration:none}.dl:hover{text-decoration:underline}
 .codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.code{min-width:0}
