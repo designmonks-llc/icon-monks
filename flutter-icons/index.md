@@ -52,7 +52,7 @@ Icon(IconMonks.fill.star, size: 32)
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 

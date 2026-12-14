@@ -58,7 +58,7 @@ Icons ship as vector assets with preserved vector data and template rendering, s
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 

@@ -109,7 +109,7 @@ Any other SVG attribute, such as `aria-label` or `className`, passes through to 
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 
@@ -201,7 +201,7 @@ provide(IconContextKey, { size: 24, weight: 'bold' });
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 
@@ -287,7 +287,7 @@ import '@icon-monks/web';
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 
@@ -364,7 +364,7 @@ Each weight has its own stylesheet (`regular.css`, `bold.css` and so on), so you
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 
@@ -443,7 +443,7 @@ The package also includes one SVG sprite per weight (`<use href="sprite/regular.
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 
@@ -521,7 +521,7 @@ Icon(IconMonks.fill.star, size: 32)
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 
@@ -605,7 +605,7 @@ Icons ship as vector assets with preserved vector data and template rendering, s
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 
@@ -693,7 +693,7 @@ Drawables use `?android:attr/colorControlNormal` as their tint, matching Materia
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 
@@ -732,7 +732,21 @@ Pick the setup that matches your project. Every option uses the same 70,000+ ico
 
 ## 1\. Choose your platform
 
-[React iconsTyped, tree-shakeable components with an IconContext for defaults.npm i @icon-monks/react](https://www.iconmonks.co/react-icons/)[Vue iconsVue 3 components with provide/inject defaults.npm i @icon-monks/vue](https://www.iconmonks.co/vue-icons/)[Web componentsAn <icon-monks> element for plain HTML, Angular, Svelte, Astro and WordPress.npm i @icon-monks/web](https://www.iconmonks.co/web-components/)[Icon fontOTF and WOFF2 fonts with CSS classes in five weights.npm i @icon-monks/font](https://www.iconmonks.co/icon-font/)[SVG iconsRaw SVG files, sprites, metadata and a toSvg() helper.npm i @icon-monks/core](https://www.iconmonks.co/svg-icons/)[Flutter iconsIconData constants backed by bundled fonts.flutter pub add icon\_monks](https://www.iconmonks.co/flutter-icons/)[SwiftUI iconsA Swift package with vector assets for SwiftUI and UIKit.Swift Package Manager](https://www.iconmonks.co/swiftui-icons/)[Android iconsJetpack Compose ImageVectors and XML VectorDrawables.Gradle, via JitPack](https://www.iconmonks.co/jetpack-compose-icons/)
+[React icons](https://www.iconmonks.co/react-icons/): Typed, tree-shakeable components with an IconContext for defaults. `npm i @icon-monks/react`
+
+[Vue icons](https://www.iconmonks.co/vue-icons/): Vue 3 components with provide/inject defaults. `npm i @icon-monks/vue`
+
+[Web components](https://www.iconmonks.co/web-components/): An `<icon-monks>` element for plain HTML, Angular, Svelte, Astro and WordPress. `npm i @icon-monks/web`
+
+[Icon font](https://www.iconmonks.co/icon-font/): OTF and WOFF2 fonts with CSS classes in five weights. `npm i @icon-monks/font`
+
+[SVG icons](https://www.iconmonks.co/svg-icons/): Raw SVG files, sprites, metadata and a toSvg() helper. `npm i @icon-monks/core`
+
+[Flutter icons](https://www.iconmonks.co/flutter-icons/): IconData constants backed by bundled fonts. `flutter pub add icon_monks`
+
+[SwiftUI icons](https://www.iconmonks.co/swiftui-icons/): A Swift package with vector assets for SwiftUI and UIKit. `Swift Package Manager`
+
+[Android icons](https://www.iconmonks.co/jetpack-compose-icons/): Jetpack Compose ImageVectors and XML VectorDrawables. `Gradle, via JitPack`
 
 ## 2\. No build step? Link a file
 
@@ -767,7 +781,67 @@ Search all 70,000+ icons by name or tag in the [icon browser](https://www.iconmo
 
 70,000+ icons grouped into 31 categories. Pick a set to see every icon in it, or search them all in the [icon browser](https://www.iconmonks.co/).
 
-[**Brands icons**652 icons](https://www.iconmonks.co/categories/brands/)[**Interface icons**489 icons](https://www.iconmonks.co/categories/interface/)[**Design icons**346 icons](https://www.iconmonks.co/categories/design/)[**Devices icons**331 icons](https://www.iconmonks.co/categories/devices/)[**Commerce icons**300 icons](https://www.iconmonks.co/categories/commerce/)[**Editor icons**277 icons](https://www.iconmonks.co/categories/editor/)[**Arrows icons**276 icons](https://www.iconmonks.co/categories/arrows/)[**Media icons**273 icons](https://www.iconmonks.co/categories/media/)[**Files icons**247 icons](https://www.iconmonks.co/categories/files/)[**Maps icons**238 icons](https://www.iconmonks.co/categories/maps/)[**Objects icons**211 icons](https://www.iconmonks.co/categories/objects/)[**Communication icons**194 icons](https://www.iconmonks.co/categories/communication/)[**Development icons**182 icons](https://www.iconmonks.co/categories/development/)[**Home icons**181 icons](https://www.iconmonks.co/categories/home/)[**People icons**177 icons](https://www.iconmonks.co/categories/people/)[**Food icons**172 icons](https://www.iconmonks.co/categories/food/)[**Letters & Numbers icons**154 icons](https://www.iconmonks.co/categories/letters-and-numbers/)[**Transport icons**141 icons](https://www.iconmonks.co/categories/transport/)[**Sports icons**135 icons](https://www.iconmonks.co/categories/sports/)[**Security icons**123 icons](https://www.iconmonks.co/categories/security/)[**Health icons**122 icons](https://www.iconmonks.co/categories/health/)[**Science icons**119 icons](https://www.iconmonks.co/categories/science/)[**Symbols icons**110 icons](https://www.iconmonks.co/categories/symbols/)[**Time icons**107 icons](https://www.iconmonks.co/categories/time/)[**Nature icons**98 icons](https://www.iconmonks.co/categories/nature/)[**Business icons**94 icons](https://www.iconmonks.co/categories/business/)[**Weather icons**79 icons](https://www.iconmonks.co/categories/weather/)[**Charts icons**64 icons](https://www.iconmonks.co/categories/charts/)[**Emoji icons**61 icons](https://www.iconmonks.co/categories/emoji/)[**Education icons**55 icons](https://www.iconmonks.co/categories/education/)[**Animals icons**46 icons](https://www.iconmonks.co/categories/animals/)
+[Brands icons](https://www.iconmonks.co/categories/brands/): 652 icons
+
+[Interface icons](https://www.iconmonks.co/categories/interface/): 489 icons
+
+[Design icons](https://www.iconmonks.co/categories/design/): 346 icons
+
+[Devices icons](https://www.iconmonks.co/categories/devices/): 331 icons
+
+[Commerce icons](https://www.iconmonks.co/categories/commerce/): 300 icons
+
+[Editor icons](https://www.iconmonks.co/categories/editor/): 277 icons
+
+[Arrows icons](https://www.iconmonks.co/categories/arrows/): 276 icons
+
+[Media icons](https://www.iconmonks.co/categories/media/): 273 icons
+
+[Files icons](https://www.iconmonks.co/categories/files/): 247 icons
+
+[Maps icons](https://www.iconmonks.co/categories/maps/): 238 icons
+
+[Objects icons](https://www.iconmonks.co/categories/objects/): 211 icons
+
+[Communication icons](https://www.iconmonks.co/categories/communication/): 194 icons
+
+[Development icons](https://www.iconmonks.co/categories/development/): 182 icons
+
+[Home icons](https://www.iconmonks.co/categories/home/): 181 icons
+
+[People icons](https://www.iconmonks.co/categories/people/): 177 icons
+
+[Food icons](https://www.iconmonks.co/categories/food/): 172 icons
+
+[Letters & Numbers icons](https://www.iconmonks.co/categories/letters-and-numbers/): 154 icons
+
+[Transport icons](https://www.iconmonks.co/categories/transport/): 141 icons
+
+[Sports icons](https://www.iconmonks.co/categories/sports/): 135 icons
+
+[Security icons](https://www.iconmonks.co/categories/security/): 123 icons
+
+[Health icons](https://www.iconmonks.co/categories/health/): 122 icons
+
+[Science icons](https://www.iconmonks.co/categories/science/): 119 icons
+
+[Symbols icons](https://www.iconmonks.co/categories/symbols/): 110 icons
+
+[Time icons](https://www.iconmonks.co/categories/time/): 107 icons
+
+[Nature icons](https://www.iconmonks.co/categories/nature/): 98 icons
+
+[Business icons](https://www.iconmonks.co/categories/business/): 94 icons
+
+[Weather icons](https://www.iconmonks.co/categories/weather/): 79 icons
+
+[Charts icons](https://www.iconmonks.co/categories/charts/): 64 icons
+
+[Emoji icons](https://www.iconmonks.co/categories/emoji/): 61 icons
+
+[Education icons](https://www.iconmonks.co/categories/education/): 55 icons
+
+[Animals icons](https://www.iconmonks.co/categories/animals/): 46 icons
 
 ---
 

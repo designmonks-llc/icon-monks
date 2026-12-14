@@ -13,7 +13,21 @@ Pick the setup that matches your project. Every option uses the same 70,000+ ico
 
 ## 1\. Choose your platform
 
-[React iconsTyped, tree-shakeable components with an IconContext for defaults.npm i @icon-monks/react](https://www.iconmonks.co/react-icons/)[Vue iconsVue 3 components with provide/inject defaults.npm i @icon-monks/vue](https://www.iconmonks.co/vue-icons/)[Web componentsAn <icon-monks> element for plain HTML, Angular, Svelte, Astro and WordPress.npm i @icon-monks/web](https://www.iconmonks.co/web-components/)[Icon fontOTF and WOFF2 fonts with CSS classes in five weights.npm i @icon-monks/font](https://www.iconmonks.co/icon-font/)[SVG iconsRaw SVG files, sprites, metadata and a toSvg() helper.npm i @icon-monks/core](https://www.iconmonks.co/svg-icons/)[Flutter iconsIconData constants backed by bundled fonts.flutter pub add icon\_monks](https://www.iconmonks.co/flutter-icons/)[SwiftUI iconsA Swift package with vector assets for SwiftUI and UIKit.Swift Package Manager](https://www.iconmonks.co/swiftui-icons/)[Android iconsJetpack Compose ImageVectors and XML VectorDrawables.Gradle, via JitPack](https://www.iconmonks.co/jetpack-compose-icons/)
+[React icons](https://www.iconmonks.co/react-icons/): Typed, tree-shakeable components with an IconContext for defaults. `npm i @icon-monks/react`
+
+[Vue icons](https://www.iconmonks.co/vue-icons/): Vue 3 components with provide/inject defaults. `npm i @icon-monks/vue`
+
+[Web components](https://www.iconmonks.co/web-components/): An `<icon-monks>` element for plain HTML, Angular, Svelte, Astro and WordPress. `npm i @icon-monks/web`
+
+[Icon font](https://www.iconmonks.co/icon-font/): OTF and WOFF2 fonts with CSS classes in five weights. `npm i @icon-monks/font`
+
+[SVG icons](https://www.iconmonks.co/svg-icons/): Raw SVG files, sprites, metadata and a toSvg() helper. `npm i @icon-monks/core`
+
+[Flutter icons](https://www.iconmonks.co/flutter-icons/): IconData constants backed by bundled fonts. `flutter pub add icon_monks`
+
+[SwiftUI icons](https://www.iconmonks.co/swiftui-icons/): A Swift package with vector assets for SwiftUI and UIKit. `Swift Package Manager`
+
+[Android icons](https://www.iconmonks.co/jetpack-compose-icons/): Jetpack Compose ImageVectors and XML VectorDrawables. `Gradle, via JitPack`
 
 ## 2\. No build step? Link a file
 

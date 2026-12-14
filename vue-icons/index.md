@@ -66,7 +66,7 @@ provide(IconContextKey, { size: 24, weight: 'bold' });
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
 ## Frequently asked questions
 

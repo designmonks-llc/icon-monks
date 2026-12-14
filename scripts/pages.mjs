@@ -26,7 +26,15 @@ const nhm = new NodeHtmlMarkdown();
 export function toMarkdown(html, url) {
   const meta = (re) => unesc((html.match(re) || [, ''])[1]);
   const main = (html.match(/<main[^>]*>([\s\S]*?)<\/main>/) || [, ''])[1]
+    // Link cards (a block of heading, text and code inside one <a>) become one line each: "[Title](url): text".
+    .replace(/<a class="(?:card|catcard)" href="([^"]+)">([\s\S]*?)<\/a>/g, (_, h, inner) => {
+      const t = (inner.match(/<(h3|b)>([\s\S]*?)<\/\1>/) || [, , ''])[2];
+      const rest = inner.replace(/<(h3|b)>[\s\S]*?<\/\1>/, '').replace(/<img\b[^>]*>/g, '').replace(/<\/?(?:p|span)\b[^>]*>/g, ' ')
+        .replace(/&lt;([a-z][\w-]*)&gt;/g, '<code>&lt;$1&gt;</code>').replace(/\s+/g, ' ').trim();
+      return `<p><a href="${h}">${t}</a>${rest ? ': ' + rest : ''}</p>`;
+    })
     .replace(/<img\b[^>]*>/g, '')
+    .replace(/<\/a><a\b/g, '</a> · <a')
     .replace(/<\/a><span class="hint">/g, '</a> <span class="hint">')
     .replace(/(<a\b[^>]*?\shref=")([^"#][^"]*)"/g, (_, a, h) => `${a}${new URL(unesc(h), url).href.replace(/"/g, '%22')}"`);
   const front = `---\ntitle: ${JSON.stringify(meta(/<title>([^<]*)<\/title>/))}\ndescription: ${JSON.stringify(meta(/<meta name="description" content="([^"]*)"/))}\nurl: ${url}\n---\n\n`;
