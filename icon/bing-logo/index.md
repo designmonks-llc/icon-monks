@@ -1,0 +1,177 @@
+---
+title: "Bing Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Bing logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/bing-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Bing Logo
+
+# Bing logo icon
+
+The Bing logo icon is Icon Monks' single-color drawing of the Bing mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bing name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/bing-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bing-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/bing-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/bing-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/bing-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/bing-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/bing-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/bing-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=bing-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the bing logo icon
+
+Use it to stand for bing, microsoft and search engine. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Bing logo SVG”, “Bing icon”, “Bing symbol”, “microsoft”, “search engine” and “web search”.
+
+Pairs well with the [magnifying glass chart](https://www.iconmonks.co/icon/magnifying-glass-chart/), [browser magnifying glass](https://www.iconmonks.co/icon/browser-magnifying-glass/) and [car turbine](https://www.iconmonks.co/icon/car-turbine/) icons, which share the “search engine” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the bing logo icon
+
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the bing logo icon in your code
+
+### React
+
+```
+import { BingLogo } from '@icon-monks/react';
+
+<BingLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { BingLogo } from '@icon-monks/vue';
+</script>
+
+<BingLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="bing-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-bing-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.bingLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .bingLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.BingLogo
+
+Icon(IconMonks.Regular.BingLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the bing logo icon
+
+* [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
+
+## Tags
+
+* bing
+* [microsoft](https://www.iconmonks.co/topics/microsoft-icons/)
+* search engine
+* web search
+* logo
+* brand
+
+## Related brands icons
+
+* [azure-devops-logo](https://www.iconmonks.co/icon/azure-devops-logo/)
+* [azure-logo](https://www.iconmonks.co/icon/azure-logo/)
+* [csharp-logo](https://www.iconmonks.co/icon/csharp-logo/)
+* [google-logo](https://www.iconmonks.co/icon/google-logo/)
+* [microsoft-365-logo](https://www.iconmonks.co/icon/microsoft-365-logo/)
+* [microsoft-access-logo](https://www.iconmonks.co/icon/microsoft-access-logo/)
+* [microsoft-edge-logo](https://www.iconmonks.co/icon/microsoft-edge-logo/)
+* [microsoft-excel-logo](https://www.iconmonks.co/icon/microsoft-excel-logo/)
+* [microsoft-logo](https://www.iconmonks.co/icon/microsoft-logo/)
+* [microsoft-loop-logo](https://www.iconmonks.co/icon/microsoft-loop-logo/)
+* [microsoft-outlook-logo](https://www.iconmonks.co/icon/microsoft-outlook-logo/)
+* [microsoft-powerpoint-logo](https://www.iconmonks.co/icon/microsoft-powerpoint-logo/)
+* [microsoft-publisher-logo](https://www.iconmonks.co/icon/microsoft-publisher-logo/)
+* [microsoft-store-logo](https://www.iconmonks.co/icon/microsoft-store-logo/)
+* [microsoft-teams-logo](https://www.iconmonks.co/icon/microsoft-teams-logo/)
+* [microsoft-to-do-logo](https://www.iconmonks.co/icon/microsoft-to-do-logo/)
+* [microsoft-visio-logo](https://www.iconmonks.co/icon/microsoft-visio-logo/)
+* [microsoft-word-logo](https://www.iconmonks.co/icon/microsoft-word-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [magnifying-glass-chart](https://www.iconmonks.co/icon/magnifying-glass-chart/)
+* [browser-magnifying-glass](https://www.iconmonks.co/icon/browser-magnifying-glass/)
+* [car-turbine](https://www.iconmonks.co/icon/car-turbine/)
+* [engine](https://www.iconmonks.co/icon/engine/)
+* [engine-slash](https://www.iconmonks.co/icon/engine-slash/)
+* [fire-truck](https://www.iconmonks.co/icon/fire-truck/)
+* [browser](https://www.iconmonks.co/icon/browser/)
+* [browser-arrow-down](https://www.iconmonks.co/icon/browser-arrow-down/)
+* [browser-arrow-up](https://www.iconmonks.co/icon/browser-arrow-up/)
+* [browser-maximize](https://www.iconmonks.co/icon/browser-maximize/)
+* [browser-minus](https://www.iconmonks.co/icon/browser-minus/)
+* [browser-share](https://www.iconmonks.co/icon/browser-share/)
+
+## Questions about the bing logo icon
+
+### Is this the official Bing logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Bing mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Bing's own brand assets and follow its guidelines. The drawing is MIT licensed; the Bing name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the bing logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the bing logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

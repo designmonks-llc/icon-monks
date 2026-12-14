@@ -1,0 +1,178 @@
+---
+title: "Bmw Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Bmw logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/bmw-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Bmw Logo
+
+# Bmw logo icon
+
+The Bmw logo icon is Icon Monks' single-color drawing of the Bmw mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bmw name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/bmw-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bmw-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/bmw-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/bmw-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/bmw-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/bmw-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/bmw-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/bmw-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=bmw-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the bmw logo icon
+
+Use it to stand for bmw, car and automotive. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Bmw logo SVG”, “Bmw icon”, “Bmw symbol”, “car”, “automotive” and “roundel”.
+
+Pairs well with the [car battery](https://www.iconmonks.co/icon/car-battery/), [air freshener](https://www.iconmonks.co/icon/air-freshener/) and [automatic gearbox](https://www.iconmonks.co/icon/automatic-gearbox/) icons, which share the “car” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the bmw logo icon
+
+* Vehicle pickers, dealer listings and car comparison tables
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the bmw logo icon in your code
+
+### React
+
+```
+import { BmwLogo } from '@icon-monks/react';
+
+<BmwLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { BmwLogo } from '@icon-monks/vue';
+</script>
+
+<BmwLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="bmw-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-bmw-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.bmwLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .bmwLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.BmwLogo
+
+Icon(IconMonks.Regular.BmwLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the bmw logo icon
+
+* [car icons](https://www.iconmonks.co/topics/car-icons/) 67
+
+## Tags
+
+* bmw
+* [car](https://www.iconmonks.co/topics/car-icons/)
+* automotive
+* roundel
+* logo
+* brand
+
+## Related brands icons
+
+* [mini-logo](https://www.iconmonks.co/icon/mini-logo/)
+* [acura-logo](https://www.iconmonks.co/icon/acura-logo/)
+* [audi-logo](https://www.iconmonks.co/icon/audi-logo/)
+* [bentley-logo](https://www.iconmonks.co/icon/bentley-logo/)
+* [byd-logo](https://www.iconmonks.co/icon/byd-logo/)
+* [chevrolet-logo](https://www.iconmonks.co/icon/chevrolet-logo/)
+* [citroen-logo](https://www.iconmonks.co/icon/citroen-logo/)
+* [gmc-logo](https://www.iconmonks.co/icon/gmc-logo/)
+* [honda-logo](https://www.iconmonks.co/icon/honda-logo/)
+* [hyundai-logo](https://www.iconmonks.co/icon/hyundai-logo/)
+* [infiniti-logo](https://www.iconmonks.co/icon/infiniti-logo/)
+* [kia-logo](https://www.iconmonks.co/icon/kia-logo/)
+* [lexus-logo](https://www.iconmonks.co/icon/lexus-logo/)
+* [lincoln-logo](https://www.iconmonks.co/icon/lincoln-logo/)
+* [maserati-logo](https://www.iconmonks.co/icon/maserati-logo/)
+* [mazda-logo](https://www.iconmonks.co/icon/mazda-logo/)
+* [mclaren-logo](https://www.iconmonks.co/icon/mclaren-logo/)
+* [mercedes-logo](https://www.iconmonks.co/icon/mercedes-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [car-battery](https://www.iconmonks.co/icon/car-battery/)
+* [air-freshener](https://www.iconmonks.co/icon/air-freshener/)
+* [automatic-gearbox](https://www.iconmonks.co/icon/automatic-gearbox/)
+* [brake-disc](https://www.iconmonks.co/icon/brake-disc/)
+* [cable-car](https://www.iconmonks.co/icon/cable-car/)
+* [car](https://www.iconmonks.co/icon/car/)
+* [car-4wd](https://www.iconmonks.co/icon/car-4wd/)
+* [car-clock](https://www.iconmonks.co/icon/car-clock/)
+* [car-crash](https://www.iconmonks.co/icon/car-crash/)
+* [car-door](https://www.iconmonks.co/icon/car-door/)
+* [car-electric](https://www.iconmonks.co/icon/car-electric/)
+* [car-fan](https://www.iconmonks.co/icon/car-fan/)
+
+## Questions about the bmw logo icon
+
+### Is this the official Bmw logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Bmw mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Bmw's own brand assets and follow its guidelines. The drawing is MIT licensed; the Bmw name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the bmw logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the bmw logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

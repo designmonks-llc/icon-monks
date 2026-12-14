@@ -1,0 +1,180 @@
+---
+title: "Shopee Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Shopee logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/shopee-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Shopee Logo
+
+# Shopee logo icon
+
+The Shopee logo icon is Icon Monks' single-color drawing of the Shopee mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Shopee name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/shopee-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=shopee-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/shopee-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/shopee-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/shopee-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/shopee-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/shopee-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/shopee-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=shopee-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the shopee logo icon
+
+Use it to stand for shopee, shopping and ecommerce. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Shopee logo SVG”, “Shopee icon”, “Shopee symbol”, “shopping”, “ecommerce”, “store” and “southeast asia”.
+
+Pairs well with the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/), [globe hemisphere east](https://www.iconmonks.co/icon/globe-hemisphere-east/) and [pagoda](https://www.iconmonks.co/icon/pagoda/) icons, which share the “ecommerce” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the shopee logo icon
+
+* Marketplace links, “available on” badges and store locators
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the shopee logo icon in your code
+
+### React
+
+```
+import { ShopeeLogo } from '@icon-monks/react';
+
+<ShopeeLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { ShopeeLogo } from '@icon-monks/vue';
+</script>
+
+<ShopeeLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="shopee-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-shopee-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.shopeeLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .shopeeLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.ShopeeLogo
+
+Icon(IconMonks.Regular.ShopeeLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the shopee logo icon
+
+* [store icons](https://www.iconmonks.co/topics/store-icons/) 17
+* [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
+
+## Tags
+
+* shopee
+* [shopping](https://www.iconmonks.co/topics/shopping-icons/)
+* ecommerce
+* [store](https://www.iconmonks.co/topics/store-icons/)
+* southeast asia
+* logo
+* brand
+
+## Related brands icons
+
+* [flipkart-logo](https://www.iconmonks.co/icon/flipkart-logo/)
+* [lazada-logo](https://www.iconmonks.co/icon/lazada-logo/)
+* [shopify-logo](https://www.iconmonks.co/icon/shopify-logo/)
+* [target-logo](https://www.iconmonks.co/icon/target-logo/)
+* [walmart-logo](https://www.iconmonks.co/icon/walmart-logo/)
+* [amazon-logo](https://www.iconmonks.co/icon/amazon-logo/)
+* [bandcamp-logo](https://www.iconmonks.co/icon/bandcamp-logo/)
+* [creative-market-logo](https://www.iconmonks.co/icon/creative-market-logo/)
+* [etsy-logo](https://www.iconmonks.co/icon/etsy-logo/)
+* [instacart-logo](https://www.iconmonks.co/icon/instacart-logo/)
+* [microsoft-store-logo](https://www.iconmonks.co/icon/microsoft-store-logo/)
+* [steam-logo](https://www.iconmonks.co/icon/steam-logo/)
+* [ableton-logo](https://www.iconmonks.co/icon/ableton-logo/)
+* [acura-logo](https://www.iconmonks.co/icon/acura-logo/)
+* [adguard-logo](https://www.iconmonks.co/icon/adguard-logo/)
+* [adidas-logo](https://www.iconmonks.co/icon/adidas-logo/)
+* [adobe-acrobat-logo](https://www.iconmonks.co/icon/adobe-acrobat-logo/)
+* [adobe-after-effects-logo](https://www.iconmonks.co/icon/adobe-after-effects-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [globe-hemisphere-east](https://www.iconmonks.co/icon/globe-hemisphere-east/)
+* [pagoda](https://www.iconmonks.co/icon/pagoda/)
+* [basket](https://www.iconmonks.co/icon/basket/)
+* [shopping-bag](https://www.iconmonks.co/icon/shopping-bag/)
+* [archive](https://www.iconmonks.co/icon/archive/)
+* [box-arrow-down](https://www.iconmonks.co/icon/box-arrow-down/)
+* [cash-register](https://www.iconmonks.co/icon/cash-register/)
+* [floppy-disk-arrow-down](https://www.iconmonks.co/icon/floppy-disk-arrow-down/)
+* [storefront](https://www.iconmonks.co/icon/storefront/)
+* [storefront-bitcoin](https://www.iconmonks.co/icon/storefront-bitcoin/)
+* [storefront-gear](https://www.iconmonks.co/icon/storefront-gear/)
+
+## Questions about the shopee logo icon
+
+### Is this the official Shopee logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Shopee mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Shopee's own brand assets and follow its guidelines. The drawing is MIT licensed; the Shopee name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the shopee logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the shopee logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,0 +1,181 @@
+---
+title: "Mercedes Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Mercedes logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/mercedes-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Mercedes Logo
+
+# Mercedes logo icon
+
+The Mercedes logo icon is Icon Monks' single-color drawing of the Mercedes mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Mercedes name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/mercedes-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=mercedes-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/mercedes-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/mercedes-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/mercedes-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/mercedes-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/mercedes-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/mercedes-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=mercedes-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the mercedes logo icon
+
+Use it to stand for mercedes, mercedes-benz and benz. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Mercedes logo SVG”, “Mercedes icon”, “Mercedes symbol”, “mercedes-benz”, “benz”, “car”, “automotive” and “star”.
+
+Pairs well with the [car battery](https://www.iconmonks.co/icon/car-battery/), [asterisk](https://www.iconmonks.co/icon/asterisk/) and [basket star](https://www.iconmonks.co/icon/basket-star/) icons, which share the “automotive” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the mercedes logo icon
+
+* Vehicle pickers, dealer listings and car comparison tables
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the mercedes logo icon in your code
+
+### React
+
+```
+import { MercedesLogo } from '@icon-monks/react';
+
+<MercedesLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { MercedesLogo } from '@icon-monks/vue';
+</script>
+
+<MercedesLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="mercedes-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-mercedes-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.mercedesLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .mercedesLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.MercedesLogo
+
+Icon(IconMonks.Regular.MercedesLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the mercedes logo icon
+
+* [star icons](https://www.iconmonks.co/topics/star-icons/) 59
+* [car icons](https://www.iconmonks.co/topics/car-icons/) 67
+
+## Tags
+
+* mercedes
+* mercedes-benz
+* benz
+* [car](https://www.iconmonks.co/topics/car-icons/)
+* automotive
+* [star](https://www.iconmonks.co/topics/star-icons/)
+* logo
+* brand
+
+## Related brands icons
+
+* [lincoln-logo](https://www.iconmonks.co/icon/lincoln-logo/)
+* [acura-logo](https://www.iconmonks.co/icon/acura-logo/)
+* [audi-logo](https://www.iconmonks.co/icon/audi-logo/)
+* [bentley-logo](https://www.iconmonks.co/icon/bentley-logo/)
+* [bmw-logo](https://www.iconmonks.co/icon/bmw-logo/)
+* [byd-logo](https://www.iconmonks.co/icon/byd-logo/)
+* [chevrolet-logo](https://www.iconmonks.co/icon/chevrolet-logo/)
+* [citroen-logo](https://www.iconmonks.co/icon/citroen-logo/)
+* [gmc-logo](https://www.iconmonks.co/icon/gmc-logo/)
+* [honda-logo](https://www.iconmonks.co/icon/honda-logo/)
+* [hyundai-logo](https://www.iconmonks.co/icon/hyundai-logo/)
+* [infiniti-logo](https://www.iconmonks.co/icon/infiniti-logo/)
+* [kia-logo](https://www.iconmonks.co/icon/kia-logo/)
+* [lexus-logo](https://www.iconmonks.co/icon/lexus-logo/)
+* [maserati-logo](https://www.iconmonks.co/icon/maserati-logo/)
+* [mazda-logo](https://www.iconmonks.co/icon/mazda-logo/)
+* [mclaren-logo](https://www.iconmonks.co/icon/mclaren-logo/)
+* [mini-logo](https://www.iconmonks.co/icon/mini-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [car-battery](https://www.iconmonks.co/icon/car-battery/)
+* [asterisk](https://www.iconmonks.co/icon/asterisk/)
+* [basket-star](https://www.iconmonks.co/icon/basket-star/)
+* [bell-star](https://www.iconmonks.co/icon/bell-star/)
+* [bookmark-star](https://www.iconmonks.co/icon/bookmark-star/)
+* [calendar-star](https://www.iconmonks.co/icon/calendar-star/)
+* [camera-star](https://www.iconmonks.co/icon/camera-star/)
+* [chat-circle-star](https://www.iconmonks.co/icon/chat-circle-star/)
+* [chat-star](https://www.iconmonks.co/icon/chat-star/)
+* [clock-star](https://www.iconmonks.co/icon/clock-star/)
+* [cloud-star](https://www.iconmonks.co/icon/cloud-star/)
+* [constellation](https://www.iconmonks.co/icon/constellation/)
+
+## Questions about the mercedes logo icon
+
+### Is this the official Mercedes logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Mercedes mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Mercedes's own brand assets and follow its guidelines. The drawing is MIT licensed; the Mercedes name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the mercedes logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the mercedes logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

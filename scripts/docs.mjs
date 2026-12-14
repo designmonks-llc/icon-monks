@@ -3,6 +3,7 @@
 //   build/artifact.html  page fragment for the claude.ai preview artifact
 //   data/<weight>/<n>.json  path data per weight in shards, fetched by the page (publish next to the artifact)
 //   sitemap.xml, robots.txt, site.webmanifest for search engines (brand images come from scripts/brand.cjs)
+//   index.md for the home page and showcase, for AI agents (static pages get theirs in pages.mjs)
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { buildPages, fingerprint } from './pages.mjs';
 import { header, icon, HEADER_CSS, HEADER_JS, HEADER_THEME, STUDIO, STUDIO_LINK, CREDIT, ABOUT, PRODUCT_SAME_AS, orgLd, founderLd } from './chrome.mjs';
@@ -147,6 +148,7 @@ const ld = {
 const head = `<title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}">
+<link rel="alternate" type="text/markdown" href="${SITE}index.md">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Design Monks">
 <meta name="publisher" content="Design Monks">
@@ -191,9 +193,10 @@ ${sitePage.slice(split)}
 </body>
 </html>
 `;
-writeFileSync(new URL('robots.txt', root), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+// Content-Signal (https://contentsignals.org): search indexing, AI answers and AI training are all allowed.
+writeFileSync(new URL('robots.txt', root), `User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 // llms.txt: a plain summary for AI assistants and answer engines (https://llmstxt.org)
-writeFileSync(new URL('llms.txt', root), `# Icon Monks
+const llms = `# Icon Monks
 
 > ${count} free, open source icons in six weights (thin, light, regular, bold, fill, duotone), drawn on one 256-unit
 > grid, with packages for React, Vue, Web Components, an icon font, SVG, Flutter, SwiftUI and Jetpack Compose. MIT
@@ -236,6 +239,27 @@ ${pages.PLATFORMS.map((p) => `- [${p.short}](${SITE}${p.path}): ${p.blurb.replac
 
 ${pages.GUIDES.map((g) => `- [${g.h1}](${SITE}${g.path}): ${g.description}`).join('\n')}
 - [Source code](${REPO})
+
+## Optional
+
+- Every page has a markdown version at \`<page>/index.md\`, also served for \`Accept: text/markdown\`
+`;
+writeFileSync(new URL('llms.txt', root), llms);
+// Home page as markdown: the icon browser needs JavaScript, so this is written from the same data instead of converted.
+const front = (t, d, u) => `---\ntitle: ${JSON.stringify(t)}\ndescription: ${JSON.stringify(d)}\nurl: ${u}\n---\n\n`;
+const mdText = (h) => h.replace(/<a href="([^"]+)">([^<]+)<\/a>/g, (_, u, t) => `[${t}](${new URL(u, SITE).href})`).replace(/<[^>]+>/g, '');
+writeFileSync(new URL('index.md', root), front(title, description, SITE) + llms.replace(/^# Icon Monks\n/, `# Icon Monks\n\nSearch and download every icon in the icon browser at \`${SITE}?q=<search term>\`, or open one icon at \`${SITE}icon/<name>/\`.\n`) + `
+## Weights
+
+${data.weights.map((w) => `- ${w[0].toUpperCase() + w.slice(1)}: ${WEIGHT_NOTES[w]}`).join('\n')}
+
+## Categories
+
+${catCounts.map(([c, k]) => `- [${c} icons](${SITE}categories/${pages.slug(c)}/): ${k}`).join('\n')}
+
+## FAQ
+
+${FAQ.map(([q, a]) => `### ${q}\n\n${mdText(a)}`).join('\n\n')}
 `);
 // llms-full.txt: every icon with its category, tags and import names, so AI assistants can answer "is there a ___ icon?"
 // and write correct code without crawling 6,000 pages.
@@ -287,10 +311,19 @@ const showcaseLd = { '@context': 'https://schema.org', '@graph': [
     primaryImageOfPage: `${SITE}og/showcase.png` },
   { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Icon Monks', item: SITE }, { '@type': 'ListItem', position: 2, name: 'Showcase', item: `${SITE}showcase/` }] }] };
 const showcaseHtml = showcase
+  .replace('</head>', `<link rel="alternate" type="text/markdown" href="${SITE}showcase/index.md">\n</head>`)
   .replace('/*ICONS*/', `const ICONS = ${JSON.stringify(showcaseIcons).replace(/</g, '\\u003c')};`)
   .replace('<!--__LD__-->', `<script type="application/ld+json">${JSON.stringify(showcaseLd).replace(/</g, '\\u003c')}</script>`)
   .replace('__COUNT__', count);
 writeFileSync(new URL('showcase/index.html', root), showcaseHtml);
+writeFileSync(new URL('showcase/index.md', root), front('Icon Monks in Use: Dashboard, Mobile App and UI Examples',
+  'See Icon Monks in real interfaces: a dashboard, a wallet app, a chat app, navbars, bottom navs, menus, toolbars and cards, in six weights. Free, MIT licensed.',
+  `${SITE}showcase/`) + `# Icon Monks in use
+
+A visual demo of Icon Monks in real interfaces: a dashboard, a wallet app, a chat app, navbars, bottom navs, menus,
+toolbars and cards. Active states use the fill weight. The page is interactive and visual; for usage docs see
+[Get started](${SITE}getting-started/) or [llms.txt](${SITE}llms.txt).
+`);
 // <lastmod> per page: docs/lastmod.json remembers each page's fingerprint and the date it last changed, so a build
 // moves the date only for pages whose content changed (BUILD_DATE overrides today's date for reproducible builds).
 const today = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);

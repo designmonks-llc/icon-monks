@@ -1,0 +1,170 @@
+---
+title: "Deepseek Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Deepseek logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/deepseek-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Deepseek Logo
+
+# Deepseek logo icon
+
+The Deepseek logo icon is Icon Monks' single-color drawing of the Deepseek mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Deepseek name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/deepseek-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=deepseek-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/deepseek-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/deepseek-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/deepseek-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/deepseek-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/deepseek-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/deepseek-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=deepseek-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the deepseek logo icon
+
+Use it to stand for deepseek, ai and chatbot. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Deepseek logo SVG”, “Deepseek icon”, “Deepseek symbol”, “ai”, “chatbot”, “whale” and “llm”.
+
+Pairs well with the [whale](https://www.iconmonks.co/icon/whale/), [chat sparkle](https://www.iconmonks.co/icon/chat-sparkle/) and [chatbot](https://www.iconmonks.co/icon/chatbot/) icons, which share the “ai” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the deepseek logo icon
+
+* Model and provider pickers in AI apps, “powered by” badges and AI integration lists
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the deepseek logo icon in your code
+
+### React
+
+```
+import { DeepseekLogo } from '@icon-monks/react';
+
+<DeepseekLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { DeepseekLogo } from '@icon-monks/vue';
+</script>
+
+<DeepseekLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="deepseek-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-deepseek-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.deepseekLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .deepseekLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.DeepseekLogo
+
+Icon(IconMonks.Regular.DeepseekLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the deepseek logo icon
+
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+
+## Tags
+
+* deepseek
+* [ai](https://www.iconmonks.co/topics/ai-icons/)
+* chatbot
+* whale
+* llm
+* logo
+* brand
+
+## Related brands icons
+
+* [chatgpt-logo](https://www.iconmonks.co/icon/chatgpt-logo/)
+* [grok-logo](https://www.iconmonks.co/icon/grok-logo/)
+* [llamaindex-logo](https://www.iconmonks.co/icon/llamaindex-logo/)
+* [mistral-logo](https://www.iconmonks.co/icon/mistral-logo/)
+* [ollama-logo](https://www.iconmonks.co/icon/ollama-logo/)
+* [poe-logo](https://www.iconmonks.co/icon/poe-logo/)
+* [adobe-illustrator-logo](https://www.iconmonks.co/icon/adobe-illustrator-logo/)
+* [anthropic-logo](https://www.iconmonks.co/icon/anthropic-logo/)
+* [claude-logo](https://www.iconmonks.co/icon/claude-logo/)
+* [comfyui-logo](https://www.iconmonks.co/icon/comfyui-logo/)
+* [cursor-logo](https://www.iconmonks.co/icon/cursor-logo/)
+* [deepmind-logo](https://www.iconmonks.co/icon/deepmind-logo/)
+* [docker-logo](https://www.iconmonks.co/icon/docker-logo/)
+* [elevenlabs-logo](https://www.iconmonks.co/icon/elevenlabs-logo/)
+* [fireflies-logo](https://www.iconmonks.co/icon/fireflies-logo/)
+* [github-copilot-logo](https://www.iconmonks.co/icon/github-copilot-logo/)
+* [google-assistant-logo](https://www.iconmonks.co/icon/google-assistant-logo/)
+* [google-gemini-logo](https://www.iconmonks.co/icon/google-gemini-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [whale](https://www.iconmonks.co/icon/whale/)
+* [chat-sparkle](https://www.iconmonks.co/icon/chat-sparkle/)
+* [chatbot](https://www.iconmonks.co/icon/chatbot/)
+
+## Questions about the deepseek logo icon
+
+### Is this the official Deepseek logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Deepseek mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Deepseek's own brand assets and follow its guidelines. The drawing is MIT licensed; the Deepseek name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the deepseek logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the deepseek logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

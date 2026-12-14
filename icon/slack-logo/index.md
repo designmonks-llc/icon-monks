@@ -1,0 +1,181 @@
+---
+title: "Slack Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Slack logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/slack-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Slack Logo
+
+# Slack logo icon
+
+The Slack logo icon is Icon Monks' single-color drawing of the Slack mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Slack name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/slack-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=slack-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/slack-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/slack-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/slack-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/slack-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/slack-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/slack-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=slack-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the slack logo icon
+
+Use it to stand for slack, messaging and chat. The regular weight is a single path made of 8 shapes.
+
+Also searched for as “Slack logo SVG”, “Slack icon”, “Slack symbol”, “messaging”, “chat”, “team”, “workspace” and “collaboration”.
+
+Pairs well with the [users sparkle](https://www.iconmonks.co/icon/users-sparkle/), [desk](https://www.iconmonks.co/icon/desk/) and [person desk](https://www.iconmonks.co/icon/person-desk/) icons, which share the “team” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the slack logo icon
+
+* Social links in footers, share menus and “sign in with” buttons
+* Integration directories, import menus and workspace connectors
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the slack logo icon in your code
+
+### React
+
+```
+import { SlackLogo } from '@icon-monks/react';
+
+<SlackLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { SlackLogo } from '@icon-monks/vue';
+</script>
+
+<SlackLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="slack-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-slack-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.slackLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .slackLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.SlackLogo
+
+Icon(IconMonks.Regular.SlackLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the slack logo icon
+
+* [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
+
+## Tags
+
+* slack
+* messaging
+* [chat](https://www.iconmonks.co/topics/chat-icons/)
+* team
+* workspace
+* collaboration
+* logo
+* brand
+
+## Related brands icons
+
+* [google-chat-logo](https://www.iconmonks.co/icon/google-chat-logo/)
+* [google-hangouts-logo](https://www.iconmonks.co/icon/google-hangouts-logo/)
+* [intercom-logo](https://www.iconmonks.co/icon/intercom-logo/)
+* [kik-logo](https://www.iconmonks.co/icon/kik-logo/)
+* [messenger-logo](https://www.iconmonks.co/icon/messenger-logo/)
+* [microsoft-loop-logo](https://www.iconmonks.co/icon/microsoft-loop-logo/)
+* [qq-logo](https://www.iconmonks.co/icon/qq-logo/)
+* [telegram-logo](https://www.iconmonks.co/icon/telegram-logo/)
+* [viber-logo](https://www.iconmonks.co/icon/viber-logo/)
+* [wechat-logo](https://www.iconmonks.co/icon/wechat-logo/)
+* [whatsapp-business-logo](https://www.iconmonks.co/icon/whatsapp-business-logo/)
+* [whatsapp-logo](https://www.iconmonks.co/icon/whatsapp-logo/)
+* [coda-logo](https://www.iconmonks.co/icon/coda-logo/)
+* [confluence-logo](https://www.iconmonks.co/icon/confluence-logo/)
+* [discord-logo](https://www.iconmonks.co/icon/discord-logo/)
+* [discourse-logo](https://www.iconmonks.co/icon/discourse-logo/)
+* [element-logo](https://www.iconmonks.co/icon/element-logo/)
+* [google-docs-logo](https://www.iconmonks.co/icon/google-docs-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [users-sparkle](https://www.iconmonks.co/icon/users-sparkle/)
+* [desk](https://www.iconmonks.co/icon/desk/)
+* [person-desk](https://www.iconmonks.co/icon/person-desk/)
+* [handball](https://www.iconmonks.co/icon/handball/)
+* [pennant](https://www.iconmonks.co/icon/pennant/)
+* [tree-structure-clock](https://www.iconmonks.co/icon/tree-structure-clock/)
+* [users](https://www.iconmonks.co/icon/users/)
+* [users-cloche](https://www.iconmonks.co/icon/users-cloche/)
+* [users-four](https://www.iconmonks.co/icon/users-four/)
+* [users-three](https://www.iconmonks.co/icon/users-three/)
+* [chat](https://www.iconmonks.co/icon/chat/)
+* [chat-arrow-clockwise](https://www.iconmonks.co/icon/chat-arrow-clockwise/)
+
+## Questions about the slack logo icon
+
+### Is this the official Slack logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Slack mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Slack's own brand assets and follow its guidelines. The drawing is MIT licensed; the Slack name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the slack logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the slack logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

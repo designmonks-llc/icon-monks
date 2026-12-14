@@ -1,0 +1,179 @@
+---
+title: "Python Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Python logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/python-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Python Logo
+
+# Python logo icon
+
+The Python logo icon is Icon Monks' single-color drawing of the Python mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Python name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/python-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=python-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/python-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/python-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/python-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/python-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/python-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/python-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=python-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the python logo icon
+
+Use it to stand for python, programming language and code. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Python logo SVG”, “Python icon”, “Python symbol”, “programming language”, “code” and “snake”.
+
+Pairs well with the [snake](https://www.iconmonks.co/icon/snake/), [text c](https://www.iconmonks.co/icon/text-c/) and [file py](https://www.iconmonks.co/icon/file-py/) icons, which share the “python” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the python logo icon
+
+* Tech-stack sections, docs, integration lists and developer portfolios
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the python logo icon in your code
+
+### React
+
+```
+import { PythonLogo } from '@icon-monks/react';
+
+<PythonLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { PythonLogo } from '@icon-monks/vue';
+</script>
+
+<PythonLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="python-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-python-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.pythonLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .pythonLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.PythonLogo
+
+Icon(IconMonks.Regular.PythonLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the python logo icon
+
+* [programming language icons](https://www.iconmonks.co/topics/programming-language-icons/) 27
+* [code icons](https://www.iconmonks.co/topics/code-icons/) 111
+
+## Tags
+
+* python
+* [programming language](https://www.iconmonks.co/topics/programming-language-icons/)
+* [code](https://www.iconmonks.co/topics/code-icons/)
+* snake
+* logo
+* brand
+
+## Related brands icons
+
+* [java-logo](https://www.iconmonks.co/icon/java-logo/)
+* [javascript-logo](https://www.iconmonks.co/icon/javascript-logo/)
+* [typescript-logo](https://www.iconmonks.co/icon/typescript-logo/)
+* [bitbucket-logo](https://www.iconmonks.co/icon/bitbucket-logo/)
+* [clojure-logo](https://www.iconmonks.co/icon/clojure-logo/)
+* [codesandbox-logo](https://www.iconmonks.co/icon/codesandbox-logo/)
+* [cplusplus-logo](https://www.iconmonks.co/icon/cplusplus-logo/)
+* [crystal-logo](https://www.iconmonks.co/icon/crystal-logo/)
+* [csharp-logo](https://www.iconmonks.co/icon/csharp-logo/)
+* [dart-logo](https://www.iconmonks.co/icon/dart-logo/)
+* [django-logo](https://www.iconmonks.co/icon/django-logo/)
+* [elixir-logo](https://www.iconmonks.co/icon/elixir-logo/)
+* [erlang-logo](https://www.iconmonks.co/icon/erlang-logo/)
+* [fastapi-logo](https://www.iconmonks.co/icon/fastapi-logo/)
+* [github-logo](https://www.iconmonks.co/icon/github-logo/)
+* [gitlab-logo](https://www.iconmonks.co/icon/gitlab-logo/)
+* [go-logo](https://www.iconmonks.co/icon/go-logo/)
+* [google-colab-logo](https://www.iconmonks.co/icon/google-colab-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [snake](https://www.iconmonks.co/icon/snake/)
+* [text-c](https://www.iconmonks.co/icon/text-c/)
+* [text-cpp](https://www.iconmonks.co/icon/text-cpp/)
+* [text-js](https://www.iconmonks.co/icon/text-js/)
+* [file-py](https://www.iconmonks.co/icon/file-py/)
+* [code](https://www.iconmonks.co/icon/code/)
+* [code-asterisk](https://www.iconmonks.co/icon/code-asterisk/)
+* [code-block](https://www.iconmonks.co/icon/code-block/)
+* [code-circle](https://www.iconmonks.co/icon/code-circle/)
+* [code-dots](https://www.iconmonks.co/icon/code-dots/)
+* [code-minus](https://www.iconmonks.co/icon/code-minus/)
+* [code-plus](https://www.iconmonks.co/icon/code-plus/)
+
+## Questions about the python logo icon
+
+### Is this the official Python logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Python mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Python's own brand assets and follow its guidelines. The drawing is MIT licensed; the Python name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the python logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the python logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -8,6 +8,7 @@
 // Pages share site.css and link to the SVG files GitHub Pages serves from svg/.
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { NodeHtmlMarkdown } from 'node-html-markdown';
 import { header, HEADER_CSS, HEADER_JS, HEADER_THEME, STUDIO, STUDIO_LINK, CREDIT, ABOUT, PRODUCT_SAME_AS, orgLd, founderLd } from './chrome.mjs';
 
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -21,8 +22,31 @@ const slug = (c) => c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, 
 const title = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join(' ');
 const svgFile = (name, w) => `svg/${w}/${name}${w === 'regular' ? '' : '-' + w}.svg`;
 // Page content minus build dates, hashed: equal fingerprints mean nothing a reader sees has changed.
+// The markdown alternate link is left out too, so adding it did not move every page's <lastmod> (and IndexNow).
 export const fingerprint = (html) => createHash('sha1').update(html
+  .replace(/<link rel="alternate" type="text\/markdown"[^>]*>\n?/g, '')
   .replace(/<p class="updated">[\s\S]*?<\/p>/g, '').replace(/"date(Modified|Published)":"[^"]*"/g, '')).digest('hex').slice(0, 12);
+// Markdown for AI agents: each page's <main> as index.md next to its index.html, with front matter, absolute links
+// (an agent reads the file on its own) and no images (tile thumbnails are noise; the SVG links stay).
+const unesc = (t) => t.replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const nhm = new NodeHtmlMarkdown();
+export function toMarkdown(html, url) {
+  const meta = (re) => unesc((html.match(re) || [, ''])[1]);
+  const main = (html.match(/<main[^>]*>([\s\S]*?)<\/main>/) || [, ''])[1]
+    // Link cards (a block of heading, text and code inside one <a>) become one line each: "[Title](url): text".
+    .replace(/<a class="(?:card|catcard)" href="([^"]+)">([\s\S]*?)<\/a>/g, (_, h, inner) => {
+      const t = (inner.match(/<(h3|b)>([\s\S]*?)<\/\1>/) || [, , ''])[2];
+      const rest = inner.replace(/<(h3|b)>[\s\S]*?<\/\1>/, '').replace(/<img\b[^>]*>/g, '').replace(/<\/?(?:p|span)\b[^>]*>/g, ' ')
+        .replace(/&lt;([a-z][\w-]*)&gt;/g, '<code>&lt;$1&gt;</code>').replace(/\s+/g, ' ').trim();
+      return `<p><a href="${h}">${t}</a>${rest ? ': ' + rest : ''}</p>`;
+    })
+    .replace(/<img\b[^>]*>/g, '')
+    .replace(/<\/a><a\b/g, '</a> · <a')
+    .replace(/<\/a><span class="hint">/g, '</a> <span class="hint">')
+    .replace(/(<a\b[^>]*?\shref=")([^"#][^"]*)"/g, (_, a, h) => `${a}${new URL(unesc(h), url).href.replace(/"/g, '%22')}"`);
+  const front = `---\ntitle: ${JSON.stringify(meta(/<title>([^<]*)<\/title>/))}\ndescription: ${JSON.stringify(meta(/<meta name="description" content="([^"]*)"/))}\nurl: ${url}\n---\n\n`;
+  return front + nhm.translate(main).trim() + '\n';
+}
 const ld = (o) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...o }).replace(/</g, '\\u003c')}</script>`;
 
 // '2026-10-28' -> '28 October 2026'
@@ -45,6 +69,7 @@ export function buildPages({ root, data, SITE, REPO, count, version, released, u
   const write = (path, html) => {
     mkdirSync(new URL(path, root), { recursive: true });
     writeFileSync(new URL(`${path}index.html`, root), html);
+    writeFileSync(new URL(`${path}index.md`, root), toMarkdown(html, SITE + path));
     urls.push(SITE + path);
     lastmod[SITE + path] = fingerprint(html);
   };
@@ -66,6 +91,7 @@ export function buildPages({ root, data, SITE, REPO, count, version, released, u
 <title>${esc(t)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
+<link rel="alternate" type="text/markdown" href="${url}index.md">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Design Monks">
 <meta name="publisher" content="Design Monks">
@@ -723,6 +749,7 @@ SOFTWARE.</code></pre>`,
   writeFileSync(new URL('404.html', root), notFound
     .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n<base href="${SITE}">`)
     .replace(/<link rel="canonical"[^>]*>\n/, '')
+    .replace(/<link rel="alternate" type="text\/markdown"[^>]*>\n/, '')
     .replace('content="index, follow, max-image-preview:large"', 'content="noindex, follow"'));
 
   writeFileSync(new URL('site.css', root), CSS + HEADER_CSS);

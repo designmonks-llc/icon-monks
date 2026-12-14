@@ -1,0 +1,179 @@
+---
+title: "Midjourney Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Midjourney logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/midjourney-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Midjourney Logo
+
+# Midjourney logo icon
+
+The Midjourney logo icon is Icon Monks' single-color drawing of the Midjourney mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Midjourney name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/midjourney-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=midjourney-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/midjourney-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/midjourney-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/midjourney-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/midjourney-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/midjourney-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/midjourney-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=midjourney-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the midjourney logo icon
+
+Use it to stand for midjourney, ai and image generation. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Midjourney logo SVG”, “Midjourney icon”, “Midjourney symbol”, “ai”, “image generation”, “art” and “sailboat”.
+
+Pairs well with the [paint brush sparkle](https://www.iconmonks.co/icon/paint-brush-sparkle/), [boat](https://www.iconmonks.co/icon/boat/) and [sailboat](https://www.iconmonks.co/icon/sailboat/) icons, which share the “image generation” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the midjourney logo icon
+
+* Model and provider pickers in AI apps, “powered by” badges and AI integration lists
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the midjourney logo icon in your code
+
+### React
+
+```
+import { MidjourneyLogo } from '@icon-monks/react';
+
+<MidjourneyLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { MidjourneyLogo } from '@icon-monks/vue';
+</script>
+
+<MidjourneyLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="midjourney-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-midjourney-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.midjourneyLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .midjourneyLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.MidjourneyLogo
+
+Icon(IconMonks.Regular.MidjourneyLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the midjourney logo icon
+
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+
+## Tags
+
+* midjourney
+* [ai](https://www.iconmonks.co/topics/ai-icons/)
+* image generation
+* art
+* sailboat
+* logo
+* brand
+
+## Related brands icons
+
+* [comfyui-logo](https://www.iconmonks.co/icon/comfyui-logo/)
+* [adobe-illustrator-logo](https://www.iconmonks.co/icon/adobe-illustrator-logo/)
+* [anthropic-logo](https://www.iconmonks.co/icon/anthropic-logo/)
+* [chatgpt-logo](https://www.iconmonks.co/icon/chatgpt-logo/)
+* [claude-logo](https://www.iconmonks.co/icon/claude-logo/)
+* [cursor-logo](https://www.iconmonks.co/icon/cursor-logo/)
+* [deepmind-logo](https://www.iconmonks.co/icon/deepmind-logo/)
+* [deepseek-logo](https://www.iconmonks.co/icon/deepseek-logo/)
+* [deviantart-logo](https://www.iconmonks.co/icon/deviantart-logo/)
+* [elevenlabs-logo](https://www.iconmonks.co/icon/elevenlabs-logo/)
+* [fireflies-logo](https://www.iconmonks.co/icon/fireflies-logo/)
+* [github-copilot-logo](https://www.iconmonks.co/icon/github-copilot-logo/)
+* [google-assistant-logo](https://www.iconmonks.co/icon/google-assistant-logo/)
+* [google-gemini-logo](https://www.iconmonks.co/icon/google-gemini-logo/)
+* [grok-logo](https://www.iconmonks.co/icon/grok-logo/)
+* [heygen-logo](https://www.iconmonks.co/icon/heygen-logo/)
+* [hugging-face-logo](https://www.iconmonks.co/icon/hugging-face-logo/)
+* [kimi-ai-logo](https://www.iconmonks.co/icon/kimi-ai-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [paint-brush-sparkle](https://www.iconmonks.co/icon/paint-brush-sparkle/)
+* [boat](https://www.iconmonks.co/icon/boat/)
+* [sailboat](https://www.iconmonks.co/icon/sailboat/)
+* [sailboat-slash](https://www.iconmonks.co/icon/sailboat-slash/)
+* [paint-brush](https://www.iconmonks.co/icon/paint-brush/)
+* [painting](https://www.iconmonks.co/icon/painting/)
+* [palette](https://www.iconmonks.co/icon/palette/)
+* [picture-frame](https://www.iconmonks.co/icon/picture-frame/)
+* [skyscraper-spire](https://www.iconmonks.co/icon/skyscraper-spire/)
+* [game-controller-sparkle](https://www.iconmonks.co/icon/game-controller-sparkle/)
+* [video-camera-sparkle](https://www.iconmonks.co/icon/video-camera-sparkle/)
+* [waveform-sparkle](https://www.iconmonks.co/icon/waveform-sparkle/)
+
+## Questions about the midjourney logo icon
+
+### Is this the official Midjourney logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Midjourney mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Midjourney's own brand assets and follow its guidelines. The drawing is MIT licensed; the Midjourney name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the midjourney logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the midjourney logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

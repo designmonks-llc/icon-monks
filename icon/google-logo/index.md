@@ -1,0 +1,178 @@
+---
+title: "Google Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Google logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/google-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Google Logo
+
+# Google logo icon
+
+The Google logo icon is Icon Monks' single-color drawing of the Google mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/google-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/google-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/google-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/google-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/google-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/google-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/google-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=google-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the google logo icon
+
+Use it to stand for google, search and search engine. The regular weight is a single path made of 1 shape.
+
+Also searched for as “Google logo SVG”, “Google icon”, “Google symbol”, “search”, “search engine” and “g”.
+
+Pairs well with the [magnifying glass chart](https://www.iconmonks.co/icon/magnifying-glass-chart/), [car turbine](https://www.iconmonks.co/icon/car-turbine/) and [engine](https://www.iconmonks.co/icon/engine/) icons, which share the “search engine” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the google logo icon
+
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the google logo icon in your code
+
+### React
+
+```
+import { GoogleLogo } from '@icon-monks/react';
+
+<GoogleLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { GoogleLogo } from '@icon-monks/vue';
+</script>
+
+<GoogleLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="google-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-google-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.googleLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .googleLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.GoogleLogo
+
+Icon(IconMonks.Regular.GoogleLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the google logo icon
+
+* [google icons](https://www.iconmonks.co/topics/google-icons/) 51
+* [search icons](https://www.iconmonks.co/topics/search-icons/) 53
+
+## Tags
+
+* [google](https://www.iconmonks.co/topics/google-icons/)
+* [search](https://www.iconmonks.co/topics/search-icons/)
+* search engine
+* g
+* logo
+* brand
+
+## Related brands icons
+
+* [google-ads-logo](https://www.iconmonks.co/icon/google-ads-logo/)
+* [google-analytics-logo](https://www.iconmonks.co/icon/google-analytics-logo/)
+* [google-assistant-logo](https://www.iconmonks.co/icon/google-assistant-logo/)
+* [google-calendar-logo](https://www.iconmonks.co/icon/google-calendar-logo/)
+* [google-chat-logo](https://www.iconmonks.co/icon/google-chat-logo/)
+* [google-chrome-logo](https://www.iconmonks.co/icon/google-chrome-logo/)
+* [google-cloud-logo](https://www.iconmonks.co/icon/google-cloud-logo/)
+* [google-colab-logo](https://www.iconmonks.co/icon/google-colab-logo/)
+* [google-docs-logo](https://www.iconmonks.co/icon/google-docs-logo/)
+* [google-drive-logo](https://www.iconmonks.co/icon/google-drive-logo/)
+* [google-earth-logo](https://www.iconmonks.co/icon/google-earth-logo/)
+* [google-fit-logo](https://www.iconmonks.co/icon/google-fit-logo/)
+* [google-forms-logo](https://www.iconmonks.co/icon/google-forms-logo/)
+* [google-gemini-logo](https://www.iconmonks.co/icon/google-gemini-logo/)
+* [google-hangouts-logo](https://www.iconmonks.co/icon/google-hangouts-logo/)
+* [google-home-logo](https://www.iconmonks.co/icon/google-home-logo/)
+* [google-keep-logo](https://www.iconmonks.co/icon/google-keep-logo/)
+* [google-lens-logo](https://www.iconmonks.co/icon/google-lens-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [magnifying-glass-chart](https://www.iconmonks.co/icon/magnifying-glass-chart/)
+* [car-turbine](https://www.iconmonks.co/icon/car-turbine/)
+* [engine](https://www.iconmonks.co/icon/engine/)
+* [engine-slash](https://www.iconmonks.co/icon/engine-slash/)
+* [fire-truck](https://www.iconmonks.co/icon/fire-truck/)
+* [basket-magnifying-glass](https://www.iconmonks.co/icon/basket-magnifying-glass/)
+* [bell-magnifying-glass](https://www.iconmonks.co/icon/bell-magnifying-glass/)
+* [binoculars](https://www.iconmonks.co/icon/binoculars/)
+* [bluetooth-magnifying-glass](https://www.iconmonks.co/icon/bluetooth-magnifying-glass/)
+* [book-magnifying-glass](https://www.iconmonks.co/icon/book-magnifying-glass/)
+* [briefcase-magnifying-glass](https://www.iconmonks.co/icon/briefcase-magnifying-glass/)
+* [browser-magnifying-glass](https://www.iconmonks.co/icon/browser-magnifying-glass/)
+
+## Questions about the google logo icon
+
+### Is this the official Google logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Google mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google's own brand assets and follow its guidelines. The drawing is MIT licensed; the Google name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the google logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the google logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

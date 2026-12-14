@@ -1,0 +1,181 @@
+---
+title: "Centos Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Centos logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/centos-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Centos Logo
+
+# Centos logo icon
+
+The Centos logo icon is Icon Monks' single-color drawing of the Centos mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Centos name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/centos-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=centos-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/centos-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/centos-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/centos-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/centos-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/centos-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/centos-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=centos-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the centos logo icon
+
+Use it to stand for centos, linux and operating system. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Centos logo SVG”, “Centos icon”, “Centos symbol”, “linux”, “operating system”, “red hat” and “open source”.
+
+Pairs well with the [copyleft](https://www.iconmonks.co/icon/copyleft/), [envelope gift](https://www.iconmonks.co/icon/envelope-gift/) and [fire extinguisher](https://www.iconmonks.co/icon/fire-extinguisher/) icons, which share the “open source” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the centos logo icon
+
+* Tech-stack sections, docs, integration lists and developer portfolios
+* Download pages, system requirements and compatibility tables
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the centos logo icon in your code
+
+### React
+
+```
+import { CentosLogo } from '@icon-monks/react';
+
+<CentosLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { CentosLogo } from '@icon-monks/vue';
+</script>
+
+<CentosLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="centos-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-centos-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.centosLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .centosLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.CentosLogo
+
+Icon(IconMonks.Regular.CentosLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the centos logo icon
+
+* [operating system icons](https://www.iconmonks.co/topics/operating-system-icons/) 12
+* [open source icons](https://www.iconmonks.co/topics/open-source-icons/) 22
+
+## Tags
+
+* centos
+* linux
+* [operating system](https://www.iconmonks.co/topics/operating-system-icons/)
+* red hat
+* [open source](https://www.iconmonks.co/topics/open-source-icons/)
+* logo
+* brand
+
+## Related brands icons
+
+* [fedora-logo](https://www.iconmonks.co/icon/fedora-logo/)
+* [arch-linux-logo](https://www.iconmonks.co/icon/arch-linux-logo/)
+* [debian-logo](https://www.iconmonks.co/icon/debian-logo/)
+* [linux-logo](https://www.iconmonks.co/icon/linux-logo/)
+* [linux-mint-logo](https://www.iconmonks.co/icon/linux-mint-logo/)
+* [manjaro-logo](https://www.iconmonks.co/icon/manjaro-logo/)
+* [red-hat-logo](https://www.iconmonks.co/icon/red-hat-logo/)
+* [freebsd-logo](https://www.iconmonks.co/icon/freebsd-logo/)
+* [gnome-logo](https://www.iconmonks.co/icon/gnome-logo/)
+* [kde-logo](https://www.iconmonks.co/icon/kde-logo/)
+* [ubuntu-logo](https://www.iconmonks.co/icon/ubuntu-logo/)
+* [android-logo](https://www.iconmonks.co/icon/android-logo/)
+* [ansible-logo](https://www.iconmonks.co/icon/ansible-logo/)
+* [bitwarden-logo](https://www.iconmonks.co/icon/bitwarden-logo/)
+* [gimp-logo](https://www.iconmonks.co/icon/gimp-logo/)
+* [gitea-logo](https://www.iconmonks.co/icon/gitea-logo/)
+* [godot-logo](https://www.iconmonks.co/icon/godot-logo/)
+* [inkscape-logo](https://www.iconmonks.co/icon/inkscape-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [copyleft](https://www.iconmonks.co/icon/copyleft/)
+* [envelope-gift](https://www.iconmonks.co/icon/envelope-gift/)
+* [fire-extinguisher](https://www.iconmonks.co/icon/fire-extinguisher/)
+* [red-envelope](https://www.iconmonks.co/icon/red-envelope/)
+* [tomato](https://www.iconmonks.co/icon/tomato/)
+* [baby-bonnet](https://www.iconmonks.co/icon/baby-bonnet/)
+* [baseball-cap](https://www.iconmonks.co/icon/baseball-cap/)
+* [beanie](https://www.iconmonks.co/icon/beanie/)
+* [book-chef-hat](https://www.iconmonks.co/icon/book-chef-hat/)
+* [chef-hat](https://www.iconmonks.co/icon/chef-hat/)
+* [chef-hat-slash](https://www.iconmonks.co/icon/chef-hat-slash/)
+* [construction-worker](https://www.iconmonks.co/icon/construction-worker/)
+
+## Questions about the centos logo icon
+
+### Is this the official Centos logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Centos mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Centos's own brand assets and follow its guidelines. The drawing is MIT licensed; the Centos name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the centos logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the centos logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

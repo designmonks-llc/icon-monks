@@ -1,0 +1,181 @@
+---
+title: "Github Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Github logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/github-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Github Logo
+
+# Github logo icon
+
+The Github logo icon is Icon Monks' single-color drawing of the Github mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Github name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/github-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=github-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/github-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/github-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/github-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/github-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/github-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/github-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=github-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the github logo icon
+
+Use it to stand for github, octocat and git. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Github logo SVG”, “Github icon”, “Github symbol”, “octocat”, “git”, “code”, “repository” and “developer”.
+
+Pairs well with the [git repository](https://www.iconmonks.co/icon/git-repository/), [folder code](https://www.iconmonks.co/icon/folder-code/) and [basket code](https://www.iconmonks.co/icon/basket-code/) icons, which share the “git” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the github logo icon
+
+* Tech-stack sections, docs, integration lists and developer portfolios
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the github logo icon in your code
+
+### React
+
+```
+import { GithubLogo } from '@icon-monks/react';
+
+<GithubLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { GithubLogo } from '@icon-monks/vue';
+</script>
+
+<GithubLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="github-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-github-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.githubLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .githubLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.GithubLogo
+
+Icon(IconMonks.Regular.GithubLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the github logo icon
+
+* [git icons](https://www.iconmonks.co/topics/git-icons/) 21
+* [code icons](https://www.iconmonks.co/topics/code-icons/) 111
+
+## Tags
+
+* github
+* octocat
+* [git](https://www.iconmonks.co/topics/git-icons/)
+* [code](https://www.iconmonks.co/topics/code-icons/)
+* repository
+* developer
+* logo
+* brand
+
+## Related brands icons
+
+* [bitbucket-logo](https://www.iconmonks.co/icon/bitbucket-logo/)
+* [gitlab-logo](https://www.iconmonks.co/icon/gitlab-logo/)
+* [github-copilot-logo](https://www.iconmonks.co/icon/github-copilot-logo/)
+* [gitea-logo](https://www.iconmonks.co/icon/gitea-logo/)
+* [codesandbox-logo](https://www.iconmonks.co/icon/codesandbox-logo/)
+* [git-logo](https://www.iconmonks.co/icon/git-logo/)
+* [gitkraken-logo](https://www.iconmonks.co/icon/gitkraken-logo/)
+* [hashnode-logo](https://www.iconmonks.co/icon/hashnode-logo/)
+* [java-logo](https://www.iconmonks.co/icon/java-logo/)
+* [javascript-logo](https://www.iconmonks.co/icon/javascript-logo/)
+* [json-logo](https://www.iconmonks.co/icon/json-logo/)
+* [python-logo](https://www.iconmonks.co/icon/python-logo/)
+* [shadcn-logo](https://www.iconmonks.co/icon/shadcn-logo/)
+* [stackoverflow-logo](https://www.iconmonks.co/icon/stackoverflow-logo/)
+* [sublime-text-logo](https://www.iconmonks.co/icon/sublime-text-logo/)
+* [typescript-logo](https://www.iconmonks.co/icon/typescript-logo/)
+* [visual-studio-logo](https://www.iconmonks.co/icon/visual-studio-logo/)
+* [ableton-logo](https://www.iconmonks.co/icon/ableton-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [git-repository](https://www.iconmonks.co/icon/git-repository/)
+* [folder-code](https://www.iconmonks.co/icon/folder-code/)
+* [basket-code](https://www.iconmonks.co/icon/basket-code/)
+* [bell-code](https://www.iconmonks.co/icon/bell-code/)
+* [calendar-code](https://www.iconmonks.co/icon/calendar-code/)
+* [camera-code](https://www.iconmonks.co/icon/camera-code/)
+* [chat-circle-code](https://www.iconmonks.co/icon/chat-circle-code/)
+* [chat-code](https://www.iconmonks.co/icon/chat-code/)
+* [clock-code](https://www.iconmonks.co/icon/clock-code/)
+* [cloud-code](https://www.iconmonks.co/icon/cloud-code/)
+* [code](https://www.iconmonks.co/icon/code/)
+* [code-asterisk](https://www.iconmonks.co/icon/code-asterisk/)
+
+## Questions about the github logo icon
+
+### Is this the official Github logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Github mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Github's own brand assets and follow its guidelines. The drawing is MIT licensed; the Github name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the github logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the github logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
