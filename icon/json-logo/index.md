@@ -1,0 +1,179 @@
+---
+title: "Json Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Json logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/json-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Json Logo
+
+# Json logo icon
+
+The Json logo icon is Icon Monks' single-color drawing of the Json mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Json name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/json-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=json-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/json-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/json-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/json-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/json-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/json-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/json-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=json-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the json logo icon
+
+Use it to stand for json, data format and javascript. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Json logo SVG”, “Json icon”, “Json symbol”, “data format”, “javascript” and “code”.
+
+Pairs well with the [brackets curly](https://www.iconmonks.co/icon/brackets-curly/), [file js](https://www.iconmonks.co/icon/file-js/) and [text js](https://www.iconmonks.co/icon/text-js/) icons, which share the “json” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the json logo icon
+
+* Tech-stack sections, docs, integration lists and developer portfolios
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the json logo icon in your code
+
+### React
+
+```
+import { JsonLogo } from '@icon-monks/react';
+
+<JsonLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { JsonLogo } from '@icon-monks/vue';
+</script>
+
+<JsonLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="json-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-json-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.jsonLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .jsonLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.JsonLogo
+
+Icon(IconMonks.Regular.JsonLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the json logo icon
+
+* [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
+* [code icons](https://www.iconmonks.co/topics/code-icons/) 111
+
+## Tags
+
+* json
+* data format
+* [javascript](https://www.iconmonks.co/topics/javascript-icons/)
+* [code](https://www.iconmonks.co/topics/code-icons/)
+* logo
+* brand
+
+## Related brands icons
+
+* [javascript-logo](https://www.iconmonks.co/icon/javascript-logo/)
+* [typescript-logo](https://www.iconmonks.co/icon/typescript-logo/)
+* [alpinejs-logo](https://www.iconmonks.co/icon/alpinejs-logo/)
+* [angular-logo](https://www.iconmonks.co/icon/angular-logo/)
+* [bitbucket-logo](https://www.iconmonks.co/icon/bitbucket-logo/)
+* [bun-logo](https://www.iconmonks.co/icon/bun-logo/)
+* [codesandbox-logo](https://www.iconmonks.co/icon/codesandbox-logo/)
+* [d3-logo](https://www.iconmonks.co/icon/d3-logo/)
+* [deno-logo](https://www.iconmonks.co/icon/deno-logo/)
+* [electron-logo](https://www.iconmonks.co/icon/electron-logo/)
+* [esbuild-logo](https://www.iconmonks.co/icon/esbuild-logo/)
+* [eslint-logo](https://www.iconmonks.co/icon/eslint-logo/)
+* [github-logo](https://www.iconmonks.co/icon/github-logo/)
+* [gitlab-logo](https://www.iconmonks.co/icon/gitlab-logo/)
+* [java-logo](https://www.iconmonks.co/icon/java-logo/)
+* [jest-logo](https://www.iconmonks.co/icon/jest-logo/)
+* [lit-logo](https://www.iconmonks.co/icon/lit-logo/)
+* [nodejs-logo](https://www.iconmonks.co/icon/nodejs-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [file-json](https://www.iconmonks.co/icon/file-json/)
+* [brackets-curly](https://www.iconmonks.co/icon/brackets-curly/)
+* [brackets-curly-square](https://www.iconmonks.co/icon/brackets-curly-square/)
+* [file-js](https://www.iconmonks.co/icon/file-js/)
+* [text-js](https://www.iconmonks.co/icon/text-js/)
+* [file-binary](https://www.iconmonks.co/icon/file-binary/)
+* [file-xml](https://www.iconmonks.co/icon/file-xml/)
+* [badge-3d](https://www.iconmonks.co/icon/badge-3d/)
+* [clear-formatting](https://www.iconmonks.co/icon/clear-formatting/)
+* [decimal](https://www.iconmonks.co/icon/decimal/)
+* [decimal-decrease](https://www.iconmonks.co/icon/decimal-decrease/)
+* [decimal-increase](https://www.iconmonks.co/icon/decimal-increase/)
+
+## Questions about the json logo icon
+
+### Is this the official Json logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Json mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Json's own brand assets and follow its guidelines. The drawing is MIT licensed; the Json name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the json logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the json logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

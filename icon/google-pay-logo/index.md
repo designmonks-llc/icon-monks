@@ -1,0 +1,181 @@
+---
+title: "Google Pay Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Google Pay logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/google-pay-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Google Pay Logo
+
+# Google Pay logo icon
+
+The Google Pay logo icon is Icon Monks' single-color drawing of the Google Pay mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google Pay name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/google-pay-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-pay-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/google-pay-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/google-pay-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/google-pay-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/google-pay-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/google-pay-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/google-pay-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=google-pay-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the google pay logo icon
+
+Use it to stand for google pay, gpay and google. The regular weight is a single path made of 6 shapes.
+
+Also searched for as “Google Pay logo SVG”, “Google Pay icon”, “Google Pay symbol”, “gpay”, “payment” and “wallet”.
+
+Pairs well with the [wallet](https://www.iconmonks.co/icon/wallet/), [contactless](https://www.iconmonks.co/icon/contactless/) and [credit card hand](https://www.iconmonks.co/icon/credit-card-hand/) icons, which share the “payment” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the google pay logo icon
+
+* Checkout payment-method rows, invoices and billing settings
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the google pay logo icon in your code
+
+### React
+
+```
+import { GooglePayLogo } from '@icon-monks/react';
+
+<GooglePayLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { GooglePayLogo } from '@icon-monks/vue';
+</script>
+
+<GooglePayLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="google-pay-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-google-pay-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.googlePayLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .googlePayLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.GooglePayLogo
+
+Icon(IconMonks.Regular.GooglePayLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the google pay logo icon
+
+* [wallet icons](https://www.iconmonks.co/topics/wallet-icons/) 13
+* [payment icons](https://www.iconmonks.co/topics/payment-icons/) 30
+* [google icons](https://www.iconmonks.co/topics/google-icons/) 51
+
+## Tags
+
+* google pay
+* gpay
+* [google](https://www.iconmonks.co/topics/google-icons/)
+* [payment](https://www.iconmonks.co/topics/payment-icons/)
+* [wallet](https://www.iconmonks.co/topics/wallet-icons/)
+* logo
+* brand
+
+## Related brands icons
+
+* [google-wallet-logo](https://www.iconmonks.co/icon/google-wallet-logo/)
+* [apple-pay-logo](https://www.iconmonks.co/icon/apple-pay-logo/)
+* [google-ads-logo](https://www.iconmonks.co/icon/google-ads-logo/)
+* [google-analytics-logo](https://www.iconmonks.co/icon/google-analytics-logo/)
+* [google-assistant-logo](https://www.iconmonks.co/icon/google-assistant-logo/)
+* [google-calendar-logo](https://www.iconmonks.co/icon/google-calendar-logo/)
+* [google-chat-logo](https://www.iconmonks.co/icon/google-chat-logo/)
+* [google-chrome-logo](https://www.iconmonks.co/icon/google-chrome-logo/)
+* [google-cloud-logo](https://www.iconmonks.co/icon/google-cloud-logo/)
+* [google-colab-logo](https://www.iconmonks.co/icon/google-colab-logo/)
+* [google-docs-logo](https://www.iconmonks.co/icon/google-docs-logo/)
+* [google-drive-logo](https://www.iconmonks.co/icon/google-drive-logo/)
+* [google-earth-logo](https://www.iconmonks.co/icon/google-earth-logo/)
+* [google-fit-logo](https://www.iconmonks.co/icon/google-fit-logo/)
+* [google-forms-logo](https://www.iconmonks.co/icon/google-forms-logo/)
+* [google-gemini-logo](https://www.iconmonks.co/icon/google-gemini-logo/)
+* [google-hangouts-logo](https://www.iconmonks.co/icon/google-hangouts-logo/)
+* [google-home-logo](https://www.iconmonks.co/icon/google-home-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [wallet](https://www.iconmonks.co/icon/wallet/)
+* [wallet-bitcoin](https://www.iconmonks.co/icon/wallet-bitcoin/)
+* [wallet-check](https://www.iconmonks.co/icon/wallet-check/)
+* [contactless](https://www.iconmonks.co/icon/contactless/)
+* [credit-card-hand](https://www.iconmonks.co/icon/credit-card-hand/)
+* [credit-card-pay](https://www.iconmonks.co/icon/credit-card-pay/)
+* [credit-card-refund](https://www.iconmonks.co/icon/credit-card-refund/)
+* [hand-card](https://www.iconmonks.co/icon/hand-card/)
+* [hand-coins](https://www.iconmonks.co/icon/hand-coins/)
+* [device-mobile-bitcoin](https://www.iconmonks.co/icon/device-mobile-bitcoin/)
+* [key-bitcoin](https://www.iconmonks.co/icon/key-bitcoin/)
+* [usb-drive-bitcoin](https://www.iconmonks.co/icon/usb-drive-bitcoin/)
+
+## Questions about the google pay logo icon
+
+### Is this the official Google Pay logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Pay mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Pay's own brand assets and follow its guidelines. The drawing is MIT licensed; the Google Pay name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the google pay logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the google pay logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

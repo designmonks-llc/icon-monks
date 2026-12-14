@@ -1,0 +1,182 @@
+---
+title: "Discord Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Discord logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/discord-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Discord Logo
+
+# Discord logo icon
+
+The Discord logo icon is Icon Monks' single-color drawing of the Discord mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Discord name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/discord-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=discord-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/discord-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/discord-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/discord-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/discord-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/discord-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/discord-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=discord-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the discord logo icon
+
+Use it to stand for discord, chat and gaming. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Discord logo SVG”, “Discord icon”, “Discord symbol”, “chat”, “gaming”, “voice” and “community”.
+
+Pairs well with the [chat microphone](https://www.iconmonks.co/icon/chat-microphone/), [community](https://www.iconmonks.co/icon/community/) and [houses](https://www.iconmonks.co/icon/houses/) icons, which share the “chat” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the discord logo icon
+
+* Social links in footers, share menus and “sign in with” buttons
+* Platform badges, game launchers and community links
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the discord logo icon in your code
+
+### React
+
+```
+import { DiscordLogo } from '@icon-monks/react';
+
+<DiscordLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { DiscordLogo } from '@icon-monks/vue';
+</script>
+
+<DiscordLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="discord-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-discord-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.discordLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .discordLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.DiscordLogo
+
+Icon(IconMonks.Regular.DiscordLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the discord logo icon
+
+* [community icons](https://www.iconmonks.co/topics/community-icons/) 18
+* [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
+* [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
+
+## Tags
+
+* discord
+* [chat](https://www.iconmonks.co/topics/chat-icons/)
+* [gaming](https://www.iconmonks.co/topics/gaming-icons/)
+* voice
+* [community](https://www.iconmonks.co/topics/community-icons/)
+* logo
+* brand
+
+## Related brands icons
+
+* [discourse-logo](https://www.iconmonks.co/icon/discourse-logo/)
+* [among-us-logo](https://www.iconmonks.co/icon/among-us-logo/)
+* [deviantart-logo](https://www.iconmonks.co/icon/deviantart-logo/)
+* [dota-logo](https://www.iconmonks.co/icon/dota-logo/)
+* [dribbble-logo](https://www.iconmonks.co/icon/dribbble-logo/)
+* [ea-logo](https://www.iconmonks.co/icon/ea-logo/)
+* [element-logo](https://www.iconmonks.co/icon/element-logo/)
+* [elevenlabs-logo](https://www.iconmonks.co/icon/elevenlabs-logo/)
+* [forrst-logo](https://www.iconmonks.co/icon/forrst-logo/)
+* [google-chat-logo](https://www.iconmonks.co/icon/google-chat-logo/)
+* [google-hangouts-logo](https://www.iconmonks.co/icon/google-hangouts-logo/)
+* [hashnode-logo](https://www.iconmonks.co/icon/hashnode-logo/)
+* [imessage-logo](https://www.iconmonks.co/icon/imessage-logo/)
+* [intercom-logo](https://www.iconmonks.co/icon/intercom-logo/)
+* [itch-io-logo](https://www.iconmonks.co/icon/itch-io-logo/)
+* [kick-logo](https://www.iconmonks.co/icon/kick-logo/)
+* [kik-logo](https://www.iconmonks.co/icon/kik-logo/)
+* [lemmy-logo](https://www.iconmonks.co/icon/lemmy-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [chat-microphone](https://www.iconmonks.co/icon/chat-microphone/)
+* [chat-voice](https://www.iconmonks.co/icon/chat-voice/)
+* [community](https://www.iconmonks.co/icon/community/)
+* [houses](https://www.iconmonks.co/icon/houses/)
+* [users](https://www.iconmonks.co/icon/users/)
+* [users-currency-dollar](https://www.iconmonks.co/icon/users-currency-dollar/)
+* [users-three](https://www.iconmonks.co/icon/users-three/)
+* [badge-vo](https://www.iconmonks.co/icon/badge-vo/)
+* [microphone](https://www.iconmonks.co/icon/microphone/)
+* [microphone-slash](https://www.iconmonks.co/icon/microphone-slash/)
+* [microphone-sparkle](https://www.iconmonks.co/icon/microphone-sparkle/)
+* [person-speaking](https://www.iconmonks.co/icon/person-speaking/)
+
+## Questions about the discord logo icon
+
+### Is this the official Discord logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Discord mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Discord's own brand assets and follow its guidelines. The drawing is MIT licensed; the Discord name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the discord logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the discord logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

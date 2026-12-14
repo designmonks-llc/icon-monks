@@ -1,0 +1,179 @@
+---
+title: "Mitsubishi Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Mitsubishi logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/mitsubishi-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Mitsubishi Logo
+
+# Mitsubishi logo icon
+
+The Mitsubishi logo icon is Icon Monks' single-color drawing of the Mitsubishi mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Mitsubishi name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/mitsubishi-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=mitsubishi-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/mitsubishi-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/mitsubishi-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/mitsubishi-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/mitsubishi-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/mitsubishi-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/mitsubishi-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=mitsubishi-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the mitsubishi logo icon
+
+Use it to stand for mitsubishi, diamonds and japan. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Mitsubishi logo SVG”, “Mitsubishi icon”, “Mitsubishi symbol”, “diamonds”, “japan”, “car” and “automotive”.
+
+Pairs well with the [diamonds four](https://www.iconmonks.co/icon/diamonds-four/), [keyframes](https://www.iconmonks.co/icon/keyframes/) and [suit diamond](https://www.iconmonks.co/icon/suit-diamond/) icons, which share the “diamonds” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the mitsubishi logo icon
+
+* Vehicle pickers, dealer listings and car comparison tables
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the mitsubishi logo icon in your code
+
+### React
+
+```
+import { MitsubishiLogo } from '@icon-monks/react';
+
+<MitsubishiLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { MitsubishiLogo } from '@icon-monks/vue';
+</script>
+
+<MitsubishiLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="mitsubishi-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-mitsubishi-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.mitsubishiLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .mitsubishiLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.MitsubishiLogo
+
+Icon(IconMonks.Regular.MitsubishiLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the mitsubishi logo icon
+
+* [car icons](https://www.iconmonks.co/topics/car-icons/) 67
+
+## Tags
+
+* mitsubishi
+* diamonds
+* japan
+* [car](https://www.iconmonks.co/topics/car-icons/)
+* automotive
+* logo
+* brand
+
+## Related brands icons
+
+* [acura-logo](https://www.iconmonks.co/icon/acura-logo/)
+* [honda-logo](https://www.iconmonks.co/icon/honda-logo/)
+* [infiniti-logo](https://www.iconmonks.co/icon/infiniti-logo/)
+* [lexus-logo](https://www.iconmonks.co/icon/lexus-logo/)
+* [mazda-logo](https://www.iconmonks.co/icon/mazda-logo/)
+* [subaru-logo](https://www.iconmonks.co/icon/subaru-logo/)
+* [suzuki-logo](https://www.iconmonks.co/icon/suzuki-logo/)
+* [audi-logo](https://www.iconmonks.co/icon/audi-logo/)
+* [bentley-logo](https://www.iconmonks.co/icon/bentley-logo/)
+* [bmw-logo](https://www.iconmonks.co/icon/bmw-logo/)
+* [byd-logo](https://www.iconmonks.co/icon/byd-logo/)
+* [chevrolet-logo](https://www.iconmonks.co/icon/chevrolet-logo/)
+* [citroen-logo](https://www.iconmonks.co/icon/citroen-logo/)
+* [gmc-logo](https://www.iconmonks.co/icon/gmc-logo/)
+* [hyundai-logo](https://www.iconmonks.co/icon/hyundai-logo/)
+* [kia-logo](https://www.iconmonks.co/icon/kia-logo/)
+* [lincoln-logo](https://www.iconmonks.co/icon/lincoln-logo/)
+* [maserati-logo](https://www.iconmonks.co/icon/maserati-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [diamonds-four](https://www.iconmonks.co/icon/diamonds-four/)
+* [diamonds-four-slash](https://www.iconmonks.co/icon/diamonds-four-slash/)
+* [keyframes](https://www.iconmonks.co/icon/keyframes/)
+* [suit-diamond](https://www.iconmonks.co/icon/suit-diamond/)
+* [car-battery](https://www.iconmonks.co/icon/car-battery/)
+* [seal-currency-yen](https://www.iconmonks.co/icon/seal-currency-yen/)
+* [torii](https://www.iconmonks.co/icon/torii/)
+* [air-freshener](https://www.iconmonks.co/icon/air-freshener/)
+* [automatic-gearbox](https://www.iconmonks.co/icon/automatic-gearbox/)
+* [brake-disc](https://www.iconmonks.co/icon/brake-disc/)
+* [cable-car](https://www.iconmonks.co/icon/cable-car/)
+* [car](https://www.iconmonks.co/icon/car/)
+
+## Questions about the mitsubishi logo icon
+
+### Is this the official Mitsubishi logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Mitsubishi mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Mitsubishi's own brand assets and follow its guidelines. The drawing is MIT licensed; the Mitsubishi name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the mitsubishi logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the mitsubishi logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

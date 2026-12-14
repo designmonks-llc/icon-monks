@@ -1,0 +1,182 @@
+---
+title: "Opel Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Opel logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/opel-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Opel Logo
+
+# Opel logo icon
+
+The Opel logo icon is Icon Monks' single-color drawing of the Opel mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Opel name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/opel-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=opel-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/opel-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/opel-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/opel-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/opel-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/opel-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/opel-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=opel-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the opel logo icon
+
+Use it to stand for opel, vauxhall and blitz. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Opel logo SVG”, “Opel icon”, “Opel symbol”, “vauxhall”, “blitz”, “lightning”, “germany” and “car”.
+
+Pairs well with the [gate colonnade](https://www.iconmonks.co/icon/gate-colonnade/), [car battery](https://www.iconmonks.co/icon/car-battery/) and [basket lightning](https://www.iconmonks.co/icon/basket-lightning/) icons, which share the “germany” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the opel logo icon
+
+* Vehicle pickers, dealer listings and car comparison tables
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the opel logo icon in your code
+
+### React
+
+```
+import { OpelLogo } from '@icon-monks/react';
+
+<OpelLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { OpelLogo } from '@icon-monks/vue';
+</script>
+
+<OpelLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="opel-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-opel-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.opelLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .opelLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.OpelLogo
+
+Icon(IconMonks.Regular.OpelLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the opel logo icon
+
+* [lightning icons](https://www.iconmonks.co/topics/lightning-icons/) 51
+* [car icons](https://www.iconmonks.co/topics/car-icons/) 67
+
+## Tags
+
+* opel
+* vauxhall
+* blitz
+* [lightning](https://www.iconmonks.co/topics/lightning-icons/)
+* germany
+* [car](https://www.iconmonks.co/topics/car-icons/)
+* automotive
+* logo
+* brand
+
+## Related brands icons
+
+* [acura-logo](https://www.iconmonks.co/icon/acura-logo/)
+* [audi-logo](https://www.iconmonks.co/icon/audi-logo/)
+* [bentley-logo](https://www.iconmonks.co/icon/bentley-logo/)
+* [bmw-logo](https://www.iconmonks.co/icon/bmw-logo/)
+* [byd-logo](https://www.iconmonks.co/icon/byd-logo/)
+* [chevrolet-logo](https://www.iconmonks.co/icon/chevrolet-logo/)
+* [citroen-logo](https://www.iconmonks.co/icon/citroen-logo/)
+* [gmc-logo](https://www.iconmonks.co/icon/gmc-logo/)
+* [honda-logo](https://www.iconmonks.co/icon/honda-logo/)
+* [hyundai-logo](https://www.iconmonks.co/icon/hyundai-logo/)
+* [infiniti-logo](https://www.iconmonks.co/icon/infiniti-logo/)
+* [kia-logo](https://www.iconmonks.co/icon/kia-logo/)
+* [lexus-logo](https://www.iconmonks.co/icon/lexus-logo/)
+* [lincoln-logo](https://www.iconmonks.co/icon/lincoln-logo/)
+* [maserati-logo](https://www.iconmonks.co/icon/maserati-logo/)
+* [mazda-logo](https://www.iconmonks.co/icon/mazda-logo/)
+* [mclaren-logo](https://www.iconmonks.co/icon/mclaren-logo/)
+* [mercedes-logo](https://www.iconmonks.co/icon/mercedes-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [gate-colonnade](https://www.iconmonks.co/icon/gate-colonnade/)
+* [car-battery](https://www.iconmonks.co/icon/car-battery/)
+* [basket-lightning](https://www.iconmonks.co/icon/basket-lightning/)
+* [bell-lightning](https://www.iconmonks.co/icon/bell-lightning/)
+* [brain-lightning](https://www.iconmonks.co/icon/brain-lightning/)
+* [calendar-lightning](https://www.iconmonks.co/icon/calendar-lightning/)
+* [camera-lightning](https://www.iconmonks.co/icon/camera-lightning/)
+* [chat-circle-lightning](https://www.iconmonks.co/icon/chat-circle-lightning/)
+* [chat-lightning](https://www.iconmonks.co/icon/chat-lightning/)
+* [clock-lightning](https://www.iconmonks.co/icon/clock-lightning/)
+* [cloud-lightning](https://www.iconmonks.co/icon/cloud-lightning/)
+* [cloud-lightning-rain](https://www.iconmonks.co/icon/cloud-lightning-rain/)
+
+## Questions about the opel logo icon
+
+### Is this the official Opel logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Opel mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Opel's own brand assets and follow its guidelines. The drawing is MIT licensed; the Opel name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the opel logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the opel logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

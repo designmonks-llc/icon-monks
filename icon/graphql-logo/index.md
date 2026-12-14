@@ -1,0 +1,177 @@
+---
+title: "Graphql Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Graphql logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/graphql-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Graphql Logo
+
+# Graphql logo icon
+
+The Graphql logo icon is Icon Monks' single-color drawing of the Graphql mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Graphql name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/graphql-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=graphql-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/graphql-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/graphql-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/graphql-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/graphql-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/graphql-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/graphql-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=graphql-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the graphql logo icon
+
+Use it to stand for graphql, api and query language. The regular weight is a single path made of 5 shapes.
+
+Also searched for as “Graphql logo SVG”, “Graphql icon”, “Graphql symbol”, “api”, “query language” and “schema”.
+
+Pairs well with the [database code](https://www.iconmonks.co/icon/database-code/), [file sql](https://www.iconmonks.co/icon/file-sql/) and [ai gateway](https://www.iconmonks.co/icon/ai-gateway/) icons, which share the “api” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the graphql logo icon
+
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the graphql logo icon in your code
+
+### React
+
+```
+import { GraphqlLogo } from '@icon-monks/react';
+
+<GraphqlLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { GraphqlLogo } from '@icon-monks/vue';
+</script>
+
+<GraphqlLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="graphql-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-graphql-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.graphqlLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .graphqlLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.GraphqlLogo
+
+Icon(IconMonks.Regular.GraphqlLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the graphql logo icon
+
+* [api icons](https://www.iconmonks.co/topics/api-icons/) 12
+
+## Tags
+
+* graphql
+* [api](https://www.iconmonks.co/topics/api-icons/)
+* query language
+* schema
+* logo
+* brand
+
+## Related brands icons
+
+* [fastapi-logo](https://www.iconmonks.co/icon/fastapi-logo/)
+* [insomnia-logo](https://www.iconmonks.co/icon/insomnia-logo/)
+* [replicate-logo](https://www.iconmonks.co/icon/replicate-logo/)
+* [strapi-logo](https://www.iconmonks.co/icon/strapi-logo/)
+* [swagger-logo](https://www.iconmonks.co/icon/swagger-logo/)
+* [twilio-logo](https://www.iconmonks.co/icon/twilio-logo/)
+* [ableton-logo](https://www.iconmonks.co/icon/ableton-logo/)
+* [acura-logo](https://www.iconmonks.co/icon/acura-logo/)
+* [adguard-logo](https://www.iconmonks.co/icon/adguard-logo/)
+* [adidas-logo](https://www.iconmonks.co/icon/adidas-logo/)
+* [adobe-acrobat-logo](https://www.iconmonks.co/icon/adobe-acrobat-logo/)
+* [adobe-after-effects-logo](https://www.iconmonks.co/icon/adobe-after-effects-logo/)
+* [adobe-creative-cloud-logo](https://www.iconmonks.co/icon/adobe-creative-cloud-logo/)
+* [adobe-illustrator-logo](https://www.iconmonks.co/icon/adobe-illustrator-logo/)
+* [adobe-indesign-logo](https://www.iconmonks.co/icon/adobe-indesign-logo/)
+* [adobe-lightroom-logo](https://www.iconmonks.co/icon/adobe-lightroom-logo/)
+* [adobe-logo](https://www.iconmonks.co/icon/adobe-logo/)
+* [adobe-photoshop-logo](https://www.iconmonks.co/icon/adobe-photoshop-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [database-code](https://www.iconmonks.co/icon/database-code/)
+* [database-magnifying-glass](https://www.iconmonks.co/icon/database-magnifying-glass/)
+* [database-script](https://www.iconmonks.co/icon/database-script/)
+* [file-sql](https://www.iconmonks.co/icon/file-sql/)
+* [ai-gateway](https://www.iconmonks.co/icon/ai-gateway/)
+* [api](https://www.iconmonks.co/icon/api/)
+* [api-gateway](https://www.iconmonks.co/icon/api-gateway/)
+* [api-slash](https://www.iconmonks.co/icon/api-slash/)
+* [rotate-key](https://www.iconmonks.co/icon/rotate-key/)
+* [webhook](https://www.iconmonks.co/icon/webhook/)
+* [alphabet-arabic](https://www.iconmonks.co/icon/alphabet-arabic/)
+* [alphabet-bangla](https://www.iconmonks.co/icon/alphabet-bangla/)
+
+## Questions about the graphql logo icon
+
+### Is this the official Graphql logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Graphql mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Graphql's own brand assets and follow its guidelines. The drawing is MIT licensed; the Graphql name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the graphql logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the graphql logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

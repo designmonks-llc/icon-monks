@@ -1,0 +1,178 @@
+---
+title: "Google Cloud Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Google Cloud logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/google-cloud-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Google Cloud Logo
+
+# Google Cloud logo icon
+
+The Google Cloud logo icon is Icon Monks' single-color drawing of the Google Cloud mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google Cloud name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/google-cloud-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-cloud-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/google-cloud-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/google-cloud-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/google-cloud-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/google-cloud-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/google-cloud-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/google-cloud-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=google-cloud-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the google cloud logo icon
+
+Use it to stand for google cloud, google and gcp. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Google Cloud logo SVG”, “Google Cloud icon”, “Google Cloud symbol”, “gcp” and “hosting”.
+
+## When to use the google cloud logo icon
+
+* Tech-stack sections, docs, integration lists and developer portfolios
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the google cloud logo icon in your code
+
+### React
+
+```
+import { GoogleCloudLogo } from '@icon-monks/react';
+
+<GoogleCloudLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { GoogleCloudLogo } from '@icon-monks/vue';
+</script>
+
+<GoogleCloudLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="google-cloud-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-google-cloud-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.googleCloudLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .googleCloudLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.GoogleCloudLogo
+
+Icon(IconMonks.Regular.GoogleCloudLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the google cloud logo icon
+
+* [google icons](https://www.iconmonks.co/topics/google-icons/) 51
+* [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
+
+## Tags
+
+* google cloud
+* [google](https://www.iconmonks.co/topics/google-icons/)
+* gcp
+* [cloud](https://www.iconmonks.co/topics/cloud-icons/)
+* hosting
+* logo
+* brand
+
+## Related brands icons
+
+* [adobe-creative-cloud-logo](https://www.iconmonks.co/icon/adobe-creative-cloud-logo/)
+* [google-ads-logo](https://www.iconmonks.co/icon/google-ads-logo/)
+* [google-analytics-logo](https://www.iconmonks.co/icon/google-analytics-logo/)
+* [google-assistant-logo](https://www.iconmonks.co/icon/google-assistant-logo/)
+* [google-calendar-logo](https://www.iconmonks.co/icon/google-calendar-logo/)
+* [google-chat-logo](https://www.iconmonks.co/icon/google-chat-logo/)
+* [google-chrome-logo](https://www.iconmonks.co/icon/google-chrome-logo/)
+* [google-colab-logo](https://www.iconmonks.co/icon/google-colab-logo/)
+* [google-docs-logo](https://www.iconmonks.co/icon/google-docs-logo/)
+* [google-drive-logo](https://www.iconmonks.co/icon/google-drive-logo/)
+* [google-earth-logo](https://www.iconmonks.co/icon/google-earth-logo/)
+* [google-fit-logo](https://www.iconmonks.co/icon/google-fit-logo/)
+* [google-forms-logo](https://www.iconmonks.co/icon/google-forms-logo/)
+* [google-gemini-logo](https://www.iconmonks.co/icon/google-gemini-logo/)
+* [google-hangouts-logo](https://www.iconmonks.co/icon/google-hangouts-logo/)
+* [google-home-logo](https://www.iconmonks.co/icon/google-home-logo/)
+* [google-keep-logo](https://www.iconmonks.co/icon/google-keep-logo/)
+* [google-lens-logo](https://www.iconmonks.co/icon/google-lens-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [cloud-database](https://www.iconmonks.co/icon/cloud-database/)
+* [cloud](https://www.iconmonks.co/icon/cloud/)
+* [cloud-arrow-down](https://www.iconmonks.co/icon/cloud-arrow-down/)
+* [cloud-arrow-up](https://www.iconmonks.co/icon/cloud-arrow-up/)
+* [cloud-arrows-clockwise](https://www.iconmonks.co/icon/cloud-arrows-clockwise/)
+* [cloud-bitcoin](https://www.iconmonks.co/icon/cloud-bitcoin/)
+* [cloud-check](https://www.iconmonks.co/icon/cloud-check/)
+* [cloud-code](https://www.iconmonks.co/icon/cloud-code/)
+* [cloud-currency-dollar](https://www.iconmonks.co/icon/cloud-currency-dollar/)
+* [cloud-drizzle](https://www.iconmonks.co/icon/cloud-drizzle/)
+* [cloud-fog](https://www.iconmonks.co/icon/cloud-fog/)
+* [cloud-gear](https://www.iconmonks.co/icon/cloud-gear/)
+
+## Questions about the google cloud logo icon
+
+### Is this the official Google Cloud logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Cloud mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Cloud's own brand assets and follow its guidelines. The drawing is MIT licensed; the Google Cloud name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the google cloud logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the google cloud logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

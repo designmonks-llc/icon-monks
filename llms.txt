@@ -57,3 +57,7 @@
 - [How to choose an open source icon library](https://www.iconmonks.co/guides/choose-icon-library/): A checklist for choosing a free icon library: license, coverage, weights, platform packages, bundle size and upkeep, with honest notes on Icon Monks.
 - [Use Icon Monks from AI coding tools with the MCP server](https://www.iconmonks.co/guides/icon-mcp-server/): Add the free Icon Monks MCP server to Claude, Cursor or VS Code so your AI assistant can search 6,054 icons and insert SVG or React, Vue, Flutter, SwiftUI and Compose code.
 - [Source code](https://github.com/designmonks-llc/icon-monks)
+
+## Optional
+
+- Every page has a markdown version at `<page>/index.md`, also served for `Accept: text/markdown`

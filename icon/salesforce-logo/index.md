@@ -1,0 +1,178 @@
+---
+title: "Salesforce Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Salesforce logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/salesforce-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Salesforce Logo
+
+# Salesforce logo icon
+
+The Salesforce logo icon is Icon Monks' single-color drawing of the Salesforce mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Salesforce name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/salesforce-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=salesforce-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/salesforce-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/salesforce-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/salesforce-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/salesforce-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/salesforce-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/salesforce-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=salesforce-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the salesforce logo icon
+
+Use it to stand for salesforce, crm and cloud. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Salesforce logo SVG”, “Salesforce icon”, “Salesforce symbol”, “crm”, “cloud” and “sales”.
+
+Pairs well with the [cloud](https://www.iconmonks.co/icon/cloud/) icon. Use the same weight for all of them so they read as one set.
+
+## When to use the salesforce logo icon
+
+* Tech-stack sections, docs, integration lists and developer portfolios
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the salesforce logo icon in your code
+
+### React
+
+```
+import { SalesforceLogo } from '@icon-monks/react';
+
+<SalesforceLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { SalesforceLogo } from '@icon-monks/vue';
+</script>
+
+<SalesforceLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="salesforce-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-salesforce-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.salesforceLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .salesforceLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.SalesforceLogo
+
+Icon(IconMonks.Regular.SalesforceLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the salesforce logo icon
+
+* [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
+
+## Tags
+
+* salesforce
+* crm
+* [cloud](https://www.iconmonks.co/topics/cloud-icons/)
+* sales
+* logo
+* brand
+
+## Related brands icons
+
+* [adobe-creative-cloud-logo](https://www.iconmonks.co/icon/adobe-creative-cloud-logo/)
+* [aws-lambda-logo](https://www.iconmonks.co/icon/aws-lambda-logo/)
+* [aws-logo](https://www.iconmonks.co/icon/aws-logo/)
+* [azure-logo](https://www.iconmonks.co/icon/azure-logo/)
+* [cloudflare-logo](https://www.iconmonks.co/icon/cloudflare-logo/)
+* [digitalocean-logo](https://www.iconmonks.co/icon/digitalocean-logo/)
+* [google-cloud-logo](https://www.iconmonks.co/icon/google-cloud-logo/)
+* [hashicorp-logo](https://www.iconmonks.co/icon/hashicorp-logo/)
+* [heroku-logo](https://www.iconmonks.co/icon/heroku-logo/)
+* [hubspot-logo](https://www.iconmonks.co/icon/hubspot-logo/)
+* [kubernetes-logo](https://www.iconmonks.co/icon/kubernetes-logo/)
+* [openshift-logo](https://www.iconmonks.co/icon/openshift-logo/)
+* [railway-logo](https://www.iconmonks.co/icon/railway-logo/)
+* [render-logo](https://www.iconmonks.co/icon/render-logo/)
+* [tableau-logo](https://www.iconmonks.co/icon/tableau-logo/)
+* [terraform-logo](https://www.iconmonks.co/icon/terraform-logo/)
+* [vercel-logo](https://www.iconmonks.co/icon/vercel-logo/)
+* [ableton-logo](https://www.iconmonks.co/icon/ableton-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [cloud](https://www.iconmonks.co/icon/cloud/)
+* [cloud-arrow-down](https://www.iconmonks.co/icon/cloud-arrow-down/)
+* [cloud-arrow-up](https://www.iconmonks.co/icon/cloud-arrow-up/)
+* [cloud-arrows-clockwise](https://www.iconmonks.co/icon/cloud-arrows-clockwise/)
+* [cloud-bitcoin](https://www.iconmonks.co/icon/cloud-bitcoin/)
+* [cloud-check](https://www.iconmonks.co/icon/cloud-check/)
+* [cloud-code](https://www.iconmonks.co/icon/cloud-code/)
+* [cloud-currency-dollar](https://www.iconmonks.co/icon/cloud-currency-dollar/)
+* [cloud-database](https://www.iconmonks.co/icon/cloud-database/)
+* [cloud-drizzle](https://www.iconmonks.co/icon/cloud-drizzle/)
+* [cloud-fog](https://www.iconmonks.co/icon/cloud-fog/)
+* [cloud-gear](https://www.iconmonks.co/icon/cloud-gear/)
+
+## Questions about the salesforce logo icon
+
+### Is this the official Salesforce logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Salesforce mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Salesforce's own brand assets and follow its guidelines. The drawing is MIT licensed; the Salesforce name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the salesforce logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the salesforce logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

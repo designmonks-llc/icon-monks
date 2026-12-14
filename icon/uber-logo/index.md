@@ -1,0 +1,178 @@
+---
+title: "Uber Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
+description: "Download the Uber logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+url: https://www.iconmonks.co/icon/uber-logo/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Brands icons](https://www.iconmonks.co/categories/brands/)
+3. Uber Logo
+
+# Uber logo icon
+
+The Uber logo icon is Icon Monks' single-color drawing of the Uber mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Uber name and logo remain trademarks of their owner.
+
+[Download SVG](https://www.iconmonks.co/svg/regular/uber-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=uber-logo) 
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/uber-logo-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/uber-logo-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/uber-logo.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/uber-logo-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/uber-logo-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/uber-logo-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=uber-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## About the uber logo icon
+
+Use it to stand for uber, ride share and taxi. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+
+Also searched for as “Uber logo SVG”, “Uber icon”, “Uber symbol”, “ride share”, “taxi”, “transportation” and “delivery”.
+
+Pairs well with the [taxi](https://www.iconmonks.co/icon/taxi/), [bicycle](https://www.iconmonks.co/icon/bicycle/) and [motorcycle](https://www.iconmonks.co/icon/motorcycle/) icons, which share the “taxi” theme. Use the same weight for all of them so they read as one set.
+
+## When to use the uber logo icon
+
+* “Sign in with” and “connect” buttons, footers and integration lists
+
+It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
+
+## Use the uber logo icon in your code
+
+### React
+
+```
+import { UberLogo } from '@icon-monks/react';
+
+<UberLogo size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { UberLogo } from '@icon-monks/vue';
+</script>
+
+<UberLogo :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="uber-logo" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-uber-logo"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.uberLogo)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .uberLogo)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.UberLogo
+
+Icon(IconMonks.Regular.UberLogo, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the uber logo icon
+
+* [delivery icons](https://www.iconmonks.co/topics/delivery-icons/) 16
+
+## Tags
+
+* uber
+* ride share
+* taxi
+* transportation
+* [delivery](https://www.iconmonks.co/topics/delivery-icons/)
+* logo
+* brand
+
+## Related brands icons
+
+* [deliveroo-logo](https://www.iconmonks.co/icon/deliveroo-logo/)
+* [dominos-logo](https://www.iconmonks.co/icon/dominos-logo/)
+* [doordash-logo](https://www.iconmonks.co/icon/doordash-logo/)
+* [gojek-logo](https://www.iconmonks.co/icon/gojek-logo/)
+* [ola-logo](https://www.iconmonks.co/icon/ola-logo/)
+* [swiggy-logo](https://www.iconmonks.co/icon/swiggy-logo/)
+* [ableton-logo](https://www.iconmonks.co/icon/ableton-logo/)
+* [acura-logo](https://www.iconmonks.co/icon/acura-logo/)
+* [adguard-logo](https://www.iconmonks.co/icon/adguard-logo/)
+* [adidas-logo](https://www.iconmonks.co/icon/adidas-logo/)
+* [adobe-acrobat-logo](https://www.iconmonks.co/icon/adobe-acrobat-logo/)
+* [adobe-after-effects-logo](https://www.iconmonks.co/icon/adobe-after-effects-logo/)
+* [adobe-creative-cloud-logo](https://www.iconmonks.co/icon/adobe-creative-cloud-logo/)
+* [adobe-illustrator-logo](https://www.iconmonks.co/icon/adobe-illustrator-logo/)
+* [adobe-indesign-logo](https://www.iconmonks.co/icon/adobe-indesign-logo/)
+* [adobe-lightroom-logo](https://www.iconmonks.co/icon/adobe-lightroom-logo/)
+* [adobe-logo](https://www.iconmonks.co/icon/adobe-logo/)
+* [adobe-photoshop-logo](https://www.iconmonks.co/icon/adobe-photoshop-logo/)
+
+[See all 652 brands icons](https://www.iconmonks.co/categories/brands/)
+
+## Similar icons in other categories
+
+* [taxi](https://www.iconmonks.co/icon/taxi/)
+* [bicycle](https://www.iconmonks.co/icon/bicycle/)
+* [motorcycle](https://www.iconmonks.co/icon/motorcycle/)
+* [personal-transporter](https://www.iconmonks.co/icon/personal-transporter/)
+* [rollercoaster](https://www.iconmonks.co/icon/rollercoaster/)
+* [unicycle](https://www.iconmonks.co/icon/unicycle/)
+* [food-delivery](https://www.iconmonks.co/icon/food-delivery/)
+* [hand-package](https://www.iconmonks.co/icon/hand-package/)
+* [mailbox](https://www.iconmonks.co/icon/mailbox/)
+* [package](https://www.iconmonks.co/icon/package/)
+* [package-eye](https://www.iconmonks.co/icon/package-eye/)
+* [package-lock](https://www.iconmonks.co/icon/package-lock/)
+
+## Questions about the uber logo icon
+
+### Is this the official Uber logo?
+
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Uber mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Uber's own brand assets and follow its guidelines. The drawing is MIT licensed; the Uber name and logo stay trademarks of their owner.
+
+### How do I change the color and size of the uber logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the uber logo icon should I use?
+
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
