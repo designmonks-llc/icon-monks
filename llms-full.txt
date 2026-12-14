@@ -1,0 +1,841 @@
+# Icon Monks
+
+> 70,000+ free, open source icons in six weights (thin, light, regular, bold, fill, duotone), drawn on one 256-unit
+> grid, with packages for React, Vue, Web Components, an icon font, SVG, Flutter, SwiftUI and Jetpack Compose. MIT
+> licensed. A product of Design Monks.
+
+## Install
+
+- React: `npm install @icon-monks/react`
+- Vue 3: `npm install @icon-monks/vue`
+- Web Components: `npm install @icon-monks/web`
+- Icon font: `npm install @icon-monks/font`
+- SVG files and helpers: `npm install @icon-monks/core`
+- Flutter: `flutter pub add icon_monks`
+- SwiftUI: Swift Package Manager, https://github.com/designmonks-llc/icon-monks
+- Android: `implementation("com.github.designmonks-llc:icon-monks:v0.4.1")` from JitPack
+
+## Docs
+
+- [React icons](https://www.iconmonks.co/react-icons/): Typed, tree-shakeable components with an IconContext for defaults.
+- [Vue icons](https://www.iconmonks.co/vue-icons/): Vue 3 components with provide/inject defaults.
+- [Web components](https://www.iconmonks.co/web-components/): An `<icon-monks>` element for plain HTML, Angular, Svelte, Astro and WordPress.
+- [Icon font](https://www.iconmonks.co/icon-font/): OTF and WOFF2 fonts with CSS classes in five weights.
+- [SVG icons](https://www.iconmonks.co/svg-icons/): Raw SVG files, sprites, metadata and a toSvg() helper.
+- [Flutter icons](https://www.iconmonks.co/flutter-icons/): IconData constants backed by bundled fonts.
+- [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/): A Swift package with vector assets for SwiftUI and UIKit.
+- [Android icons](https://www.iconmonks.co/jetpack-compose-icons/): Jetpack Compose ImageVectors and XML VectorDrawables.
+- [Get started](https://www.iconmonks.co/getting-started/)
+- [Categories](https://www.iconmonks.co/categories/)
+- [License](https://www.iconmonks.co/license/)
+- [Source code](https://github.com/designmonks-llc/icon-monks)
+
+## Optional
+
+- [Full docs in one file](https://www.iconmonks.co/llms-full.txt): every platform guide, getting started and license as markdown
+- Every page has a markdown version at `<page>/index.md`, also served for `Accept: text/markdown`
+
+---
+
+<!-- https://www.iconmonks.co/react-icons/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. React icons
+
+# React icons
+
+70,000+ free icon components for React, each in six weights. Typed for TypeScript, tree-shakeable, and styled with plain props.
+
+## Install
+
+```
+npm install @icon-monks/react
+```
+
+## Use an icon
+
+```
+import { House, Heart } from '@icon-monks/react';
+
+export function Nav() {
+  return (
+    <>
+      <House />
+      <Heart size={32} color="crimson" weight="fill" />
+    </>
+  );
+}
+```
+
+## Set defaults for a whole tree
+
+```
+import { IconContext, House, Bell } from '@icon-monks/react';
+
+<IconContext.Provider value={{ size: 24, weight: 'duotone' }}>
+  <House /> <Bell />
+</IconContext.Provider>
+```
+
+## Props
+
+| Prop     | Values                                   |
+| -------- | ---------------------------------------- |
+| size     | Number or CSS length, default 1em        |
+| color    | Any CSS color, default currentColor      |
+| weight   | thin light regular bold fill duotone     |
+| mirrored | Flips the icon for right-to-left layouts |
+
+Any other SVG attribute, such as `aria-label` or `className`, passes through to the `<svg>`. Every icon is also exported with an `Icon` suffix (`HouseIcon`) and as a deep import (`@icon-monks/react/icons/House`).
+
+## Popular icons
+
+* [house](https://www.iconmonks.co/icon/house/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [gear](https://www.iconmonks.co/icon/gear/)
+* [user](https://www.iconmonks.co/icon/user/)
+* [bell](https://www.iconmonks.co/icon/bell/)
+* [heart](https://www.iconmonks.co/icon/heart/)
+* [star](https://www.iconmonks.co/icon/star/)
+* [envelope](https://www.iconmonks.co/icon/envelope/)
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [calendar](https://www.iconmonks.co/icon/calendar/)
+* [trash](https://www.iconmonks.co/icon/trash/)
+* [plus](https://www.iconmonks.co/icon/plus/)
+* [x](https://www.iconmonks.co/icon/x/)
+* [check](https://www.iconmonks.co/icon/check/)
+* [arrow-right](https://www.iconmonks.co/icon/arrow-right/)
+* [download](https://www.iconmonks.co/icon/download/)
+* [lock](https://www.iconmonks.co/icon/lock/)
+* [camera](https://www.iconmonks.co/icon/camera/)
+
+[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+
+## Frequently asked questions
+
+### Does it work with Next.js and server components?
+
+Yes. Icons are plain SVG components with no browser-only code, so they render on the server, in static exports and in client components.
+
+### Will importing one icon bundle all of them?
+
+No. Each icon is its own ES module, so bundlers such as Vite, webpack and Next.js include only the icons you import.
+
+### Is it typed?
+
+Yes. The package ships TypeScript declarations for every component and prop.
+
+## Other platforms
+
+* [Vue icons](https://www.iconmonks.co/vue-icons/)
+* [Web components](https://www.iconmonks.co/web-components/)
+* [Icon font](https://www.iconmonks.co/icon-font/)
+* [SVG icons](https://www.iconmonks.co/svg-icons/)
+* [Flutter icons](https://www.iconmonks.co/flutter-icons/)
+* [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
+* [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
+
+---
+
+<!-- https://www.iconmonks.co/vue-icons/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. Vue icons
+
+# Vue icons
+
+70,000+ free icon components for Vue 3 and Nuxt, each in six weights, tree-shakeable and fully typed.
+
+## Install
+
+```
+npm install @icon-monks/vue
+```
+
+## Use an icon
+
+```
+<script setup>
+import { House, Heart } from '@icon-monks/vue';
+</script>
+
+<template>
+  <House />
+  <Heart :size="32" color="crimson" weight="fill" />
+</template>
+```
+
+## Set defaults
+
+```
+<script setup>
+import { provide } from 'vue';
+import { IconContextKey } from '@icon-monks/vue';
+
+provide(IconContextKey, { size: 24, weight: 'bold' });
+</script>
+```
+
+## Props
+
+`size`, `color`, `weight` (`thin`, `light`, `regular`, `bold`, `fill`, `duotone`) and `mirrored`. Other attributes fall through to the `<svg>`.
+
+## Popular icons
+
+* [house](https://www.iconmonks.co/icon/house/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [gear](https://www.iconmonks.co/icon/gear/)
+* [user](https://www.iconmonks.co/icon/user/)
+* [bell](https://www.iconmonks.co/icon/bell/)
+* [heart](https://www.iconmonks.co/icon/heart/)
+* [star](https://www.iconmonks.co/icon/star/)
+* [envelope](https://www.iconmonks.co/icon/envelope/)
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [calendar](https://www.iconmonks.co/icon/calendar/)
+* [trash](https://www.iconmonks.co/icon/trash/)
+* [plus](https://www.iconmonks.co/icon/plus/)
+* [x](https://www.iconmonks.co/icon/x/)
+* [check](https://www.iconmonks.co/icon/check/)
+* [arrow-right](https://www.iconmonks.co/icon/arrow-right/)
+* [download](https://www.iconmonks.co/icon/download/)
+* [lock](https://www.iconmonks.co/icon/lock/)
+* [camera](https://www.iconmonks.co/icon/camera/)
+
+[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+
+## Frequently asked questions
+
+### Does it work with Nuxt?
+
+Yes. The components render on the server and in the browser, so they work in Nuxt pages, layouts and components.
+
+### Does it support Vue 2?
+
+The package targets Vue 3\. For Vue 2 projects, use the web component or the SVG files.
+
+### Is it tree-shakeable?
+
+Yes. Each icon is a separate module, so only the icons you import end up in your bundle.
+
+## Other platforms
+
+* [React icons](https://www.iconmonks.co/react-icons/)
+* [Web components](https://www.iconmonks.co/web-components/)
+* [Icon font](https://www.iconmonks.co/icon-font/)
+* [SVG icons](https://www.iconmonks.co/svg-icons/)
+* [Flutter icons](https://www.iconmonks.co/flutter-icons/)
+* [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
+* [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
+
+---
+
+<!-- https://www.iconmonks.co/web-components/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. Web components
+
+# Icons as a web component
+
+One dependency-free `<icon-monks>` element gives any page access to all 70,000+ icons, with no framework required.
+
+## Install
+
+From a CDN, with no build step:
+
+```
+<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@0.4.1"></script>
+```
+
+Or from npm:
+
+```
+npm install @icon-monks/web
+
+// once, anywhere in your app
+import '@icon-monks/web';
+```
+
+## Use an icon
+
+```
+<icon-monks name="house"></icon-monks>
+<icon-monks name="heart" weight="fill" size="32" color="crimson" label="Favorite"></icon-monks>
+```
+
+## Attributes
+
+`name`, `weight`, `size`, `color`, `mirrored` and `label`. Icons are hidden from screen readers unless you set `label`, which becomes the accessible name.
+
+## Popular icons
+
+* [house](https://www.iconmonks.co/icon/house/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [gear](https://www.iconmonks.co/icon/gear/)
+* [user](https://www.iconmonks.co/icon/user/)
+* [bell](https://www.iconmonks.co/icon/bell/)
+* [heart](https://www.iconmonks.co/icon/heart/)
+* [star](https://www.iconmonks.co/icon/star/)
+* [envelope](https://www.iconmonks.co/icon/envelope/)
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [calendar](https://www.iconmonks.co/icon/calendar/)
+* [trash](https://www.iconmonks.co/icon/trash/)
+* [plus](https://www.iconmonks.co/icon/plus/)
+* [x](https://www.iconmonks.co/icon/x/)
+* [check](https://www.iconmonks.co/icon/check/)
+* [arrow-right](https://www.iconmonks.co/icon/arrow-right/)
+* [download](https://www.iconmonks.co/icon/download/)
+* [lock](https://www.iconmonks.co/icon/lock/)
+* [camera](https://www.iconmonks.co/icon/camera/)
+
+[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+
+## Frequently asked questions
+
+### Does it work in Angular?
+
+Yes. Add CUSTOM\_ELEMENTS\_SCHEMA to the module or standalone component that uses it, then use the element in templates.
+
+### Can I use it in WordPress?
+
+Yes. Load the script once in your theme, then use the element in any block that accepts HTML.
+
+### How big is the script?
+
+About 3 KB. Each icon is fetched the first time a page uses it, about 1 KB per icon and weight, and cached. For offline use, import `@icon-monks/web/all`, which holds every icon in every weight up front (about 23 MB).
+
+## Other platforms
+
+* [React icons](https://www.iconmonks.co/react-icons/)
+* [Vue icons](https://www.iconmonks.co/vue-icons/)
+* [Icon font](https://www.iconmonks.co/icon-font/)
+* [SVG icons](https://www.iconmonks.co/svg-icons/)
+* [Flutter icons](https://www.iconmonks.co/flutter-icons/)
+* [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
+* [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
+
+---
+
+<!-- https://www.iconmonks.co/icon-font/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. Icon font
+
+# Icon font
+
+All 70,000+ icons as a web font, in five weights, with one CSS class per icon.
+
+## Link the stylesheet
+
+```
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@0.4.1/dist/index.css">
+```
+
+Or install it with `npm install @icon-monks/font` and add `import '@icon-monks/font';` to your app.
+
+## Use an icon
+
+```
+<i class="im im-house"></i>        <!-- regular -->
+<i class="im-bold im-house"></i>   <!-- also im-thin, im-light, im-fill -->
+```
+
+## Load only what you use
+
+Each weight has its own stylesheet (`regular.css`, `bold.css` and so on), so you can skip the weights you don't need. Glyphs live in the Private Use Area from U+E000, and codepoints never change between releases.
+
+## Popular icons
+
+* [house](https://www.iconmonks.co/icon/house/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [gear](https://www.iconmonks.co/icon/gear/)
+* [user](https://www.iconmonks.co/icon/user/)
+* [bell](https://www.iconmonks.co/icon/bell/)
+* [heart](https://www.iconmonks.co/icon/heart/)
+* [star](https://www.iconmonks.co/icon/star/)
+* [envelope](https://www.iconmonks.co/icon/envelope/)
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [calendar](https://www.iconmonks.co/icon/calendar/)
+* [trash](https://www.iconmonks.co/icon/trash/)
+* [plus](https://www.iconmonks.co/icon/plus/)
+* [x](https://www.iconmonks.co/icon/x/)
+* [check](https://www.iconmonks.co/icon/check/)
+* [arrow-right](https://www.iconmonks.co/icon/arrow-right/)
+* [download](https://www.iconmonks.co/icon/download/)
+* [lock](https://www.iconmonks.co/icon/lock/)
+* [camera](https://www.iconmonks.co/icon/camera/)
+
+[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+
+## Frequently asked questions
+
+### Is duotone available in the font?
+
+No. Fonts are single-color, so duotone is offered in the SVG, React, Vue, web component and native packages instead.
+
+### Can I size and color the icons with CSS?
+
+Yes. Icons follow font-size and color like text.
+
+### Which formats are included?
+
+WOFF2 for the web and OTF for desktop apps and design tools.
+
+## Other platforms
+
+* [React icons](https://www.iconmonks.co/react-icons/)
+* [Vue icons](https://www.iconmonks.co/vue-icons/)
+* [Web components](https://www.iconmonks.co/web-components/)
+* [SVG icons](https://www.iconmonks.co/svg-icons/)
+* [Flutter icons](https://www.iconmonks.co/flutter-icons/)
+* [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
+* [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
+
+---
+
+<!-- https://www.iconmonks.co/svg-icons/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. SVG icons
+
+# SVG icons
+
+70,000+ clean, single-path SVG icons in six weights that use currentColor, so they take your text color anywhere.
+
+## Download or link a file
+
+Open any icon's page to download it, or link the file directly:
+
+```
+<img src="https://www.iconmonks.co/svg/regular/house.svg" alt="Home" width="24" height="24">
+```
+
+## Install the package
+
+```
+npm install @icon-monks/core
+
+import { toSvg } from '@icon-monks/core';
+document.body.innerHTML = toSvg('house', { weight: 'bold', size: 32, color: '#6d28d9' });
+```
+
+## Sprites and metadata
+
+The package also includes one SVG sprite per weight (`<use href="sprite/regular.svg#house"/>`) and `icons.json` with names, categories and tags for building your own search.
+
+## Popular icons
+
+* [house](https://www.iconmonks.co/icon/house/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [gear](https://www.iconmonks.co/icon/gear/)
+* [user](https://www.iconmonks.co/icon/user/)
+* [bell](https://www.iconmonks.co/icon/bell/)
+* [heart](https://www.iconmonks.co/icon/heart/)
+* [star](https://www.iconmonks.co/icon/star/)
+* [envelope](https://www.iconmonks.co/icon/envelope/)
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [calendar](https://www.iconmonks.co/icon/calendar/)
+* [trash](https://www.iconmonks.co/icon/trash/)
+* [plus](https://www.iconmonks.co/icon/plus/)
+* [x](https://www.iconmonks.co/icon/x/)
+* [check](https://www.iconmonks.co/icon/check/)
+* [arrow-right](https://www.iconmonks.co/icon/arrow-right/)
+* [download](https://www.iconmonks.co/icon/download/)
+* [lock](https://www.iconmonks.co/icon/lock/)
+* [camera](https://www.iconmonks.co/icon/camera/)
+
+[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+
+## Frequently asked questions
+
+### Are the SVGs optimized?
+
+Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.
+
+### Can I change the color?
+
+Inline SVGs use currentColor and follow your CSS color. For tags, pick a color in the icon browser and download a recolored file.
+
+### Can I use them in Figma?
+
+Yes. Download the SVG or copy the markup from the icon browser and paste it onto your canvas.
+
+## Other platforms
+
+* [React icons](https://www.iconmonks.co/react-icons/)
+* [Vue icons](https://www.iconmonks.co/vue-icons/)
+* [Web components](https://www.iconmonks.co/web-components/)
+* [Icon font](https://www.iconmonks.co/icon-font/)
+* [Flutter icons](https://www.iconmonks.co/flutter-icons/)
+* [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
+* [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
+
+---
+
+<!-- https://www.iconmonks.co/flutter-icons/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. Flutter icons
+
+# Flutter icons
+
+70,000+ free icons for Flutter as `IconData` constants that work with the standard `Icon` widget on every platform.
+
+## Install
+
+```
+flutter pub add icon_monks
+```
+
+## Use an icon
+
+```
+import 'package:icon_monks/icon_monks.dart';
+
+Icon(IconMonks.house)                          // regular
+Icon(IconMonks.bold.heart, color: Colors.red)
+Icon(IconMonks.fill.star, size: 32)
+```
+
+## Weights
+
+`thin`, `light`, `regular`, `bold` and `fill`. Each weight is a bundled font, so icons scale cleanly and take `IconTheme` colors.
+
+## Popular icons
+
+* [house](https://www.iconmonks.co/icon/house/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [gear](https://www.iconmonks.co/icon/gear/)
+* [user](https://www.iconmonks.co/icon/user/)
+* [bell](https://www.iconmonks.co/icon/bell/)
+* [heart](https://www.iconmonks.co/icon/heart/)
+* [star](https://www.iconmonks.co/icon/star/)
+* [envelope](https://www.iconmonks.co/icon/envelope/)
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [calendar](https://www.iconmonks.co/icon/calendar/)
+* [trash](https://www.iconmonks.co/icon/trash/)
+* [plus](https://www.iconmonks.co/icon/plus/)
+* [x](https://www.iconmonks.co/icon/x/)
+* [check](https://www.iconmonks.co/icon/check/)
+* [arrow-right](https://www.iconmonks.co/icon/arrow-right/)
+* [download](https://www.iconmonks.co/icon/download/)
+* [lock](https://www.iconmonks.co/icon/lock/)
+* [camera](https://www.iconmonks.co/icon/camera/)
+
+[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+
+## Frequently asked questions
+
+### Does it work on iOS, Android, web and desktop?
+
+Yes. The icons are fonts bundled with the package, so they work on every platform Flutter supports.
+
+### Is duotone available?
+
+Not in Flutter, because icon fonts are single-color. Use the SVG files with flutter\_svg if you need duotone.
+
+### Does tree shaking remove unused icons?
+
+For the regular shorthands like `IconMonks.house`, yes: Flutter keeps only the glyphs your release build uses. Using another weight, like `IconMonks.bold.house`, bundles that weight's whole font (about 1 MB).
+
+## Other platforms
+
+* [React icons](https://www.iconmonks.co/react-icons/)
+* [Vue icons](https://www.iconmonks.co/vue-icons/)
+* [Web components](https://www.iconmonks.co/web-components/)
+* [Icon font](https://www.iconmonks.co/icon-font/)
+* [SVG icons](https://www.iconmonks.co/svg-icons/)
+* [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
+* [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
+
+---
+
+<!-- https://www.iconmonks.co/swiftui-icons/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. SwiftUI icons
+
+# SwiftUI and iOS icons
+
+70,000+ free vector icons for SwiftUI and UIKit on iOS, macOS, tvOS and watchOS, in all six weights including duotone.
+
+## Install
+
+In Xcode choose File > Add Package Dependencies and enter the repository URL, or add it to `Package.swift`:
+
+```
+.package(url: "https://github.com/designmonks-llc/icon-monks", from: "0.4.1")
+```
+
+## Use an icon
+
+```
+import IconMonks
+
+Image(iconMonks: .house)
+    .resizable()
+    .frame(width: 24, height: 24)
+    .foregroundStyle(.purple)   // iOS 15+; .foregroundColor on iOS 14
+
+Image(iconMonks: .heart, weight: .fill)
+let tabIcon = IconMonk.gear.uiImage(.bold)   // UIKit
+```
+
+## How it works
+
+Icons ship as vector assets with preserved vector data and template rendering, so they stay sharp at any size and take the tint color, just like SF Symbols.
+
+## Popular icons
+
+* [house](https://www.iconmonks.co/icon/house/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [gear](https://www.iconmonks.co/icon/gear/)
+* [user](https://www.iconmonks.co/icon/user/)
+* [bell](https://www.iconmonks.co/icon/bell/)
+* [heart](https://www.iconmonks.co/icon/heart/)
+* [star](https://www.iconmonks.co/icon/star/)
+* [envelope](https://www.iconmonks.co/icon/envelope/)
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [calendar](https://www.iconmonks.co/icon/calendar/)
+* [trash](https://www.iconmonks.co/icon/trash/)
+* [plus](https://www.iconmonks.co/icon/plus/)
+* [x](https://www.iconmonks.co/icon/x/)
+* [check](https://www.iconmonks.co/icon/check/)
+* [arrow-right](https://www.iconmonks.co/icon/arrow-right/)
+* [download](https://www.iconmonks.co/icon/download/)
+* [lock](https://www.iconmonks.co/icon/lock/)
+* [camera](https://www.iconmonks.co/icon/camera/)
+
+[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+
+## Frequently asked questions
+
+### Which platforms are supported?
+
+iOS, iPadOS, macOS, tvOS and watchOS through Swift Package Manager.
+
+### Can I use them alongside SF Symbols?
+
+Yes. They render as template images, so they follow foregroundStyle and tint the same way.
+
+### Is duotone included?
+
+Yes. All six weights, including duotone, are available.
+
+## Other platforms
+
+* [React icons](https://www.iconmonks.co/react-icons/)
+* [Vue icons](https://www.iconmonks.co/vue-icons/)
+* [Web components](https://www.iconmonks.co/web-components/)
+* [Icon font](https://www.iconmonks.co/icon-font/)
+* [SVG icons](https://www.iconmonks.co/svg-icons/)
+* [Flutter icons](https://www.iconmonks.co/flutter-icons/)
+* [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
+
+---
+
+<!-- https://www.iconmonks.co/jetpack-compose-icons/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. Android icons
+
+# Jetpack Compose and Android icons
+
+70,000+ free icons for Android, as Jetpack Compose `ImageVector`s and classic XML `VectorDrawable`s.
+
+## Install
+
+```
+// settings.gradle.kts
+dependencyResolutionManagement { repositories { google(); mavenCentral(); maven("https://jitpack.io") } }
+
+// app/build.gradle.kts
+implementation("com.github.designmonks-llc:icon-monks:v0.4.1")
+```
+
+## Jetpack Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.House
+import com.designmonks.icons.bold.Heart
+
+Icon(IconMonks.Regular.House, contentDescription = "Home")
+Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)
+```
+
+## Views and XML
+
+```
+<ImageView android:src="@drawable/im_house" app:tint="@color/brand" />
+<ImageView android:src="@drawable/im_heart_fill" />
+```
+
+Drawables use `?android:attr/colorControlNormal` as their tint, matching Material icons.
+
+## Popular icons
+
+* [house](https://www.iconmonks.co/icon/house/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [gear](https://www.iconmonks.co/icon/gear/)
+* [user](https://www.iconmonks.co/icon/user/)
+* [bell](https://www.iconmonks.co/icon/bell/)
+* [heart](https://www.iconmonks.co/icon/heart/)
+* [star](https://www.iconmonks.co/icon/star/)
+* [envelope](https://www.iconmonks.co/icon/envelope/)
+* [shopping-cart](https://www.iconmonks.co/icon/shopping-cart/)
+* [calendar](https://www.iconmonks.co/icon/calendar/)
+* [trash](https://www.iconmonks.co/icon/trash/)
+* [plus](https://www.iconmonks.co/icon/plus/)
+* [x](https://www.iconmonks.co/icon/x/)
+* [check](https://www.iconmonks.co/icon/check/)
+* [arrow-right](https://www.iconmonks.co/icon/arrow-right/)
+* [download](https://www.iconmonks.co/icon/download/)
+* [lock](https://www.iconmonks.co/icon/lock/)
+* [camera](https://www.iconmonks.co/icon/camera/)
+
+[Browse all 70,000+ icons](https://www.iconmonks.co/)[Browse by category](https://www.iconmonks.co/categories/)
+
+## Frequently asked questions
+
+### Will all icons be added to my APK?
+
+No. Each Compose icon is a separate extension property, so only the icons you reference are compiled in, and R8 removes unused drawables.
+
+### Can I use them with Material 3?
+
+Yes. They are standard ImageVectors, so they work with Icon, IconButton, NavigationBar and any Material 3 component.
+
+### Is there a version for Kotlin Multiplatform?
+
+Not yet. The package targets Android; the SVG files work in other Kotlin targets.
+
+## Other platforms
+
+* [React icons](https://www.iconmonks.co/react-icons/)
+* [Vue icons](https://www.iconmonks.co/vue-icons/)
+* [Web components](https://www.iconmonks.co/web-components/)
+* [Icon font](https://www.iconmonks.co/icon-font/)
+* [SVG icons](https://www.iconmonks.co/svg-icons/)
+* [Flutter icons](https://www.iconmonks.co/flutter-icons/)
+* [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
+
+---
+
+<!-- https://www.iconmonks.co/getting-started/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. Get started
+
+# Getting started with Icon Monks
+
+Pick the setup that matches your project. Every option uses the same 70,000+ icons and six weights, so you can mix platforms freely.
+
+## 1\. Choose your platform
+
+[React iconsTyped, tree-shakeable components with an IconContext for defaults.npm i @icon-monks/react](https://www.iconmonks.co/react-icons/)[Vue iconsVue 3 components with provide/inject defaults.npm i @icon-monks/vue](https://www.iconmonks.co/vue-icons/)[Web componentsAn <icon-monks> element for plain HTML, Angular, Svelte, Astro and WordPress.npm i @icon-monks/web](https://www.iconmonks.co/web-components/)[Icon fontOTF and WOFF2 fonts with CSS classes in five weights.npm i @icon-monks/font](https://www.iconmonks.co/icon-font/)[SVG iconsRaw SVG files, sprites, metadata and a toSvg() helper.npm i @icon-monks/core](https://www.iconmonks.co/svg-icons/)[Flutter iconsIconData constants backed by bundled fonts.flutter pub add icon\_monks](https://www.iconmonks.co/flutter-icons/)[SwiftUI iconsA Swift package with vector assets for SwiftUI and UIKit.Swift Package Manager](https://www.iconmonks.co/swiftui-icons/)[Android iconsJetpack Compose ImageVectors and XML VectorDrawables.Gradle, via JitPack](https://www.iconmonks.co/jetpack-compose-icons/)
+
+## 2\. No build step? Link a file
+
+The web component and the icon font load from a CDN, and every icon is also a standalone SVG:
+
+```
+<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@0.4.1"></script>
+<icon-monks name="house"></icon-monks>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@0.4.1/dist/index.css">
+<i class="im im-house"></i>
+
+<img src="https://www.iconmonks.co/svg/bold/heart-bold.svg" alt="" width="24" height="24">
+```
+
+## 3\. Pick a weight
+
+Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default; use bold for small sizes and fill for selected states.
+
+## 4\. Find icons
+
+Search all 70,000+ icons by name or tag in the [icon browser](https://www.iconmonks.co/), or explore [31 categories](https://www.iconmonks.co/categories/). Each icon has its own page with every weight, downloads and code for each platform.
+
+---
+
+<!-- https://www.iconmonks.co/categories/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. Categories
+
+# Icon categories
+
+70,000+ icons grouped into 31 categories. Pick a set to see every icon in it, or search them all in the [icon browser](https://www.iconmonks.co/).
+
+[**Brands icons**652 icons](https://www.iconmonks.co/categories/brands/)[**Interface icons**489 icons](https://www.iconmonks.co/categories/interface/)[**Design icons**346 icons](https://www.iconmonks.co/categories/design/)[**Devices icons**331 icons](https://www.iconmonks.co/categories/devices/)[**Commerce icons**300 icons](https://www.iconmonks.co/categories/commerce/)[**Editor icons**277 icons](https://www.iconmonks.co/categories/editor/)[**Arrows icons**276 icons](https://www.iconmonks.co/categories/arrows/)[**Media icons**273 icons](https://www.iconmonks.co/categories/media/)[**Files icons**247 icons](https://www.iconmonks.co/categories/files/)[**Maps icons**238 icons](https://www.iconmonks.co/categories/maps/)[**Objects icons**211 icons](https://www.iconmonks.co/categories/objects/)[**Communication icons**194 icons](https://www.iconmonks.co/categories/communication/)[**Development icons**182 icons](https://www.iconmonks.co/categories/development/)[**Home icons**181 icons](https://www.iconmonks.co/categories/home/)[**People icons**177 icons](https://www.iconmonks.co/categories/people/)[**Food icons**172 icons](https://www.iconmonks.co/categories/food/)[**Letters & Numbers icons**154 icons](https://www.iconmonks.co/categories/letters-and-numbers/)[**Transport icons**141 icons](https://www.iconmonks.co/categories/transport/)[**Sports icons**135 icons](https://www.iconmonks.co/categories/sports/)[**Security icons**123 icons](https://www.iconmonks.co/categories/security/)[**Health icons**122 icons](https://www.iconmonks.co/categories/health/)[**Science icons**119 icons](https://www.iconmonks.co/categories/science/)[**Symbols icons**110 icons](https://www.iconmonks.co/categories/symbols/)[**Time icons**107 icons](https://www.iconmonks.co/categories/time/)[**Nature icons**98 icons](https://www.iconmonks.co/categories/nature/)[**Business icons**94 icons](https://www.iconmonks.co/categories/business/)[**Weather icons**79 icons](https://www.iconmonks.co/categories/weather/)[**Charts icons**64 icons](https://www.iconmonks.co/categories/charts/)[**Emoji icons**61 icons](https://www.iconmonks.co/categories/emoji/)[**Education icons**55 icons](https://www.iconmonks.co/categories/education/)[**Animals icons**46 icons](https://www.iconmonks.co/categories/animals/)
+
+---
+
+<!-- https://www.iconmonks.co/license/ -->
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. License
+
+# License
+
+Icon Monks is open source under the MIT license. You can use every icon for free in personal, client and commercial work.
+
+### You can
+
+Use the icons in websites, apps, products, templates, presentations, print and merchandise. Modify them, recolor them and redistribute them, including in paid products.
+
+### You don't need to
+
+Pay, sign up, or credit Icon Monks in your interface. A mention is always appreciated but never required.
+
+### Please
+
+Keep the license file when you redistribute the icon files or packages themselves, for example in an open source project or another icon set.
+
+## Frequently asked questions
+
+### Can I use Icon Monks in commercial projects?
+
+Yes. The MIT license allows use in commercial products, client work, paid apps and templates at no cost.
+
+### Do I have to credit Icon Monks?
+
+No credit is needed in your product or interface. If you redistribute the icon files or packages themselves, keep the license notice with them.
+
+### Can I modify the icons?
+
+Yes. You can change their shapes, colors and sizes, and combine them with your own artwork.
+
+### Can I use the icons in a logo or trademark?
+
+You may, but other people can use the same icons too, so an icon on its own is not a distinctive mark. We recommend customizing it.
+
+### Can I include the icons in an icon pack or UI kit I sell?
+
+Yes, as long as the license notice is included with the redistributed icons.
+
+## Full license text
+
+```
+MIT License
+
+Copyright (c) Design Monks
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

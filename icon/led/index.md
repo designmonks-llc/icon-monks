@@ -1,0 +1,123 @@
+---
+title: "Led Icon: Free SVG in 6 Weights | Icon Monks"
+description: "Free led icon in thin, light, regular, bold, fill and duotone. Download SVG or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+url: https://www.iconmonks.co/icon/led/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Science icons](https://www.iconmonks.co/categories/science/)
+3. Led
+
+# Led icon
+
+A free led icon from the Science set, useful for diode, light, electronics. It comes in six weights and is free for personal and commercial use under the MIT license.
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/led-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/led-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/led.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/led-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/led-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/led-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=led) Customize size and color, then download PNG, WebP or PDF.
+
+## Use the led icon in your code
+
+### React
+
+```
+import { Led } from '@icon-monks/react';
+
+<Led size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { Led } from '@icon-monks/vue';
+</script>
+
+<Led :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="led" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-led"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.led)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .led)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.Led
+
+Icon(IconMonks.Regular.Led, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the page for [React](https://www.iconmonks.co/react-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) or [Jetpack Compose](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Tags
+
+* [diode](https://www.iconmonks.co/?q=diode)
+* [light](https://www.iconmonks.co/?q=light)
+* [electronics](https://www.iconmonks.co/?q=electronics)
+
+## Related science icons
+
+* [circuit-diode](https://www.iconmonks.co/icon/circuit-diode/)
+* [circuit-diode-zener](https://www.iconmonks.co/icon/circuit-diode-zener/)
+* [circuit-ammeter](https://www.iconmonks.co/icon/circuit-ammeter/)
+* [circuit-battery](https://www.iconmonks.co/icon/circuit-battery/)
+* [circuit-board](https://www.iconmonks.co/icon/circuit-board/)
+* [circuit-bulb](https://www.iconmonks.co/icon/circuit-bulb/)
+* [circuit-capacitor](https://www.iconmonks.co/icon/circuit-capacitor/)
+* [circuit-capacitor-polarized](https://www.iconmonks.co/icon/circuit-capacitor-polarized/)
+* [circuit-cell](https://www.iconmonks.co/icon/circuit-cell/)
+* [circuit-cell-plus](https://www.iconmonks.co/icon/circuit-cell-plus/)
+* [circuit-changeover](https://www.iconmonks.co/icon/circuit-changeover/)
+* [circuit-fuse](https://www.iconmonks.co/icon/circuit-fuse/)
+* [circuit-ground](https://www.iconmonks.co/icon/circuit-ground/)
+* [circuit-ground-digital](https://www.iconmonks.co/icon/circuit-ground-digital/)
+* [circuit-inductor](https://www.iconmonks.co/icon/circuit-inductor/)
+* [circuit-motor](https://www.iconmonks.co/icon/circuit-motor/)
+* [circuit-pushbutton](https://www.iconmonks.co/icon/circuit-pushbutton/)
+* [circuit-resistor](https://www.iconmonks.co/icon/circuit-resistor/)
+
+[See all 119 science icons](https://www.iconmonks.co/categories/science/)

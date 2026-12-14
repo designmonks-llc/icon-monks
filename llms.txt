@@ -29,3 +29,8 @@
 - [Categories](https://www.iconmonks.co/categories/)
 - [License](https://www.iconmonks.co/license/)
 - [Source code](https://github.com/designmonks-llc/icon-monks)
+
+## Optional
+
+- [Full docs in one file](https://www.iconmonks.co/llms-full.txt): every platform guide, getting started and license as markdown
+- Every page has a markdown version at `<page>/index.md`, also served for `Accept: text/markdown`

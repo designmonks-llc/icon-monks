@@ -1,0 +1,125 @@
+---
+title: "Palette Icon: Free SVG in 6 Weights | Icon Monks"
+description: "Free palette icon in thin, light, regular, bold, fill and duotone. Download SVG or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+url: https://www.iconmonks.co/icon/palette/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Design icons](https://www.iconmonks.co/categories/design/)
+3. Palette
+
+# Palette icon
+
+A free palette icon from the Design set, useful for colors, paint, art, theme. It comes in six weights and is free for personal and commercial use under the MIT license.
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/palette-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/palette-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/palette.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/palette-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/palette-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/palette-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=palette) Customize size and color, then download PNG, WebP or PDF.
+
+## Use the palette icon in your code
+
+### React
+
+```
+import { Palette } from '@icon-monks/react';
+
+<Palette size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { Palette } from '@icon-monks/vue';
+</script>
+
+<Palette :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="palette" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-palette"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.palette)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .palette)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.Palette
+
+Icon(IconMonks.Regular.Palette, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the page for [React](https://www.iconmonks.co/react-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) or [Jetpack Compose](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Tags
+
+* [colors](https://www.iconmonks.co/?q=colors)
+* [paint](https://www.iconmonks.co/?q=paint)
+* [art](https://www.iconmonks.co/?q=art)
+* [theme](https://www.iconmonks.co/?q=theme)
+* [design](https://www.iconmonks.co/?q=design)
+
+## Related design icons
+
+* [paint-brush](https://www.iconmonks.co/icon/paint-brush/)
+* [palette-slash](https://www.iconmonks.co/icon/palette-slash/)
+* [artboard](https://www.iconmonks.co/icon/artboard/)
+* [artboard-slash](https://www.iconmonks.co/icon/artboard-slash/)
+* [aspect-ratio-slash](https://www.iconmonks.co/icon/aspect-ratio-slash/)
+* [box-multiple](https://www.iconmonks.co/icon/box-multiple/)
+* [contrast-slash](https://www.iconmonks.co/icon/contrast-slash/)
+* [crop-3-2](https://www.iconmonks.co/icon/crop-3-2/)
+* [diabolo](https://www.iconmonks.co/icon/diabolo/)
+* [diamonds-four-slash](https://www.iconmonks.co/icon/diamonds-four-slash/)
+* [eyedropper-slash](https://www.iconmonks.co/icon/eyedropper-slash/)
+* [mask](https://www.iconmonks.co/icon/mask/)
+* [paint-brush-broad](https://www.iconmonks.co/icon/paint-brush-broad/)
+* [paint-brush-slash](https://www.iconmonks.co/icon/paint-brush-slash/)
+* [paint-brush-sparkle](https://www.iconmonks.co/icon/paint-brush-sparkle/)
+* [paint-bucket](https://www.iconmonks.co/icon/paint-bucket/)
+* [paint-roller-slash](https://www.iconmonks.co/icon/paint-roller-slash/)
+* [painting](https://www.iconmonks.co/icon/painting/)
+
+[See all 346 design icons](https://www.iconmonks.co/categories/design/)

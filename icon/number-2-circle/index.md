@@ -1,0 +1,125 @@
+---
+title: "Number 2 Circle Icon: Free SVG in 6 Weights | Icon Monks"
+description: "Free number 2 circle icon in thin, light, regular, bold, fill and duotone. Download SVG or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+url: https://www.iconmonks.co/icon/number-2-circle/
+---
+
+1. [Icon Monks](https://www.iconmonks.co/)
+2. [Letters & Numbers icons](https://www.iconmonks.co/categories/letters-and-numbers/)
+3. Number 2 Circle
+
+# Number 2 Circle icon
+
+A free number 2 circle icon from the Letters & Numbers set, useful for number 2, two, digit, circle. It comes in six weights and is free for personal and commercial use under the MIT license.
+
+Thin
+
+[SVG](https://www.iconmonks.co/svg/thin/number-2-circle-thin.svg)
+
+Light
+
+[SVG](https://www.iconmonks.co/svg/light/number-2-circle-light.svg)
+
+Regular
+
+[SVG](https://www.iconmonks.co/svg/regular/number-2-circle.svg)
+
+Bold
+
+[SVG](https://www.iconmonks.co/svg/bold/number-2-circle-bold.svg)
+
+Fill
+
+[SVG](https://www.iconmonks.co/svg/fill/number-2-circle-fill.svg)
+
+Duotone
+
+[SVG](https://www.iconmonks.co/svg/duotone/number-2-circle-duotone.svg)
+
+[Open in the icon browser](https://www.iconmonks.co/?icon=number-2-circle) Customize size and color, then download PNG, WebP or PDF.
+
+## Use the number 2 circle icon in your code
+
+### React
+
+```
+import { Number2Circle } from '@icon-monks/react';
+
+<Number2Circle size={24} />
+```
+
+### Vue
+
+```
+<script setup>
+import { Number2Circle } from '@icon-monks/vue';
+</script>
+
+<Number2Circle :size="24" />
+```
+
+### Web component
+
+```
+<icon-monks name="number-2-circle" size="24"></icon-monks>
+```
+
+### Icon font
+
+```
+<i class="im im-number-2-circle"></i>
+```
+
+### Flutter
+
+```
+Icon(IconMonks.number2Circle)
+```
+
+### SwiftUI
+
+```
+Image(iconMonks: .number2Circle)
+```
+
+### Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.Number2Circle
+
+Icon(IconMonks.Regular.Number2Circle, contentDescription = null)
+```
+
+Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the page for [React](https://www.iconmonks.co/react-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) or [Jetpack Compose](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Tags
+
+* [number 2](https://www.iconmonks.co/?q=number%202)
+* [two](https://www.iconmonks.co/?q=two)
+* [digit](https://www.iconmonks.co/?q=digit)
+* [circle](https://www.iconmonks.co/?q=circle)
+* [2](https://www.iconmonks.co/?q=2)
+
+## Related letters & numbers icons
+
+* [number-2-square](https://www.iconmonks.co/icon/number-2-square/)
+* [number-2](https://www.iconmonks.co/icon/number-2/)
+* [number-0-circle](https://www.iconmonks.co/icon/number-0-circle/)
+* [number-1-circle](https://www.iconmonks.co/icon/number-1-circle/)
+* [number-3-circle](https://www.iconmonks.co/icon/number-3-circle/)
+* [number-4-circle](https://www.iconmonks.co/icon/number-4-circle/)
+* [number-5-circle](https://www.iconmonks.co/icon/number-5-circle/)
+* [number-6-circle](https://www.iconmonks.co/icon/number-6-circle/)
+* [number-7-circle](https://www.iconmonks.co/icon/number-7-circle/)
+* [number-8-circle](https://www.iconmonks.co/icon/number-8-circle/)
+* [number-9-circle](https://www.iconmonks.co/icon/number-9-circle/)
+* [letter-a-circle](https://www.iconmonks.co/icon/letter-a-circle/)
+* [letter-b-circle](https://www.iconmonks.co/icon/letter-b-circle/)
+* [letter-c-circle](https://www.iconmonks.co/icon/letter-c-circle/)
+* [letter-d-circle](https://www.iconmonks.co/icon/letter-d-circle/)
+* [letter-e-circle](https://www.iconmonks.co/icon/letter-e-circle/)
+* [letter-f-circle](https://www.iconmonks.co/icon/letter-f-circle/)
+* [letter-g-circle](https://www.iconmonks.co/icon/letter-g-circle/)
+
+[See all 154 letters & numbers icons](https://www.iconmonks.co/categories/letters-and-numbers/)

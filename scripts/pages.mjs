@@ -5,6 +5,7 @@
 //   getting-started/, license/
 // Pages share site.css and link to the SVG files GitHub Pages serves from svg/.
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { NodeHtmlMarkdown } from 'node-html-markdown';
 import { header, HEADER_CSS, HEADER_JS, HEADER_THEME, STUDIO, STUDIO_LINK, CREDIT } from './chrome.mjs';
 
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -18,6 +19,19 @@ const title = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).jo
 const svgFile = (name, w) => `svg/${w}/${name}${w === 'regular' ? '' : '-' + w}.svg`;
 // The maker named in structured data on every page.
 const ORG = { '@type': 'Organization', name: STUDIO.name, url: STUDIO.url };
+// Markdown for AI agents: each page's <main> as index.md next to its index.html, with front matter, absolute links
+// (an agent reads the file on its own) and no images (tile thumbnails are noise; the SVG links stay).
+const unesc = (t) => t.replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const nhm = new NodeHtmlMarkdown();
+export function toMarkdown(html, url) {
+  const meta = (re) => unesc((html.match(re) || [, ''])[1]);
+  const main = (html.match(/<main[^>]*>([\s\S]*?)<\/main>/) || [, ''])[1]
+    .replace(/<img\b[^>]*>/g, '')
+    .replace(/<\/a><span class="hint">/g, '</a> <span class="hint">')
+    .replace(/(<a\b[^>]*?\shref=")([^"#][^"]*)"/g, (_, a, h) => `${a}${new URL(unesc(h), url).href.replace(/"/g, '%22')}"`);
+  const front = `---\ntitle: ${JSON.stringify(meta(/<title>([^<]*)<\/title>/))}\ndescription: ${JSON.stringify(meta(/<meta name="description" content="([^"]*)"/))}\nurl: ${url}\n---\n\n`;
+  return front + nhm.translate(main).trim() + '\n';
+}
 const ld = (o) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...o }).replace(/</g, '\\u003c')}</script>`;
 
 export function buildPages({ root, data, SITE, REPO, count, version }) {
@@ -26,10 +40,13 @@ export function buildPages({ root, data, SITE, REPO, count, version }) {
   const cats = [...new Set(icons.map((i) => i.category))];
   const inCat = Object.fromEntries(cats.map((c) => [c, icons.filter((i) => i.category === c)]));
   const urls = [];
+  const md = {};
 
   const write = (path, html) => {
     mkdirSync(new URL(path, root), { recursive: true });
     writeFileSync(new URL(`${path}index.html`, root), html);
+    md[path] = toMarkdown(html, SITE + path);
+    writeFileSync(new URL(`${path}index.md`, root), md[path]);
     urls.push(SITE + path);
   };
 
@@ -48,6 +65,7 @@ export function buildPages({ root, data, SITE, REPO, count, version }) {
 <title>${esc(t)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
+<link rel="alternate" type="text/markdown" href="${url}index.md">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Design Monks">
 <meta name="publisher" content="Design Monks">
@@ -275,10 +293,11 @@ SOFTWARE.</code></pre>`,
   writeFileSync(new URL('404.html', root), notFound
     .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n<base href="${SITE}">`)
     .replace(/<link rel="canonical"[^>]*>\n/, '')
+    .replace(/<link rel="alternate" type="text\/markdown"[^>]*>\n/, '')
     .replace('content="index, follow, max-image-preview:large"', 'content="noindex, follow"'));
 
   writeFileSync(new URL('site.css', root), CSS + HEADER_CSS);
-  return { urls, slug, PLATFORMS };
+  return { urls, md, slug, PLATFORMS };
 }
 
 const faq = (items) => ({ '@type': 'FAQPage', mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })) });
