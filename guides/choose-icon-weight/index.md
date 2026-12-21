@@ -43,7 +43,7 @@ Thin, light, regular, bold and fill. Duotone needs two colors, so it is only in 
 
 ### Can I switch weight in code?
 
-Yes. Pass weight="bold" in React, Vue and the web component, IconMonks.bold.heart in Flutter, weight: .bold in SwiftUI and IconMonks.Bold.Heart in Compose.
+Yes. Pass weight="bold" in React, Vue and the web component, [IconMonks.bold.heart in Flutter](https://www.iconmonks.co/flutter-icons/), weight: .bold in SwiftUI and IconMonks.Bold.Heart in Compose.
 
 ## More guides
 
