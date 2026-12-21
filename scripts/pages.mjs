@@ -440,19 +440,22 @@ ${HEADER_JS}
       jsonld: [{ '@type': 'TechArticle', headline: p.h1, description: p.description(count), url: SITE + p.path, author: ORG, publisher: ORG, dateModified: released, image: `${SITE}og/${p.path.replace(/\/$/, '')}.png`,
         about: { '@type': 'SoftwareSourceCode', name: p.pkg, codeRepository: REPO, license: 'https://opensource.org/licenses/MIT', programmingLanguage: p.lang, version } },
       faq(p.faq)],
-      body: (up) => `
+      body: (up) => {
+        const sections = typeof p.sections === 'function' ? p.sections(up) : p.sections;
+        return `${p.preamble ? `\n  ${p.preamble}` : ''}
   ${factTable([
-    ['Package', `<code>${esc(p.pkg)}</code>`],
+    ['Package', p.packageHtml || `<code>${esc(p.pkg)}</code>`],
     ['Install', `<code>${esc(p.install)}</code>`],
     ['Icons', `${unique} icons in ${cats.length} categories`],
-    ['Weights', 'Thin, light, regular, bold, fill and duotone'],
+    ['Weights', p.weightsLabel || 'Thin, light, regular, bold, fill and duotone'],
     ['License', 'MIT: free for personal and commercial use, no attribution needed'],
     ['Version', `${VERSION}, released ${released}`],
+    ...(p.extraFacts || []),
   ])}
-  ${p.sections.map(([h, html]) => `<h2>${h}</h2>${html}`).join('\n  ')}
-  <h2>Popular icons</h2>
+  ${sections.map(([h, html]) => `<h2>${h}</h2>${html}`).join('\n  ')}
+  ${p.hidePopular ? '' : `<h2>Popular icons</h2>
   <ul class="tiles">${POPULAR.filter((n) => byName[n]).map((n) => tile(byName[n], up)).join('')}</ul>
-  <p class="actions"><a class="btn primary" href="${up}">Browse all ${count} icons</a><a class="btn" href="${up}categories/">Browse by category</a></p>
+  <p class="actions"><a class="btn primary" href="${up}">Browse all ${count} icons</a><a class="btn" href="${up}categories/">Browse by category</a></p>`}
   <h2>Frequently asked questions</h2>
   <div class="faq">${p.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
   ${p.compare ? `<h2>Compared with Lucide, Heroicons and Phosphor</h2>
@@ -462,7 +465,8 @@ ${HEADER_JS}
   </tbody></table>
   <p>Figures for the other libraries were counted in their npm packages on ${longDate(COMPARE_CHECKED)}. See <a href="${up}compare/">all ${COMPARE.length + 1} comparisons</a>, including ${COMPARE.filter((c) => !['lucide', 'heroicons', 'phosphor'].includes(c.slug)).slice(0, 3).map((c) => `<a href="${up}compare/${c.slug}-alternative/">${esc(c.name)}</a>`).join(', ')}.</p>` : ''}
   <h2>Other platforms</h2>
-  <ul class="cats">${PLATFORMS.filter((o) => o !== p).map((o) => `<li><a href="${up}${o.path}">${o.short}</a></li>`).join('')}</ul>`,
+  <ul class="cats">${PLATFORMS.filter((o) => o !== p).map((o) => `<li><a href="${up}${o.path}">${o.short}</a></li>`).join('')}</ul>`;
+      },
     }));
   }
 
@@ -485,7 +489,7 @@ ${HEADER_JS}
   <p>The web component and the icon font load from a CDN, and every icon is also a standalone SVG:</p>
   <pre><code>${esc(`<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@${VERSION}"></script>\n<icon-monks name="house"></icon-monks>\n\n<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@${VERSION}/dist/index.css">\n<i class="im im-house"></i>\n\n<img src="${SITE}svg/bold/heart-bold.svg" alt="" width="24" height="24">`)}</code></pre>
   <h2>3. Pick a weight</h2>
-  <p>Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default; use bold for small sizes and fill for selected states.</p>
+  <p>Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On <a href="${up}flutter-icons/">Flutter</a>, the package ships thin, light, regular, bold and fill.</p>
   <h2>4. Find icons</h2>
   <p>Search all ${count} icons by name or tag in the <a href="${up}">icon browser</a>, or explore <a href="${up}categories/">${cats.length} categories</a>. Each icon has its own page with every weight, downloads and code for each platform.</p>`,
   }));
@@ -1042,19 +1046,87 @@ const PLATFORMS = [
       ['Can I change the color?', 'Inline SVGs use currentColor and follow your CSS color. For <img> tags, pick a color in the icon browser and download a recolored file.'],
       ['Can I use them in Figma?', 'Yes. Download the SVG or copy the markup from the icon browser and paste it onto your canvas.'],
       ['Are the SVG icons free for commercial use?', 'Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.']] },
+  // Five bundled fonts in icon_monks 0.4.3. Duotone is SVG-only, so this page must not list it as a Flutter weight.
   { path: 'flutter-icons/', short: 'Flutter icons', pkg: 'icon_monks', lang: 'Dart', install: 'flutter pub add icon_monks',
     blurb: 'IconData constants backed by bundled fonts.',
     title: (n) => `Flutter Icons: ${n} Free IconData Icons | Icon Monks`,
-    description: (n) => `Add ${n} free icons to Flutter with the icon_monks package. IconData constants in thin, light, regular, bold and fill that work with the standard Icon widget.`,
-    h1: 'Flutter icons', lede: (n) => `${n} free icons for Flutter as <code>IconData</code> constants that work with the standard <code>Icon</code> widget on every platform.`,
-    sections: [
-      ['Install', code('flutter pub add icon_monks')],
-      ['Use an icon', code(`import 'package:icon_monks/icon_monks.dart';\n\nIcon(IconMonks.house)                          // regular\nIcon(IconMonks.bold.heart, color: Colors.red)\nIcon(IconMonks.fill.star, size: 32)`)],
-      ['Weights', '<p><code>thin</code>, <code>light</code>, <code>regular</code>, <code>bold</code> and <code>fill</code>. Each weight is a bundled font, so icons scale cleanly and take <code>IconTheme</code> colors.</p>'],
-    ],
-    faq: [['Does it work on iOS, Android, web and desktop?', 'Yes. The icons are fonts bundled with the package, so they work on every platform Flutter supports.'],
-      ['Is duotone available?', 'Not in Flutter, because icon fonts are single-color. Use the SVG files with flutter_svg if you need duotone.'],
-      ['Does tree shaking remove unused icons?', 'For the regular shorthands like <code>IconMonks.house</code>, yes: Flutter keeps only the glyphs your release build uses. Using another weight, like <code>IconMonks.bold.house</code>, bundles that weight\'s whole font (about 1 MB).']] },
+    description: () => 'Free Flutter icons as IconData for the standard Icon widget. Install icon_monks, use five weights, set size and color with IconTheme, on any Flutter platform.',
+    h1: 'Flutter icons',
+    lede: (n) => `Icon Monks has ${n} icons in 6 weights. For Flutter, icon_monks ships five weights, thin, light, regular, bold and fill, as <code>IconData</code> constants for the standard <code>Icon</code> widget.`,
+    packageHtml: '<a href="https://pub.dev/packages/icon_monks"><code>icon_monks</code></a>',
+    weightsLabel: 'Thin, light, regular, bold and fill',
+    extraFacts: [['Requirements', 'Dart SDK 3.0.0 or later, before 4.0.0. Flutter 3.10.0 or later.']],
+    preamble: `<p>Add the <a href="https://pub.dev/packages/icon_monks">icon_monks</a> package with <code>flutter pub add icon_monks</code>, then add the import line for <code>package:icon_monks/icon_monks.dart</code>. Use any icon with the standard <code>Icon</code> widget, for example <code>Icon(IconMonks.house)</code>. The package needs Flutter 3.10.0 or later and has no dependencies beyond Flutter itself.</p>`,
+    hidePopular: true,
+    sections: (up) => {
+      const flutterWeights = ['thin', 'light', 'regular', 'bold', 'fill'];
+      const weightRows = [
+        ['Thin', 'IconMonks.thin.house', '8-unit stroke for large display sizes.'],
+        ['Light', 'IconMonks.light.house', '12-unit stroke for airy interfaces.'],
+        ['Regular', 'IconMonks.house or IconMonks.regular.house', 'Default 16-unit stroke. The shorthand works in const widgets.'],
+        ['Bold', 'IconMonks.bold.house', '24-unit stroke for small sizes and busy screens.'],
+        ['Fill', 'IconMonks.fill.house', 'Solid shapes for selected states.'],
+      ];
+      const weightTable = `<table class="wide"><thead><tr><th scope="col">Weight</th><th scope="col">Access code</th><th scope="col">Notes</th></tr></thead><tbody>${weightRows.map(([w, access, note]) => `<tr><th scope="row">${w}</th><td><code>${esc(access)}</code></td><td>${note}</td></tr>`).join('')}</tbody></table>`;
+      const weightStrip = `<section class="weights" aria-label="House icon in the five Flutter weights">${flutterWeights.map((w) => `<figure><img src="${up}${svgFile('house', w)}" alt="House icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption></figure>`).join('')}</section>`;
+      const nameRows = ['arrow-right', 'calendar-check', 'github-logo'].map((n) => [n, `IconMonks.${camel(n)}`]);
+      const nameTable = `<table class="wide"><thead><tr><th scope="col">Site name</th><th scope="col">Dart name</th></tr></thead><tbody>${nameRows.map(([site, dart]) => `<tr><th scope="row"><a href="${up}icon/${site}/"><code>${esc(site)}</code></a></th><td><code>${esc(dart)}</code></td></tr>`).join('')}</tbody></table>`;
+      const popular = [...POPULAR, 'calendar-check', 'github-logo'];
+      const tiles = `<ul class="tiles named">${popular.map((n) => `<li><a href="${up}icon/${n}/"><img src="${up}${svgFile(n, 'regular')}" alt="${esc(title(n))} icon" width="32" height="32" loading="lazy"><span>${esc(n)}<br>IconMonks.${esc(camel(n))}</span></a></li>`).join('')}</ul>`;
+      return [
+        ['How do I add icons to a Flutter app?', `<h3 class="sub">Install the package</h3>
+      <p>From the project directory, add <a href="https://pub.dev/packages/icon_monks">icon_monks</a>. The command writes the dependency line for release ${VERSION}.</p>
+      ${code('flutter pub add icon_monks')}
+      ${code(`dependencies:\n  icon_monks: ^${VERSION}`)}
+      <p>The package requires Dart SDK 3.0.0 or later, before 4.0.0, and Flutter 3.10.0 or later. That range is the environment block in the package pubspec.</p>
+      ${code('environment:\n  sdk: ">=3.0.0 <4.0.0"\n  flutter: ">=3.10.0"')}
+      <h3 class="sub">Import and use an icon</h3>
+      <p>Import the library once. <code>IconMonks.house</code> is the regular weight, and that shorthand works inside a const widget.</p>
+      ${code("import 'package:icon_monks/icon_monks.dart';\n\nconst Icon(IconMonks.house)")}
+      <h3 class="sub">Use icons in buttons and navigation</h3>
+      <p>These constants work with <code>Icon</code>, <code>IconButton</code>, <code>NavigationBar</code> and anything else that takes an icon. Add a <code>tooltip</code> when the button has no text label, so screen readers can announce it.</p>
+      ${code('IconButton(icon: Icon(IconMonks.light.gear), onPressed: () {})')}
+      <p>The other packages are on the <a href="${up}getting-started/">getting started</a> page.</p>`],
+        ['Which icon weights are available in Flutter?', `<p>Icon Monks for Flutter ships five weights: thin, light, regular, bold and fill. Regular is the default, so <code>IconMonks.house</code> and <code>IconMonks.regular.house</code> show the same icon. For other weights, add the weight name, for example <code>Icon(IconMonks.bold.heart)</code> or <code>Icon(IconMonks.thin.house)</code>. Duotone is not available in the Flutter package because icon fonts are single-color.</p>
+      <h3 class="sub">Weight table</h3>
+      <p>Each weight is its own bundled font. The Dart API exposes <code>IconMonks</code> plus <code>IconMonksThin</code>, <code>IconMonksLight</code>, <code>IconMonksRegular</code>, <code>IconMonksBold</code> and <code>IconMonksFill</code>. The access code column is the call you write in Dart.</p>
+      ${weightTable}
+      ${weightStrip}
+      <p>The house icon in each Flutter weight.</p>
+      ${code('Icon(IconMonks.thin.house)\nIcon(IconMonks.light.house)\nIcon(IconMonks.house)                          // regular, same as IconMonks.regular.house\nIcon(IconMonks.bold.heart, color: Colors.red)\nIcon(IconMonks.fill.star, size: 32)')}
+      <p>Icon Monks ships one font file per weight: IconMonks-Thin, IconMonks-Light, IconMonks-Regular, IconMonks-Bold and IconMonks-Fill. The <code>Icon</code> widget's <code>weight</code> argument targets a variable-font axis and has no effect on these files.</p>
+      <h3 class="sub">When to use each weight</h3>
+      <p>Use regular for most interface icons around 24 px, bold at 16 px and below, and thin or light at large sizes. Fill marks a selected tab or toggle. Stroke widths and typical jobs for every weight are in the guide to <a href="${up}guides/choose-icon-weight/">choosing an icon weight</a>.</p>`],
+        ['How do I find an icon and its Dart name?', `<p>The <a href="${up}">icon browser</a> at iconmonks.co lists all 6,054 icons with search, categories and a weight switcher. Names on the site use kebab-case, and Dart names use camelCase, so arrow-right becomes <code>IconMonks.arrowRight</code> and brand logos end in Logo, such as <code>IconMonks.githubLogo</code>.</p>
+      <h3 class="sub">Search icons on iconmonks.co</h3>
+      <p>Search by name or tag in the <a href="${up}">icon browser</a>, or open the <a href="${up}categories/">categories</a>. A full list of all 6,054 names, with category and tags, is in <a href="${up}llms-full.txt">llms-full.txt</a>. Entries there use the kebab-case site name, and the top of the file shows the Dart form, such as <code>Icon(IconMonks.shoppingCart)</code>.</p>
+      <h3 class="sub">Name mapping</h3>
+      <p>Hyphens drop out and the following letter is capitalized. A brand whose site name ends in <code>-logo</code> ends in <code>Logo</code> in Dart.</p>
+      ${nameTable}
+      <h3 class="sub">Popular icons</h3>
+      <p>Common icons are below with the site name and the Dart constant. The browser is the full catalog.</p>
+      ${tiles}
+      <p class="actions"><a class="btn primary" href="${up}">Browse all 70,000+ icons</a><a class="btn" href="${up}categories/">Browse by category</a></p>`],
+        ['How do I change icon size and color?', `<p>Pass <code>size</code> and <code>color</code> to one <code>Icon</code>, or set both for a subtree with <code>IconTheme</code>. Icon Monks icons follow <code>IconTheme</code>.</p>
+      <h3 class="sub">Per icon with size and color</h3>
+      <p>These are the <code>Icon</code> widget's own arguments. Leave <code>size</code> and <code>color</code> off an icon to inherit the surrounding <code>IconTheme</code>.</p>
+      ${code('Icon(IconMonks.bold.heart, color: Colors.red)\nIcon(IconMonks.fill.star, size: 32)')}
+      <h3 class="sub">For a whole subtree with IconTheme</h3>
+      <p>Wrap a row, a bar or a screen. Icons inside use that size and color unless they set their own.</p>
+      ${code('IconTheme(\n  data: const IconThemeData(size: 20, color: Colors.indigo),\n  child: Row(children: [Icon(IconMonks.regular.house), Icon(IconMonks.regular.bell)]),\n)')}`],
+        ['Where can I find a list of all Flutter icons?', `<p>The <a href="${up}">icon browser</a> lists every Icon Monks icon, with search, categories and a weight switcher. Use it when you want all 6,054 icons and a preview of each weight. You can also <a href="${up}categories/">browse by category</a>. Each icon page includes a Flutter snippet for that icon.</p>`],
+        ['Will icon fonts make my app bigger?', `<p>For the regular shorthands like <code>IconMonks.house</code>, Flutter keeps only the glyphs your release build uses. Using another weight, like <code>IconMonks.bold.house</code>, bundles that weight's whole font (about 1 MB).</p>`],
+        ['Can I use duotone icons in Flutter?', `<p>Duotone is not available in the Flutter package, because icon fonts are single-color. Use the <a href="${up}svg-icons/">SVG files</a> with <a href="https://pub.dev/packages/flutter_svg">flutter_svg</a>. Every icon has a duotone SVG.</p>`],
+      ];
+    },
+    faq: [
+      ['Does it work on iOS, Android, web and desktop?', 'Yes. The icons are fonts bundled with the package, so they work on Android, iOS, web, macOS, Windows and Linux.'],
+      ['Is duotone available?', 'Duotone is not available in the Flutter package, because icon fonts are single-color. Use the <a href="../svg-icons/">SVG files</a> with <a href="https://pub.dev/packages/flutter_svg">flutter_svg</a>.'],
+      ['Does tree shaking remove unused icons?', 'For the regular shorthands like <code>IconMonks.house</code>, yes: Flutter keeps only the glyphs your release build uses. Using another weight, like <code>IconMonks.bold.house</code>, bundles that weight\'s whole font (about 1 MB).'],
+      ['Is it free for commercial use?', 'Yes. icon_monks is MIT licensed, free for personal and commercial use, with no attribution needed in your interface. Keep the license notice if you redistribute the icon files. Details are on the <a href="../license/">license</a> page.'],
+      ['Which Flutter and Dart versions are required?', 'icon_monks 0.4.3 requires Dart SDK 3.0.0 or later, before 4.0.0, and Flutter 3.10.0 or later. The only dependency is the Flutter SDK.'],
+      ['How do I make an icon button accessible to screen readers?', 'Label an icon that carries meaning on its own with <code>semanticLabel</code>, for example <code>Icon(IconMonks.heart, semanticLabel: \'Favorite\')</code>. TalkBack and VoiceOver announce that label, and it does not appear on screen. For an IconButton, set <code>tooltip</code>, which Flutter uses for accessibility, for example <code>IconButton(icon: Icon(IconMonks.x), tooltip: \'Close\', onPressed: () {})</code>. When the icon sits next to visible text, leave <code>semanticLabel</code> unset so the text is the accessible name. The <a href="../guides/accessible-icons/">accessible icons guide</a> covers the same choice for the web.'],
+    ] },
   { path: 'swiftui-icons/', short: 'SwiftUI icons', pkg: 'IconMonks', lang: 'Swift', install: `.package(url: "https://github.com/designmonks-llc/icon-monks", from: "${VERSION}")`, card: 'Swift Package Manager',
     blurb: 'A Swift package with vector assets for SwiftUI and UIKit.',
     title: (n) => `SwiftUI Icons: ${n} Free Icons for iOS and macOS | Icon Monks`,
@@ -1099,7 +1171,7 @@ const CSS = `:root{--paper:#f4f5f8;--sheet:#fff;--ink:#1b1e3a;--muted:#5d6280;--
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--body)}a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 16px}
 main.wrap{padding-block:32px 64px}.crumbs{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0 0 20px;font-size:13px;color:var(--muted)}.crumbs li+li::before{content:"/";margin-right:6px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
-h1{font:400 clamp(34px,5vw,56px)/1.05 var(--display);margin:0 0 12px;letter-spacing:-.01em}h2{font:400 28px/1.2 var(--display);margin:48px 0 14px}h3{font:600 16px var(--body);margin:0 0 6px}
+h1{font:400 clamp(34px,5vw,56px)/1.05 var(--display);margin:0 0 12px;letter-spacing:-.01em}h2{font:400 28px/1.2 var(--display);margin:48px 0 14px}h3{font:600 16px var(--body);margin:0 0 6px}h3.sub{margin:28px 0 8px;font-size:17px}h2+h3.sub{margin-top:4px}
 .lede{font-size:18px;color:var(--muted);max-width:68ch;margin:0 0 24px}p{max-width:72ch}p a,.faq a{color:var(--saffron)}
 pre{margin:0 0 12px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px;overflow-x:auto;font:13px/1.6 var(--mono)}code{font-family:var(--mono);font-size:.92em}
 table{border-collapse:collapse;width:100%;max-width:720px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden;font-size:14px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule)}
@@ -1109,7 +1181,7 @@ table{border-collapse:collapse;width:100%;max-width:720px;background:var(--sheet
 .weights{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:8px 0 20px}.weights figure{margin:0;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:20px 12px 12px;display:grid;justify-items:center;gap:8px}.weights figcaption{font-size:13px;color:var(--muted)}
 .dl{font:500 12px var(--mono);color:var(--saffron);text-decoration:none}.dl:hover{text-decoration:underline}
 .codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.code{min-width:0}
-.tiles{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}.tiles a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 6px 10px;background:var(--sheet);border:1px solid transparent;border-radius:12px;text-decoration:none}.tiles a:hover{border-color:var(--saffron)}.tiles span{font:11px/1.2 var(--mono);color:var(--muted);text-align:center;overflow-wrap:anywhere}
+.tiles{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}.tiles a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 6px 10px;background:var(--sheet);border:1px solid transparent;border-radius:12px;text-decoration:none}.tiles a:hover{border-color:var(--saffron)}.tiles span{font:11px/1.2 var(--mono);color:var(--muted);text-align:center;overflow-wrap:anywhere}.tiles.named{grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}.tiles.named span{line-height:1.35;-webkit-line-clamp:3;min-height:3.9em}table.wide{max-width:880px}.facts a{color:var(--saffron)}
 .tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}.tags a,.tags span{display:inline-block;font-size:13px;text-decoration:none;border:1px solid var(--rule);border-radius:99px;padding:4px 12px;background:var(--sheet)}.tags span{color:var(--muted)}
 .unicode{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.uchar{font-size:40px;line-height:1;min-width:56px;text-align:center;border:1px solid var(--rule);border-radius:12px;padding:8px;background:var(--sheet)}
 .cats{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}.cats a{display:flex;justify-content:space-between;gap:8px;text-decoration:none;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;font-weight:500}.cats a:hover{border-color:var(--saffron)}.cats span{font:12px var(--mono);color:var(--muted);align-self:center}
@@ -1323,7 +1395,7 @@ const GUIDES = [
     faq: [
       ['What is the default weight?', 'Regular, with a 16-unit stroke on the 256-unit grid, tuned for 24 px icons.'],
       ['Which weights does the icon font include?', 'Thin, light, regular, bold and fill. Duotone needs two colors, so it is only in the SVG, React, Vue, web component and native packages.'],
-      ['Can I switch weight in code?', 'Yes. Pass weight="bold" in React, Vue and the web component, IconMonks.bold.heart in Flutter, weight: .bold in SwiftUI and IconMonks.Bold.Heart in Compose.'],
+      ['Can I switch weight in code?', 'Yes. Pass weight="bold" in React, Vue and the web component, <a href="../../flutter-icons/">IconMonks.bold.heart in Flutter</a>, weight: .bold in SwiftUI and IconMonks.Bold.Heart in Compose.'],
     ] },
   { path: 'guides/nextjs-icons/', short: 'Next.js', published: '2026-10-29', icons: ['nextjs-logo', 'react-logo', 'code', 'lightning'],
     title: 'How to Use Icons in Next.js (App Router) | Icon Monks',
