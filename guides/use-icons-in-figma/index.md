@@ -14,7 +14,7 @@ The easiest way to use Icon Monks in Figma is the free [Icon Monks library on Fi
 
 ## Steps
 
-1. **Open the library.** Go to the Icon Monks Icon Library on Figma Community and press Open in Figma. Figma adds an editable copy to your account.
+1. **Open the library.** Go to “70,000+ Free Icons - Icon Monks Open Source Icon Library” on Figma Community and press Open in Figma. Figma adds an editable copy to your account.
 2. **Insert an icon.** Search the Assets panel by name or tag and drag the icon onto the canvas. Tags are built in, so searching for delete also finds trash.
 3. **Pick a weight.** Select the icon and choose a Weight in the right panel. The size and color you set stay the same.
 4. **Set size and color.** Resize with the Scale tool (K) and change the color under Selection colors.
@@ -43,7 +43,7 @@ Use the same icon name in design and code. The `house` component in Figma is `<H
 
 ### Is there a Figma library for Icon Monks?
 
-Yes. The [Icon Monks Icon Library](https://www.figma.com/community/file/1717134015882302138) is free on Figma Community, with 6,054 icons in six weights, 36,324 components in total. There is no separate plugin to install.
+Yes. [70,000+ Free Icons - Icon Monks Open Source Icon Library](https://www.figma.com/community/file/1717134015882302138) is free on Figma Community. The file has 6,054 icons in six weights, 36,324 components in total. There is no separate plugin to install.
 
 ### Can I change the color in Figma?
 

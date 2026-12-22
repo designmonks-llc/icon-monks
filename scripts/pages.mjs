@@ -1382,7 +1382,7 @@ const GUIDES = [
     h1: 'How to use Icon Monks icons in Figma',
     lede: `The easiest way to use Icon Monks in Figma is the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>. It holds all 6,054 icons as components, and one Weight property switches each icon between thin, light, regular, bold, fill and duotone.`,
     steps: [
-      ['Open the library', 'Go to the Icon Monks Icon Library on Figma Community and press Open in Figma. Figma adds an editable copy to your account.'],
+      ['Open the library', 'Go to “70,000+ Free Icons - Icon Monks Open Source Icon Library” on Figma Community and press Open in Figma. Figma adds an editable copy to your account.'],
       ['Insert an icon', 'Search the Assets panel by name or tag and drag the icon onto the canvas. Tags are built in, so searching for delete also finds trash.'],
       ['Pick a weight', 'Select the icon and choose a Weight in the right panel. The size and color you set stay the same.'],
       ['Set size and color', 'Resize with the Scale tool (K) and change the color under Selection colors.'],
@@ -1395,7 +1395,7 @@ const GUIDES = [
       ['Keep design and code in sync', `<p>Use the same icon name in design and code. The <code>house</code> component in Figma is <code>&lt;House /&gt;</code> in React, <code>IconMonks.house</code> in Flutter and <code>.house</code> in SwiftUI, so handoff needs no lookup table. See <a href="${up}getting-started/">Get started</a> for each platform.</p>`],
     ],
     faq: [
-      ['Is there a Figma library for Icon Monks?', `Yes. The <a href="${FIGMA_URL}">Icon Monks Icon Library</a> is free on Figma Community, with 6,054 icons in six weights, 36,324 components in total. There is no separate plugin to install.`],
+      ['Is there a Figma library for Icon Monks?', `Yes. <a href="${FIGMA_URL}">70,000+ Free Icons - Icon Monks Open Source Icon Library</a> is free on Figma Community. The file has 6,054 icons in six weights, 36,324 components in total. There is no separate plugin to install.`],
       ['Can I change the color in Figma?', 'Yes. Select the icon and change its color under Selection colors. Icons are filled shapes, not strokes, so they recolor like any other vector layer.'],
       ['Do I need to credit Icon Monks in my designs?', 'No. The MIT license lets you use the icons in client and commercial work with no credit needed in your interface.'],
     ] },
