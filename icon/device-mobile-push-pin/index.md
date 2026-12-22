@@ -42,7 +42,7 @@ Duotone
 
 ## About the device mobile push pin icon
 
-It is the device mobile icon with a pin, for pinned items, so it keeps the exact outline of the [device mobile](https://www.iconmonks.co/icon/device-mobile/) icon. Use it to stand for device mobile, pinned and pin. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the device mobile icon with a pin, for pinned items, so it keeps the exact outline of the [device mobile](https://www.iconmonks.co/icon/device-mobile/) icon. Use it to stand for device mobile, pinned and pin. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “device mobile”, “pinned”, “phone” and “smartphone”.
 

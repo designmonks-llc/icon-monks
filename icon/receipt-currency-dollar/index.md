@@ -42,7 +42,7 @@ Duotone
 
 ## About the receipt currency dollar icon
 
-It is the receipt icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [receipt](https://www.iconmonks.co/icon/receipt/) icon. Use it to stand for receipt, dollar and price. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the receipt icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [receipt](https://www.iconmonks.co/icon/receipt/) icon. Use it to stand for receipt, dollar and price. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “price” and “money”.
 

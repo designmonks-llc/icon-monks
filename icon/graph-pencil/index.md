@@ -42,7 +42,7 @@ Duotone
 
 ## About the graph pencil icon
 
-It is the graph icon with a pencil, for editing, so it keeps the exact outline of the [graph](https://www.iconmonks.co/icon/graph/) icon. Use it to stand for edit node, diagram and network. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the graph icon with a pencil, for editing, so it keeps the exact outline of the [graph](https://www.iconmonks.co/icon/graph/) icon. Use it to stand for edit node, diagram and network. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “edit node”, “diagram”, “network” and “modify”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the file pencil icon
 
-It is the file icon with a pencil, for editing, so it keeps the exact outline of the [file](https://www.iconmonks.co/icon/file/) icon. Use it to stand for edit document, write and modify file. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the file icon with a pencil, for editing, so it keeps the exact outline of the [file](https://www.iconmonks.co/icon/file/) icon. Use it to stand for edit document, write and modify file. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “document”, “page”, “edit document” and “modify file”.
 

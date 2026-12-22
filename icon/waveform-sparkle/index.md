@@ -42,7 +42,7 @@ Duotone
 
 ## About the waveform sparkle icon
 
-It is the waveform icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [waveform](https://www.iconmonks.co/icon/waveform/) icon. Use it to stand for ai audio, audio generation and voice ai. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the waveform icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [waveform](https://www.iconmonks.co/icon/waveform/) icon. Use it to stand for ai audio, audio generation and voice ai. The regular weight is a single path made of 7 shapes.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai audio”, “audio generation”, “voice ai” and “sound”.
 

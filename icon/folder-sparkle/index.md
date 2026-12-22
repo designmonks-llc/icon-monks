@@ -42,7 +42,7 @@ Duotone
 
 ## About the folder sparkle icon
 
-It is the folder icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [folder](https://www.iconmonks.co/icon/folder/) icon. Use it to stand for folder, ai and magic. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the folder icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [folder](https://www.iconmonks.co/icon/folder/) icon. Use it to stand for folder, ai and magic. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “directory”, “files” and “ai”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the flag lightning icon
 
-It is the flag icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for flag, fast and power. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the flag icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for flag, fast and power. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “fast”, “power” and “instant”.
 

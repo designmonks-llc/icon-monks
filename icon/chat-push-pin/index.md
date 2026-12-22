@@ -42,7 +42,7 @@ Duotone
 
 ## About the chat push pin icon
 
-It is the chat icon with a pin, for pinned items, so it keeps the exact outline of the [chat](https://www.iconmonks.co/icon/chat/) icon. Use it to stand for chat, pinned and pin. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the chat icon with a pin, for pinned items, so it keeps the exact outline of the [chat](https://www.iconmonks.co/icon/chat/) icon. Use it to stand for chat, pinned and pin. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “message”, “conversation”, “comment”, “speech bubble” and “pinned”.
 

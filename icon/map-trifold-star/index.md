@@ -42,7 +42,7 @@ Duotone
 
 ## About the map trifold star icon
 
-It is the map trifold icon with a star, for featured or rated items, so it keeps the exact outline of the [map trifold](https://www.iconmonks.co/icon/map-trifold/) icon. Use it to stand for map trifold, favorite and starred. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the map trifold icon with a star, for featured or rated items, so it keeps the exact outline of the [map trifold](https://www.iconmonks.co/icon/map-trifold/) icon. Use it to stand for map trifold, favorite and starred. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “map trifold”, “starred” and “featured”.
 

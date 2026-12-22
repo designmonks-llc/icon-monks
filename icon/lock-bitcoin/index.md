@@ -42,7 +42,7 @@ Duotone
 
 ## About the lock bitcoin icon
 
-It is a bitcoin variant of the lock icon, so it keeps the exact outline of the [lock](https://www.iconmonks.co/icon/lock/) icon. Use it to stand for lock, bitcoin and crypto. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a bitcoin variant of the lock icon, so it keeps the exact outline of the [lock](https://www.iconmonks.co/icon/lock/) icon. Use it to stand for lock, bitcoin and crypto. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “secure”, “private”, “locked” and “crypto”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the globe star icon
 
-It is the globe icon with a star, for featured or rated items, so it keeps the exact outline of the [globe](https://www.iconmonks.co/icon/globe/) icon. Use it to stand for globe, favorite and starred. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the globe icon with a star, for featured or rated items, so it keeps the exact outline of the [globe](https://www.iconmonks.co/icon/globe/) icon. Use it to stand for globe, favorite and starred. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “world”, “web”, “language”, “internet” and “starred”.
 

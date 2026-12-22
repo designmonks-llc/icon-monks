@@ -42,7 +42,7 @@ Duotone
 
 ## About the layout sparkle icon
 
-It is the layout icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [layout](https://www.iconmonks.co/icon/layout/) icon. Use it to stand for ai template, generated layout and smart template. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the layout icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [layout](https://www.iconmonks.co/icon/layout/) icon. Use it to stand for ai template, generated layout and smart template. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai template”, “generated layout”, “smart template” and “wireframe”.
 

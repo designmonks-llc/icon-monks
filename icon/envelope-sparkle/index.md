@@ -42,7 +42,7 @@ Duotone
 
 ## About the envelope sparkle icon
 
-It is the envelope icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [envelope](https://www.iconmonks.co/icon/envelope/) icon. Use it to stand for envelope, ai and magic. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the envelope icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [envelope](https://www.iconmonks.co/icon/envelope/) icon. Use it to stand for envelope, ai and magic. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “mail”, “email”, “letter” and “message”.
 

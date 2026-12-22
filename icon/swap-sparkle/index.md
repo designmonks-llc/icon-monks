@@ -42,7 +42,7 @@ Duotone
 
 ## About the swap sparkle icon
 
-It is the swap icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [swap](https://www.iconmonks.co/icon/swap/) icon. Use it to stand for ai swap, ai replace and smart replace. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the swap icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [swap](https://www.iconmonks.co/icon/swap/) icon. Use it to stand for ai swap, ai replace and smart replace. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai swap”, “ai replace”, “smart replace” and “generative replace”.
 

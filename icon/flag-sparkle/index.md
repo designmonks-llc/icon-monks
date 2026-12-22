@@ -42,7 +42,7 @@ Duotone
 
 ## About the flag sparkle icon
 
-It is the flag icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for flag, ai and magic. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the flag icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for flag, ai and magic. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart” and “ai”.
 

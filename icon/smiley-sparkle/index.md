@@ -42,7 +42,7 @@ Duotone
 
 ## About the smiley sparkle icon
 
-It is the smiley icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [smiley](https://www.iconmonks.co/icon/smiley/) icon. Use it to stand for smiley, ai and magic. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the smiley icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [smiley](https://www.iconmonks.co/icon/smiley/) icon. Use it to stand for smiley, ai and magic. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart” and “ai”.
 

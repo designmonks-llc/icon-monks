@@ -42,7 +42,7 @@ Duotone
 
 ## About the monitor push pin icon
 
-It is the monitor icon with a pin, for pinned items, so it keeps the exact outline of the [monitor](https://www.iconmonks.co/icon/monitor/) icon. Use it to stand for monitor, pinned and pin. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the monitor icon with a pin, for pinned items, so it keeps the exact outline of the [monitor](https://www.iconmonks.co/icon/monitor/) icon. Use it to stand for monitor, pinned and pin. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “pinned”, “desktop” and “computer”.
 

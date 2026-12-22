@@ -42,7 +42,7 @@ Duotone
 
 ## About the heart lightning icon
 
-It is the heart icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [heart](https://www.iconmonks.co/icon/heart/) icon. Use it to stand for heart, fast and power. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the heart icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [heart](https://www.iconmonks.co/icon/heart/) icon. Use it to stand for heart, fast and power. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “like”, “favorite”, “love”, “fast”, “power” and “instant”.
 

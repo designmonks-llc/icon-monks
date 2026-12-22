@@ -42,7 +42,7 @@ Duotone
 
 ## About the file push pin icon
 
-It is the file icon with a pin, for pinned items, so it keeps the exact outline of the [file](https://www.iconmonks.co/icon/file/) icon. Use it to stand for pinned file, pin and important. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the file icon with a pin, for pinned items, so it keeps the exact outline of the [file](https://www.iconmonks.co/icon/file/) icon. Use it to stand for pinned file, pin and important. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “document”, “page”, “pinned file”, “important” and “push pin”.
 

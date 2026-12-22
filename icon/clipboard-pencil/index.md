@@ -42,7 +42,7 @@ Duotone
 
 ## About the clipboard pencil icon
 
-It is the clipboard icon with a pencil, for editing, so it keeps the exact outline of the [clipboard](https://www.iconmonks.co/icon/clipboard/) icon. Use it to stand for edit form, clipboard and write. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the clipboard icon with a pencil, for editing, so it keeps the exact outline of the [clipboard](https://www.iconmonks.co/icon/clipboard/) icon. Use it to stand for edit form, clipboard and write. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “edit form” and “survey”.
 

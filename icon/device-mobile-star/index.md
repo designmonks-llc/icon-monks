@@ -42,7 +42,7 @@ Duotone
 
 ## About the device mobile star icon
 
-It is the device mobile icon with a star, for featured or rated items, so it keeps the exact outline of the [device mobile](https://www.iconmonks.co/icon/device-mobile/) icon. Use it to stand for device mobile, favorite and starred. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the device mobile icon with a star, for featured or rated items, so it keeps the exact outline of the [device mobile](https://www.iconmonks.co/icon/device-mobile/) icon. Use it to stand for device mobile, favorite and starred. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “device mobile”, “starred”, “phone” and “smartphone”.
 

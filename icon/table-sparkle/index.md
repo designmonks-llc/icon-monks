@@ -42,7 +42,7 @@ Duotone
 
 ## About the table sparkle icon
 
-It is the table icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [table](https://www.iconmonks.co/icon/table/) icon. Use it to stand for table, ai and magic. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the table icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [table](https://www.iconmonks.co/icon/table/) icon. Use it to stand for table, ai and magic. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart” and “ai”.
 

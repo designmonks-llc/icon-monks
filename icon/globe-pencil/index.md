@@ -42,7 +42,7 @@ Duotone
 
 ## About the globe pencil icon
 
-It is the globe icon with a pencil, for editing, so it keeps the exact outline of the [globe](https://www.iconmonks.co/icon/globe/) icon. Use it to stand for global editing, edit worldwide and translate. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the globe icon with a pencil, for editing, so it keeps the exact outline of the [globe](https://www.iconmonks.co/icon/globe/) icon. Use it to stand for global editing, edit worldwide and translate. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “world”, “web”, “language”, “internet” and “global editing”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the bell lightning icon
 
-It is the bell icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [bell](https://www.iconmonks.co/icon/bell/) icon. Use it to stand for bell, fast and power. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the bell icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [bell](https://www.iconmonks.co/icon/bell/) icon. Use it to stand for bell, fast and power. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “notification”, “alert”, “reminder”, “fast” and “power”.
 

@@ -57,12 +57,15 @@ Icon Monks uses the same construction as Phosphor, so the two sets sit together 
    characters, drawn as large stroked letterforms. Elsewhere use a symbol, not text (no "CI" in a triangle): text
    doesn't scale across weights. Mark text icons `data-fill="outline"` when filling would close the counters.
 11. **Variants are the base icon plus a standard badge** **[lint `badge`]**. `<base>-<modifier>` (plus, minus, x,
-   check, warning, question, heart, star, gear, magnifying-glass, arrow-up, arrow-down, user) repeats
+   check, warning, question, heart, star, gear, magnifying-glass, arrow-up, arrow-down, user, lightning, sparkle,
+   pencil, push-pin, currency-dollar, bitcoin) repeats
    `<base>` unchanged and adds one `badge` group holding the standard mark from `BADGES` in `scripts/lint.py`, all
    drawn around (188, 188). The build clears a round corner (radius 52) around it in every weight and drops base
    pieces left inside that corner. When the modifier is drawn into the icon instead (a lock inside a file, an arrow
    inside a cloud, a hand holding a heart), mark the variant `data-badge="custom"`. `scripts/batches/200_badges.py`
-   rebuilds every badge variant from its base.
+   rebuilds every badge variant from its base. A badge mark with an inside (a star, a bolt, a sparkle, a pencil, a
+   pin head) is too small to keep that inside open, so it is a solid shape in every weight: give its path
+   `data-solid="true"` and the build fills it and rounds it with a half-width stroke.
 
 ## Adding icons
 
@@ -71,7 +74,8 @@ Icon Monks uses the same construction as Phosphor, so the two sets sit together 
 2. Run `python3 scripts/lint.py <names>` and fix everything it reports. Then run `python3 scripts/audit.py`: it
    measures size, centring and corner radii across the whole set and should list nothing new.
 3. Render a sheet: `python3 scripts/preview.py out.png <names>`. Check the 16 px column. If you can't tell what an
-   icon is at 16 px, remove detail.
+   icon is at 16 px, remove detail. Check Bold too: an opening that is open in Regular must stay open in Bold, so
+   keep about 40 units between the centrelines of strokes that face each other across a gap.
 4. Run `npm run build`.
 
 Every rule is a hard failure. `scripts/lint-baseline.json` lists only the icons waiting to be redrawn

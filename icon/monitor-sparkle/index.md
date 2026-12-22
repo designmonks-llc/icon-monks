@@ -42,7 +42,7 @@ Duotone
 
 ## About the monitor sparkle icon
 
-It is the monitor icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [monitor](https://www.iconmonks.co/icon/monitor/) icon. Use it to stand for ai computer, ai pc and smart display. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the monitor icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [monitor](https://www.iconmonks.co/icon/monitor/) icon. Use it to stand for ai computer, ai pc and smart display. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai computer”, “ai pc”, “smart display” and “desktop”.
 

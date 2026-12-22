@@ -42,7 +42,7 @@ Duotone
 
 ## About the eye sparkle icon
 
-It is the eye icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [eye](https://www.iconmonks.co/icon/eye/) icon. Use it to stand for eye, ai and magic. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the eye icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [eye](https://www.iconmonks.co/icon/eye/) icon. Use it to stand for eye, ai and magic. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “view”, “show”, “visible” and “preview”.
 

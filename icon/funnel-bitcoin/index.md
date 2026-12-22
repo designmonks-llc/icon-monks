@@ -42,7 +42,7 @@ Duotone
 
 ## About the funnel bitcoin icon
 
-It is a bitcoin variant of the funnel icon, so it keeps the exact outline of the [funnel](https://www.iconmonks.co/icon/funnel/) icon. Use it to stand for filter crypto, bitcoin filter and btc. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a bitcoin variant of the funnel icon, so it keeps the exact outline of the [funnel](https://www.iconmonks.co/icon/funnel/) icon. Use it to stand for filter crypto, bitcoin filter and btc. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “filter crypto”, “bitcoin filter”, “btc” and “sort”.
 

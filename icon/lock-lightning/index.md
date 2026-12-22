@@ -42,7 +42,7 @@ Duotone
 
 ## About the lock lightning icon
 
-It is the lock icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [lock](https://www.iconmonks.co/icon/lock/) icon. Use it to stand for lock, fast and power. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the lock icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [lock](https://www.iconmonks.co/icon/lock/) icon. Use it to stand for lock, fast and power. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “secure”, “private”, “locked”, “fast”, “power” and “instant”.
 

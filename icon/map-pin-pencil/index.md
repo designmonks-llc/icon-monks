@@ -42,7 +42,7 @@ Duotone
 
 ## About the map pin pencil icon
 
-It is the map pin icon with a pencil, for editing, so it keeps the exact outline of the [map pin](https://www.iconmonks.co/icon/map-pin/) icon. Use it to stand for edit location, pin and place. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the map pin icon with a pencil, for editing, so it keeps the exact outline of the [map pin](https://www.iconmonks.co/icon/map-pin/) icon. Use it to stand for edit location, pin and place. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “edit location” and “place”.
 

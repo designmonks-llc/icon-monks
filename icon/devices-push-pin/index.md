@@ -42,7 +42,7 @@ Duotone
 
 ## About the devices push pin icon
 
-It is the devices icon with a pin, for pinned items, so it keeps the exact outline of the [devices](https://www.iconmonks.co/icon/devices/) icon. Use it to stand for devices, pinned and pin. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the devices icon with a pin, for pinned items, so it keeps the exact outline of the [devices](https://www.iconmonks.co/icon/devices/) icon. Use it to stand for devices, pinned and pin. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “pinned”, “responsive” and “multi-device”.
 

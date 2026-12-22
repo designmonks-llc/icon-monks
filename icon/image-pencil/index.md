@@ -42,7 +42,7 @@ Duotone
 
 ## About the image pencil icon
 
-It is the image icon with a pencil, for editing, so it keeps the exact outline of the [image](https://www.iconmonks.co/icon/image/) icon. Use it to stand for edit image, photo edit and pencil. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the image icon with a pencil, for editing, so it keeps the exact outline of the [image](https://www.iconmonks.co/icon/image/) icon. Use it to stand for edit image, photo edit and pencil. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “photo”, “picture”, “gallery”, “edit image” and “photo edit”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the shopping cart push pin icon
 
-It is the shopping cart icon with a pin, for pinned items, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, pin and pinned. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the shopping cart icon with a pin, for pinned items, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, pin and pinned. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “basket”, “checkout”, “shopping cart” and “pinned”.
 

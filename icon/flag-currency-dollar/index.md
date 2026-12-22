@@ -42,7 +42,7 @@ Duotone
 
 ## About the flag currency dollar icon
 
-It is the flag icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for flag, dollar and price. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the flag icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for flag, dollar and price. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “price” and “money”.
 

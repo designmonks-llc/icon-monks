@@ -42,7 +42,7 @@ Duotone
 
 ## About the flag push pin icon
 
-It is the flag icon with a pin, for pinned items, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for flag, pin and pinned. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the flag icon with a pin, for pinned items, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for flag, pin and pinned. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “pinned”.
 

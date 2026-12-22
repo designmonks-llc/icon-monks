@@ -42,7 +42,7 @@ Duotone
 
 ## About the camera currency dollar icon
 
-It is the camera icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [camera](https://www.iconmonks.co/icon/camera/) icon. Use it to stand for camera, money and price. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the camera icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [camera](https://www.iconmonks.co/icon/camera/) icon. Use it to stand for camera, money and price. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “photo”, “capture”, “picture”, “money” and “price”.
 

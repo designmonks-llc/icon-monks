@@ -42,7 +42,7 @@ Duotone
 
 ## About the book sparkle icon
 
-It is the book icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [book](https://www.iconmonks.co/icon/book/) icon. Use it to stand for ai book, ai guide and learning. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the book icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [book](https://www.iconmonks.co/icon/book/) icon. Use it to stand for ai book, ai guide and learning. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai book”, “ai guide”, “learning” and “ebook”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the notebook pencil icon
 
-It is the notebook icon with a pencil, for editing, so it keeps the exact outline of the [notebook](https://www.iconmonks.co/icon/notebook/) icon. Use it to stand for notes, journal and writing. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the notebook icon with a pencil, for editing, so it keeps the exact outline of the [notebook](https://www.iconmonks.co/icon/notebook/) icon. Use it to stand for notes, journal and writing. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “notes”, “journal”, “writing” and “study”.
 

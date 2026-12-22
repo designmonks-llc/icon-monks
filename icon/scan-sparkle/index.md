@@ -42,7 +42,7 @@ Duotone
 
 ## About the scan sparkle icon
 
-It is the scan icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [scan](https://www.iconmonks.co/icon/scan/) icon. Use it to stand for ai scan, smart scan and ai detection. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the scan icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [scan](https://www.iconmonks.co/icon/scan/) icon. Use it to stand for ai scan, smart scan and ai detection. The regular weight is a single path made of 5 shapes.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai scan”, “smart scan”, “ai detection” and “recognition”.
 

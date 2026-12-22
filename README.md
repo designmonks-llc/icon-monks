@@ -18,6 +18,8 @@
 
 An open source icon family, a product of [Design Monks](https://www.designmonks.co): **70,000+ icons in 6 weights** (thin, light, regular, bold, fill,
 duotone), drawn on a 256-unit grid and generated into native packages for every major platform.
+Regular and Bold work at every size. Thin and Light are best at 24 px and up: at 16 px their strokes are only
+0.5 to 0.75 px wide.
 Icons are grouped into 31 categories: animals, arrows, brands, business, charts, commerce, communication, design, development, devices, editor, education, emoji, files, food, health, home, interface, letters & numbers, maps, media, nature, objects, people, science, security, sports, symbols, time, transport, weather.
 
 | Platform | Package | Version | Folder |

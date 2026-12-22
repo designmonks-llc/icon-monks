@@ -42,7 +42,7 @@ Duotone
 
 ## About the watch lightning icon
 
-It is the watch icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [watch](https://www.iconmonks.co/icon/watch/) icon. Use it to stand for watch, fast and power. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the watch icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [watch](https://www.iconmonks.co/icon/watch/) icon. Use it to stand for watch, fast and power. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “fast”, “power”, “smartwatch” and “wearable”.
 

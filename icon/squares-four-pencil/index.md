@@ -42,7 +42,7 @@ Duotone
 
 ## About the squares four pencil icon
 
-It is the squares four icon with a pencil, for editing, so it keeps the exact outline of the [squares four](https://www.iconmonks.co/icon/squares-four/) icon. Use it to stand for dashboard, edit and widgets. The regular weight is a single path made of 8 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the squares four icon with a pencil, for editing, so it keeps the exact outline of the [squares four](https://www.iconmonks.co/icon/squares-four/) icon. Use it to stand for dashboard, edit and widgets. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “dashboard”, “widgets”, “layout” and “customize”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the browser sparkle icon
 
-It is the browser icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [browser](https://www.iconmonks.co/icon/browser/) icon. Use it to stand for ai browser, smart browser and web. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the browser icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [browser](https://www.iconmonks.co/icon/browser/) icon. Use it to stand for ai browser, smart browser and web. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai browser”, “smart browser”, “web” and “internet”.
 

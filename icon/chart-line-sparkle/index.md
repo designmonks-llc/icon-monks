@@ -42,7 +42,7 @@ Duotone
 
 ## About the chart line sparkle icon
 
-It is the chart line icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [chart line](https://www.iconmonks.co/icon/chart-line/) icon. Use it to stand for ai insights, smart analytics and trend. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the chart line icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [chart line](https://www.iconmonks.co/icon/chart-line/) icon. Use it to stand for ai insights, smart analytics and trend. The regular weight is a single path made of 3 shapes.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai insights”, “smart analytics”, “trend” and “auto analytics”.
 

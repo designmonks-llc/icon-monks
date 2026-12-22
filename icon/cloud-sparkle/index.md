@@ -42,7 +42,7 @@ Duotone
 
 ## About the cloud sparkle icon
 
-It is the cloud icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [cloud](https://www.iconmonks.co/icon/cloud/) icon. Use it to stand for ai cloud, cloud ai and cloud computing. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the cloud icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [cloud](https://www.iconmonks.co/icon/cloud/) icon. Use it to stand for ai cloud, cloud ai and cloud computing. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai cloud”, “cloud ai”, “cloud computing” and “machine learning”.
 

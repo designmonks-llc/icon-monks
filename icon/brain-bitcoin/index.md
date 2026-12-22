@@ -42,7 +42,7 @@ Duotone
 
 ## About the brain bitcoin icon
 
-It is a bitcoin variant of the brain icon, so it keeps the exact outline of the [brain](https://www.iconmonks.co/icon/brain/) icon. Use it to stand for crypto mindset, bitcoin idea and thinking crypto. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a bitcoin variant of the brain icon, so it keeps the exact outline of the [brain](https://www.iconmonks.co/icon/brain/) icon. Use it to stand for crypto mindset, bitcoin idea and thinking crypto. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “mind”, “intelligence”, “thinking”, “crypto mindset”, “bitcoin idea”, “thinking crypto” and “btc”.
 
