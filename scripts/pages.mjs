@@ -489,7 +489,7 @@ ${HEADER_JS}
   <p>The web component and the icon font load from a CDN, and every icon is also a standalone SVG:</p>
   <pre><code>${esc(`<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@${VERSION}"></script>\n<icon-monks name="house"></icon-monks>\n\n<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@${VERSION}/dist/index.css">\n<i class="im im-house"></i>\n\n<img src="${SITE}svg/bold/heart-bold.svg" alt="" width="24" height="24">`)}</code></pre>
   <h2>3. Pick a weight</h2>
-  <p>Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On <a href="${up}flutter-icons/">Flutter</a>, the package ships thin, light, regular, bold and fill.</p>
+  <p>Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On <a href="${up}flutter-icons/">Flutter</a>, the package ships thin, light, regular, bold and fill. On <a href="${up}jetpack-compose-icons/">Android</a>, Jetpack Compose and XML include all six weights, including duotone.</p>
   <h2>4. Find icons</h2>
   <p>Search all ${count} icons by name or tag in the <a href="${up}">icon browser</a>, or explore <a href="${up}categories/">${cats.length} categories</a>. Each icon has its own page with every weight, downloads and code for each platform.</p>`,
   }));
@@ -1140,19 +1140,88 @@ const PLATFORMS = [
     faq: [['Which platforms are supported?', 'iOS, iPadOS, macOS, tvOS and watchOS through Swift Package Manager.'],
       ['Can I use them alongside SF Symbols?', 'Yes. They render as template images, so they follow foregroundStyle and tint the same way.'],
       ['Is duotone included?', 'Yes. All six weights, including duotone, are available.']] },
+  // Six weights in the Android AAR, including duotone. Compose icons are ImageVectors and XML icons are VectorDrawables.
   { path: 'jetpack-compose-icons/', short: 'Android icons', pkg: 'com.github.designmonks-llc:icon-monks', lang: 'Kotlin', install: `implementation("com.github.designmonks-llc:icon-monks:v${VERSION}")`, card: 'Gradle, via JitPack',
     blurb: 'Jetpack Compose ImageVectors and XML VectorDrawables.',
-    title: (n) => `Jetpack Compose Icons: ${n} Free Android Icons | Icon Monks`,
-    description: (n) => `${n} free Android icons as Jetpack Compose ImageVectors and XML VectorDrawables in six weights. Only the icons you import are compiled into your app.`,
-    h1: 'Jetpack Compose and Android icons', lede: (n) => `${n} free icons for Android, as Jetpack Compose <code>ImageVector</code>s and classic XML <code>VectorDrawable</code>s.`,
-    sections: [
-      ['Install', code(`// settings.gradle.kts\ndependencyResolutionManagement { repositories { google(); mavenCentral(); maven("https://jitpack.io") } }\n\n// app/build.gradle.kts\nimplementation("com.github.designmonks-llc:icon-monks:v${VERSION}")`)],
-      ['Jetpack Compose', code(`import com.designmonks.icons.IconMonks\nimport com.designmonks.icons.regular.House\nimport com.designmonks.icons.bold.Heart\n\nIcon(IconMonks.Regular.House, contentDescription = "Home")\nIcon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)`)],
-      ['Views and XML', code(`<ImageView android:src="@drawable/im_house" app:tint="@color/brand" />\n<ImageView android:src="@drawable/im_heart_fill" />`) + '<p>Drawables use <code>?android:attr/colorControlNormal</code> as their tint, matching Material icons.</p>'],
-    ],
-    faq: [['Will all icons be added to my APK?', 'No. Each Compose icon is a separate extension property, so only the icons you reference are compiled in, and R8 removes unused drawables.'],
+    title: () => 'Jetpack Compose Icons: Free Icons in 6 Weights for Android',
+    description: () => 'Free Jetpack Compose icons as ImageVectors, plus XML VectorDrawables for Views. Six weights, Material 3 ready, installed from JitPack for Android apps.',
+    h1: 'Jetpack Compose and Android icons',
+    lede: (n) => `Icon Monks has ${n} icons in 6 weights. For Android, the library ships Compose <code>ImageVector</code>s and XML <code>VectorDrawable</code>s in all six weights, installed from JitPack.`,
+    packageHtml: `<a href="https://jitpack.io/#designmonks-llc/icon-monks"><code>com.github.designmonks-llc:icon-monks</code></a>`,
+    extraFacts: [['Requirements', 'minSdk 21']],
+    preamble: `<p>Icon Monks gives Android apps Compose <code>ImageVector</code>s and XML <code>VectorDrawable</code>s in six weights, installed from <a href="https://jitpack.io/#designmonks-llc/icon-monks">JitPack</a> as <code>com.github.designmonks-llc:icon-monks:v${VERSION}</code>. Import one icon, such as <code>IconMonks.Regular.House</code>, and show it with the Compose <code>Icon</code> composable or an XML <code>ImageView</code>.</p>`,
+    hidePopular: true,
+    sections: (up) => {
+      const androidWeights = ['thin', 'light', 'regular', 'bold', 'fill', 'duotone'];
+      const xmlName = (n, w) => `im_${n.replace(/-/g, '_')}${w === 'regular' ? '' : '_' + w}`;
+      const weightRows = [
+        ['Thin', 'IconMonks.Thin.House', 'im_house_thin'],
+        ['Light', 'IconMonks.Light.House', 'im_house_light'],
+        ['Regular', 'IconMonks.Regular.House', 'im_house'],
+        ['Bold', 'IconMonks.Bold.House', 'im_house_bold'],
+        ['Fill', 'IconMonks.Fill.House', 'im_house_fill'],
+        ['Duotone', 'IconMonks.Duotone.House', 'im_house_duotone'],
+      ];
+      const wrapCode = (s) => esc(s).replace(/([._])/g, '$1<wbr>');
+      const weightTable = `<table class="wide"><thead><tr><th scope="col">Weight</th><th scope="col">Compose access</th><th scope="col">XML drawable name</th></tr></thead><tbody>${weightRows.map(([w, access, xml]) => `<tr><th scope="row">${w}</th><td><code>${wrapCode(access)}</code></td><td><code>${wrapCode(xml)}</code></td></tr>`).join('')}</tbody></table>`;
+      const weightStrip = `<section class="weights" aria-label="House icon in the six Android weights">${androidWeights.map((w) => `<figure><img src="${up}${svgFile('house', w)}" alt="House icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption></figure>`).join('')}</section>`;
+      const nameRows = ['arrow-right', 'calendar-check', 'github-logo'].map((n) => [n, pascal(n), xmlName(n, 'regular')]);
+      const nameTable = `<table class="wide"><thead><tr><th scope="col">Site name</th><th scope="col">Compose name</th><th scope="col">XML name</th></tr></thead><tbody>${nameRows.map(([site, compose, xml]) => `<tr><th scope="row"><a href="${up}icon/${site}/"><code>${esc(site)}</code></a></th><td><code>${esc(compose)}</code></td><td><code>${esc(xml).replace(/_/g, '_<wbr>')}</code></td></tr>`).join('')}</tbody></table>`;
+      const popular = [...POPULAR, 'calendar-check', 'github-logo'];
+      const tiles = `<ul class="tiles named">${popular.map((n) => `<li><a href="${up}icon/${n}/"><img src="${up}${svgFile(n, 'regular')}" alt="${esc(title(n))} icon" width="32" height="32" loading="lazy"><span>${esc(n)}<br>IconMonks.<wbr>Regular.<wbr>${esc(pascal(n))}</span></a></li>`).join('')}</ul>`;
+      return [
+        ['How do I add icons in Jetpack Compose?', `<h3 class="sub">Add the JitPack repository</h3>
+      <p>The Android library is published on <a href="https://jitpack.io/#designmonks-llc/icon-monks">JitPack</a>. Add the repository next to <code>google()</code> and <code>mavenCentral()</code> in <code>settings.gradle.kts</code>.</p>
+      ${code('// settings.gradle.kts\ndependencyResolutionManagement { repositories { google(); mavenCentral(); maven("https://jitpack.io") } }')}
+      <h3 class="sub">Add the dependency</h3>
+      <p>Add the implementation line to <code>app/build.gradle.kts</code>. Version ${VERSION} is the current release.</p>
+      ${code(`// app/build.gradle.kts\nimplementation("com.github.designmonks-llc:icon-monks:v${VERSION}")`)}
+      <h3 class="sub">Import and show an icon</h3>
+      <p>Each icon is an extension property in the package for its weight. Import <code>IconMonks</code> and the icon, then pass it to <code>Icon</code>. Give a meaningful icon a <code>contentDescription</code>.</p>
+      ${code('import com.designmonks.icons.IconMonks\nimport com.designmonks.icons.regular.House\n\nIcon(IconMonks.Regular.House, contentDescription = "Home")')}
+      <p>The same <code>ImageVector</code>s work with <code>Icon</code>, <code>IconButton</code>, <code>NavigationBar</code> and other Material 3 components. The other packages are on the <a href="${up}getting-started/">getting started</a> page.</p>`],
+        ['How do I change the icon weight in Compose?', `<p>Icon Monks for Android has six weights: Thin, Light, Regular, Bold, Fill and Duotone. Pick the weight object in the call, for example <code>Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)</code> or <code>Icon(IconMonks.Duotone.Star, contentDescription = null)</code>. Import each icon from the package for its weight.</p>
+      <h3 class="sub">The six weights</h3>
+      <p>Thin, Light, Regular and Bold are outlines. Fill is solid. Duotone draws the first path at 0.2 fill alpha, then the outline on top. Stroke widths and typical jobs for every weight are in the guide to <a href="${up}guides/choose-icon-weight/">choosing an icon weight</a>.</p>
+      ${weightTable}
+      ${weightStrip}
+      <p>The house icon in thin, light, regular, bold, fill and duotone.</p>
+      <h3 class="sub">Weight examples</h3>
+      <p>Bold with a tint, and duotone from the Android package. Size and color for Compose are also covered in the guide to <a href="${up}guides/change-icon-color-and-size/">changing icon color and size</a>.</p>
+      ${code('import com.designmonks.icons.IconMonks\nimport com.designmonks.icons.regular.House\nimport com.designmonks.icons.bold.Heart\nimport com.designmonks.icons.duotone.Star\n\nIcon(IconMonks.Regular.House, contentDescription = "Home")\nIcon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)\nIcon(IconMonks.Duotone.Star, contentDescription = null)')}`],
+        ['How do I use the icons in XML layouts?', `<p>The Android library includes 36,324 VectorDrawable files. Use them in Views with an <code>ImageView</code>, including layouts that still use XML.</p>
+      <h3 class="sub">VectorDrawable names</h3>
+      <p>Regular icons are named <code>im_&lt;name&gt;</code>, such as <code>@drawable/im_house</code>. Other weights add the weight, such as <code>@drawable/im_heart_fill</code> or <code>@drawable/im_house_thin</code>.</p>
+      <h3 class="sub">ImageView example with tint</h3>
+      <p>Drawables use <code>?android:attr/colorControlNormal</code> as their tint, matching Material icons. Override the color with <code>app:tint</code>.</p>
+      ${code('<ImageView android:src="@drawable/im_house" app:tint="@color/brand" />\n<ImageView android:src="@drawable/im_heart_fill" />')}
+      <h3 class="sub">Copying a few drawables into your app</h3>
+      <p>Copy <code>src/main/res/drawable</code> into your app if you only need a few icons. Keep the file names so <code>im_house</code> and <code>im_heart_fill</code> still resolve.</p>`],
+        ['How do I find an icon and its name?', `<p>The <a href="${up}">icon browser</a> at iconmonks.co lists all 6,054 icons with search, categories and a weight switcher. Names on the site use kebab-case. Compose names use PascalCase, so arrow-right becomes <code>ArrowRight</code>. XML names use snake_case with the <code>im_</code> prefix, so the same icon is <code>im_arrow_right</code>.</p>
+      <h3 class="sub">Search icons on iconmonks.co</h3>
+      <p>Search by name or tag in the <a href="${up}">icon browser</a>, or open the <a href="${up}categories/">categories</a>. A full list of all 6,054 names, with category and tags, is in <a href="${up}llms-full.txt">llms-full.txt</a>. Entries there use the kebab-case site name.</p>
+      <h3 class="sub">Name mapping</h3>
+      <p>Hyphens drop out and each word is capitalized for Compose. XML replaces hyphens with underscores and adds <code>im_</code>.</p>
+      ${nameTable}
+      <h3 class="sub">Popular icons</h3>
+      <p>Common icons are below with the site name and the regular Compose property. The browser is the full catalog.</p>
+      ${tiles}
+      <p class="actions"><a class="btn primary" href="${up}">Browse all 70,000+ icons</a><a class="btn" href="${up}categories/">Browse by category</a></p>`],
+        ['Will all icons be added to my APK?', `<p>Each Compose icon is a separate extension property, so the icons you reference are the ones your code pulls in. In a release build, R8 code shrinking removes unused classes from the app and its libraries. Unused VectorDrawables leave the APK when resource shrinking is on. Enable both for the release build, with <code>minifyEnabled</code> and <code>shrinkResources</code> on older Android Gradle Plugin versions, or with the <code>optimization</code> block on newer versions.</p>`],
+        ['How do I make icons accessible?', `<p>Pass <code>contentDescription</code> on the Compose <code>Icon</code>. A label is for an icon that carries meaning on its own, for example <code>Icon(IconMonks.Regular.House, contentDescription = "Home")</code>. TalkBack announces that label. When the icon sits next to visible text, or is purely decorative, set <code>contentDescription = null</code> so the text stays the accessible name. The <a href="${up}guides/accessible-icons/">accessible icons guide</a> covers the same choice for the web, Flutter and SwiftUI.</p>
+      ${code('Icon(IconMonks.Regular.House, contentDescription = "Home")\nIcon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)')}
+      <p>For an XML <code>ImageView</code>, set <code>android:contentDescription</code> when the icon carries meaning, and leave it unset when the icon is decorative next to text.</p>`],
+      ];
+    },
+    faq: [
+      ['Will all icons be added to my APK?', 'No. Each Compose icon is a separate extension property, so the icons you reference are the ones your code pulls in. In a release build, R8 code shrinking removes unused classes from the app and its libraries. Unused VectorDrawables leave the APK when resource shrinking is on. Enable both for the release build.'],
       ['Can I use them with Material 3?', 'Yes. They are standard ImageVectors, so they work with Icon, IconButton, NavigationBar and any Material 3 component.'],
-      ['Is there a version for Kotlin Multiplatform?', 'Not yet. The package targets Android; the SVG files work in other Kotlin targets.']] },
+      ['Is there a version for Kotlin Multiplatform?', 'Not yet. The package targets Android. The SVG files work in other Kotlin targets.'],
+      ['Can I use them with XML Views?', 'Yes. The library includes 36,324 VectorDrawable files. Regular icons use names such as <code>im_house</code>, and other weights add the weight, such as <code>im_heart_fill</code>. Show them in an <code>ImageView</code>, for example with <code>app:tint</code> to set a color.'],
+      ['Is duotone included on Android?', 'Yes. The Android library includes duotone for Compose and for XML. In Compose, call <code>Icon(IconMonks.Duotone.Star, contentDescription = null)</code>. The first path is drawn at 0.2 fill alpha. The XML file is <code>im_star_duotone</code>.'],
+      ['What is the minimum Android version?', 'The Android library sets minSdk 21 in its Gradle build.'],
+      ['Is it free for commercial use?', 'Yes. The Android library is MIT licensed, free for personal and commercial use, with no attribution needed in your interface. Keep the license notice if you redistribute the icon files. Details are on the <a href="../license/">license</a> page.'],
+    ] },
 ];
 
 const LICENSE_FAQ = [
@@ -1194,7 +1263,7 @@ table.facts th{width:180px;font-weight:600;vertical-align:top}table.compare{max-
 a:focus-visible,summary:focus-visible{outline:2px solid var(--saffron);outline-offset:2px}
 footer{border-top:1px solid var(--rule);padding-block:32px 40px;color:var(--muted);font-size:13px}.foot{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:24px}.foot h2{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.foot a{text-decoration:none}.foot a:hover{color:var(--ink);text-decoration:underline}.foot p{margin:0;max-width:46ch}
 .foot-base{margin:28px 0 0;padding-top:20px;border-top:1px solid var(--rule);max-width:none}.foot p a,.foot-base a{color:var(--ink)}.foot-base a{font-weight:500}
-@media (max-width:720px){.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot>div:first-child{grid-column:1/-1}}
+@media (max-width:720px){.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot>div:first-child{grid-column:1/-1}table.facts,table.wide{display:block;overflow-x:auto;max-width:100%}table.facts th,table.facts td code{white-space:nowrap}table.facts th{width:auto}table.wide td code{white-space:normal}}
 `;
 
 // What a name suffix means when an icon is a variant of another ({b} is the base icon's name).

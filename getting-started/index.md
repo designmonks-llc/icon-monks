@@ -45,7 +45,7 @@ The web component and the icon font load from a CDN, and every icon is also a st
 
 ## 3\. Pick a weight
 
-Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On [Flutter](https://www.iconmonks.co/flutter-icons/), the package ships thin, light, regular, bold and fill.
+Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On [Flutter](https://www.iconmonks.co/flutter-icons/), the package ships thin, light, regular, bold and fill. On [Android](https://www.iconmonks.co/jetpack-compose-icons/), Jetpack Compose and XML include all six weights, including duotone.
 
 ## 4\. Find icons
 
