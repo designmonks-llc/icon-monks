@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="ai image,generate image,photo,sparkle,generate">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M129 208 L48 208 A16 16 0 0 1 32 192 L32 64 A16 16 0 0 1 48 48 L208 48 A16 16 0 0 1 224 64 L224 139 A60 60 0 0 0 129 208 Z"/>
-    <path d="M184 146 C187.2 171.6 196.4 180.8 222 184 C196.4 187.2 187.2 196.4 184 222 C180.8 196.4 171.6 187.2 146 184 C171.6 180.8 180.8 171.6 184 146 Z"/>
+    <rect x="32" y="48" width="192" height="160" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M129 208 L48 208 A16 16 0 0 1 32 192 L32 64 A16 16 0 0 1 48 48 L208 48 A16 16 0 0 1 224 64 L224 139"/>
-    <path d="M184 146 C187.2 171.6 196.4 180.8 222 184 C196.4 187.2 187.2 196.4 184 222 C180.8 196.4 171.6 187.2 146 184 C171.6 180.8 180.8 171.6 184 146 Z"/>
+    <rect x="32" y="48" width="192" height="160" rx="16"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M44 188 L96 136 L117 157"/>
-    <circle cx="152" cy="96" r="16"/>
+    <path d="M44 188 L96 136 L144 184 L168 160 L212 204"/>
+    <circle cx="168" cy="100" r="16"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
   </g>
 </svg>

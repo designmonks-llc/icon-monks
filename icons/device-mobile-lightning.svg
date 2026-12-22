@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="device mobile,fast,power,phone,smartphone">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M184 119 V48 A16 16 0 0 0 168 32 H88 A16 16 0 0 0 72 48 V208 A16 16 0 0 0 88 224 H135 A66 66 0 0 1 184 119 Z"/>
-    <path d="M194 147 L159 191 H185 L178 223 L217 177 H191 Z"/>
+    <rect x="72" y="32" width="112" height="192" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M184 119 V48 A16 16 0 0 0 168 32 H88 A16 16 0 0 0 72 48 V208 A16 16 0 0 0 88 224 H135"/>
-    <path d="M194 147 L159 191 H185 L178 223 L217 177 H191 Z"/>
+    <rect x="72" y="32" width="112" height="192" rx="16"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M112 64 L144 64"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
   </g>
 </svg>

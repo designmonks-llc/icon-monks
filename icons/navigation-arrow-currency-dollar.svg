@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Maps" data-tags="navigation arrow,dollar,price,money,navigation">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M44 98 L169 44 L116 169 L101 113 Z"/>
+    <path d="M48 116 L208 48 L140 208 L120 136 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M44 98 L169 44 L116 169 L101 113 Z"/>
-    <path d="M200 160 H180 A12 12 0 0 0 180 184 H188 A12 12 0 0 1 188 208 H168"/>
-    <path d="M184 146 L184 160"/>
-    <path d="M184 208 L184 222"/>
+    <path d="M48 116 L208 48 L140 208 L120 136 Z"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
+    <path d="M188 154 V160"/>
+    <path d="M188 216 V222"/>
   </g>
 </svg>

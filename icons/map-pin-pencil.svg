@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Maps" data-tags="edit location,pin,place,pencil">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M130 210 C121.73 218.62 116 224 116 224 C116 224 44 160 44 104 C44 64.24 76.24 32 116 32 C155.76 32 188 64.24 188 104 C188 110.6 186.76 117.3 185 124 A60 60 0 0 0 130 210 Z"/>
-    <path d="M154 214 L160 194 L200 154 L214 168 L174 208 Z"/>
+    <path d="M128 224 C128 224 56 160 56 104 A72 72 0 0 1 200 104 C200 160 128 224 128 224 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M130 210 C121.73 218.62 116 224 116 224 C116 224 44 160 44 104 C44 64.24 76.24 32 116 32 C155.76 32 188 64.24 188 104 C188 110.6 186.76 117.3 185 124"/>
-    <path d="M154 214 L160 194 L200 154 L214 168 L174 208 Z"/>
+    <path d="M128 224 C128 224 56 160 56 104 A72 72 0 0 1 200 104 C200 160 128 224 128 224 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="116" cy="104" r="24"/>
+    <circle cx="128" cy="104" r="24"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M160 216 L166 192 L196 162 L214 180 L184 210 Z"/>
   </g>
 </svg>

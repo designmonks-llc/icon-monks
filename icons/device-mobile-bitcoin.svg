@@ -1,16 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="mobile crypto,bitcoin app,crypto wallet,btc,phone,bitcoin">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M184 122 V48 A16 16 0 0 0 168 32 H88 A16 16 0 0 0 72 48 V208 A16 16 0 0 0 88 224 H136 A64 64 0 0 1 184 122 Z"/>
+    <rect x="72" y="32" width="112" height="192" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M184 122 V48 A16 16 0 0 0 168 32 H88 A16 16 0 0 0 72 48 V208 A16 16 0 0 0 88 224 H136"/>
-    <path d="M168 160 H192 A13 13 0 0 1 192 186 H176"/>
-    <path d="M176 186 H195 A13 13 0 0 1 195 212 H168"/>
-    <path d="M176 160 L176 212"/>
-    <path d="M186 148 L186 160"/>
-    <path d="M186 212 L186 224"/>
+    <rect x="72" y="32" width="112" height="192" rx="16"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M112 64 L144 64"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 160 H194 A14 14 0 0 1 194 188 H174 Z"/>
+    <path d="M174 188 H198 A14 14 0 0 1 198 216 H174 Z"/>
+    <path d="M180 152 V160"/>
+    <path d="M192 152 V160"/>
+    <path d="M180 216 V224"/>
+    <path d="M192 216 V224"/>
   </g>
 </svg>

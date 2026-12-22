@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="device tablet,fast,power,tablet,ipad">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M208 122 V48 A16 16 0 0 0 192 32 H64 A16 16 0 0 0 48 48 V208 A16 16 0 0 0 64 224 H135 A66 66 0 0 1 208 122 Z"/>
-    <path d="M194 147 L159 191 H185 L178 223 L217 177 H191 Z"/>
+    <rect x="48" y="32" width="160" height="192" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M208 122 V48 A16 16 0 0 0 192 32 H64 A16 16 0 0 0 48 48 V208 A16 16 0 0 0 64 224 H135"/>
-    <path d="M194 147 L159 191 H185 L178 223 L217 177 H191 Z"/>
+    <rect x="48" y="32" width="160" height="192" rx="16"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M112 64 L144 64"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
   </g>
 </svg>

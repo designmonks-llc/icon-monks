@@ -1,16 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Time" data-tags="clock,crypto,bitcoin,time,hour">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M136 223 A94.53 94.53 0 0 1 61 61 A94.53 94.53 0 0 1 223 136 A61 61 0 0 0 136 223 Z"/>
+    <circle cx="128" cy="128" r="96"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M136 223 A94.53 94.53 0 0 1 61 61 A94.53 94.53 0 0 1 223 136"/>
-    <path d="M162 158 H185 A13 13 0 0 1 185 183 H170"/>
-    <path d="M170 183 H188 A13 13 0 0 1 188 209 H162"/>
-    <path d="M170 158 L170 209"/>
-    <path d="M179 146 L179 158"/>
-    <path d="M179 209 L179 221"/>
+    <circle cx="128" cy="128" r="96"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M128 77 L128 128 L88 128"/>
+    <path d="M128 72 L128 128 L168 152"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 160 H194 A14 14 0 0 1 194 188 H174 Z"/>
+    <path d="M174 188 H198 A14 14 0 0 1 198 216 H174 Z"/>
+    <path d="M180 152 V160"/>
+    <path d="M192 152 V160"/>
+    <path d="M180 216 V224"/>
+    <path d="M192 216 V224"/>
   </g>
 </svg>

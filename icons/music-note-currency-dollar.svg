@@ -6,8 +6,10 @@
     <circle cx="92" cy="184" r="32"/>
     <path d="M124 184 L124 40"/>
     <path d="M124 40 C153.19 47.3 189 61.17 189 100 C189 103.74 188.7 107.78 188 112"/>
-    <path d="M208 164 H188 A12 12 0 0 0 188 188 H196 A12 12 0 0 1 196 212 H176"/>
-    <path d="M192 152 L192 164"/>
-    <path d="M192 212 L192 224"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
+    <path d="M188 154 V160"/>
+    <path d="M188 216 V222"/>
   </g>
 </svg>

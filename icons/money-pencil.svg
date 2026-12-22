@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="money,edit,write">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M132 188 L48 188 A16 16 0 0 1 32 172 L32 86 A16 16 0 0 1 48 70 L208 70 A16 16 0 0 1 224 86 L224 143 A59 59 0 0 0 132 188 Z"/>
-    <path d="M163 220 L169 199 L198 170 L211 183 L182 212 Z"/>
+    <rect x="32" y="69" width="192" height="118" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M132 188 L48 188 A16 16 0 0 1 32 172 L32 86 A16 16 0 0 1 48 70 L208 70 A16 16 0 0 1 224 86 L224 143"/>
-    <path d="M163 220 L169 199 L198 170 L211 183 L182 212 Z"/>
+    <rect x="32" y="69" width="192" height="118" rx="16"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="128" cy="129" r="26"/>
+    <circle cx="128" cy="128" r="26"/>
   </g>
   <g data-role="dotcut" fill="currentColor">
-    <circle cx="69" cy="129" r="16"/>
+    <circle cx="69" cy="128" r="16"/>
+    <circle cx="187" cy="128" r="16"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M160 216 L166 192 L196 162 L214 180 L184 210 Z"/>
   </g>
 </svg>

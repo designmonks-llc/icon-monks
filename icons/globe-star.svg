@@ -10,6 +10,6 @@
     <path d="M32 128 L224 128"/>
   </g>
   <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M188 162 L196 181 L217 183 L200 196 L206 216 L188 205 L170 216 L176 196 L159 183 L180 181 Z"/>
+    <path data-solid="true" d="M188 160 L197 180 L218 182 L202 196 L207 216 L188 205 L169 216 L174 196 L158 182 L179 180 Z"/>
   </g>
 </svg>

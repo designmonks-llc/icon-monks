@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Time" data-tags="clock,pinned,pin,time,hour">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M136 224 A96 96 0 1 1 224 128 A96 96 0 0 1 224 136 A62 62 0 0 0 136 224 Z"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
+    <circle cx="128" cy="128" r="96"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M136 224 A96 96 0 1 1 224 128 A96 96 0 0 1 224 136"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
-    <path d="M174 194 L156 215"/>
+    <circle cx="128" cy="128" r="96"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M128 76 L128 128 L88 128"/>
+    <path d="M128 72 L128 128 L168 152"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M196 158 L218 180 L214 184 L210 180 L198 194 L200 204 L172 176 L182 178 L196 166 L192 162 Z"/>
+    <path d="M180 196 L160 216"/>
   </g>
 </svg>

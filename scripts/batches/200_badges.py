@@ -40,6 +40,8 @@ def is_corner(name, base, tmp):
 
 
 def element(m):
+    if isinstance(m, tuple) and m[0] == 'solid':
+        return f'<path data-solid="true" d="{m[1]}"/>'
     if isinstance(m, tuple):
         return f'<circle cx="{m[1]}" cy="{m[2]}" r="{m[3]}"/>'
     return f'<path d="{m}"/>'

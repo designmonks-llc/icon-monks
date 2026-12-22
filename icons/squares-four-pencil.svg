@@ -3,12 +3,15 @@
     <rect x="40" y="40" width="72" height="72" rx="16"/>
     <rect x="144" y="40" width="72" height="72" rx="16"/>
     <rect x="40" y="144" width="72" height="72" rx="16"/>
-    <path d="M154 214 L160 194 L200 154 L214 168 L174 208 Z"/>
+    <rect x="144" y="144" width="72" height="72" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <rect x="40" y="40" width="72" height="72" rx="16"/>
     <rect x="144" y="40" width="72" height="72" rx="16"/>
     <rect x="40" y="144" width="72" height="72" rx="16"/>
-    <path d="M154 214 L160 194 L200 154 L214 168 L174 208 Z"/>
+    <rect x="144" y="144" width="72" height="72" rx="16"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M160 216 L166 192 L196 162 L214 180 L184 210 Z"/>
   </g>
 </svg>

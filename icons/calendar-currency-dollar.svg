@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Time" data-tags="calendar,money,price,date,schedule">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M133 216 L56 216 A16 16 0 0 1 40 200 L40 64 A16 16 0 0 1 56 48 L200 48 A16 16 0 0 1 216 64 L216 133 A60 60 0 0 0 133 216 Z"/>
+    <rect x="40" y="48" width="176" height="168" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M133 216 L56 216 A16 16 0 0 1 40 200 L40 64 A16 16 0 0 1 56 48 L200 48 A16 16 0 0 1 216 64 L216 133"/>
+    <rect x="40" y="48" width="176" height="168" rx="16"/>
     <path d="M88 32 L88 72"/>
     <path d="M168 32 L168 72"/>
-    <path d="M200 160 H180 A12 12 0 0 0 180 184 H188 A12 12 0 0 1 188 208 H168"/>
-    <path d="M184 146 L184 160"/>
-    <path d="M184 208 L184 222"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M40 104 L216 104"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
+    <path d="M188 154 V160"/>
+    <path d="M188 216 V222"/>
   </g>
 </svg>

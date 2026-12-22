@@ -1,16 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="camera,crypto,bitcoin,photo,picture">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M129 208 L48 208 A16 16 0 0 1 32 192 L32 88 A16 16 0 0 1 48 72 L80 72 L96 48 L160 48 L176 72 L208 72 A16 16 0 0 1 224 88 L224 139 A60 60 0 0 0 129 208 Z"/>
+    <path d="M32 88 A16 16 0 0 1 48 72 H80 L96 48 H160 L176 72 H208 A16 16 0 0 1 224 88 V192 A16 16 0 0 1 208 208 H48 A16 16 0 0 1 32 192 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M129 208 L48 208 A16 16 0 0 1 32 192 L32 88 A16 16 0 0 1 48 72 L80 72 L96 48 L160 48 L176 72 L208 72 A16 16 0 0 1 224 88 L224 139"/>
-    <path d="M162 158 H186 A13 13 0 0 1 186 184 H170"/>
-    <path d="M170 184 H189 A13 13 0 0 1 189 210 H162"/>
-    <path d="M170 158 L170 210"/>
-    <path d="M180 146 L180 158"/>
-    <path d="M180 210 L180 222"/>
+    <path d="M32 88 A16 16 0 0 1 48 72 H80 L96 48 H160 L176 72 H208 A16 16 0 0 1 224 88 V192 A16 16 0 0 1 208 208 H48 A16 16 0 0 1 32 192 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="96" cy="132" r="28"/>
+    <circle cx="128" cy="140" r="36"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 160 H194 A14 14 0 0 1 194 188 H174 Z"/>
+    <path d="M174 188 H198 A14 14 0 0 1 198 216 H174 Z"/>
+    <path d="M180 152 V160"/>
+    <path d="M192 152 V160"/>
+    <path d="M180 216 V224"/>
+    <path d="M192 216 V224"/>
   </g>
 </svg>

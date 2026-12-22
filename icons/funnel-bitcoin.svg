@@ -1,11 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="filter crypto,bitcoin filter,btc,funnel,sort,bitcoin">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M32 37 L186 37 L128 107 L128 158 L90 177 L90 107 Z"/>
+    <path d="M32 40 H224 L152 128 V192 L104 216 V128 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 37 L186 37 L128 107 L128 158 L90 177 L90 107 Z"/>
-    <path d="M170 136 H192 A16 16 0 0 1 192 168 H170 M192 168 H196 A16 16 0 0 1 196 200 H170 V136"/>
-    <path d="M186 124 L186 136"/>
-    <path d="M186 200 L186 212"/>
+    <path d="M32 40 H224 L152 128 V192 L104 216 V128 Z"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 160 H194 A14 14 0 0 1 194 188 H174 Z"/>
+    <path d="M174 188 H198 A14 14 0 0 1 198 216 H174 Z"/>
+    <path d="M180 152 V160"/>
+    <path d="M192 152 V160"/>
+    <path d="M180 216 V224"/>
+    <path d="M192 216 V224"/>
   </g>
 </svg>

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Files" data-tags="edit form,clipboard,write,survey,edit,pencil">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M142 224 H64 A16 16 0 0 1 48 208 V64 A16 16 0 0 1 64 48 H192 A16 16 0 0 1 208 64 V131 A58 58 0 0 0 142 224 Z"/>
-    <path d="M161 207 L183 202 L211 174 L194 157 L166 185 Z"/>
+    <rect x="48" y="48" width="160" height="176" rx="16"/>
   </g>
   <g data-role="hole" fill="none">
     <rect x="96" y="40" width="64" height="24" rx="8"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M142 224 H64 A16 16 0 0 1 48 208 V64 A16 16 0 0 1 64 48 H88"/>
-    <path d="M168 48 H192 A16 16 0 0 1 208 64 V131"/>
+    <path d="M88 48 H64 A16 16 0 0 0 48 64 V208 A16 16 0 0 0 64 224 H192 A16 16 0 0 0 208 208 V64 A16 16 0 0 0 192 48 H168"/>
     <rect x="88" y="32" width="80" height="40" rx="8"/>
-    <path d="M161 207 L183 202 L211 174 L194 157 L166 185 Z"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M160 216 L166 192 L196 162 L214 180 L184 210 Z"/>
   </g>
 </svg>

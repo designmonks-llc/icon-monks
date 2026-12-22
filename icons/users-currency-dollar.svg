@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="People" data-tags="crowdfunding,fundraise,community,investment,group,funding">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <circle cx="99" cy="101" r="35"/>
-    <path d="M32 206 C32 167.22 59.43 151.55 99 152 C116.54 151.8 131.75 154.89 143 162 A50 50 0 0 0 143 206 Z"/>
+    <path d="M32 206 C32 167.22 59.43 151.55 99 152 C137.8 151.55 165.22 167.22 165 206 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="99" cy="101" r="35"/>
-    <path d="M32 206 C32 167.22 59.43 151.55 99 152 C116.54 151.8 131.75 154.89 143 162"/>
+    <path d="M32 206 C32 167.22 59.43 151.55 99 152 C137.8 151.55 165.22 167.22 165 206"/>
     <path d="M150 58 A31.35 31.35 0 1 1 165 116"/>
-    <path d="M204 160 H184 A12 12 0 0 0 184 184 H192 A12 12 0 0 1 192 208 H172"/>
-    <path d="M188 146 L188 160"/>
-    <path d="M188 208 L188 222"/>
+    <path d="M181 144 C208.33 147.63 224 167.22 224 199"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
+    <path d="M188 154 V160"/>
+    <path d="M188 216 V222"/>
   </g>
 </svg>

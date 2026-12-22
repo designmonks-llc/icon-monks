@@ -1,12 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Home" data-tags="house,dollar,price,money">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M129 208 L48 208 L48 112 L128 44 L208 112 L208 129 A60 60 0 0 0 129 208 Z"/>
+    <path d="M48 112 L128 44 L208 112 V208 H48 Z"/>
+  </g>
+  <g data-role="hole" fill="none">
+    <path d="M116 208 V164 A12 12 0 0 1 140 164 V208 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M48 112 L48 208 L129 208"/>
+    <path d="M48 112 V208 H208 V112"/>
     <path d="M32 124 L128 40 L224 124"/>
-    <path d="M200 160 H180 A12 12 0 0 0 180 184 H188 A12 12 0 0 1 188 208 H168"/>
-    <path d="M184 146 L184 160"/>
-    <path d="M184 208 L184 222"/>
+    <path d="M108 208 V164 A20 20 0 0 1 148 164 V208"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
+    <path d="M188 154 V160"/>
+    <path d="M188 216 V222"/>
   </g>
 </svg>

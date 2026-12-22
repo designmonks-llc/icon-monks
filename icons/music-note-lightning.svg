@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="music note,fast,power,instant,music">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <circle cx="92" cy="184" r="32"/>
-    <path d="M200 159 L176 191 L195 191 L186 217 L210 183 L190 183 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="92" cy="184" r="32"/>
     <path d="M124 184 L124 40"/>
     <path d="M124 40 C153.19 47.3 189 61.17 189 100 C189 103.74 188.7 107.78 188 112"/>
-    <path d="M200 159 L176 191 L195 191 L186 217 L210 183 L190 183 Z"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
   </g>
 </svg>

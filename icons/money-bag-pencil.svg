@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="money bag,edit,write,money,bag">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M198 132 A72 72 0 0 0 152 82 L176 38 L80 38 L104 82 A72 72 0 0 0 140 221 A62 62 0 0 1 198 132 Z"/>
-    <path d="M166 224 L172 202 L204 170 L218 184 L186 216 Z"/>
+    <path d="M104 84 L80 40 H176 L152 84 A72 72 0 1 1 104 84 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M198 132 A72 72 0 0 0 152 82 L176 38 L80 38 L104 82 A72 72 0 0 0 140 221"/>
-    <path d="M92 82 L164 82"/>
-    <path d="M166 224 L172 202 L204 170 L218 184 L186 216 Z"/>
+    <path d="M104 84 L80 40 H176 L152 84 A72 72 0 1 1 104 84 Z"/>
+    <path d="M92 84 L164 84"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M116 102 L116 190"/>
-    <path d="M140 114 H108 A16 16 0 0 0 108 146 H124 A16 16 0 0 1 124 178 H92"/>
+    <path d="M128 112 L128 200"/>
+    <path d="M152 124 H120 A16 16 0 0 0 120 156 H136 A16 16 0 0 1 136 188 H104"/>
+  </g>
+  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M160 216 L166 192 L196 162 L214 180 L184 210 Z"/>
   </g>
 </svg>

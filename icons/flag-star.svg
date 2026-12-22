@@ -7,6 +7,6 @@
     <path d="M56 48 C66.14 42.93 75.83 41 85 41 C110.05 41 132.62 55 163 55 C174.12 55 186.48 53.07 200 48 V160 C186.48 165.07 174.12 167 163 167 C132.62 167 110.05 153 85 153 C75.83 153 66.14 154.93 56 160 Z"/>
   </g>
   <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M188 162 L196 181 L217 183 L200 196 L206 216 L188 205 L170 216 L176 196 L159 183 L180 181 Z"/>
+    <path data-solid="true" d="M188 160 L197 180 L218 182 L202 196 L207 216 L188 205 L169 216 L174 196 L158 182 L179 180 Z"/>
   </g>
 </svg>

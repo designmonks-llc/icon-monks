@@ -45,7 +45,18 @@ BADGES = {
     'warning': ['M188 160 V186', ('circle', 188, 212, 12)],
     'question': ['M174 170 A14 14 0 1 1 192 183 C189 185 188 187 188 188', ('circle', 188, 212, 12)],
     'heart': ['M188 214 C174 206 160 194 160 180 A14 14 0 0 1 188 174 A14 14 0 0 1 216 180 C216 194 202 206 188 214 Z'],
-    'star': ['M188 162 L196 181 L217 183 L200 196 L206 216 L188 205 L170 216 L176 196 L159 183 L180 181 Z'],
+    'star': [('solid', 'M188 160 L197 180 L218 182 L202 196 L207 216 L188 205 L169 216 L174 196 L158 182 L179 180 Z')],
+    # Small marks with counters are solid in every weight (data-solid="true"): their insides close at badge size.
+    'lightning': [('solid', 'M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z')],
+    'sparkle': [('solid', 'M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 '
+                          'C178 186 186 178 188 158 Z')],
+    'pencil': [('solid', 'M160 216 L166 192 L196 162 L214 180 L184 210 Z')],
+    'push-pin': [('solid', 'M196 158 L218 180 L214 184 L210 180 L198 194 L200 204 L172 176 L182 178 L196 166 L192 162 Z'),
+                 'M180 196 L160 216'],
+    'currency-dollar': ['M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 '
+                        'C208 210 200 216 188 216 C178 216 172 212 168 206', 'M188 154 V160', 'M188 216 V222'],
+    'bitcoin': ['M174 160 H194 A14 14 0 0 1 194 188 H174 Z', 'M174 188 H198 A14 14 0 0 1 198 216 H174 Z',
+                'M180 152 V160', 'M192 152 V160', 'M180 216 V224', 'M192 216 V224'],
     'gear': ['M182 161 L194 161 L195 169 L201 173 L208 169 L215 180 L208 184 L208 192 L215 196 L208 207 L201 203 L195 207 L194 215 L182 215 L181 207 L175 203 L168 207 L161 196 L168 192 L168 184 L161 180 L168 169 L175 173 L181 169 Z'],
     'magnifying-glass': [('circle', 182, 182, 18), 'M196 196 L214 214'],
     'arrow-up': ['M188 214 V162', 'M166 184 L188 162 L210 184'],
@@ -293,7 +304,8 @@ def badge_of(name, folder):
 
 
 def badge_elements(mod):
-    return [('circle', m[1], m[2], m[3]) if isinstance(m, tuple) else ('path', m) for m in BADGES[mod]]
+    return [m if isinstance(m, tuple) and m[0] == 'solid' else ('circle', m[1], m[2], m[3]) if isinstance(m, tuple)
+            else ('path', m) for m in BADGES[mod]]
 
 
 def bad_badge(path, name, roles, root):
@@ -301,7 +313,7 @@ def bad_badge(path, name, roles, root):
     if mod is None or root.get('data-badge') == 'custom':
         return bool(roles['badge'])
     els = [('circle', float(e.get('cx')), float(e.get('cy')), float(e.get('r'))) if e.tag == NS + 'circle'
-           else ('path', e.get('d')) for e in roles['badge']]
+           else ('solid', e.get('d')) if e.get('data-solid') == 'true' else ('path', e.get('d')) for e in roles['badge']]
     if els != badge_elements(mod):
         return True
     body = lambda s: s[s.index('>') + 1:s.rindex('</svg>')]

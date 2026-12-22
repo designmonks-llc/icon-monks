@@ -325,12 +325,15 @@ def to_d(p):
 def load(path):
     root = ET.parse(path).getroot()
     roles = {k: [] for k in ('line', 'detail', 'area', 'hole', 'dot', 'dotcut', 'slash', 'badge', 'badgedot',
-                             'badgefill')}
+                             'badgefill', 'badgesolid')}
     for g in root.iter(NS + 'g'):
         role = g.get('data-role')
         for el in g:
             if role in ('dot', 'dotcut') or (role == 'badge' and el.tag == NS + 'circle' and num(el, 'r') <= BADGE_DOT):
                 roles['badgedot' if role == 'badge' else role].append((num(el, 'cx'), num(el, 'cy'), num(el, 'r')))
+            elif role == 'badge' and el.get('data-solid') == 'true':
+                roles['badgesolid'].append(element_d(el))  # small closed marks (a bolt, a sparkle) are solid in
+                # every weight: their counters are too small to stay open at badge size
             elif role == 'badge' and el.tag == NS + 'path' and el.get('d').rstrip().endswith(('Z', 'z')):
                 roles['badge'].append(element_d(el))
                 roles['badgefill'].append(element_d(el))  # closed outlines (a heart, a star) are solid in fill
@@ -502,7 +505,7 @@ def outline(roles):
         return [p for d in ds for p in clip_near(d, sa, sb, w + SLASH_GAP)]
 
     def clear(shape, w):  # filled shapes (areas, dots): cut a band around the slash, then draw the slash
-        if roles['badge'] or roles['badgedot']:
+        if roles['badge'] or roles['badgedot'] or roles['badgesolid']:
             shape = badge(shape, w)
         w = 16 if w == 'fill' else w
         if not slash:
@@ -513,7 +516,8 @@ def outline(roles):
         solid = w == 'fill'  # the fill weight fills closed marks (a heart, a star) as well as stroking them
         w = 16 if solid else w
         mark = union(stroke(roles['badge'], w), dots(roles['badgedot'], w),
-                     filled(roles['badgefill']) if solid and roles['badgefill'] else None)
+                     filled(roles['badgefill']) if solid and roles['badgefill'] else None,
+                     stroke(roles['badgesolid'], w / 2) if roles['badgesolid'] else None, filled(roles['badgesolid']))
         # One round clearing for every badge, so every variant gets the same corner: the mark's reach (28) plus
         # half a stroke plus BADGE_GAP. Following the mark's own outline instead bites thin crescents out of
         # nearby edges.
@@ -535,7 +539,7 @@ def outline(roles):
     area = filled(roles['area'])
     if area is not None and slash:
         area = difference(area, stroke(slash, 16 + 2 * SLASH_GAP))
-    if area is not None and (roles['badge'] or roles['badgedot']):
+    if area is not None and (roles['badge'] or roles['badgedot'] or roles['badgesolid']):
         cx, cy = BADGE_CENTRE
         r = 28 + 8 + BADGE_GAP
         area = difference(area, to_path([f'M{cx - r} {cy} A{r} {r} 0 1 1 {cx + r} {cy} A{r} {r} 0 1 1 {cx - r} {cy} Z']))

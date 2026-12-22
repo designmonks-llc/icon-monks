@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="bitcoin cashback,crypto refund,btc,rebate,money,bitcoin">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="bitcoin cashback,crypto refund,btc,rebate,money,bitcoin">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M224 136 V85 A16 16 0 0 0 208 69 H48 A16 16 0 0 0 32 85 V171 A16 16 0 0 0 48 187 H128 A60 60 0 0 1 224 136 Z"/>
   </g>
