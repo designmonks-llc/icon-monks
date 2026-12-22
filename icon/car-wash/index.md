@@ -42,7 +42,7 @@ Duotone
 
 ## About the car wash icon
 
-It is a wash variant of the car icon, so it keeps the exact outline of the [car](https://www.iconmonks.co/icon/car/) icon. Use it to stand for car wash, cleaning and water. The regular weight is a single path made of 14 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a wash variant of the car icon, so it keeps the exact outline of the [car](https://www.iconmonks.co/icon/car/) icon. Use it to stand for car wash, cleaning and water. The regular weight is a single path made of 11 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “cleaning”, “water” and “vehicle”.
 

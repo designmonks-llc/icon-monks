@@ -9,6 +9,6 @@
     <rect x="104" y="64" width="40" height="72" rx="8"/>
     <path d="M60 72 V100 M60 164 V196"/>
     <path d="M124 40 V64 M124 136 V168"/>
-    <path d="M190 150 L162 190 L184 190 L178 218 L206 178 L184 178 Z"/>
+    <path data-solid="true" d="M190 150 L162 190 L184 190 L178 218 L206 178 L184 178 Z"/>
   </g>
 </svg>

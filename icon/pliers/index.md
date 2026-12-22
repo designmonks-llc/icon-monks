@@ -42,7 +42,7 @@ Duotone
 
 ## About the pliers icon
 
-Use it to stand for wire stripper, tool and grip. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for wire stripper, tool and grip. The regular weight is a single path made of 1 shape, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “wire stripper”, “tool” and “grip”.
 

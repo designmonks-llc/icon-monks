@@ -42,7 +42,7 @@ Duotone
 
 ## About the grains icon
 
-Use it to stand for wheat, grain and cereal. The regular weight is a single path made of 8 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with 1 variant for states and actions: [grains slash](https://www.iconmonks.co/icon/grains-slash/).
+Use it to stand for wheat, grain and cereal. The regular weight is a single path made of 1 shape, and the duotone weight adds a 20% tint behind the outline. It comes with 1 variant for states and actions: [grains slash](https://www.iconmonks.co/icon/grains-slash/).
 
 Also searched for as “wheat”, “grain” and “cereal”.
 

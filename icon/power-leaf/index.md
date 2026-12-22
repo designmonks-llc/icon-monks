@@ -42,7 +42,7 @@ Duotone
 
 ## About the power leaf icon
 
-It is a leaf variant of the power icon, so it keeps the exact outline of the [power](https://www.iconmonks.co/icon/power/) icon. Use it to stand for eco power, green energy and renewable. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a leaf variant of the power icon, so it keeps the exact outline of the [power](https://www.iconmonks.co/icon/power/) icon. Use it to stand for eco power, green energy and renewable. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “eco power”, “green energy”, “renewable” and “sustainable”.
 

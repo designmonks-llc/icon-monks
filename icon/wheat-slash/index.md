@@ -42,7 +42,7 @@ Duotone
 
 ## About the wheat slash icon
 
-It is the crossed-out version of the wheat icon, for when it is off, blocked or unavailable, so it keeps the exact outline of the [wheat](https://www.iconmonks.co/icon/wheat/) icon. Use it to stand for wheat, off and disabled. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the crossed-out version of the wheat icon, for when it is off, blocked or unavailable, so it keeps the exact outline of the [wheat](https://www.iconmonks.co/icon/wheat/) icon. Use it to stand for wheat, off and disabled. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “off”, “disabled” and “hidden”.
 

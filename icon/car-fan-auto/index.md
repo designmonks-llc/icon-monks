@@ -42,7 +42,7 @@ Duotone
 
 ## About the car fan auto icon
 
-It is a auto variant of the car fan icon, so it keeps the exact outline of the [car fan](https://www.iconmonks.co/icon/car-fan/) icon. Use it to stand for climate, ventilation and auto. The regular weight is a single path made of 8 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a auto variant of the car fan icon, so it keeps the exact outline of the [car fan](https://www.iconmonks.co/icon/car-fan/) icon. Use it to stand for climate, ventilation and auto. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “climate” and “ventilation”.
 

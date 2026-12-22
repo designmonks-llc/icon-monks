@@ -42,7 +42,7 @@ Duotone
 
 ## About the tag bitcoin icon
 
-It is a bitcoin variant of the tag icon, so it keeps the exact outline of the [tag](https://www.iconmonks.co/icon/tag/) icon. Use it to stand for bitcoin price, crypto price and btc. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a bitcoin variant of the tag icon, so it keeps the exact outline of the [tag](https://www.iconmonks.co/icon/tag/) icon. Use it to stand for bitcoin price, crypto price and btc. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “bitcoin price”, “crypto price”, “btc” and “label”.
 

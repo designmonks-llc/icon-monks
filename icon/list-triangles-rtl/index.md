@@ -42,7 +42,7 @@ Duotone
 
 ## About the list triangles rtl icon
 
-It is a triangles rtl variant of the list icon, so it keeps the exact outline of the [list](https://www.iconmonks.co/icon/list/) icon. Use it to stand for rtl, right to left and toggle list. The regular weight is a single path made of 9 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a triangles rtl variant of the list icon, so it keeps the exact outline of the [list](https://www.iconmonks.co/icon/list/) icon. Use it to stand for rtl, right to left and toggle list. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “right to left”, “toggle list”, “collapsible list” and “triangle”.
 

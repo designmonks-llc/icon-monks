@@ -42,7 +42,7 @@ Duotone
 
 ## About the pear icon
 
-Use it to stand for fruit, food and healthy. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for fruit, food and healthy. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “fruit”, “food” and “healthy”.
 
