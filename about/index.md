@@ -48,6 +48,7 @@ Email [hello@iconmonks.co](mailto:hello@iconmonks.co) for anything about Icon Mo
 * [npm](https://www.npmjs.com/package/@icon-monks/react)
 * [pub.dev](https://pub.dev/packages/icon%5Fmonks)
 * [Facebook](https://www.facebook.com/iconmonks)
+* [Figma Community](https://www.figma.com/community/file/1717134015882302138)
 * [Design Monks](https://www.designmonks.co/)
 * [Design Monks on LinkedIn](https://www.linkedin.com/company/81478348/)
 * [Design Monks on Facebook](https://www.facebook.com/designmonks.co)

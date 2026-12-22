@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://www.iconmonks.co/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.iconmonks.co/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.iconmonks.co/showcase/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/icon/a-b-test/</loc><lastmod>2026-12-10</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/a-b-test.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/a-b-test.png</image:loc></image:image></url>
   <url><loc>https://www.iconmonks.co/icon/a-b-test-slash/</loc><lastmod>2026-12-10</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/a-b-test-slash.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/a-b-test-slash.png</image:loc></image:image></url>
@@ -6357,23 +6357,23 @@
   <url><loc>https://www.iconmonks.co/vue-icons/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/web-components/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/icon-font/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.iconmonks.co/svg-icons/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.iconmonks.co/svg-icons/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.iconmonks.co/flutter-icons/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.iconmonks.co/swiftui-icons/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/jetpack-compose-icons/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.iconmonks.co/getting-started/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.iconmonks.co/license/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.iconmonks.co/about/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.iconmonks.co/guides/use-icons-in-figma/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.iconmonks.co/about/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.iconmonks.co/guides/use-icons-in-figma/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.iconmonks.co/guides/change-icon-color-and-size/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/guides/svg-vs-icon-font/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/guides/choose-icon-weight/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.iconmonks.co/guides/nextjs-icons/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/guides/accessible-icons/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/guides/tailwind-css-icons/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.iconmonks.co/guides/choose-icon-library/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.iconmonks.co/guides/choose-icon-library/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.iconmonks.co/guides/icon-mcp-server/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.iconmonks.co/guides/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.iconmonks.co/guides/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.iconmonks.co/compare/lucide-alternative/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/compare/heroicons-alternative/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.iconmonks.co/compare/phosphor-alternative/</loc><lastmod>2026-12-10</lastmod></url>
