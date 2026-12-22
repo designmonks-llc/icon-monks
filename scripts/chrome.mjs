@@ -23,6 +23,9 @@ export const ABOUT = {
   foundingDate: '2022',  // the year Design Monks was founded
   studioSameAs: ['https://www.linkedin.com/company/81478348/', 'https://www.facebook.com/designmonks.co'],  // Design Monks' own profiles
 };
+// The free Figma library on Figma Community: every icon as a component set with a Weight property.
+// Kept out of PRODUCT_SAME_AS, which sits on every page: adding it there would re-date all 6,000+ pages in the sitemap.
+export const FIGMA_URL = 'https://www.figma.com/community/file/1717134015882302138';
 // Where else Icon Monks lives: these tie the product to one entity for search and AI engines.
 export const PRODUCT_SAME_AS = [
   'https://github.com/designmonks-llc/icon-monks',

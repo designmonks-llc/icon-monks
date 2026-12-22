@@ -6,7 +6,7 @@
 //   index.md for the home page and showcase, for AI agents (static pages get theirs in pages.mjs)
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { buildPages, fingerprint } from './pages.mjs';
-import { header, icon, HEADER_CSS, HEADER_JS, HEADER_THEME, STUDIO, STUDIO_LINK, CREDIT, ABOUT, PRODUCT_SAME_AS, orgLd, founderLd } from './chrome.mjs';
+import { header, icon, HEADER_CSS, HEADER_JS, HEADER_THEME, STUDIO, STUDIO_LINK, CREDIT, ABOUT, FIGMA_URL, PRODUCT_SAME_AS, orgLd, founderLd } from './chrome.mjs';
 
 const root = new URL('..', import.meta.url);
 const data = JSON.parse(readFileSync(new URL('build/icons.json', root)));
@@ -78,7 +78,7 @@ const FAQ = [
   ['Can I change the size and color of the icons?',
     'Yes. Icons draw in currentColor and scale as vectors, so they take the text color and size of their surroundings. The React, Vue and web component packages also accept size, color and weight props.'],
   ['Can I use the icons in Figma, Sketch or Illustrator?',
-    'Yes. Pick an icon on this page and download it as SVG or PDF, or copy the SVG markup and paste it straight onto your canvas. PNG and WebP exports go up to 1024 px.'],
+    `Yes. For Figma, open the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>: every icon is a component with a Weight property. For Sketch, Illustrator and other tools, download any icon here as SVG or PDF, or copy the SVG markup and paste it onto your canvas. PNG and WebP exports go up to 1024 px.`],
   ['Will the packages make my app bigger?',
     'Only by the icons you use. The React and Vue packages export each icon as its own module, so bundlers drop the rest, and the native packages ship vector assets rather than images.'],
   ['Who makes Icon Monks?',
@@ -100,6 +100,7 @@ const chrome = (html, opts = {}) => html
   .replace('/*__HEADER_CSS__*/', HEADER_CSS)
   .replace('<!--__HEADER_JS__-->', HEADER_JS)
   .replaceAll('__STUDIO__', STUDIO_LINK)
+  .replaceAll('__FIGMA_URL__', FIGMA_URL)
   .replaceAll('__VERSION__', version)
   .replace('__CREDIT__', CREDIT)
   .replace(/__ICON:([a-z0-9-]+):(\d+)(?::([a-z]+))?__/g, (_, n, size, w) => {
@@ -140,7 +141,7 @@ const ld = {
     { '@type': 'FAQPage', '@id': `${SITE}#faq`, mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })) },
     { '@type': 'SoftwareSourceCode', '@id': `${SITE}#code`, name: 'Icon Monks', description, url: SITE,
       codeRepository: REPO, license: 'https://opensource.org/licenses/MIT',
-      programmingLanguage: ['TypeScript', 'Dart', 'Kotlin', 'Swift'], version, dateModified: released, author: { '@id': `${SITE}#org` }, sameAs: PRODUCT_SAME_AS,
+      programmingLanguage: ['TypeScript', 'Dart', 'Kotlin', 'Swift'], version, dateModified: released, author: { '@id': `${SITE}#org` }, sameAs: [...PRODUCT_SAME_AS, FIGMA_URL],
       keywords: ['icons', 'free icons', 'open source icons', 'icon library', 'svg icons', 'react icons', 'vue icons', 'flutter icons', 'swiftui icons', 'jetpack compose icons', ...cats.map((c) => `${c.toLowerCase()} icons`)].join(', '),
       image: `${SITE}og-image.png` },
   ],
@@ -221,6 +222,7 @@ ${ABOUT.email ? `- Contact: ${ABOUT.email}\n` : ''}- About: ${SITE}about/
 - SVG files and helpers: \`npm install @icon-monks/core\`
 - MCP server for AI coding tools: \`npx -y -p @icon-monks/core icon-monks-mcp\`
 - Flutter: \`flutter pub add icon_monks\`
+- Figma: free library on Figma Community, ${FIGMA_URL}
 - SwiftUI: Swift Package Manager, ${REPO}
 - Android: \`implementation("com.github.designmonks-llc:icon-monks:v${version}")\` from JitPack
 

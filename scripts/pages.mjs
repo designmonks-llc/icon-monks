@@ -9,7 +9,7 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { NodeHtmlMarkdown } from 'node-html-markdown';
-import { header, HEADER_CSS, HEADER_JS, HEADER_THEME, STUDIO, STUDIO_LINK, CREDIT, ABOUT, PRODUCT_SAME_AS, orgLd, founderLd } from './chrome.mjs';
+import { header, HEADER_CSS, HEADER_JS, HEADER_THEME, STUDIO, STUDIO_LINK, CREDIT, ABOUT, FIGMA_URL, PRODUCT_SAME_AS, orgLd, founderLd } from './chrome.mjs';
 
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const pascal = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join('');
@@ -548,7 +548,7 @@ SOFTWARE.</code></pre>`,
     ['Source', `<a href="${REPO}">github.com/designmonks-llc/icon-monks</a>`],
     ...(ABOUT.email ? [['Contact', `<a href="mailto:${ABOUT.email}">${ABOUT.email}</a>`]] : []),
   ];
-  const elsewhere = [['GitHub', REPO], ['Product Hunt', PRODUCT_SAME_AS[1]], ['npm', PRODUCT_SAME_AS[2]], ['pub.dev', PRODUCT_SAME_AS[3]], ['Facebook', PRODUCT_SAME_AS[4]], ['Design Monks', STUDIO.url]];
+  const elsewhere = [['GitHub', REPO], ['Product Hunt', PRODUCT_SAME_AS[1]], ['npm', PRODUCT_SAME_AS[2]], ['pub.dev', PRODUCT_SAME_AS[3]], ['Facebook', PRODUCT_SAME_AS[4]], ['Figma Community', FIGMA_URL], ['Design Monks', STUDIO.url]];
   write('about/', page({
     path: 'about/', depth: 1,
     title: 'About Icon Monks: Free Open Source Icons by Design Monks',
@@ -562,7 +562,7 @@ SOFTWARE.</code></pre>`,
       about: { '@id': `${SITE}#org` }, mainEntity: { '@id': `${SITE}#org` }, dateModified: released,
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.lede', '#who p'] } },
       ORG, founderLd(SITE),
-      { '@type': 'SoftwareSourceCode', '@id': `${SITE}#code`, name: 'Icon Monks', url: SITE, codeRepository: REPO, license: 'https://opensource.org/licenses/MIT', version, dateModified: released, author: { '@id': `${SITE}#org` }, sameAs: PRODUCT_SAME_AS }],
+      { '@type': 'SoftwareSourceCode', '@id': `${SITE}#code`, name: 'Icon Monks', url: SITE, codeRepository: REPO, license: 'https://opensource.org/licenses/MIT', version, dateModified: released, author: { '@id': `${SITE}#org` }, sameAs: [...PRODUCT_SAME_AS, FIGMA_URL] }],
     body: (up) => `
   <h2>Icon Monks at a glance</h2>
   <table class="facts">${facts.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</table>
@@ -1044,7 +1044,7 @@ const PLATFORMS = [
     compare: true,
     faq: [['Are the SVGs optimized?', 'Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.'],
       ['Can I change the color?', 'Inline SVGs use currentColor and follow your CSS color. For <img> tags, pick a color in the icon browser and download a recolored file.'],
-      ['Can I use them in Figma?', 'Yes. Download the SVG or copy the markup from the icon browser and paste it onto your canvas.'],
+      ['Can I use them in Figma?', `Yes. Open the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>, or copy the SVG from the icon browser and paste it onto your canvas.`],
       ['Are the SVG icons free for commercial use?', 'Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.']] },
   // Five bundled fonts in icon_monks 0.4.3. Duotone is SVG-only, so this page must not list it as a Flutter weight.
   { path: 'flutter-icons/', short: 'Flutter icons', pkg: 'icon_monks', lang: 'Dart', install: 'flutter pub add icon_monks',
@@ -1378,23 +1378,25 @@ const FLATICON = { slug: 'flaticon', name: 'Flaticon', checked: '2026-11-15',
 const GUIDES = [
   { path: 'guides/use-icons-in-figma/', short: 'Icons in Figma', published: '2026-10-28', icons: ['figma-logo', 'copy', 'download', 'palette'],
     title: 'How to Use Free Icons in Figma, Sketch and Illustrator',
-    description: 'Copy or download any Icon Monks icon as SVG or PDF and use it in Figma, Sketch, Illustrator or Framer as an editable vector, in any of six weights.',
+    description: 'Open the free Icon Monks Figma library with 6,054 icons as components in six weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.',
     h1: 'How to use Icon Monks icons in Figma',
-    lede: 'The fastest way to get an Icon Monks icon into Figma is to copy its SVG from the icon browser and paste it onto the canvas. It arrives as one editable vector path in the weight, size and color you picked.',
+    lede: `The easiest way to use Icon Monks in Figma is the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>. It holds all 6,054 icons as components, and one Weight property switches each icon between thin, light, regular, bold, fill and duotone.`,
     steps: [
-      ['Find the icon', 'Open the icon browser at iconmonks.co and search by name or tag, or browse a category.'],
-      ['Pick a weight, size and color', 'Choose thin, light, regular, bold, fill or duotone, then set the size and color in the toolbar.'],
-      ['Copy the SVG', 'Select the icon and press Copy SVG in the detail panel.'],
-      ['Paste into Figma', 'Click the Figma canvas and paste. The icon becomes a vector layer you can resize, recolor and turn into a component.'],
+      ['Open the library', 'Go to the Icon Monks Icon Library on Figma Community and press Open in Figma. Figma adds an editable copy to your account.'],
+      ['Insert an icon', 'Search the Assets panel by name or tag and drag the icon onto the canvas. Tags are built in, so searching for delete also finds trash.'],
+      ['Pick a weight', 'Select the icon and choose a Weight in the right panel. The size and color you set stay the same.'],
+      ['Set size and color', 'Resize with the Scale tool (K) and change the color under Selection colors.'],
     ],
     sections: (up) => [
+      ['Use the icons in your other files', '<p>To reach the icons from every file, publish your copy as a team library if your Figma plan includes libraries, then turn it on from the Assets panel. Without libraries, copy an icon from your copy of the file and paste it where you need it.</p>'],
+      ['Paste a single icon as SVG', `<p>Need just one icon? Find it in the <a href="${up}">icon browser</a>, pick a weight, size and color, press Copy SVG and paste it onto the Figma canvas. It arrives as an editable vector layer.</p>`],
       ['Download instead of copying', `<p>Prefer files? In the detail panel download the icon as SVG or PDF and drag it onto the canvas. SVG and PDF stay sharp at any size; PNG and WebP exports go up to 1024 px for slides and documents. Each icon page, like the <a href="${up}icon/house/">house icon</a>, also links the SVG for every weight.</p>`],
       ['Sketch, Illustrator and Framer', '<p>The same SVG works everywhere: paste it into Sketch or Framer, or open the SVG or PDF file in Illustrator. Because every icon is one flat path with no strokes, it does not need outlining or flattening, and it looks exactly like the coded version your developers ship.</p>'],
-      ['Keep design and code in sync', `<p>Use the same icon name in design and code. The <code>house</code> icon you paste in Figma is <code>&lt;House /&gt;</code> in React, <code>IconMonks.house</code> in Flutter and <code>.house</code> in SwiftUI, so handoff needs no lookup table. See <a href="${up}getting-started/">Get started</a> for each platform.</p>`],
+      ['Keep design and code in sync', `<p>Use the same icon name in design and code. The <code>house</code> component in Figma is <code>&lt;House /&gt;</code> in React, <code>IconMonks.house</code> in Flutter and <code>.house</code> in SwiftUI, so handoff needs no lookup table. See <a href="${up}getting-started/">Get started</a> for each platform.</p>`],
     ],
     faq: [
-      ['Is there a Figma plugin for Icon Monks?', 'Not yet. Copy SVG from the icon browser and paste it into Figma; it takes a few seconds and keeps the vector editable.'],
-      ['Can I change the color after pasting into Figma?', 'Yes. The icon is a single filled path, so change its fill like any other vector layer.'],
+      ['Is there a Figma library for Icon Monks?', `Yes. The <a href="${FIGMA_URL}">Icon Monks Icon Library</a> is free on Figma Community, with 6,054 icons in six weights, 36,324 components in total. There is no separate plugin to install.`],
+      ['Can I change the color in Figma?', 'Yes. Select the icon and change its color under Selection colors. Icons are filled shapes, not strokes, so they recolor like any other vector layer.'],
       ['Do I need to credit Icon Monks in my designs?', 'No. The MIT license lets you use the icons in client and commercial work with no credit needed in your interface.'],
     ] },
   { path: 'guides/change-icon-color-and-size/', short: 'Color and size', published: '2026-10-28', icons: ['palette', 'arrows-out', 'paint-brush', 'sliders-horizontal'],
@@ -1547,7 +1549,7 @@ const GUIDES = [
         + '<tr><td>Is it consistent?</td><td>One grid and stroke system makes icons look like a set</td><td>One path per icon on a 256-unit grid, linted on every build</td></tr>'
         + '<tr><td>Is it maintained?</td><td>Frameworks change; you want fixes and new icons</td><td>Regular releases on GitHub, npm and pub.dev</td></tr></table>'],
       ['Match the library to your stack', '<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names.</p>'],
-      ['Where Icon Monks is not the best fit', '<p>There is no React Native package yet. You can render the SVG strings from <code>toSvg()</code> in <code>@icon-monks/core</code> with react-native-svg in the meantime. There is also no Figma plugin yet; copy SVG from the <a href="../../">icon browser</a> instead. If you need hand-drawn or 3D styles, a different set will suit you better.</p>'],
+      ['Where Icon Monks is not the best fit', '<p>There is no React Native package yet. You can render the SVG strings from <code>toSvg()</code> in <code>@icon-monks/core</code> with react-native-svg in the meantime. If you need hand-drawn or 3D styles, a different set will suit you better.</p>'],
       ['Test before you commit', '<p>List the 30 icons your product needs most, search for each one, and put them side by side at your real size, usually 20 or 24 px. Gaps and inconsistencies show up in minutes. Then check the license file in the repository, not just the website.</p>'],
     ],
     faq: [

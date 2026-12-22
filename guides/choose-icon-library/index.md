@@ -30,7 +30,7 @@ For React, Vue or Next.js, choose a library with typed components and per-icon m
 
 ## Where Icon Monks is not the best fit
 
-There is no React Native package yet. You can render the SVG strings from `toSvg()` in `@icon-monks/core` with react-native-svg in the meantime. There is also no Figma plugin yet; copy SVG from the [icon browser](https://www.iconmonks.co/) instead. If you need hand-drawn or 3D styles, a different set will suit you better.
+There is no React Native package yet. You can render the SVG strings from `toSvg()` in `@icon-monks/core` with react-native-svg in the meantime. If you need hand-drawn or 3D styles, a different set will suit you better.
 
 ## Test before you commit
 

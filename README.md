@@ -31,6 +31,8 @@ Icons are grouped into 31 categories: animals, arrows, brands, business, charts,
 | Android (Compose + VectorDrawable) | `com.github.designmonks-llc:icon-monks` (JitPack) | [![JitPack](https://jitpack.io/v/designmonks-llc/icon-monks.svg)](https://jitpack.io/#designmonks-llc/icon-monks) | [packages/android](packages/android) |
 | iOS / macOS / tvOS / watchOS (SwiftUI + UIKit) | Swift Package `IconMonks` | [![release](https://img.shields.io/github/v/release/designmonks-llc/icon-monks?label=)](https://github.com/designmonks-llc/icon-monks/releases) | [packages/swift](packages/swift) |
 
+Designing in Figma? Open the free [Icon Monks library on Figma Community](https://www.figma.com/community/file/1717134015882302138): every icon is a component with a Weight property.
+
 Browse, search and copy icons at **https://www.iconmonks.co/** (built from `docs/template.html` into `index.html`).
 
 ```jsx

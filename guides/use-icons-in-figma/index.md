@@ -1,6 +1,6 @@
 ---
 title: "How to Use Free Icons in Figma, Sketch and Illustrator"
-description: "Copy or download any Icon Monks icon as SVG or PDF and use it in Figma, Sketch, Illustrator or Framer as an editable vector, in any of six weights."
+description: "Open the free Icon Monks Figma library with 6,054 icons as components in six weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer."
 url: https://www.iconmonks.co/guides/use-icons-in-figma/
 ---
 
@@ -10,14 +10,22 @@ url: https://www.iconmonks.co/guides/use-icons-in-figma/
 
 # How to use Icon Monks icons in Figma
 
-The fastest way to get an Icon Monks icon into Figma is to copy its SVG from the icon browser and paste it onto the canvas. It arrives as one editable vector path in the weight, size and color you picked.
+The easiest way to use Icon Monks in Figma is the free [Icon Monks library on Figma Community](https://www.figma.com/community/file/1717134015882302138). It holds all 6,054 icons as components, and one Weight property switches each icon between thin, light, regular, bold, fill and duotone.
 
 ## Steps
 
-1. **Find the icon.** Open the icon browser at iconmonks.co and search by name or tag, or browse a category.
-2. **Pick a weight, size and color.** Choose thin, light, regular, bold, fill or duotone, then set the size and color in the toolbar.
-3. **Copy the SVG.** Select the icon and press Copy SVG in the detail panel.
-4. **Paste into Figma.** Click the Figma canvas and paste. The icon becomes a vector layer you can resize, recolor and turn into a component.
+1. **Open the library.** Go to the Icon Monks Icon Library on Figma Community and press Open in Figma. Figma adds an editable copy to your account.
+2. **Insert an icon.** Search the Assets panel by name or tag and drag the icon onto the canvas. Tags are built in, so searching for delete also finds trash.
+3. **Pick a weight.** Select the icon and choose a Weight in the right panel. The size and color you set stay the same.
+4. **Set size and color.** Resize with the Scale tool (K) and change the color under Selection colors.
+
+## Use the icons in your other files
+
+To reach the icons from every file, publish your copy as a team library if your Figma plan includes libraries, then turn it on from the Assets panel. Without libraries, copy an icon from your copy of the file and paste it where you need it.
+
+## Paste a single icon as SVG
+
+Need just one icon? Find it in the [icon browser](https://www.iconmonks.co/), pick a weight, size and color, press Copy SVG and paste it onto the Figma canvas. It arrives as an editable vector layer.
 
 ## Download instead of copying
 
@@ -29,17 +37,17 @@ The same SVG works everywhere: paste it into Sketch or Framer, or open the SVG o
 
 ## Keep design and code in sync
 
-Use the same icon name in design and code. The `house` icon you paste in Figma is `<House />` in React, `IconMonks.house` in Flutter and `.house` in SwiftUI, so handoff needs no lookup table. See [Get started](https://www.iconmonks.co/getting-started/) for each platform.
+Use the same icon name in design and code. The `house` component in Figma is `<House />` in React, `IconMonks.house` in Flutter and `.house` in SwiftUI, so handoff needs no lookup table. See [Get started](https://www.iconmonks.co/getting-started/) for each platform.
 
 ## Frequently asked questions
 
-### Is there a Figma plugin for Icon Monks?
+### Is there a Figma library for Icon Monks?
 
-Not yet. Copy SVG from the icon browser and paste it into Figma; it takes a few seconds and keeps the vector editable.
+Yes. The [Icon Monks Icon Library](https://www.figma.com/community/file/1717134015882302138) is free on Figma Community, with 6,054 icons in six weights, 36,324 components in total. There is no separate plugin to install.
 
-### Can I change the color after pasting into Figma?
+### Can I change the color in Figma?
 
-Yes. The icon is a single filled path, so change its fill like any other vector layer.
+Yes. Select the icon and change its color under Selection colors. Icons are filled shapes, not strokes, so they recolor like any other vector layer.
 
 ### Do I need to credit Icon Monks in my designs?
 

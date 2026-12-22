@@ -32,6 +32,7 @@ Search and download every icon in the icon browser at `https://www.iconmonks.co/
 - SVG files and helpers: `npm install @icon-monks/core`
 - MCP server for AI coding tools: `npx -y -p @icon-monks/core icon-monks-mcp`
 - Flutter: `flutter pub add icon_monks`
+- Figma: free library on Figma Community, https://www.figma.com/community/file/1717134015882302138
 - SwiftUI: Swift Package Manager, https://github.com/designmonks-llc/icon-monks
 - Android: `implementation("com.github.designmonks-llc:icon-monks:v0.4.3")` from JitPack
 
@@ -55,7 +56,7 @@ Search and download every icon in the icon browser at `https://www.iconmonks.co/
 
 ## Guides
 
-- [How to use Icon Monks icons in Figma](https://www.iconmonks.co/guides/use-icons-in-figma/): Copy or download any Icon Monks icon as SVG or PDF and use it in Figma, Sketch, Illustrator or Framer as an editable vector, in any of six weights.
+- [How to use Icon Monks icons in Figma](https://www.iconmonks.co/guides/use-icons-in-figma/): Open the free Icon Monks Figma library with 6,054 icons as components in six weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.
 - [How to change icon color and size](https://www.iconmonks.co/guides/change-icon-color-and-size/): Change the color and size of Icon Monks icons in React, Vue, web components, CSS icon fonts, inline SVG, Flutter, SwiftUI and Jetpack Compose, with code for each.
 - [SVG icons vs icon fonts: which should you use?](https://www.iconmonks.co/guides/svg-vs-icon-font/): SVG icons and icon fonts compared on color, duotone, accessibility, performance and setup, with a clear recommendation for each kind of project.
 - [How to choose an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/): Which icon weight to use where: stroke widths, best sizes and typical uses for thin, light, regular, bold, fill and duotone icons, with examples.
@@ -137,7 +138,7 @@ Yes. Icons draw in currentColor and scale as vectors, so they take the text colo
 
 ### Can I use the icons in Figma, Sketch or Illustrator?
 
-Yes. Pick an icon on this page and download it as SVG or PDF, or copy the SVG markup and paste it straight onto your canvas. PNG and WebP exports go up to 1024 px.
+Yes. For Figma, open the free [Icon Monks library on Figma Community](https://www.figma.com/community/file/1717134015882302138): every icon is a component with a Weight property. For Sketch, Illustrator and other tools, download any icon here as SVG or PDF, or copy the SVG markup and paste it onto your canvas. PNG and WebP exports go up to 1024 px.
 
 ### Will the packages make my app bigger?
 

@@ -15,7 +15,7 @@ Short, practical answers to the questions designers and developers ask most abou
 
 ## How to use Icon Monks icons in Figma
 
- Copy or download any Icon Monks icon as SVG or PDF and use it in Figma, Sketch, Illustrator or Framer as an editable vector, in any of six weights.
+ Open the free Icon Monks Figma library with 6,054 icons as components in six weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.
 
 [](https://www.iconmonks.co/guides/change-icon-color-and-size/): 
 
