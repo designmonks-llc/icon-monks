@@ -42,7 +42,7 @@ Duotone
 
 ## About the walmart logo icon
 
-Use it to stand for walmart, spark and retail. The regular weight is a single path made of 12 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for walmart, spark and retail. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “Walmart logo SVG”, “Walmart icon”, “Walmart symbol”, “spark”, “retail”, “supermarket”, “store” and “shopping”.
 

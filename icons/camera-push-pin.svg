@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="camera,pinned,pin,photo,picture">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="camera,pinned,pin,photo,picture">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M131 208 L48 208 A16 16 0 0 1 32 192 L32 88 A16 16 0 0 1 48 72 L80 72 L96 48 L160 48 L176 72 L208 72 A16 16 0 0 1 224 88 L224 142 A58 58 0 0 0 131 208 Z"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M190 157 L210 177 L206 181 L203 177 L191 191 L193 200 L167 174 L176 176 L190 164 L186 161 Z"/>
+    <path d="M175 192 L156 211"/>
     <path d="M131 208 L48 208 A16 16 0 0 1 32 192 L32 88 A16 16 0 0 1 48 72 L80 72 L96 48 L160 48 L176 72 L208 72 A16 16 0 0 1 224 88 L224 142"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
-    <path d="M174 194 L156 215"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="96" cy="132" r="28"/>

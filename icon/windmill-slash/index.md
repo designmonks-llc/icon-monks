@@ -42,7 +42,7 @@ Duotone
 
 ## About the windmill slash icon
 
-It is the crossed-out version of the windmill icon, for when it is off, blocked or unavailable, so it keeps the exact outline of the [windmill](https://www.iconmonks.co/icon/windmill/) icon. Use it to stand for windmill, off and disabled. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the crossed-out version of the windmill icon, for when it is off, blocked or unavailable, so it keeps the exact outline of the [windmill](https://www.iconmonks.co/icon/windmill/) icon. Use it to stand for windmill, off and disabled. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “off”, “disabled” and “hidden”.
 

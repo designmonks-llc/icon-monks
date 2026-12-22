@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Emoji" data-tags="smiley,ai,magic,smart">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Emoji" data-tags="smiley,ai,magic,smart">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M135 224 A95 95 0 0 1 61 61 A95 95 0 0 1 224 135 A63 63 0 0 0 135 224 Z"/>
-    <path d="M185 150 C186.94 172.35 195.9 181.27 219 185 C195.9 186.94 186.94 195.9 185 219 C181.27 195.9 172.35 186.94 150 185 C172.35 181.27 181.27 172.35 185 150 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M184 150 C187 173 196 182 219 184 C196 187 187 196 184 219 C182 196 173 187 150 184 C173 182 182 173 184 150 Z"/>
     <path d="M135 224 A95 95 0 0 1 61 61 A95 95 0 0 1 224 135"/>
-    <path d="M185 150 C186.94 172.35 195.9 181.27 219 185 C195.9 186.94 186.94 195.9 185 219 C181.27 195.9 172.35 186.94 150 185 C172.35 181.27 181.27 172.35 185 150 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M81 137 A40 40 0 0 0 145 137"/>

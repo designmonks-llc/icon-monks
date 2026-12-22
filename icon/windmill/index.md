@@ -42,7 +42,7 @@ Duotone
 
 ## About the windmill icon
 
-Use it to stand for farm, wind and energy. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with 1 variant for states and actions: [windmill slash](https://www.iconmonks.co/icon/windmill-slash/).
+Use it to stand for farm, wind and energy. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with 1 variant for states and actions: [windmill slash](https://www.iconmonks.co/icon/windmill-slash/).
 
 Also searched for as “farm”, “wind” and “energy”.
 

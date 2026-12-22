@@ -42,7 +42,7 @@ Duotone
 
 ## About the hand finger heart icon
 
-It is a finger heart variant of the hand icon, so it keeps the exact outline of the [hand](https://www.iconmonks.co/icon/hand/) icon. Use it to stand for finger heart, korean heart and love. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a finger heart variant of the hand icon, so it keeps the exact outline of the [hand](https://www.iconmonks.co/icon/hand/) icon. Use it to stand for finger heart, korean heart and love. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “like”, “favorite”, “love”, “finger heart”, “korean heart”, “gesture” and “kpop”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the music note push pin icon
 
-It is the music note icon with a pin, for pinned items, so it keeps the exact outline of the [music note](https://www.iconmonks.co/icon/music-note/) icon. Use it to stand for music note, pin and pinned. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the music note icon with a pin, for pinned items, so it keeps the exact outline of the [music note](https://www.iconmonks.co/icon/music-note/) icon. Use it to stand for music note, pin and pinned. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “music note” and “pinned”.
 

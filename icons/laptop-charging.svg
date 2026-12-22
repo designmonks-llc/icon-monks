@@ -6,6 +6,6 @@
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M132 168 L72 168 A16 16 0 0 1 56 152 L56 72 A16 16 0 0 1 72 56 L192 56 A16 16 0 0 1 208 72 L208 130"/>
     <path d="M32 196 L131 196"/>
-    <path d="M194 150 L166 190 L188 190 L182 218 L210 178 L188 178 Z"/>
+    <path data-solid="true" d="M194 150 L166 190 L188 190 L182 218 L210 178 L188 178 Z"/>
   </g>
 </svg>

@@ -42,7 +42,7 @@ Duotone
 
 ## About the microphone sparkle icon
 
-It is the microphone icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [microphone](https://www.iconmonks.co/icon/microphone/) icon. Use it to stand for ai microphone, voice assistant and voice input. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the microphone icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [microphone](https://www.iconmonks.co/icon/microphone/) icon. Use it to stand for ai microphone, voice assistant and voice input. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai microphone”, “voice assistant”, “voice input” and “speech recognition”.
 

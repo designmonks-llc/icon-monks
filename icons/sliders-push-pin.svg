@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="sliders,pinned,pin,adjustments,controls">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="sliders,pinned,pin,adjustments,controls">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <circle cx="160" cy="80" r="24"/>
     <circle cx="80" cy="176" r="24"/>
-    <path d="M200 146 L218 161 L209 166 L198 179 L197 203 L162 174 L186 168 L196 156 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M196 150 L218 172 L214 176 L210 172 L198 185 L200 195 L173 168 L183 170 L196 158 L192 154 Z"/>
+    <path d="M181 187 L161 207"/>
     <path d="M40 80 L136 80"/>
     <circle cx="160" cy="80" r="24"/>
     <path d="M184 80 L216 80"/>
     <path d="M40 176 L56 176"/>
     <circle cx="80" cy="176" r="24"/>
     <path d="M104 176 L125 176"/>
-    <path d="M200 146 L218 161 L209 166 L198 179 L197 203 L162 174 L186 168 L196 156 Z"/>
-    <path d="M180 189 L161 211"/>
   </g>
 </svg>

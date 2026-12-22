@@ -42,7 +42,7 @@ Duotone
 
 ## About the clock pencil icon
 
-It is the clock icon with a pencil, for editing, so it keeps the exact outline of the [clock](https://www.iconmonks.co/icon/clock/) icon. Use it to stand for clock, edit and write. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the clock icon with a pencil, for editing, so it keeps the exact outline of the [clock](https://www.iconmonks.co/icon/clock/) icon. Use it to stand for clock, edit and write. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “time”, “history”, “recent” and “hour”.
 

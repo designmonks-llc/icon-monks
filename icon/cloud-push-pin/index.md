@@ -42,7 +42,7 @@ Duotone
 
 ## About the cloud push pin icon
 
-It is the cloud icon with a pin, for pinned items, so it keeps the exact outline of the [cloud](https://www.iconmonks.co/icon/cloud/) icon. Use it to stand for cloud, pinned and pin. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the cloud icon with a pin, for pinned items, so it keeps the exact outline of the [cloud](https://www.iconmonks.co/icon/cloud/) icon. Use it to stand for cloud, pinned and pin. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “pinned”, “storage” and “online”.
 

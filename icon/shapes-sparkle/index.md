@@ -42,7 +42,7 @@ Duotone
 
 ## About the shapes sparkle icon
 
-It is the shapes icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [shapes](https://www.iconmonks.co/icon/shapes/) icon. Use it to stand for ai elements, generated shapes and design elements. The regular weight is a single path made of 8 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the shapes icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [shapes](https://www.iconmonks.co/icon/shapes/) icon. Use it to stand for ai elements, generated shapes and design elements. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai elements”, “generated shapes”, “design elements” and “ai design”.
 

@@ -5,7 +5,7 @@
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M56 176 V80 A18 18 0 0 1 92 80 V124 A18 18 0 0 1 128 124 A18 18 0 0 1 164 124 A18 18 0 0 1 200 124 V168 C200 200 176 224 144 224 H112 C80 224 56 204 56 176 Z"/>
-    <path d="M160 82 C146 74 136 64 136 54 A12 12 0 0 1 160 50 A12 12 0 0 1 184 54 C184 64 174 74 160 82 Z"/>
+    <path data-solid="true" d="M160 82 C146 74 136 64 136 54 A12 12 0 0 1 160 50 A12 12 0 0 1 184 54 C184 64 174 74 160 82 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M120 188 L84 116 A18 18 0 0 1 116 100 L152 172"/>

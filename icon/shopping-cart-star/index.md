@@ -42,7 +42,7 @@ Duotone
 
 ## About the shopping cart star icon
 
-It is the shopping cart icon with a star, for featured or rated items, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, favorite and starred. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the shopping cart icon with a star, for featured or rated items, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, favorite and starred. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “basket”, “checkout”, “shopping cart”, “starred” and “featured”.
 

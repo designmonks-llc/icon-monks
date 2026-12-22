@@ -42,7 +42,7 @@ Duotone
 
 ## About the wind turbine icon
 
-It is a turbine variant of the wind icon, so it keeps the exact outline of the [wind](https://www.iconmonks.co/icon/wind/) icon. Use it to stand for wind power, renewable and energy. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a turbine variant of the wind icon, so it keeps the exact outline of the [wind](https://www.iconmonks.co/icon/wind/) icon. Use it to stand for wind power, renewable and energy. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “wind power”, “renewable” and “energy”.
 

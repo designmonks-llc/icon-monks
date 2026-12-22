@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Editor" data-tags="pencil,fast,power,instant">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Editor" data-tags="pencil,fast,power,instant">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M34 200 L49 148 L152 45 L189 82 L86 185 Z"/>
-    <path d="M190 149 L158 190 L181 190 L175 219 L210 177 L187 177 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M197 152 L158 193 L182 193 L171 216 L210 175 L186 175 Z"/>
     <path d="M34 200 L49 148 L152 45 L189 82 L86 185 Z"/>
-    <path d="M190 149 L158 190 L181 190 L175 219 L210 177 L187 177 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M126 71 L163 108"/>

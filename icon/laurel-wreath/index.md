@@ -42,7 +42,7 @@ Duotone
 
 ## About the laurel wreath icon
 
-Use it to stand for laurel, wreath and award. The regular weight is a single path made of 10 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for laurel, wreath and award. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “award” and “victory”.
 

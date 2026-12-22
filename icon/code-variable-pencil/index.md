@@ -42,7 +42,7 @@ Duotone
 
 ## About the code variable pencil icon
 
-It is the code variable icon with a pencil, for editing, so it keeps the exact outline of the [code variable](https://www.iconmonks.co/icon/code-variable/) icon. Use it to stand for edit property, variable and attribute. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the code variable icon with a pencil, for editing, so it keeps the exact outline of the [code variable](https://www.iconmonks.co/icon/code-variable/) icon. Use it to stand for edit property, variable and attribute. The regular weight is a single path made of 4 shapes.
 
 Also searched for as “edit”, “write”, “compose”, “edit property” and “attribute”.
 

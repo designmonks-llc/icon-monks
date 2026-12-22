@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Education" data-tags="notes,journal,writing,study">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Education" data-tags="notes,journal,writing,study">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M134 224 H64 A16 16 0 0 1 48 208 V48 A16 16 0 0 1 64 32 H192 A16 16 0 0 1 208 48 V136 A58 58 0 0 0 134 224 Z"/>
-    <path d="M153 207 L175 202 L203 174 L186 157 L158 185 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M153 207 L159 185 L186 157 L203 174 L175 201 Z"/>
     <path d="M134 224 H64 A16 16 0 0 1 48 208 V48 A16 16 0 0 1 64 32 H192 A16 16 0 0 1 208 48 V136"/>
-    <path d="M153 207 L175 202 L203 174 L186 157 L158 185 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M88 32 L88 224"/>

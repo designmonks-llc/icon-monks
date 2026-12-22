@@ -42,7 +42,7 @@ Duotone
 
 ## About the basket push pin icon
 
-It is the basket icon with a pin, for pinned items, so it keeps the exact outline of the [basket](https://www.iconmonks.co/icon/basket/) icon. Use it to stand for basket, pinned and pin. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the basket icon with a pin, for pinned items, so it keeps the exact outline of the [basket](https://www.iconmonks.co/icon/basket/) icon. Use it to stand for basket, pinned and pin. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “pinned”, “shopping” and “cart”.
 

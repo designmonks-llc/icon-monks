@@ -45,7 +45,8 @@ BADGES = {
     'warning': ['M188 160 V186', ('circle', 188, 212, 12)],
     'question': ['M174 170 A14 14 0 1 1 192 183 C189 185 188 187 188 188', ('circle', 188, 212, 12)],
     'heart': ['M188 214 C174 206 160 194 160 180 A14 14 0 0 1 188 174 A14 14 0 0 1 216 180 C216 194 202 206 188 214 Z'],
-    'star': ['M188 162 L196 181 L217 183 L200 196 L206 216 L188 205 L170 216 L176 196 L159 183 L180 181 Z'],
+    # A star is too small to keep its inside open at badge size, so it is solid in every weight (data-solid).
+    'star': [('solid', 'M188 160 L197 180 L218 182 L202 196 L207 216 L188 205 L169 216 L174 196 L158 182 L179 180 Z')],
     'gear': ['M182 161 L194 161 L195 169 L201 173 L208 169 L215 180 L208 184 L208 192 L215 196 L208 207 L201 203 L195 207 L194 215 L182 215 L181 207 L175 203 L168 207 L161 196 L168 192 L168 184 L161 180 L168 169 L175 173 L181 169 Z'],
     'magnifying-glass': [('circle', 182, 182, 18), 'M196 196 L214 214'],
     'arrow-up': ['M188 214 V162', 'M166 184 L188 162 L210 184'],
@@ -293,7 +294,8 @@ def badge_of(name, folder):
 
 
 def badge_elements(mod):
-    return [('circle', m[1], m[2], m[3]) if isinstance(m, tuple) else ('path', m) for m in BADGES[mod]]
+    return [m if isinstance(m, tuple) and m[0] == 'solid' else ('circle', m[1], m[2], m[3]) if isinstance(m, tuple)
+            else ('path', m) for m in BADGES[mod]]
 
 
 def bad_badge(path, name, roles, root):
@@ -301,7 +303,7 @@ def bad_badge(path, name, roles, root):
     if mod is None or root.get('data-badge') == 'custom':
         return bool(roles['badge'])
     els = [('circle', float(e.get('cx')), float(e.get('cy')), float(e.get('r'))) if e.tag == NS + 'circle'
-           else ('path', e.get('d')) for e in roles['badge']]
+           else ('solid', e.get('d')) if e.get('data-solid') == 'true' else ('path', e.get('d')) for e in roles['badge']]
     if els != badge_elements(mod):
         return True
     body = lambda s: s[s.index('>') + 1:s.rindex('</svg>')]
@@ -339,7 +341,7 @@ def check(path):
             if d and misses_extremes(d):
                 found.add('extremes')
             points += p
-            if role in ('line', 'detail'):
+            if role in ('line', 'detail') and el.get('data-solid') != 'true':  # solid marks fill in every weight
                 closed = closed or shut
             if any(v != round(v) for xy in anchors for v in xy):
                 found.add('off-grid')

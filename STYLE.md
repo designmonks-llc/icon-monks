@@ -62,7 +62,10 @@ Icon Monks uses the same construction as Phosphor, so the two sets sit together 
    drawn around (188, 188). The build clears a round corner (radius 52) around it in every weight and drops base
    pieces left inside that corner. When the modifier is drawn into the icon instead (a lock inside a file, an arrow
    inside a cloud, a hand holding a heart), mark the variant `data-badge="custom"`. `scripts/batches/200_badges.py`
-   rebuilds every badge variant from its base.
+   rebuilds every badge variant from its base. A small mark with an inside (the star badge, and the lightning,
+   sparkle, pencil and push-pin marks drawn in the corner of custom variants) is too small to keep that inside
+   open, so it is a solid shape in every weight: give its path `data-solid="true"` and the build fills it and
+   rounds it with a half-width stroke. Use the same for any small closed part that closes up in bold.
 
 ## Adding icons
 
@@ -71,7 +74,8 @@ Icon Monks uses the same construction as Phosphor, so the two sets sit together 
 2. Run `python3 scripts/lint.py <names>` and fix everything it reports. Then run `python3 scripts/audit.py`: it
    measures size, centring and corner radii across the whole set and should list nothing new.
 3. Render a sheet: `python3 scripts/preview.py out.png <names>`. Check the 16 px column. If you can't tell what an
-   icon is at 16 px, remove detail.
+   icon is at 16 px, remove detail. Check Bold too: an opening that is open in Regular must stay open in Bold, so
+   keep about 40 units between the centrelines of strokes that face each other across a gap.
 4. Run `npm run build`.
 
 Every rule is a hard failure. `scripts/lint-baseline.json` lists only the icons waiting to be redrawn

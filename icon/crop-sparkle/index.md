@@ -42,7 +42,7 @@ Duotone
 
 ## About the crop sparkle icon
 
-It is the crop icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [crop](https://www.iconmonks.co/icon/crop/) icon. Use it to stand for ai crop, smart crop and auto crop. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the crop icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [crop](https://www.iconmonks.co/icon/crop/) icon. Use it to stand for ai crop, smart crop and auto crop. The regular weight is a single path made of 3 shapes.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai crop”, “smart crop”, “auto crop” and “trim”.
 

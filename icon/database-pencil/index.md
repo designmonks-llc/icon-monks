@@ -42,7 +42,7 @@ Duotone
 
 ## About the database pencil icon
 
-It is the database icon with a pencil, for editing, so it keeps the exact outline of the [database](https://www.iconmonks.co/icon/database/) icon. Use it to stand for database, edit and write. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the database icon with a pencil, for editing, so it keeps the exact outline of the [database](https://www.iconmonks.co/icon/database/) icon. Use it to stand for database, edit and write. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “storage” and “data”.
 

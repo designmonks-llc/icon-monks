@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Files" data-tags="folder,pin,pinned">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Files" data-tags="folder,pin,pinned">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M125 208 L48 208 A16 16 0 0 1 32 192 L32 72 A16 16 0 0 1 48 56 L96 56 L120 80 L208 80 A16 16 0 0 1 224 96 L224 134 A64 64 0 0 0 125 208 Z"/>
-    <path d="M194 151 L212 166 L203 172 L193 184 L191 209 L156 179 L180 174 L191 161 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M190 156 L212 177 L208 181 L204 177 L192 191 L194 201 L167 173 L177 175 L190 163 L186 159 Z"/>
+    <path d="M175 193 L155 212"/>
     <path d="M125 208 L48 208 A16 16 0 0 1 32 192 L32 72 A16 16 0 0 1 48 56 L96 56 L120 80 L208 80 A16 16 0 0 1 224 96 L224 134"/>
-    <path d="M194 151 L212 166 L203 172 L193 184 L191 209 L156 179 L180 174 L191 161 Z"/>
-    <path d="M174 194 L155 217"/>
   </g>
 </svg>

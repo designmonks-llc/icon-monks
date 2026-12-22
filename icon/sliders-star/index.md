@@ -42,7 +42,7 @@ Duotone
 
 ## About the sliders star icon
 
-It is the sliders icon with a star, for featured or rated items, so it keeps the exact outline of the [sliders](https://www.iconmonks.co/icon/sliders/) icon. Use it to stand for sliders, favorite and starred. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the sliders icon with a star, for featured or rated items, so it keeps the exact outline of the [sliders](https://www.iconmonks.co/icon/sliders/) icon. Use it to stand for sliders, favorite and starred. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “starred”, “adjustments” and “controls”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the device mobile lightning icon
 
-It is the device mobile icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [device mobile](https://www.iconmonks.co/icon/device-mobile/) icon. Use it to stand for device mobile, fast and power. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the device mobile icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [device mobile](https://www.iconmonks.co/icon/device-mobile/) icon. Use it to stand for device mobile, fast and power. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “device mobile”, “fast”, “power”, “phone” and “smartphone”.
 

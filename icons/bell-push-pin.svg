@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Communication" data-tags="bell,pinned,pin,notification,alert">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Communication" data-tags="bell,pinned,pin,notification,alert">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M126 184 L48 184 C64 168 72 144 72 112 A56 56 0 0 1 184 112 C184 116.85 184.63 121.52 185 126 A58 58 0 0 0 126 184 Z"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M190 157 L210 177 L206 181 L203 177 L191 191 L193 200 L167 174 L176 176 L190 164 L186 161 Z"/>
+    <path d="M175 192 L156 211"/>
     <path d="M126 184 L48 184 C64 168 72 144 72 112 A56 56 0 0 1 184 112 C184 116.85 184.63 121.52 185 126"/>
     <path d="M128 40 L128 56"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
-    <path d="M174 194 L156 215"/>
   </g>
 </svg>

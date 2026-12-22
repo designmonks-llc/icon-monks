@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="basket,pinned,pin,shopping,cart">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="basket,pinned,pin,shopping,cart">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M48 104 L208 104 L204 123 A64 64 0 0 0 125 208 L68 208 Z"/>
-    <path d="M200 146 L218 161 L209 166 L198 179 L197 203 L162 174 L186 168 L196 156 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M196 150 L218 172 L214 176 L210 172 L198 185 L200 195 L173 168 L183 170 L196 158 L192 154 Z"/>
+    <path d="M181 187 L161 207"/>
     <path d="M125 208 L68 208 L48 104"/>
     <path d="M208 104 L204 123"/>
     <path d="M32 104 L224 104"/>
     <path d="M72 104 A56 56 0 0 1 184 104"/>
-    <path d="M200 146 L218 161 L209 166 L198 179 L197 203 L162 174 L186 168 L196 156 Z"/>
-    <path d="M180 189 L161 211"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M104 136 L108 176"/>

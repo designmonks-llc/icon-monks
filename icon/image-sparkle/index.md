@@ -42,7 +42,7 @@ Duotone
 
 ## About the image sparkle icon
 
-It is the image icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [image](https://www.iconmonks.co/icon/image/) icon. Use it to stand for ai image, generate image and photo. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the image icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [image](https://www.iconmonks.co/icon/image/) icon. Use it to stand for ai image, generate image and photo. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “photo”, “picture”, “gallery” and “ai image”.
 

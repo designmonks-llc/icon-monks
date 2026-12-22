@@ -42,7 +42,7 @@ Duotone
 
 ## About the envelope star icon
 
-It is the envelope icon with a star, for featured or rated items, so it keeps the exact outline of the [envelope](https://www.iconmonks.co/icon/envelope/) icon. Use it to stand for starred mail, important and envelope. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the envelope icon with a star, for featured or rated items, so it keeps the exact outline of the [envelope](https://www.iconmonks.co/icon/envelope/) icon. Use it to stand for starred mail, important and envelope. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “mail”, “email”, “letter”, “message”, “favorite”, “rating”, “bookmark” and “starred mail”.
 

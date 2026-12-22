@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Communication" data-tags="envelope,ai,magic,mail,email">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Communication" data-tags="envelope,ai,magic,mail,email">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M224 134 V72 A16 16 0 0 0 208 56 H48 A16 16 0 0 0 32 72 V184 A16 16 0 0 0 48 200 H122 A64 64 0 0 1 224 134 Z"/>
-    <path d="M184 149 C186.88 172.04 195.96 181.12 219 184 C195.96 186.88 186.88 195.96 184 219 C181.12 195.96 172.04 186.88 149 184 C172.04 181.12 181.12 172.04 184 149 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M184 149 C186 172 196 182 219 184 C196 186 186 196 184 219 C182 196 172 186 149 184 C172 182 182 172 184 149 Z"/>
     <path d="M224 134 V72 A16 16 0 0 0 208 56 H48 A16 16 0 0 0 32 72 V184 A16 16 0 0 0 48 200 H122"/>
-    <path d="M184 149 C186.88 172.04 195.96 181.12 219 184 C195.96 186.88 186.88 195.96 184 219 C181.12 195.96 172.04 186.88 149 184 C172.04 181.12 181.12 172.04 184 149 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M48 76 L128 140 L208 76"/>

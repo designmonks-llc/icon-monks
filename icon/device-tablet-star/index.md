@@ -42,7 +42,7 @@ Duotone
 
 ## About the device tablet star icon
 
-It is the device tablet icon with a star, for featured or rated items, so it keeps the exact outline of the [device tablet](https://www.iconmonks.co/icon/device-tablet/) icon. Use it to stand for device tablet, favorite and starred. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the device tablet icon with a star, for featured or rated items, so it keeps the exact outline of the [device tablet](https://www.iconmonks.co/icon/device-tablet/) icon. Use it to stand for device tablet, favorite and starred. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “device tablet”, “starred” and “ipad”.
 

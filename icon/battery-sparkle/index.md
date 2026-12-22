@@ -42,7 +42,7 @@ Duotone
 
 ## About the battery sparkle icon
 
-It is the battery icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [battery](https://www.iconmonks.co/icon/battery/) icon. Use it to stand for battery, ai and magic. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the battery icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [battery](https://www.iconmonks.co/icon/battery/) icon. Use it to stand for battery, ai and magic. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai”, “power” and “charge”.
 

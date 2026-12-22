@@ -42,7 +42,7 @@ Duotone
 
 ## About the smiley pencil icon
 
-It is the smiley icon with a pencil, for editing, so it keeps the exact outline of the [smiley](https://www.iconmonks.co/icon/smiley/) icon. Use it to stand for smiley, edit and write. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the smiley icon with a pencil, for editing, so it keeps the exact outline of the [smiley](https://www.iconmonks.co/icon/smiley/) icon. Use it to stand for smiley, edit and write. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write” and “compose”.
 

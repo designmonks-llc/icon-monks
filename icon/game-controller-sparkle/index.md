@@ -42,7 +42,7 @@ Duotone
 
 ## About the game controller sparkle icon
 
-It is the game controller icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [game controller](https://www.iconmonks.co/icon/game-controller/) icon. Use it to stand for ai game, ai gaming and game generation. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the game controller icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [game controller](https://www.iconmonks.co/icon/game-controller/) icon. Use it to stand for ai game, ai gaming and game generation. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai game”, “ai gaming”, “game generation” and “gamepad”.
 

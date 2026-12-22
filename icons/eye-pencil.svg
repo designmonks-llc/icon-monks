@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="eye,edit,write,view,visible">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="eye,edit,write,view,visible">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M132 179 C130.13 178.73 128.05 178.8 126 179 C97.2 178.8 61.2 164.4 32 114 C61.2 63.6 97.2 49.2 126 49 C154.8 49.2 190.8 63.6 220 114 C216.91 118.71 214.15 123.11 211 127 A60 60 0 0 0 132 179 Z"/>
-    <path d="M162 214 L168 192 L200 160 L214 174 L182 206 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M162 213 L168 190 L197 161 L214 178 L185 207 Z"/>
     <path d="M132 179 C130.13 178.73 128.05 178.8 126 179 C97.2 178.8 61.2 164.4 32 114 C61.2 63.6 97.2 49.2 126 49 C154.8 49.2 190.8 63.6 220 114 C216.91 118.71 214.15 123.11 211 127"/>
-    <path d="M162 214 L168 192 L200 160 L214 174 L182 206 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="126" cy="114" r="32"/>

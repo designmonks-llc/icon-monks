@@ -42,7 +42,7 @@ Duotone
 
 ## About the house sparkle icon
 
-It is the house icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [house](https://www.iconmonks.co/icon/house/) icon. Use it to stand for house, ai and magic. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the house icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [house](https://www.iconmonks.co/icon/house/) icon. Use it to stand for house, ai and magic. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “home”, “homepage”, “dashboard” and “ai”.
 

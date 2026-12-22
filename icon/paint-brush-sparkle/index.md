@@ -42,7 +42,7 @@ Duotone
 
 ## About the paint brush sparkle icon
 
-It is the paint brush icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [paint brush](https://www.iconmonks.co/icon/paint-brush/) icon. Use it to stand for ai art, generative art and ai drawing. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the paint brush icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [paint brush](https://www.iconmonks.co/icon/paint-brush/) icon. Use it to stand for ai art, generative art and ai drawing. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai art”, “generative art”, “ai drawing” and “image generation”.
 

@@ -42,7 +42,7 @@ Duotone
 
 ## About the funnel pencil icon
 
-It is the funnel icon with a pencil, for editing, so it keeps the exact outline of the [funnel](https://www.iconmonks.co/icon/funnel/) icon. Use it to stand for funnel, edit and write. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the funnel icon with a pencil, for editing, so it keeps the exact outline of the [funnel](https://www.iconmonks.co/icon/funnel/) icon. Use it to stand for funnel, edit and write. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write” and “compose”.
 

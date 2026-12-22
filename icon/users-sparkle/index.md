@@ -42,7 +42,7 @@ Duotone
 
 ## About the users sparkle icon
 
-It is the users icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [users](https://www.iconmonks.co/icon/users/) icon. Use it to stand for ai co-editing, collaboration and human and ai. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the users icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [users](https://www.iconmonks.co/icon/users/) icon. Use it to stand for ai co-editing, collaboration and human and ai. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai co-editing”, “collaboration”, “human and ai” and “co-pilot”.
 

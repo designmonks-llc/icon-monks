@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Home" data-tags="house,ai,magic,smart">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Home" data-tags="house,ai,magic,smart">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M129 208 L48 208 L48 112 L128 44 L208 112 L208 129 A60 60 0 0 0 129 208 Z"/>
-    <path d="M184 144 C187.26 170.5 197.32 180.56 224 184 C197.32 187.27 187.26 197.33 184 224 C180.55 197.33 170.49 187.27 144 184 C170.49 180.56 180.55 170.5 184 144 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M184 144 C187 171 197 181 224 184 C197 187 187 197 184 224 C181 197 171 187 144 184 C171 181 181 171 184 144 Z"/>
     <path d="M48 112 L48 208 L129 208"/>
     <path d="M32 124 L128 40 L224 124"/>
-    <path d="M184 144 C187.26 170.5 197.32 180.56 224 184 C197.32 187.27 187.26 197.33 184 224 C180.55 197.33 170.49 187.27 144 184 C170.49 180.56 180.55 170.5 184 144 Z"/>
   </g>
 </svg>

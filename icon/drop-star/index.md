@@ -42,7 +42,7 @@ Duotone
 
 ## About the drop star icon
 
-It is the drop icon with a star, for featured or rated items, so it keeps the exact outline of the [drop](https://www.iconmonks.co/icon/drop/) icon. Use it to stand for drop, favorite and starred. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the drop icon with a star, for featured or rated items, so it keeps the exact outline of the [drop](https://www.iconmonks.co/icon/drop/) icon. Use it to stand for drop, favorite and starred. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “starred”, “water” and “liquid”.
 

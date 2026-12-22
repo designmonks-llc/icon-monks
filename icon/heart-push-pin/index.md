@@ -42,7 +42,7 @@ Duotone
 
 ## About the heart push pin icon
 
-It is the heart icon with a pin, for pinned items, so it keeps the exact outline of the [heart](https://www.iconmonks.co/icon/heart/) icon. Use it to stand for heart, pin and pinned. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the heart icon with a pin, for pinned items, so it keeps the exact outline of the [heart](https://www.iconmonks.co/icon/heart/) icon. Use it to stand for heart, pin and pinned. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “like”, “favorite”, “love” and “pinned”.
 

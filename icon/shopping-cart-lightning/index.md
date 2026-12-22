@@ -42,7 +42,7 @@ Duotone
 
 ## About the shopping cart lightning icon
 
-It is the shopping cart icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, fast and power. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the shopping cart icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, fast and power. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “basket”, “checkout”, “shopping cart”, “fast”, “power” and “instant”.
 

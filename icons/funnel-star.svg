@@ -1,10 +1,9 @@
 <svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="funnel,favorite,starred,featured">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M32 37 L186 37 L128 107 L128 158 L90 177 L90 107 Z"/>
-    <path d="M184 143 L193 166 L218 168 L199 184 L205 208 L184 195 L163 208 L169 184 L150 168 L175 166 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M184 144 L194 166 L218 169 L200 185 L206 207 L184 195 L162 207 L168 185 L150 169 L174 166 Z"/>
     <path d="M32 37 L186 37 L128 107 L128 158 L90 177 L90 107 Z"/>
-    <path d="M184 143 L193 166 L218 168 L199 184 L205 208 L184 195 L163 208 L169 184 L150 168 L175 166 Z"/>
   </g>
 </svg>

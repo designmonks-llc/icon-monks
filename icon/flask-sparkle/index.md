@@ -42,7 +42,7 @@ Duotone
 
 ## About the flask sparkle icon
 
-It is the flask icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [flask](https://www.iconmonks.co/icon/flask/) icon. Use it to stand for ai chemistry, ai science and lab. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the flask icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [flask](https://www.iconmonks.co/icon/flask/) icon. Use it to stand for ai chemistry, ai science and lab. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai chemistry”, “ai science”, “lab” and “experiment”.
 

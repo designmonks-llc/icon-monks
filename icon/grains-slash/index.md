@@ -42,7 +42,7 @@ Duotone
 
 ## About the grains slash icon
 
-It is the crossed-out version of the grains icon, for when it is off, blocked or unavailable, so it keeps the exact outline of the [grains](https://www.iconmonks.co/icon/grains/) icon. Use it to stand for gluten free, no wheat and allergy. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the crossed-out version of the grains icon, for when it is off, blocked or unavailable, so it keeps the exact outline of the [grains](https://www.iconmonks.co/icon/grains/) icon. Use it to stand for gluten free, no wheat and allergy. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “gluten free”, “no wheat” and “allergy”.
 

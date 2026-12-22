@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="gear,ai,magic,smart">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="gear,ai,magic,smart">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M125 196 L103 196 L99 177 A63 63 0 0 1 85 171 L69 181 L51 163 L61 147 A63 63 0 0 1 55 133 L36 129 L36 103 L55 99 A63 63 0 0 1 61 85 L51 69 L69 51 L85 61 A63 63 0 0 1 99 55 L103 36 L129 36 L133 55 A63 63 0 0 1 147 61 L163 51 L181 69 L171 85 A63 63 0 0 1 177 99 L196 103 L196 125 A60 60 0 0 0 125 196 Z"/>
-    <path d="M184 144 C187.36 170.88 197.12 180.64 224 184 C197.12 187.36 187.36 197.12 184 224 C180.64 197.12 170.88 187.36 144 184 C170.88 180.64 180.64 170.88 184 144 Z"/>
   </g>
   <g data-role="hole" fill="none">
     <circle cx="116" cy="116" r="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M184 144 C187 171 197 181 224 184 C197 187 187 197 184 224 C181 197 171 187 144 184 C171 181 181 171 184 144 Z"/>
     <path d="M125 196 L103 196 L99 177 A63 63 0 0 1 85 171 L69 181 L51 163 L61 147 A63 63 0 0 1 55 133 L36 129 L36 103 L55 99 A63 63 0 0 1 61 85 L51 69 L69 51 L85 61 A63 63 0 0 1 99 55 L103 36 L129 36 L133 55 A63 63 0 0 1 147 61 L163 51 L181 69 L171 85 A63 63 0 0 1 177 99 L196 103 L196 125"/>
     <circle cx="116" cy="116" r="24"/>
-    <path d="M184 144 C187.36 170.88 197.12 180.64 224 184 C197.12 187.36 187.36 197.12 184 224 C180.64 197.12 170.88 187.36 144 184 C170.88 180.64 180.64 170.88 184 144 Z"/>
   </g>
 </svg>

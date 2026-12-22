@@ -42,7 +42,7 @@ Duotone
 
 ## About the cpu lightning icon
 
-It is the cpu icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [cpu](https://www.iconmonks.co/icon/cpu/) icon. Use it to stand for cpu power, processor and charging. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the cpu icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [cpu](https://www.iconmonks.co/icon/cpu/) icon. Use it to stand for cpu power, processor and charging. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “cpu power”, “processor”, “charging”, “performance”, “boost” and “chip”.
 

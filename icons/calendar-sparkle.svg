@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Time" data-tags="ai calendar,smart scheduling,planner,schedule,appointment,sparkle">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Time" data-tags="ai calendar,smart scheduling,planner,schedule,appointment,sparkle">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M133 216 H56 A16 16 0 0 1 40 200 V64 A16 16 0 0 1 56 48 H200 A16 16 0 0 1 216 64 V133 A60 60 0 0 0 133 216 Z"/>
-    <path d="M184 144 C187.33 170.67 197.33 180.67 224 184 C197.33 187.33 187.33 197.33 184 224 C180.67 197.33 170.67 187.33 144 184 C170.67 180.67 180.67 170.67 184 144 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M184 144 C187 171 197 181 224 184 C197 187 187 197 184 224 C181 197 171 187 144 184 C171 181 181 171 184 144 Z"/>
     <path d="M133 216 H56 A16 16 0 0 1 40 200 V64 A16 16 0 0 1 56 48 H200 A16 16 0 0 1 216 64 V133"/>
     <path d="M88 32 L88 72"/>
     <path d="M168 32 L168 72"/>
-    <path d="M184 144 C187.33 170.67 197.33 180.67 224 184 C197.33 187.33 187.33 197.33 184 224 C180.67 197.33 170.67 187.33 144 184 C170.67 180.67 180.67 170.67 184 144 Z"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M40 104 L216 104"/>

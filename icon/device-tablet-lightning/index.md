@@ -42,7 +42,7 @@ Duotone
 
 ## About the device tablet lightning icon
 
-It is the device tablet icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [device tablet](https://www.iconmonks.co/icon/device-tablet/) icon. Use it to stand for device tablet, fast and power. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the device tablet icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [device tablet](https://www.iconmonks.co/icon/device-tablet/) icon. Use it to stand for device tablet, fast and power. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “device tablet”, “fast”, “power” and “ipad”.
 

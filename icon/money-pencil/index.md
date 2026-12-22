@@ -42,7 +42,7 @@ Duotone
 
 ## About the money pencil icon
 
-It is the money icon with a pencil, for editing, so it keeps the exact outline of the [money](https://www.iconmonks.co/icon/money/) icon. Use it to stand for money, edit and write. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the money icon with a pencil, for editing, so it keeps the exact outline of the [money](https://www.iconmonks.co/icon/money/) icon. Use it to stand for money, edit and write. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write” and “compose”.
 

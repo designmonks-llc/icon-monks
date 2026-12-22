@@ -42,7 +42,7 @@ Duotone
 
 ## About the bookmark star icon
 
-It is the bookmark icon with a star, for featured or rated items, so it keeps the exact outline of the [bookmark](https://www.iconmonks.co/icon/bookmark/) icon. Use it to stand for bookmark, favorite and star. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the bookmark icon with a star, for featured or rated items, so it keeps the exact outline of the [bookmark](https://www.iconmonks.co/icon/bookmark/) icon. Use it to stand for bookmark, favorite and star. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating” and “starred”.
 

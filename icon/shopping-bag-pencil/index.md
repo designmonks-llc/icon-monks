@@ -42,7 +42,7 @@ Duotone
 
 ## About the shopping bag pencil icon
 
-It is the shopping bag icon with a pencil, for editing, so it keeps the exact outline of the [shopping bag](https://www.iconmonks.co/icon/shopping-bag/) icon. Use it to stand for shopping bag, edit and write. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the shopping bag icon with a pencil, for editing, so it keeps the exact outline of the [shopping bag](https://www.iconmonks.co/icon/shopping-bag/) icon. Use it to stand for shopping bag, edit and write. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose” and “shopping bag”.
 

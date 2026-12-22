@@ -42,7 +42,7 @@ Duotone
 
 ## About the t shirt sparkle icon
 
-It is the t shirt icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [t shirt](https://www.iconmonks.co/icon/t-shirt/) icon. Use it to stand for ai fashion, virtual try-on and ai clothes. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the t shirt icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [t shirt](https://www.iconmonks.co/icon/t-shirt/) icon. Use it to stand for ai fashion, virtual try-on and ai clothes. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai fashion”, “virtual try-on”, “ai clothes” and “outfit”.
 

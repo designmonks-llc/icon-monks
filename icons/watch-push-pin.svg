@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="watch,pinned,pin,smartwatch,wearable">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="watch,pinned,pin,smartwatch,wearable">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M160 131 A64 64 0 1 0 126 185 A58 58 0 0 1 160 131 Z"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M190 157 L210 177 L206 181 L203 177 L191 191 L193 200 L167 174 L176 176 L190 164 L186 161 Z"/>
+    <path d="M175 192 L156 211"/>
     <path d="M160 131 A64 64 0 1 0 126 185"/>
     <path d="M64 73 L72 32 L120 32 L128 73"/>
     <path d="M64 183 L72 224 L120 224 L126 191"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
-    <path d="M174 194 L156 215"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M96 100 L96 128 L116 140"/>

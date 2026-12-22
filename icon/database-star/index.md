@@ -42,7 +42,7 @@ Duotone
 
 ## About the database star icon
 
-It is the database icon with a star, for featured or rated items, so it keeps the exact outline of the [database](https://www.iconmonks.co/icon/database/) icon. Use it to stand for favourite database, starred and data. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the database icon with a star, for featured or rated items, so it keeps the exact outline of the [database](https://www.iconmonks.co/icon/database/) icon. Use it to stand for favourite database, starred and data. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “favourite database”, “starred” and “data”.
 

@@ -7,8 +7,8 @@
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="88" cy="88" r="14"/>
-    <path d="M128 120 H146 A12 12 0 0 1 146 144 H128 M146 144 H150 A12 12 0 0 1 150 168 H128 V120"/>
-    <path d="M140 110 L140 120"/>
-    <path d="M140 168 L140 178"/>
+    <path d="M124 108 H148 A18 18 0 0 1 148 144 H124 M148 144 H152 A18 18 0 0 1 152 180 H124 V108"/>
+    <path d="M140 96 L140 108"/>
+    <path d="M140 180 L140 192"/>
   </g>
 </svg>

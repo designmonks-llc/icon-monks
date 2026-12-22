@@ -42,7 +42,7 @@ Duotone
 
 ## About the chat pencil icon
 
-It is the chat icon with a pencil, for editing, so it keeps the exact outline of the [chat](https://www.iconmonks.co/icon/chat/) icon. Use it to stand for chat, edit and write. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the chat icon with a pencil, for editing, so it keeps the exact outline of the [chat](https://www.iconmonks.co/icon/chat/) icon. Use it to stand for chat, edit and write. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “message”, “conversation”, “comment” and “speech bubble”.
 

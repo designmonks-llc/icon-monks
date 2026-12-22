@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="eye,pinned,pin,view,visible">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="eye,pinned,pin,view,visible">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M131 178 C129.12 178.36 127.06 178.43 125 178 C96.44 178.43 60.71 164.14 32 114 C60.71 64.1 96.44 49.81 125 50 C153.61 49.81 189.33 64.1 218 114 C215.25 118.8 212.51 123.16 210 127 A59.55 59.55 0 0 0 131 178 Z"/>
-    <path d="M207 146 L224 161 L215 166 L205 178 L204 203 L169 174 L192 168 L203 155 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M202 150 L224 172 L220 176 L216 172 L204 185 L206 195 L179 168 L189 170 L202 158 L198 154 Z"/>
+    <path d="M187 187 L167 207"/>
     <path d="M131 178 C129.12 178.36 127.06 178.43 125 178 C96.44 178.43 60.71 164.14 32 114 C60.71 64.1 96.44 49.81 125 50 C153.61 49.81 189.33 64.1 218 114 C215.25 118.8 212.51 123.16 210 127"/>
-    <path d="M207 146 L224 161 L215 166 L205 178 L204 203 L169 174 L192 168 L203 155 Z"/>
-    <path d="M186 188 L167 211"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="125" cy="114" r="32"/>

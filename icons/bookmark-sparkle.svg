@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Education" data-tags="bookmark,ai,magic,save,mark">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Education" data-tags="bookmark,ai,magic,save,mark">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M118 190 L64 224 L64 32 L192 32 L192 118 A66 66 0 0 0 118 190 Z"/>
-    <path d="M184 151 C186.72 172.76 195.24 181.28 217 184 C195.24 186.72 186.72 195.24 184 217 C181.28 195.24 172.76 186.72 151 184 C172.76 181.28 181.28 172.76 184 151 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M184 151 C186 173 195 182 217 184 C195 186 186 195 184 217 C182 195 173 186 151 184 C173 182 182 173 184 151 Z"/>
     <path d="M118 190 L64 224 L64 32 L192 32 L192 118"/>
-    <path d="M184 151 C186.72 172.76 195.24 181.28 217 184 C195.24 186.72 186.72 195.24 184 217 C181.28 195.24 172.76 186.72 151 184 C172.76 181.28 181.28 172.76 184 151 Z"/>
   </g>
 </svg>

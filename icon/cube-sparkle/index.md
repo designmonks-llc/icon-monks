@@ -42,7 +42,7 @@ Duotone
 
 ## About the cube sparkle icon
 
-It is the cube icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [cube](https://www.iconmonks.co/icon/cube/) icon. Use it to stand for cube, ai and magic. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the cube icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [cube](https://www.iconmonks.co/icon/cube/) icon. Use it to stand for cube, ai and magic. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai”, “3d” and “box”.
 

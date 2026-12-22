@@ -42,7 +42,7 @@ Duotone
 
 ## About the wheat icon
 
-Use it to stand for grain, harvest and gluten. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with 1 variant for states and actions: [wheat slash](https://www.iconmonks.co/icon/wheat-slash/).
+Use it to stand for grain, harvest and gluten. The regular weight is a single path made of 1 shape, and the duotone weight adds a 20% tint behind the outline. It comes with 1 variant for states and actions: [wheat slash](https://www.iconmonks.co/icon/wheat-slash/).
 
 Also searched for as “grain”, “harvest” and “gluten”.
 

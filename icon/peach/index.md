@@ -42,7 +42,7 @@ Duotone
 
 ## About the peach icon
 
-Use it to stand for fruit, summer and sweet. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for fruit, summer and sweet. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “fruit”, “summer” and “sweet”.
 

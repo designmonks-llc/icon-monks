@@ -42,7 +42,7 @@ Duotone
 
 ## About the drop push pin icon
 
-It is the drop icon with a pin, for pinned items, so it keeps the exact outline of the [drop](https://www.iconmonks.co/icon/drop/) icon. Use it to stand for drop, pinned and pin. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the drop icon with a pin, for pinned items, so it keeps the exact outline of the [drop](https://www.iconmonks.co/icon/drop/) icon. Use it to stand for drop, pinned and pin. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “pinned”, “water” and “liquid”.
 

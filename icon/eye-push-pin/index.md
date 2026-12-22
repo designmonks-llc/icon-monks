@@ -42,7 +42,7 @@ Duotone
 
 ## About the eye push pin icon
 
-It is the eye icon with a pin, for pinned items, so it keeps the exact outline of the [eye](https://www.iconmonks.co/icon/eye/) icon. Use it to stand for eye, pinned and pin. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the eye icon with a pin, for pinned items, so it keeps the exact outline of the [eye](https://www.iconmonks.co/icon/eye/) icon. Use it to stand for eye, pinned and pin. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “view”, “show”, “visible”, “preview” and “pinned”.
 

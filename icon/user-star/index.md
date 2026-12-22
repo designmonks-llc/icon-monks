@@ -42,7 +42,7 @@ Duotone
 
 ## About the user star icon
 
-It is the user icon with a star, for featured or rated items, so it keeps the exact outline of the [user](https://www.iconmonks.co/icon/user/) icon. Use it to stand for favourite user, vip and person. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the user icon with a star, for featured or rated items, so it keeps the exact outline of the [user](https://www.iconmonks.co/icon/user/) icon. Use it to stand for favourite user, vip and person. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “person”, “profile”, “account”, “avatar”, “favorite”, “rating”, “bookmark” and “favourite user”.
 

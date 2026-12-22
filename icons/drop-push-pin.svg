@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Nature" data-tags="drop,pinned,pin,water,liquid">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Nature" data-tags="drop,pinned,pin,water,liquid">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M164 129 C153.59 94.57 123.62 58.16 104 32 C80 64 40 112 40 152 A64 64 0 0 0 132 210 A58 58 0 0 1 164 129 Z"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M190 157 L210 177 L206 181 L203 177 L191 191 L193 200 L167 174 L176 176 L190 164 L186 161 Z"/>
+    <path d="M175 192 L156 211"/>
     <path d="M164 129 C153.59 94.57 123.62 58.16 104 32 C80 64 40 112 40 152 A64 64 0 0 0 132 210"/>
-    <path d="M194 153 L210 167 L202 172 L192 184 L191 207 L158 180 L180 174 L190 162 Z"/>
-    <path d="M174 194 L156 215"/>
   </g>
 </svg>

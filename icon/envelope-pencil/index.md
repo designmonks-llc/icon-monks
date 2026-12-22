@@ -42,7 +42,7 @@ Duotone
 
 ## About the envelope pencil icon
 
-It is the envelope icon with a pencil, for editing, so it keeps the exact outline of the [envelope](https://www.iconmonks.co/icon/envelope/) icon. Use it to stand for compose, write email and edit. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the envelope icon with a pencil, for editing, so it keeps the exact outline of the [envelope](https://www.iconmonks.co/icon/envelope/) icon. Use it to stand for compose, write email and edit. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “mail”, “email”, “letter”, “message”, “edit”, “write”, “compose” and “write email”.
 

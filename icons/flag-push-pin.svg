@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="flag,pin,pinned">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="flag,pin,pinned">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M128 162 C112.78 158.04 98.64 153 84 153 C75.02 153 65.99 155 56 160 L56 48 C66.14 42.93 75.83 41 85 41 C110.05 41 132.62 55 163 55 C174.12 55 186.48 53.07 200 48 L200 126 A60 60 0 0 0 128 162 Z"/>
-    <path d="M200 146 L218 161 L209 166 L198 179 L197 203 L162 174 L186 168 L196 156 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M196 150 L218 172 L214 176 L210 172 L198 185 L200 195 L173 168 L183 170 L196 158 L192 154 Z"/>
+    <path d="M181 187 L161 207"/>
     <path d="M56 224 L56 40"/>
     <path d="M128 162 C112.78 158.04 98.64 153 84 153 C75.02 153 65.99 155 56 160 L56 48 C66.14 42.93 75.83 41 85 41 C110.05 41 132.62 55 163 55 C174.12 55 186.48 53.07 200 48 L200 126"/>
-    <path d="M200 146 L218 161 L209 166 L198 179 L197 203 L162 174 L186 168 L196 156 Z"/>
-    <path d="M180 189 L161 211"/>
   </g>
 </svg>

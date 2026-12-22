@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="shopping cart,fast,power,instant,shopping">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="shopping cart,fast,power,instant,shopping">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M135 160 L92 160 L73 80 L224 80 L211 121 A65.73 65.73 0 0 0 135 160 Z"/>
-    <path d="M202 147 L167 191 H193 L186 223 L224 177 H199 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M210 149 L167 194 L193 194 L181 221 L224 176 L198 176 Z"/>
     <path d="M32 40 L64 40 L92 160 L135 160"/>
     <path d="M211 121 L224 80 L73 80"/>
     <circle cx="104" cy="204" r="16"/>
-    <path d="M202 147 L167 191 H193 L186 223 L224 177 H199 Z"/>
   </g>
 </svg>
