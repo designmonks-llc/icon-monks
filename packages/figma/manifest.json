@@ -1,0 +1,13 @@
+{
+  "name": "Icon Monks",
+  "id": "1717215280630537496",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["https://www.iconmonks.co"],
+    "reasoning": "Loads the icon list and icon shapes from the Icon Monks website. Nothing from your file is sent."
+  }
+}
