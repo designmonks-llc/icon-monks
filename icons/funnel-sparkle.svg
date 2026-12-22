@@ -1,11 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="funnel,ai,magic,smart">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="funnel,ai,magic,smart">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M32 40 H224 L152 128 V192 L104 216 V128 Z"/>
+    <path d="M32 37 L186 37 L128 107 L128 158 L90 177 L90 107 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 40 H224 L152 128 V192 L104 216 V128 Z"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
+    <path data-solid="true" d="M184 136 C187 163 197 173 224 176 C197 179 187 189 184 216 C181 189 171 179 144 176 C171 173 181 163 184 136 Z"/>
+    <path d="M32 37 L186 37 L128 107 L128 158 L90 177 L90 107 Z"/>
   </g>
 </svg>

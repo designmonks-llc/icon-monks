@@ -42,7 +42,7 @@ Duotone
 
 ## About the road pencil icon
 
-It is the road icon with a pencil, for editing, so it keeps the exact outline of the [road](https://www.iconmonks.co/icon/road/) icon. Use it to stand for edit road, map editing and road. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the road icon with a pencil, for editing, so it keeps the exact outline of the [road](https://www.iconmonks.co/icon/road/) icon. Use it to stand for edit road, map editing and road. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “edit road”, “map editing”, “route edit” and “street”.
 

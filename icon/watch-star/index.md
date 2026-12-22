@@ -42,7 +42,7 @@ Duotone
 
 ## About the watch star icon
 
-It is the watch icon with a star, for featured or rated items, so it keeps the exact outline of the [watch](https://www.iconmonks.co/icon/watch/) icon. Use it to stand for watch, favorite and starred. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the watch icon with a star, for featured or rated items, so it keeps the exact outline of the [watch](https://www.iconmonks.co/icon/watch/) icon. Use it to stand for watch, favorite and starred. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “starred”, “smartwatch” and “wearable”.
 

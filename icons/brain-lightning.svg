@@ -1,19 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Science" data-tags="brainstorm,idea,neural">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Science" data-tags="brainstorm,idea,neural">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M128 56 A32 32 0 0 0 72 64 A32 32 0 0 0 44 112 A32 32 0 0 0 52 164 A32 32 0 0 0 96 204 A32 32 0 0 0 128 200 Z"/>
-    <path d="M128 56 A32 32 0 0 1 184 64 A32 32 0 0 1 212 112 A32 32 0 0 1 204 164 A32 32 0 0 1 160 204 A32 32 0 0 1 128 200 Z"/>
-    <rect x="110" y="60" width="36" height="140"/>
+    <path d="M126 201 A32 32 0 0 1 96 204 A32 32 0 0 1 52 164 A32 32 0 0 1 44 112 A32 32 0 0 1 72 64 A32 32 0 0 1 128 56 A32 32 0 0 1 184 64 A32 32 0 0 1 212 112 A32 32 0 0 1 222 137 A60 60 0 0 0 126 201 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M128 56 A32 32 0 0 0 72 64 A32 32 0 0 0 44 112 A32 32 0 0 0 52 164 A32 32 0 0 0 96 204 A32 32 0 0 0 128 200"/>
-    <path d="M128 56 A32 32 0 0 1 184 64 A32 32 0 0 1 212 112 A32 32 0 0 1 204 164 A32 32 0 0 1 160 204 A32 32 0 0 1 128 200"/>
+    <path data-solid="true" d="M195 156 L162 191 L182 191 L173 212 L206 177 L186 177 Z"/>
+    <path d="M126 201 A32 32 0 0 1 96 204 A32 32 0 0 1 52 164 A32 32 0 0 1 44 112 A32 32 0 0 1 72 64 A32 32 0 0 1 128 56 A32 32 0 0 1 184 64 A32 32 0 0 1 212 112 A32 32 0 0 1 222 137"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M128 72 L128 188"/>
+    <path d="M128 72 L128 148"/>
     <path d="M84 132 A28 28 0 0 1 100 104"/>
     <path d="M172 132 A28 28 0 0 0 156 104"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
   </g>
 </svg>

@@ -1,4 +1,4 @@
-<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Editor" data-tags="edit,compose,write,pencil square,note">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Editor" data-tags="edit,compose,write,pencil square,note">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M96 160 L108 120 L188 39 L217 68 L136 148 Z"/>
   </g>

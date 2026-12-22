@@ -42,7 +42,7 @@ Duotone
 
 ## About the money bag pencil icon
 
-It is the money bag icon with a pencil, for editing, so it keeps the exact outline of the [money bag](https://www.iconmonks.co/icon/money-bag/) icon. Use it to stand for money bag, edit and write. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the money bag icon with a pencil, for editing, so it keeps the exact outline of the [money bag](https://www.iconmonks.co/icon/money-bag/) icon. Use it to stand for money bag, edit and write. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose” and “money bag”.
 

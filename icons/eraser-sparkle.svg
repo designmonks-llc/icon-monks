@@ -1,15 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Design" data-tags="magic eraser,object removal,erase,retouch,cleanup,sparkle">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Design" data-tags="magic eraser,object removal,erase,retouch,cleanup,sparkle">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M35 159 L159 35 L221 97 L97 221 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M194 164 C196 184 204 192 224 194 C204 196 196 204 194 224 C192 204 184 196 164 194 C184 192 192 184 194 164 Z"/>
     <path d="M35 159 L159 35 L221 97 L97 221 Z"/>
-    <path d="M120 216 L216 216"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M80 114 L142 176"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
   </g>
 </svg>

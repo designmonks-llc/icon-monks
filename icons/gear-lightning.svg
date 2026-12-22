@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="gear,fast,power,instant">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="gear,fast,power,instant">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M197 108 L219 114 L219 142 L197 148 A72 72 0 0 1 191 163 L202 182 L182 202 L163 191 A72 72 0 0 1 148 197 L142 219 L114 219 L108 197 A72 72 0 0 1 93 191 L74 202 L54 182 L65 163 A72 72 0 0 1 59 148 L37 142 L37 114 L59 108 A72 72 0 0 1 65 93 L54 74 L74 54 L93 65 A72 72 0 0 1 108 59 L114 37 L142 37 L148 59 A72 72 0 0 1 163 65 L182 54 L202 74 L191 93 A72 72 0 0 1 197 108 Z"/>
+    <path d="M125 196 L103 196 L99 177 A63 63 0 0 1 85 171 L69 181 L51 163 L61 147 A63 63 0 0 1 55 133 L36 129 L36 103 L55 99 A63 63 0 0 1 61 85 L51 69 L69 51 L85 61 A63 63 0 0 1 99 55 L103 36 L129 36 L133 55 A63 63 0 0 1 147 61 L163 51 L181 69 L171 85 A63 63 0 0 1 177 99 L196 103 L196 125 A60 60 0 0 0 125 196 Z"/>
   </g>
   <g data-role="hole" fill="none">
-    <circle cx="128" cy="128" r="20"/>
+    <circle cx="116" cy="116" r="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M197 108 L219 114 L219 142 L197 148 A72 72 0 0 1 191 163 L202 182 L182 202 L163 191 A72 72 0 0 1 148 197 L142 219 L114 219 L108 197 A72 72 0 0 1 93 191 L74 202 L54 182 L65 163 A72 72 0 0 1 59 148 L37 142 L37 114 L59 108 A72 72 0 0 1 65 93 L54 74 L74 54 L93 65 A72 72 0 0 1 108 59 L114 37 L142 37 L148 59 A72 72 0 0 1 163 65 L182 54 L202 74 L191 93 A72 72 0 0 1 197 108 Z"/>
-    <circle cx="128" cy="128" r="28"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
+    <path data-solid="true" d="M197 152 L158 193 L182 193 L171 216 L210 175 L186 175 Z"/>
+    <path d="M125 196 L103 196 L99 177 A63 63 0 0 1 85 171 L69 181 L51 163 L61 147 A63 63 0 0 1 55 133 L36 129 L36 103 L55 99 A63 63 0 0 1 61 85 L51 69 L69 51 L85 61 A63 63 0 0 1 99 55 L103 36 L129 36 L133 55 A63 63 0 0 1 147 61 L163 51 L181 69 L171 85 A63 63 0 0 1 177 99 L196 103 L196 125"/>
+    <circle cx="116" cy="116" r="24"/>
   </g>
 </svg>

@@ -42,7 +42,7 @@ Duotone
 
 ## About the house star icon
 
-It is the house icon with a star, for featured or rated items, so it keeps the exact outline of the [house](https://www.iconmonks.co/icon/house/) icon. Use it to stand for house, favorite and starred. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the house icon with a star, for featured or rated items, so it keeps the exact outline of the [house](https://www.iconmonks.co/icon/house/) icon. Use it to stand for house, favorite and starred. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “home”, “homepage”, “dashboard”, “favorite”, “rating”, “bookmark”, “starred” and “featured”.
 

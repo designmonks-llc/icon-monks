@@ -1,26 +1,20 @@
-<svg data-detail="reviewed" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="cpu power,processor,charging,performance,boost,chip,lightning">
+<svg data-badge="custom" data-detail="reviewed" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="cpu power,processor,charging,performance,boost,chip,lightning">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <rect x="64" y="64" width="128" height="128" rx="16"/>
+    <path d="M192 136 V80 A16 16 0 0 0 176 64 H80 A16 16 0 0 0 64 80 V176 A16 16 0 0 0 80 192 H136 A58 58 0 0 1 192 136 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="64" y="64" width="128" height="128" rx="16"/>
+    <path data-solid="true" d="M195 156 L162 191 L182 191 L173 212 L206 177 L186 177 Z"/>
+    <path d="M192 136 V80 A16 16 0 0 0 176 64 H80 A16 16 0 0 0 64 80 V176 A16 16 0 0 0 80 192 H136"/>
     <path d="M92 32 L92 64"/>
-    <path d="M92 192 L92 224"/>
-    <path d="M32 92 L64 92"/>
-    <path d="M192 92 L224 92"/>
     <path d="M128 32 L128 64"/>
-    <path d="M128 192 L128 224"/>
-    <path d="M32 128 L64 128"/>
-    <path d="M192 128 L224 128"/>
     <path d="M164 32 L164 64"/>
-    <path d="M164 192 L164 224"/>
+    <path d="M32 92 L64 92"/>
+    <path d="M32 128 L64 128"/>
     <path d="M32 164 L64 164"/>
-    <path d="M192 164 L224 164"/>
+    <path d="M92 192 L92 224"/>
+    <path d="M192 92 L224 92"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <rect x="100" y="100" width="56" height="56" rx="8"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
   </g>
 </svg>

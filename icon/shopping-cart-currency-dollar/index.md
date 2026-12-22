@@ -42,7 +42,7 @@ Duotone
 
 ## About the shopping cart currency dollar icon
 
-It is the shopping cart icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, dollar and price. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the shopping cart icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, dollar and price. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “basket”, “checkout”, “shopping cart”, “price” and “money”.
 

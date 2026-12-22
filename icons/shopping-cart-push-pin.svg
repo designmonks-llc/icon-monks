@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="shopping cart,pin,pinned,shopping,cart">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="shopping cart,pin,pinned,shopping,cart">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M73 80 H224 L200 160 H92 Z"/>
+    <path d="M133 160 L91 160 L72 81 L220 81 L208 123 A63 63 0 0 0 133 160 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 40 L64 40 L92 160 L200 160 L224 80 L73 80"/>
-    <circle cx="104" cy="204" r="16"/>
-    <circle cx="192" cy="204" r="16"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M196 158 L218 180 L214 184 L210 180 L198 194 L200 204 L172 176 L182 178 L196 166 L192 162 Z"/>
-    <path d="M180 196 L160 216"/>
+    <path data-solid="true" d="M199 152 L224 177 L219 181 L215 177 L201 192 L204 204 L172 172 L183 174 L199 161 L194 156 Z"/>
+    <path d="M181 195 L158 218"/>
+    <path d="M32 41 L63 41 L91 160 L133 160"/>
+    <path d="M208 123 L220 81 L72 81"/>
+    <circle cx="102" cy="203" r="16"/>
   </g>
 </svg>

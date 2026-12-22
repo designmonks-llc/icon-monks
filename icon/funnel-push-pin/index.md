@@ -42,7 +42,7 @@ Duotone
 
 ## About the funnel push pin icon
 
-It is the funnel icon with a pin, for pinned items, so it keeps the exact outline of the [funnel](https://www.iconmonks.co/icon/funnel/) icon. Use it to stand for funnel, pin and pinned. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the funnel icon with a pin, for pinned items, so it keeps the exact outline of the [funnel](https://www.iconmonks.co/icon/funnel/) icon. Use it to stand for funnel, pin and pinned. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “pinned”.
 

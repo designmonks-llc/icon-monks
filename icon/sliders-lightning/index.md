@@ -42,7 +42,7 @@ Duotone
 
 ## About the sliders lightning icon
 
-It is the sliders icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [sliders](https://www.iconmonks.co/icon/sliders/) icon. Use it to stand for sliders, fast and power. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the sliders icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [sliders](https://www.iconmonks.co/icon/sliders/) icon. Use it to stand for sliders, fast and power. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “fast”, “power”, “adjustments” and “controls”.
 

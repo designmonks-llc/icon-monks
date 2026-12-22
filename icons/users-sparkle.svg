@@ -1,15 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="People" data-tags="ai co-editing,collaboration,human and ai,co-pilot,team,users,sparkle">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="People" data-tags="ai co-editing,collaboration,human and ai,co-pilot,team,users,sparkle">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <circle cx="99" cy="101" r="35"/>
-    <path d="M32 206 C32 167.22 59.43 151.55 99 152 C137.8 151.55 165.22 167.22 165 206 Z"/>
+    <path d="M32 206 C32 167.22 59.43 151.55 99 152 C111.32 151.86 122.49 153.34 132 157 A58.59 58.59 0 0 0 130 206 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M184 144 C187 171 197 181 224 184 C197 187 187 197 184 224 C181 197 171 187 144 184 C171 181 181 171 184 144 Z"/>
     <circle cx="99" cy="101" r="35"/>
-    <path d="M32 206 C32 167.22 59.43 151.55 99 152 C137.8 151.55 165.22 167.22 165 206"/>
+    <path d="M32 206 C32 167.22 59.43 151.55 99 152 C111.32 151.86 122.49 153.34 132 157"/>
     <path d="M150 58 A31.35 31.35 0 1 1 165 116"/>
-    <path d="M181 144 C208.33 147.63 224 167.22 224 199"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
   </g>
 </svg>

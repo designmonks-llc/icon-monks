@@ -42,7 +42,7 @@ Duotone
 
 ## About the chart pie bitcoin icon
 
-It is a bitcoin variant of the chart pie icon, so it keeps the exact outline of the [chart pie](https://www.iconmonks.co/icon/chart-pie/) icon. Use it to stand for crypto portfolio, allocation and btc share. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a bitcoin variant of the chart pie icon, so it keeps the exact outline of the [chart pie](https://www.iconmonks.co/icon/chart-pie/) icon. Use it to stand for crypto portfolio, allocation and btc share. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “crypto portfolio”, “allocation”, “btc share” and “pie chart”.
 

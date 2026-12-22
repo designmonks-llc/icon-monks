@@ -1,11 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Maps" data-tags="navigation arrow,fast,power,instant,navigation">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Maps" data-tags="navigation arrow,fast,power,instant,navigation">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M48 116 L208 48 L140 208 L120 136 Z"/>
+    <path d="M44 98 L169 44 L116 169 L101 113 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M48 116 L208 48 L140 208 L120 136 Z"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
+    <path data-solid="true" d="M195 156 L162 191 L182 191 L173 212 L206 177 L186 177 Z"/>
+    <path d="M44 98 L169 44 L116 169 L101 113 Z"/>
   </g>
 </svg>

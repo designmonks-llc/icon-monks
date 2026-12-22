@@ -42,7 +42,7 @@ Duotone
 
 ## About the camera bitcoin icon
 
-It is a bitcoin variant of the camera icon, so it keeps the exact outline of the [camera](https://www.iconmonks.co/icon/camera/) icon. Use it to stand for camera, crypto and bitcoin. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a bitcoin variant of the camera icon, so it keeps the exact outline of the [camera](https://www.iconmonks.co/icon/camera/) icon. Use it to stand for camera, crypto and bitcoin. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “photo”, “capture”, “picture” and “crypto”.
 

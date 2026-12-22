@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="video editor,edit video,media,clip">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="video editor,edit video,media,clip">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <rect x="32" y="72" width="136" height="112" rx="16"/>
-    <path d="M168 112 L224 84 L224 172 L168 144 Z"/>
+    <path d="M132 160 H48 A16 16 0 0 1 32 144 V64 A16 16 0 0 1 48 48 H152 A16 16 0 0 1 168 64 V124 L132 160 Z"/>
+    <path d="M168 88 L224 60 L224 148 L168 120 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="32" y="72" width="136" height="112" rx="16"/>
-    <path d="M168 112 L224 84 L224 172 L168 144 Z"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M160 216 L166 192 L196 162 L214 180 L184 210 Z"/>
+    <path data-solid="true" d="M136 224 L144 190 L187 148 L212 173 L170 216 Z"/>
+    <path d="M132 160 H48 A16 16 0 0 1 32 144 V64 A16 16 0 0 1 48 48 H152 A16 16 0 0 1 168 64 V124"/>
+    <path d="M168 88 L224 60 L224 148 L168 120 Z"/>
   </g>
 </svg>

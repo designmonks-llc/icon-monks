@@ -1,18 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="People" data-tags="user,bitcoin,crypto">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <circle cx="128" cy="88" r="44"/>
-    <path d="M48 216 C48 168 84 148 128 148 C172 148 208 168 208 216 Z"/>
+    <path d="M144 84 C144 61.91 126.09 44 104 44 C81.91 44 64 61.91 64 84 C64 106.09 81.91 124 104 124 C126.09 124 144 106.09 144 84 Z M142 216 C135.67 206.93 132 195.9 132 184 C132 173.6 135.06 164.34 140 156 C129.48 151.03 117.05 148 104 148 C64 148 32 172 32 216 H142 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="128" cy="88" r="44"/>
-    <path d="M48 216 C48 168 84 148 128 148 C172 148 208 168 208 216"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M174 160 H194 A14 14 0 0 1 194 188 H174 Z"/>
-    <path d="M174 188 H198 A14 14 0 0 1 198 216 H174 Z"/>
-    <path d="M180 152 V160"/>
-    <path d="M192 152 V160"/>
-    <path d="M180 216 V224"/>
-    <path d="M192 216 V224"/>
+    <path d="M64 84 A40 40 0 0 1 144 84 A40 40 0 0 1 64 84 Z"/>
+    <path d="M32 216 C32 172 64 148 104 148 C117.06 148 129.48 151.03 140 156"/>
+    <path d="M170 158 L194 158 A13 13 0 0 1 194 184 L178 184"/>
+    <path d="M178 184 L197 184 A13 13 0 0 1 197 210 L170 210"/>
+    <path d="M178 158 L178 210"/>
+    <path d="M188 146 L188 158"/>
+    <path d="M188 210 L188 222"/>
   </g>
 </svg>

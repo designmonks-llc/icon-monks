@@ -42,7 +42,7 @@ Duotone
 
 ## About the brain lightning icon
 
-It is the brain icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [brain](https://www.iconmonks.co/icon/brain/) icon. Use it to stand for brainstorm, idea and neural. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the brain icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [brain](https://www.iconmonks.co/icon/brain/) icon. Use it to stand for brainstorm, idea and neural. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “mind”, “intelligence”, “thinking”, “brainstorm”, “idea” and “neural”.
 

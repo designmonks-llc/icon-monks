@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Maps" data-tags="globe,fast,power,instant">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Maps" data-tags="globe,fast,power,instant">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <circle cx="128" cy="128" r="96"/>
+    <path d="M224 134 A96 96 0 1 0 134 224 A64 64 0 0 1 224 134 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="128" cy="128" r="96"/>
+    <path data-solid="true" d="M195 156 L162 191 L182 191 L173 212 L206 177 L186 177 Z"/>
+    <path d="M224 134 A96 96 0 1 0 134 224"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="128" cy="128" rx="40" ry="96"/>
-    <path d="M32 128 L224 128"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
+    <path d="M128 224 A40 96 0 0 1 128 32 A40 96 0 0 1 168 121"/>
+    <path d="M32 128 L153 128"/>
   </g>
 </svg>

@@ -1,21 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Home" data-tags="house,bitcoin,crypto">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M48 112 L128 44 L208 112 V208 H48 Z"/>
-  </g>
-  <g data-role="hole" fill="none">
-    <path d="M116 208 V164 A12 12 0 0 1 140 164 V208 Z"/>
+    <path d="M129 208 L48 208 L48 112 L128 44 L208 112 L208 129 A60 60 0 0 0 129 208 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M48 112 V208 H208 V112"/>
+    <path d="M48 112 L48 208 L129 208"/>
     <path d="M32 124 L128 40 L224 124"/>
-    <path d="M108 208 V164 A20 20 0 0 1 148 164 V208"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M174 160 H194 A14 14 0 0 1 194 188 H174 Z"/>
-    <path d="M174 188 H198 A14 14 0 0 1 198 216 H174 Z"/>
-    <path d="M180 152 V160"/>
-    <path d="M192 152 V160"/>
-    <path d="M180 216 V224"/>
-    <path d="M192 216 V224"/>
+    <path d="M162 158 H186 A13 13 0 0 1 186 184 H168"/>
+    <path d="M168 184 H190 A13 13 0 0 1 190 210 H162"/>
+    <path d="M168 158 L168 210"/>
+    <path d="M182 144 L182 158"/>
+    <path d="M182 210 L182 224"/>
   </g>
 </svg>

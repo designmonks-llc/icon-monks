@@ -1,18 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="devices,fast,power,responsive,multi-device">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="devices,fast,power,responsive,multi-device">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <path d="M72 64 L72 48 A16 16 0 0 1 88 32 L208 32 A16 16 0 0 1 224 48 L224 108 A16 16 0 0 1 208 124 L144 124 L144 110 A46 46 0 0 0 98 64 Z"/>
     <rect x="32" y="96" width="80" height="128" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M195 156 L162 191 L182 191 L173 212 L206 177 L186 177 Z"/>
     <path d="M72 64 L72 48 A16 16 0 0 1 88 32 L208 32 A16 16 0 0 1 224 48 L224 108 A16 16 0 0 1 208 124 L144 124"/>
-    <path d="M184 124 L184 164"/>
-    <path d="M152 164 L216 164"/>
     <rect x="32" y="96" width="80" height="128" rx="16"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M60 128 L84 128"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
   </g>
 </svg>

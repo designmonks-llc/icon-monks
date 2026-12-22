@@ -42,7 +42,7 @@ Duotone
 
 ## About the bell push pin icon
 
-It is the bell icon with a pin, for pinned items, so it keeps the exact outline of the [bell](https://www.iconmonks.co/icon/bell/) icon. Use it to stand for bell, pinned and pin. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the bell icon with a pin, for pinned items, so it keeps the exact outline of the [bell](https://www.iconmonks.co/icon/bell/) icon. Use it to stand for bell, pinned and pin. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “notification”, “alert”, “reminder” and “pinned”.
 

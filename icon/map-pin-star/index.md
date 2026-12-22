@@ -42,7 +42,7 @@ Duotone
 
 ## About the map pin star icon
 
-It is the map pin icon with a star, for featured or rated items, so it keeps the exact outline of the [map pin](https://www.iconmonks.co/icon/map-pin/) icon. Use it to stand for place review, rated place and favourite. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the map pin icon with a star, for featured or rated items, so it keeps the exact outline of the [map pin](https://www.iconmonks.co/icon/map-pin/) icon. Use it to stand for place review, rated place and favourite. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “place review”, “rated place” and “favourite”.
 

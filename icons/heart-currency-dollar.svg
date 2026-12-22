@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="heart,dollar,price,money">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M128 212 C128 212 32 160 32 98 A50 50 0 0 1 128 78 A50 50 0 0 1 224 98 C224 160 128 212 128 212 Z"/>
+    <path d="M124 183 C120.24 185.27 118 186 118 186 C118 186 34 141.25 34 87 A43.75 43.75 0 0 1 118 69 A43.75 43.75 0 0 1 202 87 C202 100.2 197.52 112.37 190 124 A60 60 0 0 0 124 183 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M128 212 C128 212 32 160 32 98 A50 50 0 0 1 128 78 A50 50 0 0 1 224 98 C224 160 128 212 128 212 Z"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
-    <path d="M188 154 V160"/>
-    <path d="M188 216 V222"/>
+    <path d="M124 183 C120.24 185.27 118 186 118 186 C118 186 34 141.25 34 87 A43.75 43.75 0 0 1 118 69 A43.75 43.75 0 0 1 202 87 C202 100.2 197.52 112.37 190 124"/>
+    <path d="M184 148 L184 220"/>
+    <path d="M202 158 H178 A13 13 0 0 0 178 184 H190 A13 13 0 0 1 190 210 H166"/>
   </g>
 </svg>

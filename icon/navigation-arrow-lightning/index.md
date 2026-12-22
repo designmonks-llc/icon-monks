@@ -42,7 +42,7 @@ Duotone
 
 ## About the navigation arrow lightning icon
 
-It is the navigation arrow icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [navigation arrow](https://www.iconmonks.co/icon/navigation-arrow/) icon. Use it to stand for navigation arrow, fast and power. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the navigation arrow icon with a lightning bolt, for quick actions and power, so it keeps the exact outline of the [navigation arrow](https://www.iconmonks.co/icon/navigation-arrow/) icon. Use it to stand for navigation arrow, fast and power. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “navigation arrow”, “fast”, “power” and “instant”.
 

@@ -325,12 +325,14 @@ def to_d(p):
 def load(path):
     root = ET.parse(path).getroot()
     roles = {k: [] for k in ('line', 'detail', 'area', 'hole', 'dot', 'dotcut', 'slash', 'badge', 'badgedot',
-                             'badgefill', 'badgesolid')}
+                             'badgefill', 'badgesolid', 'solid')}
     for g in root.iter(NS + 'g'):
         role = g.get('data-role')
         for el in g:
             if role in ('dot', 'dotcut') or (role == 'badge' and el.tag == NS + 'circle' and num(el, 'r') <= BADGE_DOT):
                 roles['badgedot' if role == 'badge' else role].append((num(el, 'cx'), num(el, 'cy'), num(el, 'r')))
+            elif el.get('data-solid') == 'true' and role != 'badge':
+                roles['solid'].append(element_d(el))  # a small drawn-in mark (a bolt, a sparkle) filled in every weight
             elif role == 'badge' and el.get('data-solid') == 'true':
                 roles['badgesolid'].append(element_d(el))  # small closed marks (a bolt, a sparkle) are solid in
                 # every weight: their counters are too small to stay open at badge size
@@ -526,11 +528,14 @@ def outline(roles):
         room = to_path([f'M{cx - r} {cy} A{r} {r} 0 1 1 {cx + r} {cy} A{r} {r} 0 1 1 {cx - r} {cy} Z'])
         return union(_drop_slivers(difference(shape, room), _grow(room, 1), w, BADGE_ZONE), mark)
 
+    def solid(w):  # filled, with corners rounded by a half-width stroke so the mark gains weight like the rest
+        return union(filled(roles['solid']), stroke(roles['solid'], w / 2)) if roles['solid'] else None
+
     for weight, w in STROKES.items():
         out[weight] = to_d(clear(union(stroke(cut(roles['line'] + roles['detail'], w), w),
-                                       dots(roles['dot'], w), dots(roles['dotcut'], w)), w))
+                                       dots(roles['dot'], w), dots(roles['dotcut'], w), solid(w)), w))
     if roles['area'] or roles['detail'] or roles['hole'] or roles['dotcut']:
-        base = union(filled(roles['area']), stroke(cut(roles['line'], 16), 16), dots(roles['dot'], 16))
+        base = union(filled(roles['area']), stroke(cut(roles['line'], 16), 16), dots(roles['dot'], 16), solid(16))
         cuts = [stroke(cut(roles['detail'], 16), 16) if roles['detail'] else None, filled(roles['hole']),
                 dots(roles['dotcut'], 16)]
         out['fill'] = to_d(clear(difference(base, *cuts), 'fill'))

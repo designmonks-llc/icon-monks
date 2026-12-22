@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="ai microphone,voice assistant,voice input,speech recognition,dictation,sparkle">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Media" data-tags="ai microphone,voice assistant,voice input,speech recognition,dictation,sparkle">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <rect x="96" y="32" width="64" height="120" rx="32"/>
+    <rect x="72" y="32" width="64" height="120" rx="32"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="96" y="32" width="64" height="120" rx="32"/>
-    <path d="M64 128 A64 64 0 0 0 192 128"/>
-    <path d="M128 192 L128 224"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
+    <path data-solid="true" d="M184 144 C187 171 197 181 224 184 C197 187 187 197 184 224 C181 197 171 187 144 184 C171 181 181 171 184 144 Z"/>
+    <rect x="72" y="32" width="64" height="120" rx="32"/>
+    <path d="M40 128 A64 64 0 0 0 124 189"/>
+    <path d="M104 192 L104 224"/>
   </g>
 </svg>

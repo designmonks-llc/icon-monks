@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="ai laptop,ai pc,smart laptop,computer,laptop,sparkle">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="ai laptop,ai pc,smart laptop,computer,laptop,sparkle">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <rect x="55" y="59" width="146" height="107" rx="16"/>
+    <path d="M132 168 L72 168 A16 16 0 0 1 56 152 L56 72 A16 16 0 0 1 72 56 L192 56 A16 16 0 0 1 208 72 L208 130 A58 58 0 0 0 132 168 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="55" y="59" width="146" height="107" rx="16"/>
-    <path d="M32 193 L224 193"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
+    <path data-solid="true" d="M188 152 C190 176 200 186 224 188 C200 190 190 200 188 224 C186 200 176 190 152 188 C176 186 186 176 188 152 Z"/>
+    <path d="M132 168 L72 168 A16 16 0 0 1 56 152 L56 72 A16 16 0 0 1 72 56 L192 56 A16 16 0 0 1 208 72 L208 130"/>
+    <path d="M32 196 L124 196"/>
   </g>
 </svg>

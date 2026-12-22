@@ -42,7 +42,7 @@ Duotone
 
 ## About the navigation arrow star icon
 
-It is the navigation arrow icon with a star, for featured or rated items, so it keeps the exact outline of the [navigation arrow](https://www.iconmonks.co/icon/navigation-arrow/) icon. Use it to stand for navigation arrow, favorite and starred. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the navigation arrow icon with a star, for featured or rated items, so it keeps the exact outline of the [navigation arrow](https://www.iconmonks.co/icon/navigation-arrow/) icon. Use it to stand for navigation arrow, favorite and starred. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “navigation arrow”, “starred” and “featured”.
 

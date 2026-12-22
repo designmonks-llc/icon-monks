@@ -42,7 +42,7 @@ Duotone
 
 ## About the eraser sparkle icon
 
-It is the eraser icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [eraser](https://www.iconmonks.co/icon/eraser/) icon. Use it to stand for magic eraser, object removal and erase. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the eraser icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [eraser](https://www.iconmonks.co/icon/eraser/) icon. Use it to stand for magic eraser, object removal and erase. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “magic eraser”, “object removal”, “erase” and “retouch”.
 

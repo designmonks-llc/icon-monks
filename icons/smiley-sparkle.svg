@@ -1,18 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Emoji" data-tags="smiley,ai,magic,smart">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Emoji" data-tags="smiley,ai,magic,smart">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <circle cx="128" cy="128" r="96"/>
+    <path d="M135 224 A95 95 0 0 1 61 61 A95 95 0 0 1 224 135 A63 63 0 0 0 135 224 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="128" cy="128" r="96"/>
+    <path data-solid="true" d="M184 150 C187 173 196 182 219 184 C196 187 187 196 184 219 C182 196 173 187 150 184 C173 182 182 173 184 150 Z"/>
+    <path d="M135 224 A95 95 0 0 1 61 61 A95 95 0 0 1 224 135"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M88 152 A48 48 0 0 0 168 152"/>
+    <path d="M81 137 A40 40 0 0 0 145 137"/>
   </g>
   <g data-role="dotcut" fill="currentColor">
-    <circle cx="96" cy="108" r="16"/>
-    <circle cx="160" cy="108" r="16"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
+    <circle cx="85" cy="97" r="16"/>
+    <circle cx="141" cy="97" r="16"/>
   </g>
 </svg>

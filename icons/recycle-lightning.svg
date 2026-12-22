@@ -1,4 +1,4 @@
-<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Nature" data-tags="sustainable energy,renewable,clean energy,recycling,circular,power">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Nature" data-tags="sustainable energy,renewable,clean energy,recycling,circular,power">
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M93 96 L113 61 C118 52.52 123 48 128 48 C133 48 138 52.52 143 61 L165 100"/>
     <path d="M136 92 L165 100 L172 71"/>

@@ -42,7 +42,7 @@ Duotone
 
 ## About the receipt bitcoin icon
 
-It is a bitcoin variant of the receipt icon, so it keeps the exact outline of the [receipt](https://www.iconmonks.co/icon/receipt/) icon. Use it to stand for receipt, bitcoin and crypto. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a bitcoin variant of the receipt icon, so it keeps the exact outline of the [receipt](https://www.iconmonks.co/icon/receipt/) icon. Use it to stand for receipt, bitcoin and crypto. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “crypto”.
 

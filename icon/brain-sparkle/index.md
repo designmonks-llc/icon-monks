@@ -42,7 +42,7 @@ Duotone
 
 ## About the brain sparkle icon
 
-It is the brain icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [brain](https://www.iconmonks.co/icon/brain/) icon. Use it to stand for ai brain, artificial intelligence and mind. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the brain icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [brain](https://www.iconmonks.co/icon/brain/) icon. Use it to stand for ai brain, artificial intelligence and mind. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “mind”, “intelligence”, “thinking” and “ai brain”.
 

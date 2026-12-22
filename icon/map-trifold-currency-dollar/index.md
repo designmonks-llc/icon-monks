@@ -42,7 +42,7 @@ Duotone
 
 ## About the map trifold currency dollar icon
 
-It is the map trifold icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [map trifold](https://www.iconmonks.co/icon/map-trifold/) icon. Use it to stand for map trifold, dollar and price. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the map trifold icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [map trifold](https://www.iconmonks.co/icon/map-trifold/) icon. Use it to stand for map trifold, dollar and price. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “map trifold”, “price” and “money”.
 

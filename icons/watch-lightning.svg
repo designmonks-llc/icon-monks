@@ -1,16 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="watch,fast,power,smartwatch,wearable">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="watch,fast,power,smartwatch,wearable">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <circle cx="128" cy="128" r="64"/>
+    <path d="M160 131 A64 64 0 1 0 126 185 A58 58 0 0 1 160 131 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="128" cy="128" r="64"/>
-    <path d="M96 73 L104 32 H152 L160 73"/>
-    <path d="M96 183 L104 224 H152 L160 183"/>
+    <path data-solid="true" d="M195 156 L162 191 L182 191 L173 212 L206 177 L186 177 Z"/>
+    <path d="M160 131 A64 64 0 1 0 126 185"/>
+    <path d="M64 73 L72 32 L120 32 L128 73"/>
+    <path d="M64 183 L72 224 L120 224 L126 191"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M128 100 L128 128 L148 140"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
+    <path d="M96 100 L96 128 L116 140"/>
   </g>
 </svg>

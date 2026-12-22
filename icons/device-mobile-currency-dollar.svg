@@ -1,16 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="device mobile,money,price,phone,smartphone">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <rect x="72" y="32" width="112" height="192" rx="16"/>
+    <path d="M184 122 V48 A16 16 0 0 0 168 32 H88 A16 16 0 0 0 72 48 V208 A16 16 0 0 0 88 224 H136 A64 64 0 0 1 184 122 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="72" y="32" width="112" height="192" rx="16"/>
+    <path d="M184 122 V48 A16 16 0 0 0 168 32 H88 A16 16 0 0 0 72 48 V208 A16 16 0 0 0 88 224 H136"/>
+    <path d="M188 148 L188 224"/>
+    <path d="M210 158 H182 A14 14 0 0 0 182 186 H194 A14 14 0 0 1 194 214 H166"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
     <path d="M112 64 L144 64"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
-    <path d="M188 154 V160"/>
-    <path d="M188 216 V222"/>
   </g>
 </svg>

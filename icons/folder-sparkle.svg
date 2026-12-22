@@ -1,11 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Files" data-tags="folder,ai,magic,smart">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Files" data-tags="folder,ai,magic,smart">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M32 72 A16 16 0 0 1 48 56 H96 L120 80 H208 A16 16 0 0 1 224 96 V192 A16 16 0 0 1 208 208 H48 A16 16 0 0 1 32 192 Z"/>
+    <path d="M125 208 L48 208 A16 16 0 0 1 32 192 L32 72 A16 16 0 0 1 48 56 L96 56 L120 80 L208 80 A16 16 0 0 1 224 96 L224 134 A64 64 0 0 0 125 208 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 72 A16 16 0 0 1 48 56 H96 L120 80 H208 A16 16 0 0 1 224 96 V192 A16 16 0 0 1 208 208 H48 A16 16 0 0 1 32 192 Z"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
+    <path data-solid="true" d="M184 150 C186 173 195 182 218 184 C195 186 186 195 184 218 C182 195 173 186 150 184 C173 182 182 173 184 150 Z"/>
+    <path d="M125 208 L48 208 A16 16 0 0 1 32 192 L32 72 A16 16 0 0 1 48 56 L96 56 L120 80 L208 80 A16 16 0 0 1 224 96 L224 134"/>
   </g>
 </svg>

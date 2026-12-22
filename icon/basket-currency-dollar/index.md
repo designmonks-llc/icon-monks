@@ -42,7 +42,7 @@ Duotone
 
 ## About the basket currency dollar icon
 
-It is the basket icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [basket](https://www.iconmonks.co/icon/basket/) icon. Use it to stand for basket, money and price. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the basket icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [basket](https://www.iconmonks.co/icon/basket/) icon. Use it to stand for basket, money and price. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “money”, “price”, “shopping” and “cart”.
 

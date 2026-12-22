@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="shopping bag,edit,write,shopping,bag">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="shopping bag,edit,write,shopping,bag">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M48 80 H208 L200 216 H56 Z"/>
+    <path d="M126 216 L56 216 L48 80 L208 80 L206 122 A66 66 0 0 0 126 216 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M48 80 H208 L200 216 H56 Z"/>
+    <path data-solid="true" d="M157 211 L164 183 L199 148 L220 169 L185 204 Z"/>
+    <path d="M126 216 L56 216 L48 80 L208 80 L206 122"/>
     <path d="M96 112 V72 A32 32 0 0 1 160 72 V112"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M160 216 L166 192 L196 162 L214 180 L184 210 Z"/>
   </g>
 </svg>

@@ -42,7 +42,7 @@ Duotone
 
 ## About the heart star icon
 
-It is the heart icon with a star, for featured or rated items, so it keeps the exact outline of the [heart](https://www.iconmonks.co/icon/heart/) icon. Use it to stand for heart, favorite and starred. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the heart icon with a star, for featured or rated items, so it keeps the exact outline of the [heart](https://www.iconmonks.co/icon/heart/) icon. Use it to stand for heart, favorite and starred. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “like”, “favorite”, “love”, “rating”, “bookmark”, “starred” and “featured”.
 

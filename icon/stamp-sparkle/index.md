@@ -42,7 +42,7 @@ Duotone
 
 ## About the stamp sparkle icon
 
-It is the stamp icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [stamp](https://www.iconmonks.co/icon/stamp/) icon. Use it to stand for ai watermark, ai generated and content label. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the stamp icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [stamp](https://www.iconmonks.co/icon/stamp/) icon. Use it to stand for ai watermark, ai generated and content label. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai watermark”, “ai generated”, “content label” and “provenance”.
 

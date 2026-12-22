@@ -1,16 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="heart,bitcoin,crypto">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M128 212 C128 212 32 160 32 98 A50 50 0 0 1 128 78 A50 50 0 0 1 224 98 C224 160 128 212 128 212 Z"/>
+    <path d="M124 183 C120.24 185.27 118 186 118 186 C118 186 34 141.25 34 87 A43.75 43.75 0 0 1 118 69 A43.75 43.75 0 0 1 202 87 C202 100.2 197.52 112.37 190 124 A60 60 0 0 0 124 183 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M128 212 C128 212 32 160 32 98 A50 50 0 0 1 128 78 A50 50 0 0 1 224 98 C224 160 128 212 128 212 Z"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M174 160 H194 A14 14 0 0 1 194 188 H174 Z"/>
-    <path d="M174 188 H198 A14 14 0 0 1 198 216 H174 Z"/>
-    <path d="M180 152 V160"/>
-    <path d="M192 152 V160"/>
-    <path d="M180 216 V224"/>
-    <path d="M192 216 V224"/>
+    <path d="M124 183 C120.24 185.27 118 186 118 186 C118 186 34 141.25 34 87 A43.75 43.75 0 0 1 118 69 A43.75 43.75 0 0 1 202 87 C202 100.2 197.52 112.37 190 124"/>
+    <path d="M162 158 H186 A13 13 0 0 1 186 184 H170"/>
+    <path d="M170 184 H189 A13 13 0 0 1 189 210 H162"/>
+    <path d="M170 158 L170 210"/>
+    <path d="M180 148 L180 158"/>
+    <path d="M180 210 L180 220"/>
   </g>
 </svg>

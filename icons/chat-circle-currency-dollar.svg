@@ -1,13 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Communication" data-tags="chat circle,money,price,message,conversation">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M98 210 L40 217 L52 171 A92 92 0 1 1 98 210 Z"/>
+    <path d="M133 216 A92 92 0 0 1 98 209 L40 216 L52 170 A92 92 0 1 1 223 138 A60 60 0 0 0 133 216 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M98 210 L40 217 L52 171 A92 92 0 1 1 98 210 Z"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
-    <path d="M188 154 V160"/>
-    <path d="M188 216 V222"/>
+    <path d="M133 216 A92 92 0 0 1 98 209 L40 216 L52 170 A92 92 0 1 1 223 138"/>
+    <path d="M200 160 H180 A12 12 0 0 0 180 184 H188 A12 12 0 0 1 188 208 H168"/>
+    <path d="M184 146 L184 160"/>
+    <path d="M184 208 L184 222"/>
   </g>
 </svg>

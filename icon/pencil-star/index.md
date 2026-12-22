@@ -42,7 +42,7 @@ Duotone
 
 ## About the pencil star icon
 
-It is the pencil icon with a star, for featured or rated items, so it keeps the exact outline of the [pencil](https://www.iconmonks.co/icon/pencil/) icon. Use it to stand for pencil, favorite and starred. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the pencil icon with a star, for featured or rated items, so it keeps the exact outline of the [pencil](https://www.iconmonks.co/icon/pencil/) icon. Use it to stand for pencil, favorite and starred. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “favorite”, “rating”, “bookmark”, “edit”, “write”, “compose”, “starred” and “featured”.
 

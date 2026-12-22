@@ -1,11 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Files" data-tags="edit folder,rename folder,folder,pencil,modify,write">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Files" data-tags="edit folder,rename folder,folder,pencil,modify,write">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M32 72 A16 16 0 0 1 48 56 H96 L120 80 H208 A16 16 0 0 1 224 96 V192 A16 16 0 0 1 208 208 H48 A16 16 0 0 1 32 192 Z"/>
+    <path d="M136 208 H48 A16 16 0 0 1 32 192 V72 A16 16 0 0 1 48 56 H96 L120 80 H208 A16 16 0 0 1 224 96 V144 A58 58 0 0 0 136 208 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 72 A16 16 0 0 1 48 56 H96 L120 80 H208 A16 16 0 0 1 224 96 V192 A16 16 0 0 1 208 208 H48 A16 16 0 0 1 32 192 Z"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M160 216 L166 192 L196 162 L214 180 L184 210 Z"/>
+    <path data-solid="true" d="M169 215 L175 193 L202 165 L219 182 L191 209 Z"/>
+    <path d="M136 208 H48 A16 16 0 0 1 32 192 V72 A16 16 0 0 1 48 56 H96 L120 80 H208 A16 16 0 0 1 224 96 V144"/>
   </g>
 </svg>

@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="monitor,fast,power,desktop,computer">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Devices" data-tags="monitor,fast,power,desktop,computer">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <rect x="32" y="48" width="192" height="128" rx="16"/>
+    <path d="M129 176 L48 176 A16 16 0 0 1 32 160 L32 64 A16 16 0 0 1 48 48 L208 48 A16 16 0 0 1 224 64 L224 140 A60 60 0 0 0 129 176 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="32" y="48" width="192" height="128" rx="16"/>
+    <path data-solid="true" d="M198 167 L172 194 L188 194 L180 209 L206 182 L190 182 Z"/>
+    <path d="M129 176 L48 176 A16 16 0 0 1 32 160 L32 64 A16 16 0 0 1 48 48 L208 48 A16 16 0 0 1 224 64 L224 140"/>
     <path d="M128 176 L128 208"/>
-    <path d="M88 208 L168 208"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M200 158 L164 196 L186 196 L176 218 L212 180 L190 180 Z"/>
+    <path d="M88 208 L131 208"/>
   </g>
 </svg>

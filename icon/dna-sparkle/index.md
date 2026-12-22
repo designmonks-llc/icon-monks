@@ -42,7 +42,7 @@ Duotone
 
 ## About the dna sparkle icon
 
-It is the dna icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [dna](https://www.iconmonks.co/icon/dna/) icon. Use it to stand for ai genetics, ai biology and gene. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the dna icon with a sparkle, for new, AI or magic features, so it keeps the exact outline of the [dna](https://www.iconmonks.co/icon/dna/) icon. Use it to stand for ai genetics, ai biology and gene. The regular weight is a single path made of 5 shapes.
 
 Also searched for as “AI”, “magic”, “generate”, “smart”, “ai genetics”, “ai biology”, “gene” and “helix”.
 

@@ -1,20 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Commerce" data-tags="crypto card,bitcoin card,btc,payment,credit card,bitcoin">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <rect x="32" y="62" width="192" height="132" rx="16"/>
+    <path d="M224 136 V78 A16 16 0 0 0 208 62 H48 A16 16 0 0 0 32 78 V179 A16 16 0 0 0 48 195 H120 A63 63 0 0 1 224 136 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="32" y="62" width="192" height="132" rx="16"/>
+    <path d="M224 136 V78 A16 16 0 0 0 208 62 H48 A16 16 0 0 0 32 78 V179 A16 16 0 0 0 48 195 H120"/>
+    <path d="M170 144 H192 A16 16 0 0 1 192 176 H170 M192 176 H196 A16 16 0 0 1 196 208 H170 V144"/>
+    <path d="M186 132 L186 144"/>
+    <path d="M186 208 L186 220"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 106 L224 106"/>
+    <path d="M32 107 L224 107"/>
     <path d="M62 158 L98 158"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M174 160 H194 A14 14 0 0 1 194 188 H174 Z"/>
-    <path d="M174 188 H198 A14 14 0 0 1 198 216 H174 Z"/>
-    <path d="M180 152 V160"/>
-    <path d="M192 152 V160"/>
-    <path d="M180 216 V224"/>
-    <path d="M192 216 V224"/>
   </g>
 </svg>

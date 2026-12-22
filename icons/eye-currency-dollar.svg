@@ -1,16 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="eye,money,price,view,visible">
   <g data-role="area" fill="currentColor" opacity="0.2">
-    <path d="M32 128 C61.54 76.31 98.46 61.54 128 62 C157.54 61.54 194.46 76.31 224 128 C194.46 179.69 157.54 194.46 128 194 C98.46 194.46 61.54 179.69 32 128 Z"/>
+    <path d="M132 179 C130.13 178.73 128.05 178.8 126 179 C97.2 178.8 61.2 164.4 32 114 C61.2 63.6 97.2 49.2 126 49 C154.8 49.2 190.8 63.6 220 114 C216.91 118.71 214.15 123.11 211 127 A60 60 0 0 0 132 179 Z"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 128 C61.54 76.31 98.46 61.54 128 62 C157.54 61.54 194.46 76.31 224 128 C194.46 179.69 157.54 194.46 128 194 C98.46 194.46 61.54 179.69 32 128 Z"/>
+    <path d="M132 179 C130.13 178.73 128.05 178.8 126 179 C97.2 178.8 61.2 164.4 32 114 C61.2 63.6 97.2 49.2 126 49 C154.8 49.2 190.8 63.6 220 114 C216.91 118.71 214.15 123.11 211 127"/>
+    <path d="M192 148 L192 220"/>
+    <path d="M210 158 H186 A13 13 0 0 0 186 184 H198 A13 13 0 0 1 198 210 H174"/>
   </g>
   <g data-role="detail" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="128" cy="128" r="33"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M208 170 C204 164 196 160 188 160 C176 160 168 166 168 174 C168 194 208 182 208 202 C208 210 200 216 188 216 C178 216 172 212 168 206"/>
-    <path d="M188 154 V160"/>
-    <path d="M188 216 V222"/>
+    <circle cx="126" cy="114" r="32"/>
   </g>
 </svg>

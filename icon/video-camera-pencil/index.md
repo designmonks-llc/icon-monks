@@ -42,7 +42,7 @@ Duotone
 
 ## About the video camera pencil icon
 
-It is the video camera icon with a pencil, for editing, so it keeps the exact outline of the [video camera](https://www.iconmonks.co/icon/video-camera/) icon. Use it to stand for video editor, edit video and media. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the video camera icon with a pencil, for editing, so it keeps the exact outline of the [video camera](https://www.iconmonks.co/icon/video-camera/) icon. Use it to stand for video editor, edit video and media. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “edit”, “write”, “compose”, “photo”, “capture”, “picture”, “video editor” and “edit video”.
 

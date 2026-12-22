@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="ai swap,ai replace,smart replace,generative replace,swap,sparkle">
+<svg data-badge="custom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" data-category="Interface" data-tags="ai swap,ai replace,smart replace,generative replace,swap,sparkle">
   <g data-role="area" fill="currentColor" opacity="0.2">
     <rect x="32" y="32" width="72" height="72" rx="16"/>
-    <rect x="152" y="152" width="72" height="72" rx="16"/>
   </g>
   <g data-role="line" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path data-solid="true" d="M188 152 C190 176 200 186 224 188 C200 190 190 200 188 224 C186 200 176 190 152 188 C176 186 186 176 188 152 Z"/>
     <rect x="32" y="32" width="72" height="72" rx="16"/>
-    <rect x="152" y="152" width="72" height="72" rx="16"/>
     <path d="M148 60 A48 48 0 0 1 196 108"/>
     <path d="M176 88 L196 108 L216 88"/>
     <path d="M108 196 A48 48 0 0 1 60 148"/>
     <path d="M80 168 L60 148 L40 168"/>
-  </g>
-  <g data-role="badge" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-    <path data-solid="true" d="M188 158 C190 178 198 186 218 188 C198 190 190 198 188 218 C186 198 178 190 158 188 C178 186 186 178 188 158 Z"/>
   </g>
 </svg>

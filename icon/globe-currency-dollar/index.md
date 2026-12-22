@@ -42,7 +42,7 @@ Duotone
 
 ## About the globe currency dollar icon
 
-It is the globe icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [globe](https://www.iconmonks.co/icon/globe/) icon. Use it to stand for globe, dollar and price. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the globe icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [globe](https://www.iconmonks.co/icon/globe/) icon. Use it to stand for globe, dollar and price. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “world”, “web”, “language”, “internet”, “price” and “money”.
 

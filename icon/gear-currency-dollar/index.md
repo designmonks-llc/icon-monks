@@ -42,7 +42,7 @@ Duotone
 
 ## About the gear currency dollar icon
 
-It is the gear icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [gear](https://www.iconmonks.co/icon/gear/) icon. Use it to stand for gear, dollar and price. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the gear icon with a dollar sign, for prices and payments, so it keeps the exact outline of the [gear](https://www.iconmonks.co/icon/gear/) icon. Use it to stand for gear, dollar and price. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “settings”, “cog”, “preferences”, “options”, “price” and “money”.
 
