@@ -46,6 +46,7 @@ url: https://www.iconmonks.co/topics/support-icons/
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
 * [gym icons](https://www.iconmonks.co/topics/gym-icons/) 13
 * [hand icons](https://www.iconmonks.co/topics/hand-icons/) 50
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [microphone icons](https://www.iconmonks.co/topics/microphone-icons/) 14
 * [mobile icons](https://www.iconmonks.co/topics/mobile-icons/) 52
 * [phone icons](https://www.iconmonks.co/topics/phone-icons/) 65

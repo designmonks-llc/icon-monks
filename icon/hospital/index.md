@@ -113,7 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [emergency icons](https://www.iconmonks.co/topics/emergency-icons/) 14
 * [building icons](https://www.iconmonks.co/topics/building-icons/) 23
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

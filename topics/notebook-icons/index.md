@@ -56,7 +56,7 @@ url: https://www.iconmonks.co/topics/notebook-icons/
 * [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51
 * [image icons](https://www.iconmonks.co/topics/image-icons/) 51
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
 
 ## Categories with notebook icons

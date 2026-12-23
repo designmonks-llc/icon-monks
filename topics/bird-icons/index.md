@@ -46,7 +46,7 @@ url: https://www.iconmonks.co/topics/bird-icons/
 * [game icons](https://www.iconmonks.co/topics/game-icons/) 42
 * [garden icons](https://www.iconmonks.co/topics/garden-icons/) 15
 * [programming language icons](https://www.iconmonks.co/topics/programming-language-icons/) 27
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Categories with bird icons
 

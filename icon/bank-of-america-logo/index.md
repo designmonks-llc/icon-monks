@@ -1,16 +1,16 @@
 ---
-title: "Bank Of America Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Bank Of America logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Bank of America Logo Icon SVG for UI, Free Download"
+description: "Get the Bank of America logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/bank-of-america-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Bank Of America Logo
+3. Bank of America Logo
 
-# Bank Of America logo icon
+# Bank of America logo icon
 
-The Bank Of America logo icon is Icon Monks' single-color drawing of the Bank Of America mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bank Of America name and logo remain trademarks of their owner.
+The Bank of America logo icon is a free single-color icon of the Bank of America mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bank of America name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/bank-of-america-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bank-of-america-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=bank-of-america-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the Bank of America logo icon
+
+Download the Bank of America logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/bank-of-america-logo-thin.svg)       |
+| ------- | ---------------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/bank-of-america-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/bank-of-america-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/bank-of-america-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/bank-of-america-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/bank-of-america-logo-duotone.svg) |
+
 ## About the bank of america logo icon
 
 It is a of america logo variant of the bank icon, so it keeps the exact outline of the [bank](https://www.iconmonks.co/icon/bank/) icon. Use it to stand for bank of america, bofa and bank. The regular weight is a single path made of 6 shapes.
 
-Also searched for as “Bank Of America logo SVG”, “Bank Of America icon”, “Bank Of America symbol”, “bofa”, “banking”, “flag” and “finance”.
+Also searched for as “Bank of America logo SVG”, “Bank of America icon”, “Bank of America symbol”, “bofa”, “banking”, “flag” and “finance”.
 
 Pairs well with the [atm](https://www.iconmonks.co/icon/atm/), [checkbook](https://www.iconmonks.co/icon/checkbook/) and [money transfer](https://www.iconmonks.co/icon/money-transfer/) icons, which share the “bank” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.BankOfAmericaLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Bank of America icon for interfaces. For the official full-color logo, use Bank of America's own brand assets.
+
 ## Collections with the bank of america logo icon
 
 * [bank icons](https://www.iconmonks.co/topics/bank-icons/) 19
@@ -167,9 +183,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the bank of america logo icon
 
-### Is this the official Bank Of America logo?
+### Is this the official Bank of America logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Bank Of America mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Bank Of America's own brand assets and follow its guidelines. The drawing is MIT licensed; the Bank Of America name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Bank of America mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Bank of America's own brand assets and follow its guidelines. The drawing is MIT licensed; the Bank of America name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the bank of america logo icon?
 
@@ -178,5 +194,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### What is the difference between the bank of america logo and bank icons?
 
 The bank of america logo icon is a of america logo variant of the bank icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+
+### Can I use the Bank of America logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Bank of America logo icon in personal, client and commercial projects. The Bank of America name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

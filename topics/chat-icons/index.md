@@ -118,6 +118,7 @@ url: https://www.iconmonks.co/topics/chat-icons/
 
 ## Related topics
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [send icons](https://www.iconmonks.co/topics/send-icons/) 62
 * [help icons](https://www.iconmonks.co/topics/help-icons/) 42
@@ -129,7 +130,6 @@ url: https://www.iconmonks.co/topics/chat-icons/
 * [configure icons](https://www.iconmonks.co/topics/configure-icons/) 41
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
-* [forward icons](https://www.iconmonks.co/topics/forward-icons/) 27
 
 ## Categories with chat icons
 

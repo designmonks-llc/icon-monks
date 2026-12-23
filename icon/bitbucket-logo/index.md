@@ -1,6 +1,6 @@
 ---
-title: "Bitbucket Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Bitbucket logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Bitbucket Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Bitbucket logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/bitbucket-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/bitbucket-logo/
 
 # Bitbucket logo icon
 
-The Bitbucket logo icon is Icon Monks' single-color drawing of the Bitbucket mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bitbucket name and logo remain trademarks of their owner.
+The Bitbucket logo icon is a free single-color icon of the Bitbucket mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bitbucket name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/bitbucket-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bitbucket-logo) 
 
@@ -40,7 +40,21 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=bitbucket-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the Bitbucket logo icon
+
+Download the Bitbucket logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/bitbucket-logo-thin.svg)       |
+| ------- | ---------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/bitbucket-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/bitbucket-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/bitbucket-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/bitbucket-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/bitbucket-logo-duotone.svg) |
+
 ## About the bitbucket logo icon
+
+The Bitbucket logo icon stands for Bitbucket, the Git repository hosting service from Atlassian. Use it in CI dashboards, repo pickers and developer integration lists next to other source control marks.
 
 Use it to stand for bitbucket, git and repository. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -110,6 +124,10 @@ Icon(IconMonks.Regular.BitbucketLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Bitbucket icon for interfaces. For the official full-color logo, use Bitbucket's own brand assets.
+
 ## Collections with the bitbucket logo icon
 
 * [git icons](https://www.iconmonks.co/topics/git-icons/) 21
@@ -176,5 +194,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the bitbucket logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Bitbucket logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Bitbucket logo icon in personal, client and commercial projects. The Bitbucket name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

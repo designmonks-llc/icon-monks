@@ -20,6 +20,57 @@ const navKey = (path) => path.startsWith('icon/') ? 'icons' : path.startsWith('c
   : path.startsWith('guides') || path.startsWith('compare') ? 'guides' : path.startsWith('about') ? 'about' : '';
 const slug = (c) => c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const title = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join(' ');
+// Official brand styling for logo pages. Slug title-casing turns HeyGen into Heygen and MCP into Mcp.
+const BRAND_DISPLAY = {
+  'adobe-indesign-logo': 'Adobe InDesign', 'adobe-xd-logo': 'Adobe XD', 'adguard-logo': 'AdGuard', 'alpinejs-logo': 'Alpine.js',
+  'amd-logo': 'AMD', 'apple-tv-logo': 'Apple TV', 'aws-lambda-logo': 'AWS Lambda', 'aws-logo': 'AWS', 'azure-devops-logo': 'Azure DevOps',
+  'bank-of-america-logo': 'Bank of America', 'bilibili-logo': 'bilibili', 'blackberry-logo': 'BlackBerry', 'bmw-logo': 'BMW',
+  'booking-logo': 'Booking.com', 'byd-logo': 'BYD', 'centos-logo': 'CentOS', 'chatgpt-logo': 'ChatGPT', 'cinema-4d-logo': 'Cinema 4D',
+  'circleci-logo': 'CircleCI', 'citroen-logo': 'Citroën', 'clickup-logo': 'ClickUp', 'codepen-logo': 'CodePen', 'codesandbox-logo': 'CodeSandbox',
+  'comfyui-logo': 'ComfyUI', 'cplusplus-logo': 'C++', 'crypto-com-logo': 'Crypto.com', 'csharp-logo': 'C#', 'css3-logo': 'CSS3',
+  'davinci-resolve-logo': 'DaVinci Resolve', 'dbt-logo': 'dbt', 'deepmind-logo': 'DeepMind', 'deepseek-logo': 'DeepSeek',
+  'deviantart-logo': 'DeviantArt', 'digitalocean-logo': 'DigitalOcean', 'disney-plus-logo': 'Disney+', 'dominos-logo': "Domino's",
+  'doordash-logo': 'DoorDash', 'draw-io-logo': 'draw.io', 'ea-logo': 'EA', 'elevenlabs-logo': 'ElevenLabs', 'esbuild-logo': 'esbuild',
+  'eslint-logo': 'ESLint', 'facetime-logo': 'FaceTime', 'fastapi-logo': 'FastAPI', 'fireflies-logo': 'Fireflies.ai', 'freebsd-logo': 'FreeBSD',
+  'gimp-logo': 'GIMP', 'gitbook-logo': 'GitBook', 'github-copilot-logo': 'GitHub Copilot', 'github-logo': 'GitHub', 'gitkraken-logo': 'GitKraken',
+  'gitlab-logo': 'GitLab', 'gmc-logo': 'GMC', 'gnome-logo': 'GNOME', 'graphql-logo': 'GraphQL', 'h-and-m-logo': 'H&M',
+  'hackerrank-logo': 'HackerRank', 'hashicorp-logo': 'HashiCorp', 'hbo-max-logo': 'HBO Max', 'heygen-logo': 'HeyGen', 'hp-logo': 'HP',
+  'hsbc-logo': 'HSBC', 'html5-logo': 'HTML5', 'hubspot-logo': 'HubSpot', 'icloud-logo': 'iCloud', 'imessage-logo': 'iMessage',
+  'intellij-logo': 'IntelliJ IDEA', 'itch-io-logo': 'itch.io', 'javascript-logo': 'JavaScript', 'json-logo': 'JSON', 'kde-logo': 'KDE',
+  'kimi-ai-logo': 'Kimi', 'klm-logo': 'KLM', 'ko-fi-logo': 'Ko-fi', 'kucoin-logo': 'KuCoin', 'lastpass-logo': 'LastPass',
+  'launchdarkly-logo': 'LaunchDarkly', 'leetcode-logo': 'LeetCode', 'lg-logo': 'LG', 'linkedin-logo': 'LinkedIn', 'livekit-logo': 'LiveKit',
+  'llamaindex-logo': 'LlamaIndex', 'logrocket-logo': 'LogRocket', 'lottiefiles-logo': 'LottieFiles', 'mcafee-logo': 'McAfee',
+  'mcdonalds-logo': "McDonald's", 'mclaren-logo': 'McLaren', 'mcp-logo': 'MCP', 'mercedes-logo': 'Mercedes-Benz', 'metamask-logo': 'MetaMask',
+  'microsoft-powerpoint-logo': 'Microsoft PowerPoint', 'mini-logo': 'MINI', 'monday-logo': 'monday.com', 'mongodb-logo': 'MongoDB',
+  'mysql-logo': 'MySQL', 'nextjs-logo': 'Next.js', 'nfl-logo': 'NFL', 'nginx-logo': 'NGINX', 'nodejs-logo': 'Node.js', 'nordvpn-logo': 'NordVPN',
+  'notebooklm-logo': 'NotebookLM', 'npm-logo': 'npm', 'nvidia-logo': 'NVIDIA', 'obs-logo': 'OBS', 'okx-logo': 'OKX',
+  'one-password-logo': '1Password', 'onedrive-logo': 'OneDrive', 'onenote-logo': 'OneNote', 'oneplus-logo': 'OnePlus', 'opencv-logo': 'OpenCV',
+  'opensea-logo': 'OpenSea', 'openshift-logo': 'OpenShift', 'openvpn-logo': 'OpenVPN', 'opera-gx-logo': 'Opera GX', 'otter-logo': 'Otter.ai',
+  'pandas-logo': 'pandas', 'paramount-plus-logo': 'Paramount+', 'paypal-logo': 'PayPal', 'perplexity-ai-logo': 'Perplexity AI',
+  'phonepe-logo': 'PhonePe', 'php-logo': 'PHP', 'planetscale-logo': 'PlanetScale', 'playstation-logo': 'PlayStation', 'pnpm-logo': 'pnpm',
+  'postgresql-logo': 'PostgreSQL', 'posthog-logo': 'PostHog', 'power-bi-logo': 'Power BI', 'powershell-logo': 'PowerShell',
+  'producthunt-logo': 'Product Hunt', 'psg-logo': 'PSG', 'puma-logo': 'PUMA', 'pytorch-logo': 'PyTorch', 'qq-logo': 'QQ',
+  'quickbooks-logo': 'QuickBooks', 'rabbitmq-logo': 'RabbitMQ', 'rolls-royce-logo': 'Rolls-Royce', 'seat-logo': 'SEAT',
+  'sendgrid-logo': 'SendGrid', 'shadcn-logo': 'shadcn/ui', 'sharepoint-logo': 'SharePoint', 'slideshare-logo': 'SlideShare',
+  'sofi-logo': 'SoFi', 'solidjs-logo': 'SolidJS', 'soundcloud-logo': 'SoundCloud', 'stackoverflow-logo': 'Stack Overflow',
+  'stumbleupon-logo': 'StumbleUpon', 'tailwind-css-logo': 'Tailwind CSS', 'tensorflow-logo': 'TensorFlow', 'three-js-logo': 'Three.js',
+  'tiktok-logo': 'TikTok', 'tldraw-logo': 'tldraw', 'ton-logo': 'TON', 'tripadvisor-logo': 'Tripadvisor', 'tron-logo': 'TRON',
+  'typescript-logo': 'TypeScript', 'v0-logo': 'v0', 'valorant-logo': 'VALORANT', 'vk-logo': 'VK', 'vlc-logo': 'VLC', 'vsco-logo': 'VSCO',
+  'vuejs-logo': 'Vue.js', 'w3schools-logo': 'W3Schools', 'wear-os-logo': 'Wear OS', 'webassembly-logo': 'WebAssembly', 'webpack-logo': 'webpack',
+  'wechat-logo': 'WeChat', 'whatsapp-business-logo': 'WhatsApp Business', 'whatsapp-logo': 'WhatsApp', 'woocommerce-logo': 'WooCommerce',
+  'wordpress-logo': 'WordPress', 'world-of-warcraft-logo': 'World of Warcraft', 'wps-office-logo': 'WPS Office', 'wwe-logo': 'WWE',
+  'ycombinator-logo': 'Y Combinator', 'youtube-kids-logo': 'YouTube Kids', 'youtube-logo': 'YouTube', 'youtube-music-logo': 'YouTube Music',
+  'youtube-shorts-logo': 'YouTube Shorts',
+};
+const brandDisplay = (name) => BRAND_DISPLAY[name] || title(name).replace(/ Logo$/, '');
+const logoPageTitle = (brand) => {
+  const full = `${brand} Logo Icon SVG for UI, Free Download | Icon Monks`;
+  return full.length > 60 ? `${brand} Logo Icon SVG for UI, Free Download` : full;
+};
+const logoPageDescription = (brand) => {
+  const text = `Get the ${brand} logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose.`;
+  return text.length < 150 ? `${text} No sign-up.` : text;
+};
 const svgFile = (name, w) => `svg/${w}/${name}${w === 'regular' ? '' : '-' + w}.svg`;
 // Page content minus build dates, hashed: equal fingerprints mean nothing a reader sees has changed.
 // The markdown alternate link is left out too, so adding it did not move every page's <lastmod> (and IndexNow).
@@ -43,7 +94,8 @@ export function toMarkdown(html, url) {
     .replace(/<img\b[^>]*>/g, '')
     .replace(/<\/a><a\b/g, '</a> · <a')
     .replace(/<\/a><span class="hint">/g, '</a> <span class="hint">')
-    .replace(/(<a\b[^>]*?\shref=")([^"#][^"]*)"/g, (_, a, h) => `${a}${new URL(unesc(h), url).href.replace(/"/g, '%22')}"`);
+    .replace(/(<a\b[^>]*?\shref=")([^"#][^"]*)"/g, (_, a, h) => `${a}${new URL(unesc(h), url).href.replace(/"/g, '%22')}"`)
+    .replace(/(<a\b[^>]*?\shref=")(#[^"]*)"/g, (_, a, h) => `${a}${new URL(h, url).href}"`);
   const front = `---\ntitle: ${JSON.stringify(meta(/<title>([^<]*)<\/title>/))}\ndescription: ${JSON.stringify(meta(/<meta name="description" content="([^"]*)"/))}\nurl: ${url}\n---\n\n`;
   return front + nhm.translate(main).trim() + '\n';
 }
@@ -190,12 +242,32 @@ ${HEADER_JS}
     if (members.length < 4 || topics.some((t) => t.slug === c.slug)) continue;
     topics.push({ ...c, members, set: new Set(members) });
   }
+  // Approved extra members for topics whose search intent is wider than one tag.
+  for (const [slug, extra] of Object.entries(TOPIC_EXPAND)) {
+    const t = topics.find((x) => x.slug === slug);
+    if (!t) continue;
+    const have = new Set(t.members.map((i) => i.name));
+    const lead = extra.keepLead ? t.members.slice() : [];
+    for (const name of extra.names) {
+      if (byName[name] && !have.has(name)) {
+        t.members.push(byName[name]);
+        have.add(name);
+      }
+    }
+    if (extra.keepLead) t.members = [...lead, ...t.members.filter((i) => !lead.includes(i))];
+    if (extra.order) {
+      const rank = new Map(extra.order.map((name, k) => [name, k]));
+      t.members.sort((a, b) => (rank.has(a.name) ? rank.get(a.name) : 999) - (rank.has(b.name) ? rank.get(b.name) : 999) || topicOrder(t.tag)(a, b));
+    }
+    t.set = new Set(t.members);
+  }
   const topicOf = new Map(topics.map((t) => [t.tag, t]));
   const topicLink = (t, up) => `<a href="${up}topics/${t.slug}/">${esc(t.name.toLowerCase().replace(/\bai\b/, 'AI'))} icons</a>`;
 
   const modifier = (mod, base) => (MODIFIERS[mod] || `a ${mod.replace(/-/g, ' ')} variant of the ${base} icon`).replace(/\{b\}/g, base);
   for (const i of icons) {
-    const T = title(i.name);
+    const brandName = i.category === 'Brands' && i.name.endsWith('-logo') ? brandDisplay(i.name) : null;
+    const T = brandName ? `${brandName} Logo` : title(i.name);
     const t = T.toLowerCase();
     const tags = i.tags.filter((g) => g !== i.name);
     // Related: same category, ranked by shared name parts and tags, so house-* variants and homes come first.
@@ -231,7 +303,6 @@ ${HEADER_JS}
       : base
         ? [`What is the difference between the ${t} and ${title(base).toLowerCase()} icons?`, `The ${t} icon is ${modifier(i.name.slice(base.length + 1), title(base).toLowerCase())}. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.`]
         : [`Which weight of the ${t} icon should I use?`, `Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.`];
-    const brandName = i.category === 'Brands' && i.name.endsWith('-logo') ? T.replace(/ Logo$/, '') : null;
     // Other names, concrete uses and a Unicode twin, so pages built from one template still differ in substance.
     const lowBrand = brandName && brandName.toLowerCase();
     const aka = [...new Set((brandName
@@ -252,13 +323,14 @@ ${HEADER_JS}
         : [`Is the ${t} icon free for commercial use?`, `Yes. The ${t} icon is released under the MIT license, so you can use it in personal, client and commercial projects without paying or adding credit in your interface.`],
       [`How do I change the color and size of the ${t} icon?`, `The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.`],
       third,
+      ...(brandName ? [[`Can I use the ${brandName} logo icon in my app?`, `Yes. The drawing is MIT licensed, so you can use the ${brandName} logo icon in personal, client and commercial projects. The ${brandName} name and logo remain trademarks of their owner.`]] : []),
       ...(uni ? [[`Is there a Unicode symbol for the ${t} icon?`, `Yes. The closest Unicode character is ${uni.ch} (${uni.cp}), written ${uni.ent} in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.`]] : []),
     ];
     const path = `icon/${i.name}/`;
     // Topic pages this icon appears on, smallest (most specific) first, so link equity reaches the topic hubs.
     const inTopics = topics.filter((o) => o.set.has(i)).sort((a, b) => a.members.length - b.members.length).slice(0, 8);
-    // Brand logos: people searching "<brand> logo svg" want a download, so the title and copy say that first and
-    // the page is honest that this is a monoline redrawing, not the official full-color mark.
+    // Brand logos: people searching "<brand> logo svg" want a file for UI, so the title says logo icon and
+    // the page is honest that this is a single-color drawing, not the official full-color mark.
     const logo = brandName !== null;
     const brand = brandName;
     const cardImage = card(`icon/${i.name}`, `${T} icon`, '', [i.name], 'square');
@@ -270,13 +342,13 @@ ${HEADER_JS}
     ];
     write(path, page({
       path, depth: 2,
-      title: logo ? `${brand} Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks` : `${T} Icon: Free SVG & PNG in 6 Weights | Icon Monks`,
+      title: logo ? logoPageTitle(brand) : `${T} Icon: Free SVG & PNG in 6 Weights | Icon Monks`,
       description: logo
-        ? `Download the ${brand} logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed.`
+        ? logoPageDescription(brand)
         : `Free ${t} icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
       h1: logo ? `${esc(brand)} logo icon` : `${esc(T)} icon`,
       lede: logo
-        ? `The ${esc(brand)} logo icon is Icon Monks' single-color drawing of the ${esc(brand)} mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ${esc(brand)} name and logo remain trademarks of their owner.`
+        ? `The ${esc(brand)} logo icon is a free single-color icon of the ${esc(brand)} mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ${esc(brand)} name and logo remain trademarks of their owner.`
         : `The ${esc(t)} icon is a free ${esc(i.category.toLowerCase())} icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.`,
       crumbs: [[`${i.category} icons`, `categories/${slug(i.category)}/`], [T, path]],
       image: cardImage, square: true,
@@ -292,7 +364,10 @@ ${HEADER_JS}
   <section class="weights" aria-label="Weights">
     ${data.weights.map((w) => `<figure><img src="${up}${svgFile(i.name, w)}" alt="${esc(T)} icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption><a class="dl" href="${up}${svgFile(i.name, w)}" download>SVG</a></figure>`).join('\n    ')}
   </section>
-  <p class="actions"><a class="btn primary" href="${up}?icon=${i.name}">Open in the icon browser</a><span class="hint">Customize size and color, then download PNG, WebP or PDF.</span></p>
+  <p class="actions"><a class="btn primary" href="${up}?icon=${i.name}">Open in the icon browser</a><span class="hint">Customize size and color, then download PNG, WebP or PDF.</span></p>${logo ? `
+  <h2>Download the ${esc(brand)} logo icon</h2>
+  <p>Download the ${esc(brand)} logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.</p>
+  ${factTable(data.weights.map((w) => [w[0].toUpperCase() + w.slice(1), `<a href="${up}${svgFile(i.name, w)}" download>SVG</a>`]))}` : ''}
   <h2>About the ${esc(t)} icon</h2>
   ${ICON_NOTES[i.name] ? `<p>${esc(ICON_NOTES[i.name])}</p>` : ''}
   <p>${describe(up)}</p>
@@ -306,7 +381,9 @@ ${HEADER_JS}
   <p>Copy ${esc(uni.ch)} to type the ${esc(t)} symbol in plain text, chats or spreadsheets. In a product, use the SVG above: Unicode symbols change shape from font to font, while the icon stays the same everywhere.</p>` : ''}
   <h2>Use the ${esc(t)} icon in your code</h2>
   <div class="codes">${Object.entries(SNIP).map(([k, f]) => `<div class="code"><h3>${k}</h3><pre><code>${esc(f(i.name, 'regular'))}</code></pre></div>`).join('')}</div>
-  <p>Need setup steps? See the <a href="${up}getting-started/">getting started guide</a> or the setup page for ${list(PLATFORMS.map((p) => `<a href="${up}${p.path}">${p.short.replace(/ icons$/, '')}</a>`))}.</p>
+  <p>Need setup steps? See the <a href="${up}getting-started/">getting started guide</a> or the setup page for ${list(PLATFORMS.map((p) => `<a href="${up}${p.path}">${p.short.replace(/ icons$/, '')}</a>`))}.</p>${logo ? `
+  <h2>Official logo or icon?</h2>
+  <p>This is a single-color ${esc(brand)} icon for interfaces. For the official full-color logo, use ${esc(brand)}'s own brand assets.</p>` : ''}
   ${inTopics.length ? `<h2>Collections with the ${esc(t)} icon</h2>
   <ul class="cats">${inTopics.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
   ${tags.length ? `<h2>Tags</h2><ul class="tags">${tags.map((g) => topicOf.has(g) ? `<li><a href="${up}topics/${topicOf.get(g).slug}/">${esc(g)}</a></li>` : `<li><span>${esc(g)}</span></li>`).join('')}</ul>` : ''}
@@ -343,7 +420,9 @@ ${HEADER_JS}
         mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
       body: (up) => `
   <p class="actions"><a class="btn primary" href="${up}?category=${encodeURIComponent(c)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download in bulk-friendly formats.</span></p>
-  <ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>
+  <ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>${c === 'Health' ? `
+  <p>For clinic, hospital and pharmacy screens, see the <a href="${up}topics/medical-icons/">medical icons</a> topic. It groups the health icons people look for when they search for medical icons, each in six weights.</p>` : ''}${c === 'Brands' ? `
+  <p>For website footers, share menus and link pages, see the <a href="${up}topics/social-media-icons/">social media icons</a> topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.</p>` : ''}
   <h2>Other categories</h2>
   <ul class="cats">${cats.filter((o) => o !== c).map((o) => `<li><a href="${up}categories/${slug(o)}/">${esc(o)} icons <span>${inCat[o].length}</span></a></li>`).join('')}</ul>
   <h2>Frequently asked questions</h2>
@@ -362,24 +441,26 @@ ${HEADER_JS}
     const near = topics.filter((o) => o !== t).map((o) => [o, t.members.filter((m) => o.set.has(m)).length]).filter(([, k]) => k > 0)
       .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name)).slice(0, 12).map(([o]) => o);
     const top = t.members.slice(0, 3).map((i) => title(i.name).toLowerCase());
-    const qa = [...(TOPIC_FAQ[t.slug] || []),
+    const extraFaq = TOPIC_FAQ[t.slug];
+    const qa = [...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq || []),
       [`Are these ${low} icons free?`, `Yes. All ${n} ${low} icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.${t.members.some((i) => i.category === 'Brands') ? ' Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.' : ''}`],
       [`Can I download the ${low} icons as SVG and PNG?`, `Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.`],
       [`How do I use ${low} icons in React or Flutter?`, `Install the package for your platform and import the icon by name, for example ${pascal(t.members[0].name)} from @icon-monks/react or IconMonks.${camel(t.members[0].name)} in Flutter. Each icon page has copy-ready code for every platform.`],
     ];
     write(path, page({
       path, depth: 2,
-      title: t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`,
-      description: t.description ? t.description(n) : `${n} free ${low} icons in six weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
+      title: TOPIC_TITLE[t.slug] ? TOPIC_TITLE[t.slug](n) : t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`,
+      description: TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in six weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
       h1: `${esc(t.name)} icons`,
-      lede: `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
+      lede: TOPIC_LEDE[t.slug] ? TOPIC_LEDE[t.slug](n) : `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
       crumbs: [['Topics', 'topics/'], [`${t.name} icons`, path]],
       image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in six weights`, t.members.slice(0, 4).map((i) => i.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
         mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
       body: (up) => `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
-  <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>
+  <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>${TOPIC_AFTER[t.slug] ? `
+  ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
   <h2>At a glance</h2>
   ${factTable([
     ['Icons in this set', `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
@@ -491,7 +572,9 @@ ${HEADER_JS}
   <h2>3. Pick a weight</h2>
   <p>Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On <a href="${up}flutter-icons/">Flutter</a>, the package ships thin, light, regular, bold and fill. On <a href="${up}jetpack-compose-icons/">Android</a>, Jetpack Compose and XML include all six weights, including duotone.</p>
   <h2>4. Find icons</h2>
-  <p>Search all ${count} icons by name or tag in the <a href="${up}">icon browser</a>, or explore <a href="${up}categories/">${cats.length} categories</a>. Each icon has its own page with every weight, downloads and code for each platform.</p>`,
+  <p>Search all ${count} icons by name or tag in the <a href="${up}">icon browser</a>, or explore <a href="${up}categories/">${cats.length} categories</a>. Each icon has its own page with every weight, downloads and code for each platform.</p>
+  <h2>5. Use icons from an AI coding tool</h2>
+  <p>If you work in Claude, Cursor or VS Code, add the free <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a>. The assistant can search the library and insert SVG or code with the real icon names.</p>`,
   }));
 
   write('license/', page({
@@ -590,13 +673,13 @@ SOFTWARE.</code></pre>`,
       type: 'article',
       image: card(g.path.replace(/\/$/, ''), g.h1, g.short, g.icons),
       jsonld: [{ '@type': 'TechArticle', headline: g.h1, description: g.description, url: SITE + g.path, image: `${SITE}og/${g.path.replace(/\/$/, '')}.png`,
-        datePublished: g.published, dateModified: g.published > released ? g.published : released, author: founder.name ? { '@id': `${SITE}about/#founder` } : ORG, publisher: ORG, isPartOf: { '@id': `${SITE}#website` } },
+        datePublished: g.published, dateModified: g.modified || (g.published > released ? g.published : released), author: founder.name ? { '@id': `${SITE}about/#founder` } : ORG, publisher: ORG, isPartOf: { '@id': `${SITE}#website` } },
       ...(founder.name ? [founderLd(SITE)] : []),
-      ...(g.steps ? [{ '@type': 'HowTo', name: g.h1, step: g.steps.map(([name, text]) => ({ '@type': 'HowToStep', name, text })) }] : []),
+      ...(g.steps ? [{ '@type': 'HowTo', name: g.h1, step: g.steps.map(([name, text]) => ({ '@type': 'HowToStep', name, text: /<a\s/i.test(text) ? text.replace(/<[^>]+>/g, '') : text })) }] : []),
       faq(g.faq)],
       body: (up) => `
-  ${g.steps ? `<h2>Steps</h2><ol class="steps">${g.steps.map(([name, text]) => `<li><b>${esc(name)}.</b> ${esc(text)}</li>`).join('')}</ol>` : ''}
-  ${g.sections(up).map(([h, html]) => `<h2>${h}</h2>${html}`).join('\n  ')}
+  ${g.steps ? `<h2>Steps</h2><ol class="steps">${g.steps.map(([name, text]) => `<li><b>${esc(name)}.</b> ${/<a\s/i.test(text) ? text : esc(text)}</li>`).join('')}</ol>` : ''}
+  ${g.sections(up).map(([h, html, id]) => `<h2${id ? ` id="${esc(id)}"` : ''}>${h}</h2>${html}`).join('\n  ')}
   <h2>Frequently asked questions</h2>
   <div class="faq">${g.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
   <h2>More guides</h2>
@@ -901,6 +984,13 @@ const ICON_NOTES = {
   'google-assistant-logo': 'The Google Assistant logo icon stands for Google Assistant, the voice assistant on Android and smart speakers. Use it in voice features, smart home apps and integration lists.',
   'apple-books-logo': 'The Apple Books logo icon stands for Apple Books, the reading app on iPhone, iPad and Mac. Use it in reading apps, store links and share menus.',
   'microsoft-to-do-logo': 'The Microsoft To Do logo icon stands for Microsoft To Do, the task app in Microsoft 365. Use it in task integrations, app launchers and productivity tool pickers.',
+  'final-cut-logo': 'The Final Cut logo icon stands for Final Cut, the video editing app from Apple. Use it in export menus, creator tool lists and film workflows next to other editing and media marks.',
+  'khan-academy-logo': 'The Khan Academy logo icon stands for Khan Academy, the online learning platform. Use it in education apps, course lists and classroom tools next to other learning marks.',
+  'adobe-photoshop-logo': 'The Adobe Photoshop logo icon stands for Adobe Photoshop, the image editing app. Use it in design tool stacks, export menus and creative app lists next to the other Adobe marks.',
+  'quickbooks-logo': 'The QuickBooks logo icon stands for QuickBooks, the accounting software from Intuit. Use it in billing settings, finance dashboards and integration lists next to other accounting marks.',
+  'visual-studio-code-logo': 'The Visual Studio Code logo icon stands for Visual Studio Code, the code editor from Microsoft. Use it in developer docs, extension lists and tool pickers next to other editor marks.',
+  'chatgpt-logo': 'The ChatGPT logo icon stands for ChatGPT, the AI assistant from OpenAI. Use it in model pickers, integration lists and AI feature labels next to the other AI brand marks.',
+  'bitbucket-logo': 'The Bitbucket logo icon stands for Bitbucket, the Git repository hosting service from Atlassian. Use it in CI dashboards, repo pickers and developer integration lists next to other source control marks.',
 };
 // Hand-written openings for the topic pages with the most search impressions, keyed by slug.
 const TOPIC_NOTES = {
@@ -955,6 +1045,129 @@ const TOPIC_FAQ = {
   'glass-icons': [['How do I make liquid glass or glassmorphism icons?', 'Place a fill or duotone icon on a tile with a semi-transparent background, a thin light border and backdrop-filter: blur(). The CSS on this page does it for any Icon Monks icon.']],
   'ai-icons': [['Which icon should I use for an AI agent?', 'Use the AI agent icon for autonomous or agentic features, the sparkle for generated content and the chat icons for assistants. All are free as SVG and as React, Vue and Flutter components.']],
   'accessibility-icons': [['What is the accessibility icon?', 'It is the figure with outstretched arms in a circle, used for accessibility settings and menus. The wheelchair icon marks physical access, and both are free here as SVG in six weights.']],
+  'medical-icons': (n) => [
+    ['How many medical icons does Icon Monks have?', `This page lists ${n} medical icons, including nurse, clinic, doctor, patient, hospital, ambulance, pharmacy, pill, stethoscope, syringe and first aid kit. Each one is free in six weights.`],
+    ['Which medical icons fit appointment, records or pharmacy screens?', 'Use hospital, clinic, doctor, nurse and patient on appointment and clinic screens. Use medical-report, file-medical, folder-medical and clipboard-pulse for records. Use pharmacy, pill, prescription and medicine-bottle for pharmacy screens.'],
+    ['Do the medical icons come in different weights?', 'Yes. Every medical icon comes in thin, light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.'],
+  ],
+  'social-media-icons': (n, members) => [
+    ['Which social media platforms are included?', `This page lists ${n} social and messaging icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord, Reddit, Threads, Telegram, Messenger and Snapchat. The grid on this page shows every icon in the set.`],
+    ['Are LinkedIn, YouTube and WhatsApp icons available?', members.some((i) => i.name === 'linkedin-logo') && members.some((i) => i.name === 'youtube-logo') && members.some((i) => i.name === 'whatsapp-logo')
+      ? 'Yes. linkedin-logo, youtube-logo and whatsapp-logo are on this page, each in six weights, next to Facebook, Instagram, TikTok and the other social and messaging marks.'
+      : 'Check the grid on this page for the current list of social and messaging icons.'],
+    ['Can I use brand logo icons on my website, and what about trademarks?', 'Yes. The drawings are MIT licensed and free for personal and commercial use. Brand names and logos remain trademarks of their owners, so follow each brand\'s guidelines.'],
+    ['How do I add social media icons to a website footer?', 'Use the single-color brand icons so the footer matches the rest of the interface. In plain HTML, load the web component and add the facebook-logo icon with size 24. In React, import FacebookLogo from @icon-monks/react and set the size prop.'],
+  ],
+};
+// Extra members Atiq approved for the two topic pages AI assistants send the most visits to.
+const TOPIC_EXPAND = {
+  'medical-icons': {
+    keepLead: true,
+    names: ['ambulance', 'stretcher', 'hospital-bed', 'pharmacy', 'pill', 'pill-bottle', 'pill-clock', 'pill-slash', 'prescription', 'medicine-bottle', 'medicine-liquid',
+      'vaccine-vial', 'vaccine-vial-slash', 'iv-drip', 'bandaids', 'bandaids-slash', 'defibrillator', 'defibrillator-pads', 'mortar-pestle', 'syringe-slash', 'first-aid-kit-slash',
+      'heartbeat', 'pulse', 'monitor-heartbeat', 'blood-pressure', 'blood-bag', 'blood-type', 'clipboard-heart', 'pulse-warning', 'heart-scan', 'thermometer-infrared',
+      'tooth', 'tooth-braces', 'tooth-broken', 'tooth-slash', 'lungs', 'lungs-slash', 'x-ray', 'dna', 'virus', 'virus-slash', 'virus-magnifying-glass', 'bone-broken',
+      'wheelchair', 'wheelchair-motion', 'wheelchair-slash', 'crutches', 'crutches-slash', 'walker', 'walking-cane',
+      'asclepius', 'stethoscope-slash', 'face-mask-slash', 'thermometer', 'brain', 'physiotherapy', 'acupuncture', 'hearing-aid', 'allergy', 'awareness-ribbon'],
+  },
+  'social-media-icons': {
+    names: ['linkedin-logo', 'youtube-logo', 'whatsapp-logo', 'whatsapp-business-logo', 'messenger-logo', 'telegram-logo', 'discord-logo', 'signal-logo', 'viber-logo',
+      'wechat-logo', 'skype-logo', 'kik-logo', 'qq-logo', 'imessage-logo', 'facetime-logo', 'google-chat-logo', 'google-hangouts-logo', 'slack-logo', 'xing-logo',
+      'bumble-logo', 'tinder-logo', 'lemmy-logo', 'stumbleupon-logo', 'twitch-logo', 'medium-logo', 'dribbble-logo', 'behance-logo', 'deviantart-logo', 'letterboxd-logo',
+      'discourse-logo', 'element-logo'],
+    order: ['facebook-logo', 'instagram-logo', 'linkedin-logo', 'youtube-logo', 'tiktok-logo', 'x-logo', 'twitter-logo', 'whatsapp-logo', 'discord-logo', 'reddit-logo',
+      'threads-logo', 'messenger-logo', 'telegram-logo', 'snapchat-logo', 'pinterest-logo', 'bluesky-logo', 'mastodon-logo', 'whatsapp-business-logo', 'signal-logo',
+      'viber-logo', 'wechat-logo', 'skype-logo', 'imessage-logo', 'facetime-logo', 'google-chat-logo', 'slack-logo', 'twitch-logo', 'tumblr-logo', 'flickr-logo',
+      'weibo-logo', 'vk-logo', 'meta-logo', 'xing-logo', 'medium-logo', 'dribbble-logo', 'behance-logo', 'bumble-logo', 'tinder-logo', 'lemmy-logo', 'letterboxd-logo',
+      'deviantart-logo', 'google-hangouts-logo', 'kik-logo', 'qq-logo', 'stumbleupon-logo', 'discourse-logo', 'element-logo', 'vine-logo', 'bebo-logo'],
+  },
+};
+const TOPIC_TITLE = {
+  'medical-icons': (n) => `${n} Free Medical Icons in 6 Weights, SVG & PNG | Icon Monks`,
+  'social-media-icons': (n) => `Social Media Icons: ${n} Free SVG Brand Icons | Icon Monks`,
+};
+const TOPIC_DESC = {
+  'medical-icons': (n) => `${n} free medical icons in six weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter.`,
+  'social-media-icons': (n) => `${n} free social media icons in six weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter.`,
+};
+const TOPIC_LEDE = {
+  'medical-icons': (n) => `Icon Monks has ${n} free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.`,
+  'social-media-icons': (n) => `Icon Monks has ${n} free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.`,
+};
+const TOPIC_AFTER = {
+  'medical-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const names = (xs) => xs.filter(has).map((name) => `<a href="${up}icon/${name}/">${name}</a>`).join(', ');
+    return `<h2>What are medical icons used for?</h2>
+  <p>Medical icons mark care, records, treatment and places in a health product. Keep one weight across a clinic screen, a pharmacy flow and a patient chart. This page lists ${n} medical icons.</p>
+  <h3>Appointments and clinics</h3>
+  <p>Booking screens use place and people icons so a patient can see where to go and who they will meet. Pair ${names(['hospital', 'clinic', 'doctor', 'nurse', 'patient', 'hospital-bed'])} on appointment lists and clinician profiles.</p>
+  <h3>Records and reports</h3>
+  <p>Patient records and lab results need document icons that read as medical files. Use ${names(['medical-report', 'file-medical', 'folder-medical', 'clipboard-pulse', 'medical-id'])} in record lists and chart headers.</p>
+  <h3>Treatment and first aid</h3>
+  <p>Treatment screens cover exams, procedures and home first aid. Use ${names(['syringe', 'first-aid', 'first-aid-kit', 'stethoscope', 'scalpel', 'bandaids'])} on visit summaries and emergency instructions.</p>
+  <h3>Pharmacy and medication</h3>
+  <p>Pharmacy screens show where to fill a prescription and how to take a dose. Use ${names(['pharmacy', 'pill', 'prescription', 'medicine-bottle', 'pill-clock'])} on refill reminders and medication lists.</p>
+  <h3>Monitoring and specialty care</h3>
+  <p>Vitals, dental, imaging and mobility screens each need a clear symbol. Use ${names(['heartbeat', 'blood-pressure', 'tooth', 'lungs', 'x-ray', 'wheelchair'])} on dashboards and specialty menus.</p>
+  <h3>Telehealth and messages</h3>
+  <p>Telehealth chats need a medical message mark that still matches the rest of the chat UI. Use ${names(['chat-medical', 'face-mask', 'thermometer'])} on consult threads and visit reminders.</p>
+  <table class="wide"><thead><tr><th>Screen</th><th>Suggested icons</th></tr></thead><tbody>
+    <tr><td>Appointments and clinics</td><td>hospital, clinic, doctor, nurse, patient, hospital-bed</td></tr>
+    <tr><td>Records and reports</td><td>medical-report, file-medical, folder-medical, clipboard-pulse</td></tr>
+    <tr><td>Treatment and first aid</td><td>syringe, first-aid, first-aid-kit, stethoscope, scalpel</td></tr>
+    <tr><td>Pharmacy and medication</td><td>pharmacy, pill, prescription, medicine-bottle, pill-clock</td></tr>
+    <tr><td>Emergency and ambulance</td><td>ambulance, stretcher, defibrillator, medical-cross</td></tr>
+    <tr><td>Telehealth and messages</td><td>chat-medical, face-mask, thermometer</td></tr>
+  </tbody></table>
+  <h2>Use medical icons in your code</h2>
+  <p>The snippets below use the nurse icon. Swap in any other name from the grid. Setup steps are on the <a href="${up}react-icons/">React</a>, <a href="${up}web-components/">web components</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose</a> pages.</p>
+  <h3>React</h3>
+  ${code(`import { Nurse } from '@icon-monks/react';\n\n<Nurse size={24} />`)}
+  <h3>HTML web component</h3>
+  ${code(`<icon-monks name="nurse" size="24"></icon-monks>`)}
+  <h3>Flutter</h3>
+  ${code(`Icon(IconMonks.nurse)`)}
+  <h3>SwiftUI</h3>
+  ${code(`Image(iconMonks: .nurse)`)}
+  <h3>Jetpack Compose</h3>
+  ${code(`Icon(IconMonks.Regular.Nurse, contentDescription = null)`)}
+  <h2>Choose a weight</h2>
+  <p>Match the weight to the size and the job. The <a href="${up}guides/choose-icon-weight/">icon weight guide</a> covers the full set. Regular is the default for 24 px interface icons. Bold holds up at 16 px. Thin and light suit large display sizes. Fill marks a selected state. Duotone adds a soft tint for empty states and illustrations.</p>
+  <p>See the full <a href="${up}categories/health/">health icons</a> category, plus <a href="${up}topics/emergency-icons/">emergency icons</a> and <a href="${up}topics/heart-icons/">heart icons</a>. Read the <a href="${up}license/">MIT license</a> for reuse terms.</p>`;
+  },
+  'social-media-icons': (n, members, up) => {
+    const labels = members.slice(0, 12).map((i) => brandDisplay(i.name));
+    return `<h2>Where to use social media icons</h2>
+  <p>Social media icons mark a profile, a share action or a contact link. Single-color marks sit cleanly next to interface icons, so a footer, a share menu and a bio page can use the same weight as the rest of the product. This page lists ${n} social and messaging icons, starting with ${esc(labels.slice(0, 5).join(', '))} and ${esc(labels[5] || labels[labels.length - 1])}.</p>
+  <h3>Website footers and contact pages</h3>
+  <p>Footers and contact pages usually show a short row of profile links. Use facebook-logo, instagram-logo, linkedin-logo, youtube-logo, tiktok-logo, x-logo and whatsapp-logo when those accounts exist. Keep one size and one weight across the row so the marks line up with the surrounding text.</p>
+  <h3>Share menus</h3>
+  <p>Share menus send a page to a network or a messaging app. Pair facebook-logo, x-logo, linkedin-logo, whatsapp-logo, telegram-logo and messenger-logo with the share-network and link icons from the rest of the library. Give each icon button an accessible name, such as Share on LinkedIn.</p>
+  <h3>Author bios and link pages</h3>
+  <p>Author bios, speaker pages and link-in-bio screens list the places a person publishes. Use instagram-logo, youtube-logo, tiktok-logo, reddit-logo, discord-logo and threads-logo next to the author name.</p>
+  <table class="wide"><thead><tr><th>Screen</th><th>Suggested icons</th></tr></thead><tbody>
+    <tr><td>Website footer</td><td>facebook-logo, instagram-logo, linkedin-logo, youtube-logo, x-logo</td></tr>
+    <tr><td>Share menu</td><td>facebook-logo, x-logo, linkedin-logo, whatsapp-logo, telegram-logo</td></tr>
+    <tr><td>Author bio or link page</td><td>instagram-logo, youtube-logo, tiktok-logo, reddit-logo, discord-logo</td></tr>
+    <tr><td>Messaging and community</td><td>whatsapp-logo, messenger-logo, telegram-logo, discord-logo, signal-logo</td></tr>
+  </tbody></table>
+  <h2>Use social media icons in your code</h2>
+  <p>Each social media icon uses the same package names as the rest of Icon Monks. The snippets below use facebook-logo. Swap in any other name from the grid. Setup steps are on the <a href="${up}react-icons/">React</a>, <a href="${up}web-components/">web components</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose</a> pages.</p>
+  <h3>React</h3>
+  ${code(`import { FacebookLogo } from '@icon-monks/react';\n\n<FacebookLogo size={24} />`)}
+  <h3>HTML web component</h3>
+  ${code(`<icon-monks name="facebook-logo" size="24"></icon-monks>`)}
+  <h3>Flutter</h3>
+  ${code(`Icon(IconMonks.facebookLogo)`)}
+  <h3>SwiftUI</h3>
+  ${code(`Image(iconMonks: .facebookLogo)`)}
+  <h3>Jetpack Compose</h3>
+  ${code(`Icon(IconMonks.Regular.FacebookLogo, contentDescription = null)`)}
+  <h2>Brand logos and trademarks</h2>
+  <p>The drawings on this page are MIT licensed and free for personal and commercial use. Brand names and logos remain trademarks of their owners, so follow each brand's guidelines. These icons are single-color marks for interfaces. For an official full-color logo, use the brand's own assets. See the <a href="${up}license/">MIT license</a> for reuse terms.</p>
+  <p>Related topics include <a href="${up}topics/share-icons/">share icons</a>, <a href="${up}topics/community-icons/">community icons</a> and <a href="${up}topics/chat-icons/">chat icons</a>. The full logo set lives in the <a href="${up}categories/brands/">brand logos</a> category. Download SVG files from the <a href="${up}svg-icons/">SVG icons</a> page.</p>`;
+  },
 };
 // Topics the homepage lists first: the ones people search for most, ahead of the biggest sets.
 const FEATURED_TOPICS = ['database-icons', 'hand-icons', 'glass-icons', 'delete-icons', 'animation-icons', 'office-icons', 'gear-icons', 'bank-icons',
@@ -977,6 +1190,7 @@ const PLATFORMS = [
       ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>thin</code> <code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p>Any other SVG attribute, such as <code>aria-label</code> or <code>className</code>, passes through to the <code>&lt;svg&gt;</code>. Every icon is also exported with an <code>Icon</code> suffix (<code>HouseIcon</code>) and as a deep import (<code>@icon-monks/react/icons/House</code>).</p>'],
       ['Accessibility', '<p>Every prop passes through to the <code>&lt;svg&gt;</code>, so you control what screen readers hear. Hide decorative icons with <code>aria-hidden</code>, label icon-only buttons on the button, and give a meaningful standalone icon <code>role="img"</code> and an <code>aria-label</code>.</p>' + code(`<House aria-hidden="true" /> Home\n<button aria-label="Delete"><Trash aria-hidden="true" /></button>\n<Warning role="img" aria-label="Warning" color="orange" />`)],
       ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked <code>sideEffects: false</code> and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.</p>'],
+      ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return React import code for a named icon and weight. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
     compare: true,
     faq: [['Does it work with Next.js and server components?', 'Yes. They render to plain SVG on the server, in static exports and in client components. From version 0.4.3 they also work as React Server Components in the App Router; see the Next.js guide.'],
@@ -1040,6 +1254,7 @@ const PLATFORMS = [
       ['Inline SVG, img or sprite?', '<table><tr><th>Method</th><th>Best for</th><th>Color with CSS</th></tr><tr><td>Inline <code>&lt;svg&gt;</code></td><td>Interactive UI, hover states, theming</td><td>Yes, through <code>currentColor</code></td></tr><tr><td><code>&lt;img src&gt;</code></td><td>Static content, emails, CMS pages</td><td>No; download a recolored file</td></tr><tr><td>Sprite with <code>&lt;use&gt;</code></td><td>Many icons on one page, cached once</td><td>Yes</td></tr></table>'],
       ['Accessibility', '<p>Decorative icons should be hidden from screen readers with <code>aria-hidden="true"</code>. For an icon that carries meaning on its own, add <code>role="img"</code> and an <code>aria-label</code>, or an <code>alt</code> text on an <code>&lt;img&gt;</code>.</p>' + code(`<svg aria-hidden="true" ...></svg>\n<svg role="img" aria-label="Warning" ...></svg>\n<img src="/svg/regular/warning.svg" alt="Warning">`)],
       ['File size', '<p>A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.</p>'],
+      ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return SVG for a named icon, weight, size and color. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
     compare: true,
     faq: [['Are the SVGs optimized?', 'Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.'],
@@ -1242,7 +1457,7 @@ const CSS = `:root{--paper:#f4f5f8;--sheet:#fff;--ink:#1b1e3a;--muted:#5d6280;--
 main.wrap{padding-block:32px 64px}.crumbs{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0 0 20px;font-size:13px;color:var(--muted)}.crumbs li+li::before{content:"/";margin-right:6px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
 h1{font:400 clamp(34px,5vw,56px)/1.05 var(--display);margin:0 0 12px;letter-spacing:-.01em}h2{font:400 28px/1.2 var(--display);margin:48px 0 14px}h3{font:600 16px var(--body);margin:0 0 6px}h3.sub{margin:28px 0 8px;font-size:17px}h2+h3.sub{margin-top:4px}
 .lede{font-size:18px;color:var(--muted);max-width:68ch;margin:0 0 24px}p{max-width:72ch}p a,.faq a{color:var(--saffron)}
-pre{margin:0 0 12px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px;overflow-x:auto;font:13px/1.6 var(--mono)}code{font-family:var(--mono);font-size:.92em}
+pre{margin:0 0 12px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px;overflow-x:auto;font:13px/1.6 var(--mono)}code{font-family:var(--mono);font-size:.92em}p code,.lede code,.steps code{overflow-wrap:anywhere}
 table{border-collapse:collapse;width:100%;max-width:720px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden;font-size:14px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule)}
 .btn{display:inline-flex;align-items:center;font:600 14px var(--body);text-decoration:none;border-radius:10px;padding:10px 16px;border:1px solid var(--rule);background:var(--sheet)}.btn.primary{background:var(--fill);border-color:var(--fill);color:var(--on-fill)}
 .actions{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;max-width:none}.hint{font-size:14px;color:var(--muted)}
@@ -1539,7 +1754,7 @@ const GUIDES = [
     description: 'A checklist for choosing a free icon library: license, coverage, weights, platform packages, bundle size and upkeep, with honest notes on Icon Monks.',
     h1: 'How to choose an open source icon library',
     lede: 'Pick the library whose license, coverage and packages fit your product, then stick to it. The questions that matter most are: can you use it commercially, does it have the icons you need in one consistent style, does it ship native packages for every platform you build on, and is it still maintained.',
-    sections: () => [
+    sections: (up) => [
       ['The checklist', '<table><tr><th>Question</th><th>Why it matters</th><th>Icon Monks</th></tr>'
         + '<tr><td>Is the license permissive?</td><td>MIT, ISC or Apache 2.0 let you ship commercially without credit</td><td>MIT</td></tr>'
         + '<tr><td>Does it cover your product?</td><td>Mixing sets to fill gaps breaks visual consistency</td><td>6,054 icons in 31 categories, including brands and emoji</td></tr>'
@@ -1548,7 +1763,7 @@ const GUIDES = [
         + '<tr><td>Is it tree-shakeable?</td><td>Only the icons you use should reach users</td><td>Yes, one module per icon</td></tr>'
         + '<tr><td>Is it consistent?</td><td>One grid and stroke system makes icons look like a set</td><td>One path per icon on a 256-unit grid, linted on every build</td></tr>'
         + '<tr><td>Is it maintained?</td><td>Frameworks change; you want fixes and new icons</td><td>Regular releases on GitHub, npm and pub.dev</td></tr></table>'],
-      ['Match the library to your stack', '<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names.</p>'],
+      ['Match the library to your stack', `<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names. If you pick icons with an AI coding tool, the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a> lets Claude, Cursor or VS Code search real names and insert SVG or code.</p>`],
       ['Where Icon Monks is not the best fit', '<p>There is no React Native package yet. You can render the SVG strings from <code>toSvg()</code> in <code>@icon-monks/core</code> with react-native-svg in the meantime. If you need hand-drawn or 3D styles, a different set will suit you better.</p>'],
       ['Test before you commit', '<p>List the 30 icons your product needs most, search for each one, and put them side by side at your real size, usually 20 or 24 px. Gaps and inconsistencies show up in minutes. Then check the license file in the repository, not just the website.</p>'],
     ],
@@ -1556,33 +1771,86 @@ const GUIDES = [
       ['What is the best free icon library for React?', 'One with typed, tree-shakeable components, a permissive license and the icons your product needs. Icon Monks fits that with 6,054 icons in six weights under MIT, but test your own list of 30 icons before choosing.'],
       ['What is the best free icon library for Flutter?', 'Pick one that ships IconData constants backed by fonts, so icons work with the standard Icon widget and IconTheme. The icon_monks package on pub.dev does this in five weights; duotone is left out because font glyphs draw in one color.'],
       ['Can I mix icons from two libraries?', 'You can, but differences in grid, stroke width and corner radius show. If you must, use one library for each kind of icon, for example brand logos from one set and interface icons from another.'],
-    ] },  { path: 'guides/icon-mcp-server/', short: 'MCP server', published: '2026-11-15', icons: ['robot', 'magnifying-glass', 'brackets-curly', 'plugs-connected'],
-    title: 'Icon MCP Server: Let AI Coding Tools Find and Insert Icons | Icon Monks',
-    description: 'Add the free Icon Monks MCP server to Claude, Cursor or VS Code so your AI assistant can search 6,054 icons and insert SVG or React, Vue, Flutter, SwiftUI and Compose code.',
+    ] },  { path: 'guides/icon-mcp-server/', short: 'MCP server', published: '2026-11-15', modified: '2026-12-23', icons: ['robot', 'magnifying-glass', 'brackets-curly', 'plugs-connected'],
+    title: 'Icon MCP Server for Claude, Cursor and VS Code | Icon Monks',
+    description: 'Add the free Icon Monks MCP server to Claude, Cursor or VS Code. Your AI assistant can search 6,054 icons and insert SVG or code for React, Vue and Flutter.',
     h1: 'Use Icon Monks from AI coding tools with the MCP server',
-    lede: 'Icon Monks ships a Model Context Protocol (MCP) server in @icon-monks/core. Add one line to your AI assistant\'s MCP settings and it can search the whole library by concept, then write the exact SVG or import code for your platform, instead of guessing icon names that do not exist.',
+    lede: 'Icon Monks includes a free, MIT licensed MCP server in the <code>@icon-monks/core</code> npm package. Run it with <code>npx -y -p @icon-monks/core icon-monks-mcp</code> and add it to Claude Desktop, Claude Code, Cursor, VS Code or another stdio MCP client. The assistant can search 6,054 icons and insert SVG or ready-to-paste code for React, Vue, Flutter and other platforms.',
     steps: [
       ['Check you have Node.js', 'The server runs with npx, which comes with Node.js. It has no other dependencies.'],
-      ['Add the server to your MCP client', 'Use the command npx -y -p @icon-monks/core icon-monks-mcp. The snippets below show the config for common clients.'],
+      ['Add the server to your MCP client', 'Use the command npx -y -p @icon-monks/core icon-monks-mcp. The setup sections below show a copyable snippet for each client.'],
       ['Restart or reload the client', 'Most clients load MCP servers at start-up. After a restart, the icon-monks tools appear in the tool list.'],
-      ['Ask for icons in plain words', 'For example: "add an upload icon to this button in the bold weight". The assistant searches, picks a name and inserts the code.'],
+      ['Ask for icons in plain words', 'For example: "add an upload icon to this button in the bold weight". The assistant searches, picks a name and inserts the code. More examples are in <a href="#prompts">Prompts to try</a>.'],
     ],
-    sections: () => [
-      ['Config for Claude, Cursor and other clients', code(`{\n  "mcpServers": {\n    "icon-monks": {\n      "command": "npx",\n      "args": ["-y", "-p", "@icon-monks/core", "icon-monks-mcp"]\n    }\n  }\n}`)
-        + '<p>This <code>mcpServers</code> block works in Claude Desktop, Cursor (<code>.cursor/mcp.json</code>) and most other MCP clients. In Claude Code you can add it from the terminal instead:</p>'
+    sections: (up) => {
+      const mcpServers = `{
+  "mcpServers": {
+    "icon-monks": {
+      "command": "npx",
+      "args": ["-y", "-p", "@icon-monks/core", "icon-monks-mcp"]
+    }
+  }
+}`;
+      const vscode = `{
+  "servers": {
+    "icon-monks": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "-p", "@icon-monks/core", "icon-monks-mcp"]
+    }
+  }
+}`;
+      return [
+      ['Set up the Icon Monks MCP server in your client',
+        '<p>Each client stores MCP servers in a different file and uses a different top-level key. Copy the snippet for your client. The command and arguments stay the same.</p>'
+        + '<table class="wide"><thead><tr><th>Client</th><th>Config file</th><th>Top-level key</th></tr></thead><tbody>'
+        + '<tr><td>Claude Desktop</td><td><code>claude_desktop_config.json</code></td><td><code>mcpServers</code></td></tr>'
+        + '<tr><td>Claude Code</td><td>Added with <code>claude mcp add</code></td><td>Command line</td></tr>'
+        + '<tr><td>Cursor</td><td><code>.cursor/mcp.json</code> or <code>~/.cursor/mcp.json</code></td><td><code>mcpServers</code></td></tr>'
+        + '<tr><td>VS Code</td><td><code>.vscode/mcp.json</code></td><td><code>servers</code></td></tr>'
+        + '<tr><td>Other stdio MCP clients</td><td>That client\'s MCP config</td><td>Usually <code>mcpServers</code></td></tr>'
+        + '</tbody></table>'
+        + '<h3 class="sub">Claude Desktop</h3>'
+        + '<p>Open Claude Desktop settings, go to Developer, and choose Edit Config. That opens <code>claude_desktop_config.json</code>. Add the server under <code>mcpServers</code>, then fully quit and reopen Claude Desktop. The file lives at:</p>'
+        + code('macOS: ~/Library/Application Support/Claude/claude_desktop_config.json\nWindows: %APPDATA%\\Claude\\claude_desktop_config.json\nLinux: ~/.config/Claude/claude_desktop_config.json')
+        + code(mcpServers)
+        + '<h3 class="sub">Claude Code</h3>'
+        + '<p>In a terminal, add the server with this command. Then run <code>claude mcp list</code> to check that it is registered.</p>'
         + code('claude mcp add icon-monks -- npx -y -p @icon-monks/core icon-monks-mcp')
-        + '<p>VS Code reads <code>.vscode/mcp.json</code>, which names the block <code>servers</code> instead of <code>mcpServers</code>; the command and arguments are the same.</p>'],
-      ['What the server can do', '<table><tr><th>Tool</th><th>What it does</th></tr>'
-        + '<tr><td><code>search_icons</code></td><td>Finds icons by name, concept or tag, with an optional category filter</td></tr>'
-        + '<tr><td><code>get_icon_svg</code></td><td>Returns SVG markup in any of the six weights, at a size from 8 to 1024 px and in any color</td></tr>'
-        + '<tr><td><code>get_icon_code</code></td><td>Returns ready-to-paste code for React, Vue, HTML (web component), the icon font, Flutter, SwiftUI, Jetpack Compose or inline SVG</td></tr>'
-        + '<tr><td><code>list_categories</code></td><td>Lists the categories and how many icons each has</td></tr></table>'],
-      ['Why use it instead of asking the model', '<p>Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package\'s actual API. It runs locally over standard input and output and does not send your code anywhere.</p>'],
-      ['Limits', '<p>Duotone is not available in the icon font or the Flutter package, so the server says so and suggests SVG or a component package instead. The server needs Node.js; it is not a hosted service.</p>'],
-    ],
+        + code('claude mcp list')
+        + '<h3 class="sub">Cursor</h3>'
+        + '<p>Create <code>.cursor/mcp.json</code> in the project for one workspace, or <code>~/.cursor/mcp.json</code> for every project. Put the server under <code>mcpServers</code>.</p>'
+        + code(mcpServers)
+        + '<h3 class="sub">VS Code</h3>'
+        + '<p>Create <code>.vscode/mcp.json</code> in the workspace. VS Code uses the <code>servers</code> key, and a local server needs <code>"type": "stdio"</code> with <code>command</code> and <code>args</code>.</p>'
+        + code(vscode)
+        + '<h3 class="sub">Other MCP clients</h3>'
+        + '<p>Any client that can start a local stdio server can run the same command. Use <code>npx</code> as the command and <code>-y</code>, <code>-p</code>, <code>@icon-monks/core</code> and <code>icon-monks-mcp</code> as the arguments. If the client expects an <code>mcpServers</code> block, copy the Claude Desktop snippet above. After you save the config, reload the client so the four tools appear.</p>'],
+      ['What the server can do',
+        '<p>The server offers four tools. Search first when you do not already know the icon name, then ask for SVG or code. The package is listed on <a href="https://www.npmjs.com/package/@icon-monks/core">npm</a>.</p>'
+        + '<table class="wide"><thead><tr><th>Tool</th><th>Parameters</th><th>What it returns</th></tr></thead><tbody>'
+        + '<tr><td><code>search_icons</code></td><td><code>query</code> (required). Optional <code>category</code> and <code>limit</code> from 1 to 100, default 20.</td><td>Icon names with category and tags</td></tr>'
+        + '<tr><td><code>get_icon_svg</code></td><td><code>name</code> (required). Optional <code>weight</code>, <code>size</code> from 8 to 1024 px (default 24) and <code>color</code> (default <code>currentColor</code>).</td><td>SVG markup in any of the six weights</td></tr>'
+        + '<tr><td><code>get_icon_code</code></td><td><code>name</code> and <code>platform</code> (required). Optional <code>weight</code>. Platforms: <code>react</code>, <code>vue</code>, <code>html</code>, <code>font</code>, <code>flutter</code>, <code>swiftui</code>, <code>compose</code>, <code>svg</code>.</td><td>Ready-to-paste code for that platform</td></tr>'
+        + '<tr><td><code>list_categories</code></td><td>No parameters.</td><td>Categories with icon counts</td></tr>'
+        + '</tbody></table>'
+        + `<p>Weights are thin, light, regular, bold, fill and duotone. If a name is unknown, the server replies with close matches. Platform setup for the code it returns is on <a href="${up}getting-started/">Get started</a>, with package pages for <a href="${up}react-icons/">React</a>, <a href="${up}svg-icons/">SVG</a> and <a href="${up}flutter-icons/">Flutter</a>.</p>`],
+      ['Prompts to try',
+        '<p>These prompts are examples. The assistant chooses which tools to call. Naming the icon, weight and platform helps it pick a real name from the library.</p>'
+        + '<p><b>Find an icon for uploading a file and add it to this button in React, bold weight.</b> This prompt can use <code>search_icons</code> and then <code>get_icon_code</code> with platform <code>react</code> and weight <code>bold</code>.</p>'
+        + '<p><b>Give me the house icon as SVG in the duotone weight at 32 px.</b> This prompt can use <code>get_icon_svg</code> with name <code>house</code>, weight <code>duotone</code> and size 32.</p>'
+        + '<p><b>List the icon categories.</b> This prompt can use <code>list_categories</code>.</p>'
+        + `<p>You can also ask for Vue, HTML, the icon font, Flutter, SwiftUI, Jetpack Compose or inline SVG. Preview any result in the <a href="${up}">icon browser</a> before you ship it.</p>`,
+        'prompts'],
+      ['Why use it instead of asking the model', `<p>Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package API. It runs locally over standard input and output and does not send your code anywhere. You can still browse and preview the same 6,054 icons on this site in six weights. If you are choosing a library for a product, the <a href="${up}guides/choose-icon-library/">icon library checklist</a> covers license, weights and packages.</p>`],
+      ['Limits', `<p>Duotone is not available in the icon font or the Flutter package, so the server says so and suggests SVG or a component package. The server needs Node.js and runs on your machine as a local process. Read the <a href="${up}license/">MIT license</a> for reuse terms.</p>`],
+    ];
+    },
     faq: [
-      ['Is there an MCP server for icons?', 'Yes. Icon Monks includes one in the @icon-monks/core npm package. Run it with npx -y -p @icon-monks/core icon-monks-mcp and add it to Claude, Cursor, VS Code or any MCP client.'],
-      ['Is the Icon Monks MCP server free?', 'Yes. It is part of the MIT-licensed @icon-monks/core package, and the icons it returns are MIT licensed with no attribution needed.'],
-      ['Does the MCP server need an API key or internet access?', 'No API key. npx downloads the package the first time; after that the server reads icons from the installed package on your machine.'],
+      ['Is there an MCP server for icons?', 'Yes. Icon Monks includes a free, MIT licensed MCP server in the @icon-monks/core npm package. Run it with npx -y -p @icon-monks/core icon-monks-mcp and add it to Claude Desktop, Claude Code, Cursor, VS Code or another MCP client. It lets the assistant search 6,054 icons and return SVG or ready-to-paste code.'],
+      ['Is the Icon Monks MCP server free?', 'Yes. It is part of the MIT licensed @icon-monks/core package, and the icons it returns are MIT licensed with no attribution needed.'],
+      ['Does the MCP server need an API key or internet access?', 'No API key is required. npx downloads the package the first time. After that the server reads icons from the installed package on your machine.'],
+      ['How do I check that the MCP server is connected?', 'Restart or reload the client, then look for search_icons, get_icon_svg, get_icon_code and list_categories in the tool list. In Claude Code, run claude mcp list. You can also ask the assistant to list the icon categories.'],
+      ['Can it return Flutter, SwiftUI or Compose code?', 'Yes. get_icon_code accepts the platform values react, vue, html, font, flutter, swiftui, compose and svg. Ask for Flutter, SwiftUI or Jetpack Compose by those platform names. Duotone is not in the Flutter package, and the server says so when you request that combination.'],
     ] },
 ];

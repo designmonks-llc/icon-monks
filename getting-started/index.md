@@ -51,4 +51,8 @@ Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on
 
 Search all 70,000+ icons by name or tag in the [icon browser](https://www.iconmonks.co/), or explore [31 categories](https://www.iconmonks.co/categories/). Each icon has its own page with every weight, downloads and code for each platform.
 
+## 5\. Use icons from an AI coding tool
+
+If you work in Claude, Cursor or VS Code, add the free [Icon Monks MCP server](https://www.iconmonks.co/guides/icon-mcp-server/). The assistant can search the library and insert SVG or code with the real icon names.
+
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

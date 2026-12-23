@@ -75,6 +75,10 @@ Every prop passes through to the `<svg>`, so you control what screen readers hea
 
 The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked `sideEffects: false` and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.
 
+## Use icons from an AI coding tool
+
+The [Icon Monks MCP server](https://www.iconmonks.co/guides/icon-mcp-server/) can search the library and return React import code for a named icon and weight. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.
+
 ## Popular icons
 
 * [house](https://www.iconmonks.co/icon/house/)

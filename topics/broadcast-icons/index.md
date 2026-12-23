@@ -48,9 +48,9 @@ url: https://www.iconmonks.co/topics/broadcast-icons/
 * [microphone icons](https://www.iconmonks.co/topics/microphone-icons/) 14
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
 * [screen icons](https://www.iconmonks.co/topics/screen-icons/) 14
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [vehicle icons](https://www.iconmonks.co/topics/vehicle-icons/) 20
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
-* [watch icons](https://www.iconmonks.co/topics/watch-icons/) 27
 
 ## Categories with broadcast icons
 

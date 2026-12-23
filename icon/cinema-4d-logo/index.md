@@ -1,16 +1,16 @@
 ---
-title: "Cinema 4d Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Cinema 4d logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Cinema 4D Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Cinema 4D logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/cinema-4d-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Cinema 4d Logo
+3. Cinema 4D Logo
 
-# Cinema 4d logo icon
+# Cinema 4D logo icon
 
-The Cinema 4d logo icon is Icon Monks' single-color drawing of the Cinema 4d mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Cinema 4d name and logo remain trademarks of their owner.
+The Cinema 4D logo icon is a free single-color icon of the Cinema 4D mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Cinema 4D name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/cinema-4d-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=cinema-4d-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=cinema-4d-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the Cinema 4D logo icon
+
+Download the Cinema 4D logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/cinema-4d-logo-thin.svg)       |
+| ------- | ---------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/cinema-4d-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/cinema-4d-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/cinema-4d-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/cinema-4d-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/cinema-4d-logo-duotone.svg) |
+
 ## About the cinema 4d logo icon
 
 Use it to stand for cinema 4d, maxon and 3d. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Cinema 4d logo SVG”, “Cinema 4d icon”, “Cinema 4d symbol”, “maxon”, “3d”, “modeling” and “motion graphics”.
+Also searched for as “Cinema 4D logo SVG”, “Cinema 4D icon”, “Cinema 4D symbol”, “maxon”, “3d”, “modeling” and “motion graphics”.
 
 Pairs well with the [axis 3d](https://www.iconmonks.co/icon/axis-3d/), [cube move](https://www.iconmonks.co/icon/cube-move/) and [extrude](https://www.iconmonks.co/icon/extrude/) icons, which share the “3d” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.Cinema4dLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Cinema 4D icon for interfaces. For the official full-color logo, use Cinema 4D's own brand assets.
+
 ## Collections with the cinema 4d logo icon
 
 * [3d icons](https://www.iconmonks.co/topics/3d-icons/) 34
@@ -163,9 +179,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the cinema 4d logo icon
 
-### Is this the official Cinema 4d logo?
+### Is this the official Cinema 4D logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Cinema 4d mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Cinema 4d's own brand assets and follow its guidelines. The drawing is MIT licensed; the Cinema 4d name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Cinema 4D mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Cinema 4D's own brand assets and follow its guidelines. The drawing is MIT licensed; the Cinema 4D name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the cinema 4d logo icon?
 
@@ -174,5 +190,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the cinema 4d logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Cinema 4D logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Cinema 4D logo icon in personal, client and commercial projects. The Cinema 4D name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

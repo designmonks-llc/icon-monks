@@ -1,16 +1,16 @@
 ---
-title: "Seat Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Seat logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "SEAT Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the SEAT logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/seat-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Seat Logo
+3. SEAT Logo
 
-# Seat logo icon
+# SEAT logo icon
 
-The Seat logo icon is Icon Monks' single-color drawing of the Seat mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Seat name and logo remain trademarks of their owner.
+The SEAT logo icon is a free single-color icon of the SEAT mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the SEAT name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/seat-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=seat-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=seat-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the SEAT logo icon
+
+Download the SEAT logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/seat-logo-thin.svg)       |
+| ------- | ----------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/seat-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/seat-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/seat-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/seat-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/seat-logo-duotone.svg) |
+
 ## About the seat logo icon
 
 It is a logo variant of the seat icon, so it keeps the exact outline of the [seat](https://www.iconmonks.co/icon/seat/) icon. Use it to stand for seat, cupra and spain. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Seat logo SVG”, “Seat icon”, “Seat symbol”, “cupra”, “spain”, “car” and “automotive”.
+Also searched for as “SEAT logo SVG”, “SEAT icon”, “SEAT symbol”, “cupra”, “spain”, “car” and “automotive”.
 
 Pairs well with the [car battery](https://www.iconmonks.co/icon/car-battery/), [armchair](https://www.iconmonks.co/icon/armchair/) and [chair](https://www.iconmonks.co/icon/chair/) icons, which share the “seat” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.SeatLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color SEAT icon for interfaces. For the official full-color logo, use SEAT's own brand assets.
+
 ## Collections with the seat logo icon
 
 * [car icons](https://www.iconmonks.co/topics/car-icons/) 67
@@ -164,9 +180,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the seat logo icon
 
-### Is this the official Seat logo?
+### Is this the official SEAT logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Seat mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Seat's own brand assets and follow its guidelines. The drawing is MIT licensed; the Seat name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the SEAT mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use SEAT's own brand assets and follow its guidelines. The drawing is MIT licensed; the SEAT name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the seat logo icon?
 
@@ -175,5 +191,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### What is the difference between the seat logo and seat icons?
 
 The seat logo icon is a logo variant of the seat icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+
+### Can I use the SEAT logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the SEAT logo icon in personal, client and commercial projects. The SEAT name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -137,6 +137,8 @@ url: https://www.iconmonks.co/categories/health/
 * [wheelchair-slash](https://www.iconmonks.co/icon/wheelchair-slash/)
 * [x-ray](https://www.iconmonks.co/icon/x-ray/)
 
+For clinic, hospital and pharmacy screens, see the [medical icons](https://www.iconmonks.co/topics/medical-icons/) topic. It groups the health icons people look for when they search for medical icons, each in six weights.
+
 ## Other categories
 
 * [Charts icons 64](https://www.iconmonks.co/categories/charts/)

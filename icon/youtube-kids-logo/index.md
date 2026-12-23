@@ -1,16 +1,16 @@
 ---
-title: "Youtube Kids Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Youtube Kids logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "YouTube Kids Logo Icon SVG for UI, Free Download"
+description: "Get the YouTube Kids logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/youtube-kids-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Youtube Kids Logo
+3. YouTube Kids Logo
 
-# Youtube Kids logo icon
+# YouTube Kids logo icon
 
-The Youtube Kids logo icon is Icon Monks' single-color drawing of the Youtube Kids mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Youtube Kids name and logo remain trademarks of their owner.
+The YouTube Kids logo icon is a free single-color icon of the YouTube Kids mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the YouTube Kids name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/youtube-kids-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=youtube-kids-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=youtube-kids-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the YouTube Kids logo icon
+
+Download the YouTube Kids logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/youtube-kids-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/youtube-kids-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/youtube-kids-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/youtube-kids-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/youtube-kids-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/youtube-kids-logo-duotone.svg) |
+
 ## About the youtube kids logo icon
 
 Use it to stand for youtube kids, youtube and google. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Youtube Kids logo SVG”, “Youtube Kids icon”, “Youtube Kids symbol”, “google”, “video” and “children”.
+Also searched for as “YouTube Kids logo SVG”, “YouTube Kids icon”, “YouTube Kids symbol”, “google”, “video” and “children”.
 
 Pairs well with the [bunk bed](https://www.iconmonks.co/icon/bunk-bed/), [monkey bars](https://www.iconmonks.co/icon/monkey-bars/) and [rocking horse](https://www.iconmonks.co/icon/rocking-horse/) icons, which share the “kids” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.YoutubeKidsLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color YouTube Kids icon for interfaces. For the official full-color logo, use YouTube Kids's own brand assets.
+
 ## Collections with the youtube kids logo icon
 
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
@@ -166,9 +182,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the youtube kids logo icon
 
-### Is this the official Youtube Kids logo?
+### Is this the official YouTube Kids logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Youtube Kids mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Youtube Kids's own brand assets and follow its guidelines. The drawing is MIT licensed; the Youtube Kids name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the YouTube Kids mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use YouTube Kids's own brand assets and follow its guidelines. The drawing is MIT licensed; the YouTube Kids name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the youtube kids logo icon?
 
@@ -177,5 +193,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the youtube kids logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the YouTube Kids logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the YouTube Kids logo icon in personal, client and commercial projects. The YouTube Kids name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

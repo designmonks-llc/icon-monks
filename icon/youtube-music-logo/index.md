@@ -1,16 +1,16 @@
 ---
-title: "Youtube Music Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Youtube Music logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "YouTube Music Logo Icon SVG for UI, Free Download"
+description: "Get the YouTube Music logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/youtube-music-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Youtube Music Logo
+3. YouTube Music Logo
 
-# Youtube Music logo icon
+# YouTube Music logo icon
 
-The Youtube Music logo icon is Icon Monks' single-color drawing of the Youtube Music mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Youtube Music name and logo remain trademarks of their owner.
+The YouTube Music logo icon is a free single-color icon of the YouTube Music mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the YouTube Music name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/youtube-music-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=youtube-music-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=youtube-music-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the YouTube Music logo icon
+
+Download the YouTube Music logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/youtube-music-logo-thin.svg)       |
+| ------- | -------------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/youtube-music-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/youtube-music-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/youtube-music-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/youtube-music-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/youtube-music-logo-duotone.svg) |
+
 ## About the youtube music logo icon
 
 Use it to stand for youtube music, youtube and music. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Youtube Music logo SVG”, “Youtube Music icon”, “Youtube Music symbol”, “streaming” and “audio”.
+Also searched for as “YouTube Music logo SVG”, “YouTube Music icon”, “YouTube Music symbol”, “streaming” and “audio”.
 
 Pairs well with the [equalizer](https://www.iconmonks.co/icon/equalizer/), [file audio](https://www.iconmonks.co/icon/file-audio/) and [headphones](https://www.iconmonks.co/icon/headphones/) icons, which share the “music” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.YoutubeMusicLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color YouTube Music icon for interfaces. For the official full-color logo, use YouTube Music's own brand assets.
+
 ## Collections with the youtube music logo icon
 
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
@@ -166,9 +182,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the youtube music logo icon
 
-### Is this the official Youtube Music logo?
+### Is this the official YouTube Music logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Youtube Music mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Youtube Music's own brand assets and follow its guidelines. The drawing is MIT licensed; the Youtube Music name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the YouTube Music mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use YouTube Music's own brand assets and follow its guidelines. The drawing is MIT licensed; the YouTube Music name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the youtube music logo icon?
 
@@ -177,5 +193,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the youtube music logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the YouTube Music logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the YouTube Music logo icon in personal, client and commercial projects. The YouTube Music name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

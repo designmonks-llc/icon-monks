@@ -1,16 +1,16 @@
 ---
-title: "Shadcn Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Shadcn logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "shadcn/ui Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the shadcn/ui logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/shadcn-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Shadcn Logo
+3. shadcn/ui Logo
 
-# Shadcn logo icon
+# shadcn/ui logo icon
 
-The Shadcn logo icon is Icon Monks' single-color drawing of the Shadcn mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Shadcn name and logo remain trademarks of their owner.
+The shadcn/ui logo icon is a free single-color icon of the shadcn/ui mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the shadcn/ui name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/shadcn-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=shadcn-logo) 
 
@@ -40,21 +40,33 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=shadcn-logo) Customize size and color, then download PNG, WebP or PDF.
 
-## About the shadcn logo icon
+## Download the shadcn/ui logo icon
+
+Download the shadcn/ui logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/shadcn-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/shadcn-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/shadcn-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/shadcn-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/shadcn-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/shadcn-logo-duotone.svg) |
+
+## About the shadcn/ui logo icon
 
 Use it to stand for shadcn, ui components and design system. The regular weight is a single path made of 2 shapes.
 
-Also searched for as “Shadcn logo SVG”, “Shadcn icon”, “Shadcn symbol”, “ui components”, “design system”, “react” and “developer”.
+Also searched for as “shadcn/ui logo SVG”, “shadcn/ui icon”, “shadcn/ui symbol”, “ui components”, “design system”, “react” and “developer”.
 
 Pairs well with the [diamonds four](https://www.iconmonks.co/icon/diamonds-four/), [blocks](https://www.iconmonks.co/icon/blocks/) and [atom](https://www.iconmonks.co/icon/atom/) icons, which share the “design system” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the shadcn logo icon
+## When to use the shadcn/ui logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the shadcn logo icon in your code
+## Use the shadcn/ui logo icon in your code
 
 ### React
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.ShadcnLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color shadcn/ui icon for interfaces. For the official full-color logo, use shadcn/ui's own brand assets.
+
 ## Tags
 
 * shadcn
@@ -157,18 +173,22 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [orbits](https://www.iconmonks.co/icon/orbits/)
 * [solar-system](https://www.iconmonks.co/icon/solar-system/)
 
-## Questions about the shadcn logo icon
+## Questions about the shadcn/ui logo icon
 
-### Is this the official Shadcn logo?
+### Is this the official shadcn/ui logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Shadcn mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Shadcn's own brand assets and follow its guidelines. The drawing is MIT licensed; the Shadcn name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the shadcn/ui mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use shadcn/ui's own brand assets and follow its guidelines. The drawing is MIT licensed; the shadcn/ui name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the shadcn logo icon?
+### How do I change the color and size of the shadcn/ui logo icon?
 
 The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
 
-### Which weight of the shadcn logo icon should I use?
+### Which weight of the shadcn/ui logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the shadcn/ui logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the shadcn/ui logo icon in personal, client and commercial projects. The shadcn/ui name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

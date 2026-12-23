@@ -1,16 +1,16 @@
 ---
-title: "Amd Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Amd logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "AMD Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the AMD logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/amd-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Amd Logo
+3. AMD Logo
 
-# Amd logo icon
+# AMD logo icon
 
-The Amd logo icon is Icon Monks' single-color drawing of the Amd mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Amd name and logo remain trademarks of their owner.
+The AMD logo icon is a free single-color icon of the AMD mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the AMD name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/amd-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=amd-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=amd-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the AMD logo icon
+
+Download the AMD logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/amd-logo-thin.svg)       |
+| ------- | ---------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/amd-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/amd-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/amd-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/amd-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/amd-logo-duotone.svg) |
+
 ## About the amd logo icon
 
 Use it to stand for amd, chips and processor. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Amd logo SVG”, “Amd icon”, “Amd symbol”, “chips”, “processor”, “cpu”, “gpu” and “semiconductor”.
+Also searched for as “AMD logo SVG”, “AMD icon”, “AMD symbol”, “chips”, “processor”, “cpu”, “gpu” and “semiconductor”.
 
 Pairs well with the [cpu](https://www.iconmonks.co/icon/cpu/), [graphics card](https://www.iconmonks.co/icon/graphics-card/) and [chips bag](https://www.iconmonks.co/icon/chips-bag/) icons, which share the “chips” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.AmdLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color AMD icon for interfaces. For the official full-color logo, use AMD's own brand assets.
+
 ## Tags
 
 * amd
@@ -158,9 +174,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the amd logo icon
 
-### Is this the official Amd logo?
+### Is this the official AMD logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Amd mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Amd's own brand assets and follow its guidelines. The drawing is MIT licensed; the Amd name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the AMD mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use AMD's own brand assets and follow its guidelines. The drawing is MIT licensed; the AMD name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the amd logo icon?
 
@@ -169,5 +185,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the amd logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the AMD logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the AMD logo icon in personal, client and commercial projects. The AMD name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

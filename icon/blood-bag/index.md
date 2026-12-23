@@ -112,6 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the blood bag icon
 
 * [bag icons](https://www.iconmonks.co/topics/bag-icons/) 29
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

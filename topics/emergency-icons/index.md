@@ -41,7 +41,7 @@ url: https://www.iconmonks.co/topics/emergency-icons/
 
 ## Related topics
 
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [fire icons](https://www.iconmonks.co/topics/fire-icons/) 13
 * [vehicle icons](https://www.iconmonks.co/topics/vehicle-icons/) 20
 * [building icons](https://www.iconmonks.co/topics/building-icons/) 23

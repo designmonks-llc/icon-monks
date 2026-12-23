@@ -1,6 +1,6 @@
 ---
-title: "Plausible Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Plausible logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Plausible Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Plausible logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/plausible-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/plausible-logo/
 
 # Plausible logo icon
 
-The Plausible logo icon is Icon Monks' single-color drawing of the Plausible mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Plausible name and logo remain trademarks of their owner.
+The Plausible logo icon is a free single-color icon of the Plausible mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Plausible name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/plausible-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=plausible-logo) 
 
@@ -39,6 +39,18 @@ Duotone
 [SVG](https://www.iconmonks.co/svg/duotone/plausible-logo-duotone.svg)
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=plausible-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## Download the Plausible logo icon
+
+Download the Plausible logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/plausible-logo-thin.svg)       |
+| ------- | ---------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/plausible-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/plausible-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/plausible-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/plausible-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/plausible-logo-duotone.svg) |
 
 ## About the plausible logo icon
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.PlausibleLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Plausible icon for interfaces. For the official full-color logo, use Plausible's own brand assets.
+
 ## Collections with the plausible logo icon
 
 * [privacy icons](https://www.iconmonks.co/topics/privacy-icons/) 15
@@ -174,5 +190,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the plausible logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Plausible logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Plausible logo icon in personal, client and commercial projects. The Plausible name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

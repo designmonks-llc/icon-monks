@@ -1,6 +1,6 @@
 ---
-title: "Envato Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Envato logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Envato Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Envato logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/envato-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/envato-logo/
 
 # Envato logo icon
 
-The Envato logo icon is Icon Monks' single-color drawing of the Envato mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Envato name and logo remain trademarks of their owner.
+The Envato logo icon is a free single-color icon of the Envato mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Envato name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/envato-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=envato-logo) 
 
@@ -39,6 +39,18 @@ Duotone
 [SVG](https://www.iconmonks.co/svg/duotone/envato-logo-duotone.svg)
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=envato-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## Download the Envato logo icon
+
+Download the Envato logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/envato-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/envato-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/envato-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/envato-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/envato-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/envato-logo-duotone.svg) |
 
 ## About the envato logo icon
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.EnvatoLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Envato icon for interfaces. For the official full-color logo, use Envato's own brand assets.
+
 ## Tags
 
 * envato
@@ -171,5 +187,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the envato logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Envato logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Envato logo icon in personal, client and commercial projects. The Envato name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

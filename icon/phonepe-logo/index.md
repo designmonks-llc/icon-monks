@@ -1,16 +1,16 @@
 ---
-title: "Phonepe Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Phonepe logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "PhonePe Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the PhonePe logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/phonepe-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Phonepe Logo
+3. PhonePe Logo
 
-# Phonepe logo icon
+# PhonePe logo icon
 
-The Phonepe logo icon is Icon Monks' single-color drawing of the Phonepe mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Phonepe name and logo remain trademarks of their owner.
+The PhonePe logo icon is a free single-color icon of the PhonePe mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the PhonePe name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/phonepe-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=phonepe-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=phonepe-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the PhonePe logo icon
+
+Download the PhonePe logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/phonepe-logo-thin.svg)       |
+| ------- | -------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/phonepe-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/phonepe-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/phonepe-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/phonepe-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/phonepe-logo-duotone.svg) |
+
 ## About the phonepe logo icon
 
 Use it to stand for phonepe, upi and payments. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Phonepe logo SVG”, “Phonepe icon”, “Phonepe symbol”, “upi”, “payments”, “india” and “finance”.
+Also searched for as “PhonePe logo SVG”, “PhonePe icon”, “PhonePe symbol”, “upi”, “payments”, “india” and “finance”.
 
 Pairs well with the [currency rupee](https://www.iconmonks.co/icon/currency-rupee/), [seal currency rupee](https://www.iconmonks.co/icon/seal-currency-rupee/) and [taj mahal](https://www.iconmonks.co/icon/taj-mahal/) icons, which share the “india” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.PhonepeLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color PhonePe icon for interfaces. For the official full-color logo, use PhonePe's own brand assets.
+
 ## Collections with the phonepe logo icon
 
 * [finance icons](https://www.iconmonks.co/topics/finance-icons/) 26
@@ -162,9 +178,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the phonepe logo icon
 
-### Is this the official Phonepe logo?
+### Is this the official PhonePe logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Phonepe mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Phonepe's own brand assets and follow its guidelines. The drawing is MIT licensed; the Phonepe name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the PhonePe mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use PhonePe's own brand assets and follow its guidelines. The drawing is MIT licensed; the PhonePe name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the phonepe logo icon?
 
@@ -173,5 +189,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the phonepe logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the PhonePe logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the PhonePe logo icon in personal, client and commercial projects. The PhonePe name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,16 +1,16 @@
 ---
-title: "W3schools Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the W3schools logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "W3Schools Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the W3Schools logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/w3schools-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. W3schools Logo
+3. W3Schools Logo
 
-# W3schools logo icon
+# W3Schools logo icon
 
-The W3schools logo icon is Icon Monks' single-color drawing of the W3schools mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the W3schools name and logo remain trademarks of their owner.
+The W3Schools logo icon is a free single-color icon of the W3Schools mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the W3Schools name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/w3schools-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=w3schools-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=w3schools-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the W3Schools logo icon
+
+Download the W3Schools logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/w3schools-logo-thin.svg)       |
+| ------- | ---------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/w3schools-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/w3schools-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/w3schools-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/w3schools-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/w3schools-logo-duotone.svg) |
+
 ## About the w3schools logo icon
 
 Use it to stand for w3schools, web tutorials and learning. The regular weight is a single path made of 2 shapes.
 
-Also searched for as “W3schools logo SVG”, “W3schools icon”, “W3schools symbol”, “web tutorials”, “learning”, “html”, “coding” and “education”.
+Also searched for as “W3Schools logo SVG”, “W3Schools icon”, “W3Schools symbol”, “web tutorials”, “learning”, “html”, “coding” and “education”.
 
 Pairs well with the [file html](https://www.iconmonks.co/icon/file-html/), [book globe](https://www.iconmonks.co/icon/book-globe/) and [brackets angle](https://www.iconmonks.co/icon/brackets-angle/) icons, which share the “learning” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.W3schoolsLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color W3Schools icon for interfaces. For the official full-color logo, use W3Schools's own brand assets.
+
 ## Tags
 
 * w3schools
@@ -161,9 +177,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the w3schools logo icon
 
-### Is this the official W3schools logo?
+### Is this the official W3Schools logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the W3schools mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use W3schools's own brand assets and follow its guidelines. The drawing is MIT licensed; the W3schools name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the W3Schools mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use W3Schools's own brand assets and follow its guidelines. The drawing is MIT licensed; the W3Schools name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the w3schools logo icon?
 
@@ -172,5 +188,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the w3schools logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the W3Schools logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the W3Schools logo icon in personal, client and commercial projects. The W3Schools name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -112,6 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the pulse icon
 
 * [monitor icons](https://www.iconmonks.co/topics/monitor-icons/) 35
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

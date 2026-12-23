@@ -113,6 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [thermometer icons](https://www.iconmonks.co/topics/thermometer-icons/) 13
 * [scan icons](https://www.iconmonks.co/topics/scan-icons/) 27
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

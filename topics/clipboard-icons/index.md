@@ -52,8 +52,8 @@ url: https://www.iconmonks.co/topics/clipboard-icons/
 
 * [report icons](https://www.iconmonks.co/topics/report-icons/) 19
 * [list icons](https://www.iconmonks.co/topics/list-icons/) 38
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35

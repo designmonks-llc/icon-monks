@@ -1,6 +1,6 @@
 ---
-title: "Angular Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Angular logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Angular Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Angular logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/angular-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/angular-logo/
 
 # Angular logo icon
 
-The Angular logo icon is Icon Monks' single-color drawing of the Angular mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Angular name and logo remain trademarks of their owner.
+The Angular logo icon is a free single-color icon of the Angular mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Angular name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/angular-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=angular-logo) 
 
@@ -39,6 +39,18 @@ Duotone
 [SVG](https://www.iconmonks.co/svg/duotone/angular-logo-duotone.svg)
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=angular-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## Download the Angular logo icon
+
+Download the Angular logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/angular-logo-thin.svg)       |
+| ------- | -------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/angular-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/angular-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/angular-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/angular-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/angular-logo-duotone.svg) |
 
 ## About the angular logo icon
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.AngularLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Angular icon for interfaces. For the official full-color logo, use Angular's own brand assets.
+
 ## Collections with the angular logo icon
 
 * [framework icons](https://www.iconmonks.co/topics/framework-icons/) 16
@@ -176,5 +192,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the angular logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Angular logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Angular logo icon in personal, client and commercial projects. The Angular name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

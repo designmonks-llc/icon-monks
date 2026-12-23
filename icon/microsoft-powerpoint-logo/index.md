@@ -1,16 +1,16 @@
 ---
-title: "Microsoft Powerpoint Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Microsoft Powerpoint logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Microsoft PowerPoint Logo Icon SVG for UI, Free Download"
+description: "Get the Microsoft PowerPoint logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/microsoft-powerpoint-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Microsoft Powerpoint Logo
+3. Microsoft PowerPoint Logo
 
-# Microsoft Powerpoint logo icon
+# Microsoft PowerPoint logo icon
 
-The Microsoft Powerpoint logo icon is Icon Monks' single-color drawing of the Microsoft Powerpoint mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Microsoft Powerpoint name and logo remain trademarks of their owner.
+The Microsoft PowerPoint logo icon is a free single-color icon of the Microsoft PowerPoint mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Microsoft PowerPoint name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/microsoft-powerpoint-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=microsoft-powerpoint-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=microsoft-powerpoint-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the Microsoft PowerPoint logo icon
+
+Download the Microsoft PowerPoint logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/microsoft-powerpoint-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/microsoft-powerpoint-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/microsoft-powerpoint-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/microsoft-powerpoint-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/microsoft-powerpoint-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/microsoft-powerpoint-logo-duotone.svg) |
+
 ## About the microsoft powerpoint logo icon
 
 Use it to stand for microsoft powerpoint, powerpoint and microsoft. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Microsoft Powerpoint logo SVG”, “Microsoft Powerpoint icon”, “Microsoft Powerpoint symbol”, “presentation”, “slides” and “office”.
+Also searched for as “Microsoft PowerPoint logo SVG”, “Microsoft PowerPoint icon”, “Microsoft PowerPoint symbol”, “presentation”, “slides” and “office”.
 
 Pairs well with the [file ppt](https://www.iconmonks.co/icon/file-ppt/), [presentation](https://www.iconmonks.co/icon/presentation/) and [projector screen chart](https://www.iconmonks.co/icon/projector-screen-chart/) icons, which share the “powerpoint” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.MicrosoftPowerpointLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Microsoft PowerPoint icon for interfaces. For the official full-color logo, use Microsoft PowerPoint's own brand assets.
+
 ## Collections with the microsoft powerpoint logo icon
 
 * [presentation icons](https://www.iconmonks.co/topics/presentation-icons/) 21
@@ -167,9 +183,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the microsoft powerpoint logo icon
 
-### Is this the official Microsoft Powerpoint logo?
+### Is this the official Microsoft PowerPoint logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Microsoft Powerpoint mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Microsoft Powerpoint's own brand assets and follow its guidelines. The drawing is MIT licensed; the Microsoft Powerpoint name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Microsoft PowerPoint mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Microsoft PowerPoint's own brand assets and follow its guidelines. The drawing is MIT licensed; the Microsoft PowerPoint name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the microsoft powerpoint logo icon?
 
@@ -178,5 +194,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the microsoft powerpoint logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Microsoft PowerPoint logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Microsoft PowerPoint logo icon in personal, client and commercial projects. The Microsoft PowerPoint name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -52,6 +52,7 @@ url: https://www.iconmonks.co/topics/writing-icons/
 * [pencil icons](https://www.iconmonks.co/topics/pencil-icons/) 54
 * [productivity icons](https://www.iconmonks.co/topics/productivity-icons/) 15
 * [reading icons](https://www.iconmonks.co/topics/reading-icons/) 13
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Categories with writing icons
 

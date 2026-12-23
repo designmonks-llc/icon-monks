@@ -113,6 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [clipboard icons](https://www.iconmonks.co/topics/clipboard-icons/) 23
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 
 ## Tags

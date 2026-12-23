@@ -1,16 +1,16 @@
 ---
-title: "Pandas Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Pandas logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "pandas Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the pandas logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/pandas-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Pandas Logo
+3. pandas Logo
 
-# Pandas logo icon
+# pandas logo icon
 
-The Pandas logo icon is Icon Monks' single-color drawing of the Pandas mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Pandas name and logo remain trademarks of their owner.
+The pandas logo icon is a free single-color icon of the pandas mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the pandas name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/pandas-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=pandas-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=pandas-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the pandas logo icon
+
+Download the pandas logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/pandas-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/pandas-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/pandas-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/pandas-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/pandas-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/pandas-logo-duotone.svg) |
+
 ## About the pandas logo icon
 
 Use it to stand for pandas, python and data analysis. The regular weight is a single path made of 8 shapes.
 
-Also searched for as “Pandas logo SVG”, “Pandas icon”, “Pandas symbol”, “python”, “data analysis”, “dataframe” and “data science”.
+Also searched for as “pandas logo SVG”, “pandas icon”, “pandas symbol”, “python”, “data analysis”, “dataframe” and “data science”.
 
 Pairs well with the [analyze](https://www.iconmonks.co/icon/analyze/), [brain magnifying glass](https://www.iconmonks.co/icon/brain-magnifying-glass/) and [file py](https://www.iconmonks.co/icon/file-py/) icons, which share the “python” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.PandasLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color pandas icon for interfaces. For the official full-color logo, use pandas's own brand assets.
+
 ## Tags
 
 * pandas
@@ -160,9 +176,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the pandas logo icon
 
-### Is this the official Pandas logo?
+### Is this the official pandas logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Pandas mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Pandas's own brand assets and follow its guidelines. The drawing is MIT licensed; the Pandas name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the pandas mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use pandas's own brand assets and follow its guidelines. The drawing is MIT licensed; the pandas name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the pandas logo icon?
 
@@ -171,5 +187,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the pandas logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the pandas logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the pandas logo icon in personal, client and commercial projects. The pandas name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

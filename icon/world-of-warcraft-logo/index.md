@@ -1,16 +1,16 @@
 ---
-title: "World Of Warcraft Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the World Of Warcraft logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "World of Warcraft Logo Icon SVG for UI, Free Download"
+description: "Get the World of Warcraft logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/world-of-warcraft-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. World Of Warcraft Logo
+3. World of Warcraft Logo
 
-# World Of Warcraft logo icon
+# World of Warcraft logo icon
 
-The World Of Warcraft logo icon is Icon Monks' single-color drawing of the World Of Warcraft mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the World Of Warcraft name and logo remain trademarks of their owner.
+The World of Warcraft logo icon is a free single-color icon of the World of Warcraft mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the World of Warcraft name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/world-of-warcraft-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=world-of-warcraft-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=world-of-warcraft-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the World of Warcraft logo icon
+
+Download the World of Warcraft logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/world-of-warcraft-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------------------ |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/world-of-warcraft-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/world-of-warcraft-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/world-of-warcraft-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/world-of-warcraft-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/world-of-warcraft-logo-duotone.svg) |
+
 ## About the world of warcraft logo icon
 
 Use it to stand for world of warcraft, warcraft and wow. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “World Of Warcraft logo SVG”, “World Of Warcraft icon”, “World Of Warcraft symbol”, “wow”, “blizzard”, “mmo”, “game” and “gaming”.
+Also searched for as “World of Warcraft logo SVG”, “World of Warcraft icon”, “World of Warcraft symbol”, “wow”, “blizzard”, “mmo”, “game” and “gaming”.
 
 Pairs well with the [smiley surprised](https://www.iconmonks.co/icon/smiley-surprised/), [arcade spaceship](https://www.iconmonks.co/icon/arcade-spaceship/) and [game controller](https://www.iconmonks.co/icon/game-controller/) icons, which share the “wow” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.WorldOfWarcraftLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color World of Warcraft icon for interfaces. For the official full-color logo, use World of Warcraft's own brand assets.
+
 ## Collections with the world of warcraft logo icon
 
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
@@ -167,9 +183,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the world of warcraft logo icon
 
-### Is this the official World Of Warcraft logo?
+### Is this the official World of Warcraft logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the World Of Warcraft mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use World Of Warcraft's own brand assets and follow its guidelines. The drawing is MIT licensed; the World Of Warcraft name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the World of Warcraft mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use World of Warcraft's own brand assets and follow its guidelines. The drawing is MIT licensed; the World of Warcraft name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the world of warcraft logo icon?
 
@@ -178,5 +194,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the world of warcraft logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the World of Warcraft logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the World of Warcraft logo icon in personal, client and commercial projects. The World of Warcraft name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

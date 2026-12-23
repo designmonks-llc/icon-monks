@@ -111,9 +111,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the face mask heart icon
 
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
 * [face icons](https://www.iconmonks.co/topics/face-icons/) 35
 * [love icons](https://www.iconmonks.co/topics/love-icons/) 38
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 
 ## Tags

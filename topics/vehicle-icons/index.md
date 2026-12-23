@@ -55,10 +55,10 @@ url: https://www.iconmonks.co/topics/vehicle-icons/
 * [delivery icons](https://www.iconmonks.co/topics/delivery-icons/) 16
 * [farm icons](https://www.iconmonks.co/topics/farm-icons/) 12
 * [fire icons](https://www.iconmonks.co/topics/fire-icons/) 13
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [road icons](https://www.iconmonks.co/topics/road-icons/) 14
 * [signal icons](https://www.iconmonks.co/topics/signal-icons/) 34
 * [water icons](https://www.iconmonks.co/topics/water-icons/) 48
-* [winter icons](https://www.iconmonks.co/topics/winter-icons/) 12
 
 ## Categories with vehicle icons
 

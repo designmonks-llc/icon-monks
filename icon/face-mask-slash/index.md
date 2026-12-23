@@ -112,6 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the face mask slash icon
 
 * [face icons](https://www.iconmonks.co/topics/face-icons/) 35
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

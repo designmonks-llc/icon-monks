@@ -1,16 +1,16 @@
 ---
-title: "Opensea Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Opensea logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "OpenSea Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the OpenSea logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/opensea-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Opensea Logo
+3. OpenSea Logo
 
-# Opensea logo icon
+# OpenSea logo icon
 
-The Opensea logo icon is Icon Monks' single-color drawing of the Opensea mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Opensea name and logo remain trademarks of their owner.
+The OpenSea logo icon is a free single-color icon of the OpenSea mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the OpenSea name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/opensea-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=opensea-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=opensea-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the OpenSea logo icon
+
+Download the OpenSea logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/opensea-logo-thin.svg)       |
+| ------- | -------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/opensea-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/opensea-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/opensea-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/opensea-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/opensea-logo-duotone.svg) |
+
 ## About the opensea logo icon
 
 Use it to stand for opensea, nft and marketplace. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Opensea logo SVG”, “Opensea icon”, “Opensea symbol”, “nft”, “marketplace”, “crypto” and “web3”.
+Also searched for as “OpenSea logo SVG”, “OpenSea icon”, “OpenSea symbol”, “nft”, “marketplace”, “crypto” and “web3”.
 
 Pairs well with the [blockchain](https://www.iconmonks.co/icon/blockchain/), [brain bitcoin](https://www.iconmonks.co/icon/brain-bitcoin/) and [camera bitcoin](https://www.iconmonks.co/icon/camera-bitcoin/) icons, which share the “crypto” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.OpenseaLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color OpenSea icon for interfaces. For the official full-color logo, use OpenSea's own brand assets.
+
 ## Collections with the opensea logo icon
 
 * [crypto icons](https://www.iconmonks.co/topics/crypto-icons/) 41
@@ -164,9 +180,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the opensea logo icon
 
-### Is this the official Opensea logo?
+### Is this the official OpenSea logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Opensea mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Opensea's own brand assets and follow its guidelines. The drawing is MIT licensed; the Opensea name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the OpenSea mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use OpenSea's own brand assets and follow its guidelines. The drawing is MIT licensed; the OpenSea name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the opensea logo icon?
 
@@ -175,5 +191,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the opensea logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the OpenSea logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the OpenSea logo icon in personal, client and commercial projects. The OpenSea name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

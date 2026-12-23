@@ -55,6 +55,7 @@ url: https://www.iconmonks.co/topics/streaming-icons/
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 * [play icons](https://www.iconmonks.co/topics/play-icons/) 18
 * [playlist icons](https://www.iconmonks.co/topics/playlist-icons/) 12

@@ -180,7 +180,7 @@ url: https://www.iconmonks.co/topics/
 * [mail icons](https://www.iconmonks.co/topics/mail-icons/) 32
 * [math icons](https://www.iconmonks.co/topics/math-icons/) 60
 * [measure icons](https://www.iconmonks.co/topics/measure-icons/) 12
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [menu icons](https://www.iconmonks.co/topics/menu-icons/) 12
 * [merge icons](https://www.iconmonks.co/topics/merge-icons/) 16
 * [microphone icons](https://www.iconmonks.co/topics/microphone-icons/) 14
@@ -254,7 +254,7 @@ url: https://www.iconmonks.co/topics/
 * [sleep icons](https://www.iconmonks.co/topics/sleep-icons/) 14
 * [sliders icons](https://www.iconmonks.co/topics/sliders-icons/) 22
 * [smiley icons](https://www.iconmonks.co/topics/smiley-icons/) 64
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [sort icons](https://www.iconmonks.co/topics/sort-icons/) 14
 * [sound icons](https://www.iconmonks.co/topics/sound-icons/) 14
 * [spacing icons](https://www.iconmonks.co/topics/spacing-icons/) 15

@@ -1,16 +1,16 @@
 ---
-title: "Css3 Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Css3 logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "CSS3 Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the CSS3 logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/css3-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Css3 Logo
+3. CSS3 Logo
 
-# Css3 logo icon
+# CSS3 logo icon
 
-The Css3 logo icon is Icon Monks' single-color drawing of the Css3 mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Css3 name and logo remain trademarks of their owner.
+The CSS3 logo icon is a free single-color icon of the CSS3 mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the CSS3 name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/css3-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=css3-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=css3-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the CSS3 logo icon
+
+Download the CSS3 logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/css3-logo-thin.svg)       |
+| ------- | ----------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/css3-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/css3-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/css3-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/css3-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/css3-logo-duotone.svg) |
+
 ## About the css3 logo icon
 
 Use it to stand for css3, css and stylesheet. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Css3 logo SVG”, “Css3 icon”, “Css3 symbol”, “css”, “stylesheet”, “web” and “w3c”.
+Also searched for as “CSS3 logo SVG”, “CSS3 icon”, “CSS3 symbol”, “css”, “stylesheet”, “web” and “w3c”.
 
 Pairs well with the [file css](https://www.iconmonks.co/icon/file-css/), [corner radius bottom left](https://www.iconmonks.co/icon/corner-radius-bottom-left/) and [browser](https://www.iconmonks.co/icon/browser/) icons, which share the “css” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.Css3Logo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color CSS3 icon for interfaces. For the official full-color logo, use CSS3's own brand assets.
+
 ## Collections with the css3 logo icon
 
 * [web icons](https://www.iconmonks.co/topics/web-icons/) 17
@@ -163,9 +179,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the css3 logo icon
 
-### Is this the official Css3 logo?
+### Is this the official CSS3 logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Css3 mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Css3's own brand assets and follow its guidelines. The drawing is MIT licensed; the Css3 name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the CSS3 mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use CSS3's own brand assets and follow its guidelines. The drawing is MIT licensed; the CSS3 name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the css3 logo icon?
 
@@ -174,5 +190,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the css3 logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the CSS3 logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the CSS3 logo icon in personal, client and commercial projects. The CSS3 name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

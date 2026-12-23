@@ -1,16 +1,16 @@
 ---
-title: "Linkedin Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Linkedin logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "LinkedIn Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the LinkedIn logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/linkedin-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Linkedin Logo
+3. LinkedIn Logo
 
-# Linkedin logo icon
+# LinkedIn logo icon
 
-The Linkedin logo icon is Icon Monks' single-color drawing of the Linkedin mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Linkedin name and logo remain trademarks of their owner.
+The LinkedIn logo icon is a free single-color icon of the LinkedIn mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the LinkedIn name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/linkedin-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=linkedin-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=linkedin-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the LinkedIn logo icon
+
+Download the LinkedIn logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/linkedin-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/linkedin-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/linkedin-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/linkedin-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/linkedin-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/linkedin-logo-duotone.svg) |
+
 ## About the linkedin logo icon
 
 Use it to stand for linkedin, social and professional. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Linkedin logo SVG”, “Linkedin icon”, “Linkedin symbol”, “social”, “professional”, “network”, “career” and “job”.
+Also searched for as “LinkedIn logo SVG”, “LinkedIn icon”, “LinkedIn symbol”, “social”, “professional”, “network”, “career” and “job”.
 
 Pairs well with the [briefcase infinity](https://www.iconmonks.co/icon/briefcase-infinity/), [user tie](https://www.iconmonks.co/icon/user-tie/) and [share network](https://www.iconmonks.co/icon/share-network/) icons, which share the “social” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,9 +121,14 @@ Icon(IconMonks.Regular.LinkedinLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color LinkedIn icon for interfaces. For the official full-color logo, use LinkedIn's own brand assets.
+
 ## Collections with the linkedin logo icon
 
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 
@@ -164,9 +181,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the linkedin logo icon
 
-### Is this the official Linkedin logo?
+### Is this the official LinkedIn logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Linkedin mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Linkedin's own brand assets and follow its guidelines. The drawing is MIT licensed; the Linkedin name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the LinkedIn mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use LinkedIn's own brand assets and follow its guidelines. The drawing is MIT licensed; the LinkedIn name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the linkedin logo icon?
 
@@ -175,5 +192,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the linkedin logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the LinkedIn logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the LinkedIn logo icon in personal, client and commercial projects. The LinkedIn name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -88,8 +88,8 @@ url: https://www.iconmonks.co/topics/google-icons/
 * [notes icons](https://www.iconmonks.co/topics/notes-icons/) 20
 * [payment icons](https://www.iconmonks.co/topics/payment-icons/) 30
 * [programming language icons](https://www.iconmonks.co/topics/programming-language-icons/) 27
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [wallet icons](https://www.iconmonks.co/topics/wallet-icons/) 13
-* [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 
 ## Categories with google icons
 
