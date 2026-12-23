@@ -85,7 +85,7 @@ url: https://www.iconmonks.co/topics/person-icons/
 ## Related topics
 
 * [user icons](https://www.iconmonks.co/topics/user-icons/) 68
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [child icons](https://www.iconmonks.co/topics/child-icons/) 12
 * [fitness icons](https://www.iconmonks.co/topics/fitness-icons/) 17
 * [question icons](https://www.iconmonks.co/topics/question-icons/) 49

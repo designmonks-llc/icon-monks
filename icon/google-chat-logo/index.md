@@ -128,6 +128,7 @@ This is a single-color Google Chat icon for interfaces. For the official full-co
 
 ## Collections with the google chat logo icon
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 

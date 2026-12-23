@@ -129,6 +129,7 @@ This is a single-color Discourse icon for interfaces. For the official full-colo
 ## Collections with the discourse logo icon
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags

@@ -130,6 +130,7 @@ This is a single-color YouTube icon for interfaces. For the official full-color 
 
 * [play icons](https://www.iconmonks.co/topics/play-icons/) 18
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
 
 ## Tags

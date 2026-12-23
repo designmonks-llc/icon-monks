@@ -129,7 +129,7 @@ This is a single-color Reddit icon for interfaces. For the official full-color l
 ## Collections with the reddit logo icon
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

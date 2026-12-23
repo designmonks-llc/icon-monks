@@ -128,7 +128,7 @@ This is a single-color X icon for interfaces. For the official full-color logo, 
 
 ## Collections with the x logo icon
 
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

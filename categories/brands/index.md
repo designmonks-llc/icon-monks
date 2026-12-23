@@ -667,6 +667,8 @@ url: https://www.iconmonks.co/categories/brands/
 * [zillow-logo](https://www.iconmonks.co/icon/zillow-logo/)
 * [zoom-logo](https://www.iconmonks.co/icon/zoom-logo/)
 
+For website footers, share menus and link pages, see the [social media icons](https://www.iconmonks.co/topics/social-media-icons/) topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.
+
 ## Other categories
 
 * [Charts icons 64](https://www.iconmonks.co/categories/charts/)

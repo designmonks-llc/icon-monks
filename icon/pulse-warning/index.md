@@ -113,6 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [warning icons](https://www.iconmonks.co/topics/warning-icons/) 72
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

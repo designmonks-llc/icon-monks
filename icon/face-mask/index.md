@@ -112,8 +112,8 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the face mask icon
 
 * [protection icons](https://www.iconmonks.co/topics/protection-icons/) 17
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
 * [face icons](https://www.iconmonks.co/topics/face-icons/) 35
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

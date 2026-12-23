@@ -58,6 +58,7 @@ url: https://www.iconmonks.co/topics/ball-icons/
 * [globe icons](https://www.iconmonks.co/topics/globe-icons/) 34
 * [gym icons](https://www.iconmonks.co/topics/gym-icons/) 13
 * [magic icons](https://www.iconmonks.co/topics/magic-icons/) 26
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [summer icons](https://www.iconmonks.co/topics/summer-icons/) 13
 * [water icons](https://www.iconmonks.co/topics/water-icons/) 48
 

@@ -56,7 +56,7 @@ url: https://www.iconmonks.co/topics/report-icons/
 * [data icons](https://www.iconmonks.co/topics/data-icons/) 25
 * [graph icons](https://www.iconmonks.co/topics/graph-icons/) 34
 * [list icons](https://www.iconmonks.co/topics/list-icons/) 38
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [money icons](https://www.iconmonks.co/topics/money-icons/) 152
 
 ## Categories with report icons

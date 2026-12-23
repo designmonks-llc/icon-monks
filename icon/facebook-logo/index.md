@@ -128,7 +128,7 @@ This is a single-color Facebook icon for interfaces. For the official full-color
 
 ## Collections with the facebook logo icon
 
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

@@ -40,6 +40,7 @@ url: https://www.iconmonks.co/topics/thermometer-icons/
 
 ## Related topics
 
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [globe icons](https://www.iconmonks.co/topics/globe-icons/) 34
 * [house icons](https://www.iconmonks.co/topics/house-icons/) 36
 * [scan icons](https://www.iconmonks.co/topics/scan-icons/) 27

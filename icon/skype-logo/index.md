@@ -129,6 +129,7 @@ This is a single-color Skype icon for interfaces. For the official full-color lo
 ## Collections with the skype logo icon
 
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags

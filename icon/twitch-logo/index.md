@@ -132,6 +132,7 @@ This is a single-color Twitch icon for interfaces. For the official full-color l
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

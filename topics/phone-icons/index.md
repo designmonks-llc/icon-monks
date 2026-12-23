@@ -100,10 +100,10 @@ url: https://www.iconmonks.co/topics/phone-icons/
 * [hand icons](https://www.iconmonks.co/topics/hand-icons/) 50
 * [notification icons](https://www.iconmonks.co/topics/notification-icons/) 26
 * [power icons](https://www.iconmonks.co/topics/power-icons/) 64
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [battery icons](https://www.iconmonks.co/topics/battery-icons/) 19
-* [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 
 ## Categories with phone icons
 

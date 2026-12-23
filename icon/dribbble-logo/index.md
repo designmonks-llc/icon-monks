@@ -131,6 +131,7 @@ This is a single-color Dribbble icon for interfaces. For the official full-color
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
 * [ball icons](https://www.iconmonks.co/topics/ball-icons/) 23
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

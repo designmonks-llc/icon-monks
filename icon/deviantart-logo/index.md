@@ -129,6 +129,7 @@ This is a single-color DeviantArt icon for interfaces. For the official full-col
 ## Collections with the deviantart logo icon
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

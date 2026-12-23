@@ -128,6 +128,7 @@ This is a single-color WhatsApp icon for interfaces. For the official full-color
 
 ## Collections with the whatsapp logo icon
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [phone icons](https://www.iconmonks.co/topics/phone-icons/) 65
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 

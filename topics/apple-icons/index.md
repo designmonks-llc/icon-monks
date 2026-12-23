@@ -58,6 +58,7 @@ url: https://www.iconmonks.co/topics/apple-icons/
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [fruit icons](https://www.iconmonks.co/topics/fruit-icons/) 16
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
 * [wallet icons](https://www.iconmonks.co/topics/wallet-icons/) 13
 * [backup icons](https://www.iconmonks.co/topics/backup-icons/) 14
@@ -66,7 +67,6 @@ url: https://www.iconmonks.co/topics/apple-icons/
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24
-* [download icons](https://www.iconmonks.co/topics/download-icons/) 51
 
 ## Categories with apple icons
 

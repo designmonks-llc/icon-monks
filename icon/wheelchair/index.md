@@ -112,6 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the wheelchair icon
 
 * [accessibility icons](https://www.iconmonks.co/topics/accessibility-icons/) 12
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

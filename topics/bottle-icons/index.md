@@ -45,6 +45,7 @@ url: https://www.iconmonks.co/topics/bottle-icons/
 ## Related topics
 
 * [drink icons](https://www.iconmonks.co/topics/drink-icons/) 22
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [water icons](https://www.iconmonks.co/topics/water-icons/) 48
 * [baby icons](https://www.iconmonks.co/topics/baby-icons/) 20
 * [fitness icons](https://www.iconmonks.co/topics/fitness-icons/) 17

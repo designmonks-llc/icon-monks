@@ -127,6 +127,7 @@ This is a single-color StumbleUpon icon for interfaces. For the official full-co
 
 ## Collections with the stumbleupon logo icon
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57
 
 ## Tags

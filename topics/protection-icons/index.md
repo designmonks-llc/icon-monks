@@ -53,7 +53,7 @@ url: https://www.iconmonks.co/topics/protection-icons/
 * [eye icons](https://www.iconmonks.co/topics/eye-icons/) 34
 * [face icons](https://www.iconmonks.co/topics/face-icons/) 35
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41
 * [secure icons](https://www.iconmonks.co/topics/secure-icons/) 22
 

@@ -131,6 +131,7 @@ This is a single-color Discord icon for interfaces. For the official full-color 
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags

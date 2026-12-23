@@ -242,6 +242,25 @@ ${HEADER_JS}
     if (members.length < 4 || topics.some((t) => t.slug === c.slug)) continue;
     topics.push({ ...c, members, set: new Set(members) });
   }
+  // Approved extra members for topics whose search intent is wider than one tag.
+  for (const [slug, extra] of Object.entries(TOPIC_EXPAND)) {
+    const t = topics.find((x) => x.slug === slug);
+    if (!t) continue;
+    const have = new Set(t.members.map((i) => i.name));
+    const lead = extra.keepLead ? t.members.slice() : [];
+    for (const name of extra.names) {
+      if (byName[name] && !have.has(name)) {
+        t.members.push(byName[name]);
+        have.add(name);
+      }
+    }
+    if (extra.keepLead) t.members = [...lead, ...t.members.filter((i) => !lead.includes(i))];
+    if (extra.order) {
+      const rank = new Map(extra.order.map((name, k) => [name, k]));
+      t.members.sort((a, b) => (rank.has(a.name) ? rank.get(a.name) : 999) - (rank.has(b.name) ? rank.get(b.name) : 999) || topicOrder(t.tag)(a, b));
+    }
+    t.set = new Set(t.members);
+  }
   const topicOf = new Map(topics.map((t) => [t.tag, t]));
   const topicLink = (t, up) => `<a href="${up}topics/${t.slug}/">${esc(t.name.toLowerCase().replace(/\bai\b/, 'AI'))} icons</a>`;
 
@@ -401,7 +420,9 @@ ${HEADER_JS}
         mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
       body: (up) => `
   <p class="actions"><a class="btn primary" href="${up}?category=${encodeURIComponent(c)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download in bulk-friendly formats.</span></p>
-  <ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>
+  <ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>${c === 'Health' ? `
+  <p>For clinic, hospital and pharmacy screens, see the <a href="${up}topics/medical-icons/">medical icons</a> topic. It groups the health icons people look for when they search for medical icons, each in six weights.</p>` : ''}${c === 'Brands' ? `
+  <p>For website footers, share menus and link pages, see the <a href="${up}topics/social-media-icons/">social media icons</a> topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.</p>` : ''}
   <h2>Other categories</h2>
   <ul class="cats">${cats.filter((o) => o !== c).map((o) => `<li><a href="${up}categories/${slug(o)}/">${esc(o)} icons <span>${inCat[o].length}</span></a></li>`).join('')}</ul>
   <h2>Frequently asked questions</h2>
@@ -420,24 +441,26 @@ ${HEADER_JS}
     const near = topics.filter((o) => o !== t).map((o) => [o, t.members.filter((m) => o.set.has(m)).length]).filter(([, k]) => k > 0)
       .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name)).slice(0, 12).map(([o]) => o);
     const top = t.members.slice(0, 3).map((i) => title(i.name).toLowerCase());
-    const qa = [...(TOPIC_FAQ[t.slug] || []),
+    const extraFaq = TOPIC_FAQ[t.slug];
+    const qa = [...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq || []),
       [`Are these ${low} icons free?`, `Yes. All ${n} ${low} icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.${t.members.some((i) => i.category === 'Brands') ? ' Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.' : ''}`],
       [`Can I download the ${low} icons as SVG and PNG?`, `Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.`],
       [`How do I use ${low} icons in React or Flutter?`, `Install the package for your platform and import the icon by name, for example ${pascal(t.members[0].name)} from @icon-monks/react or IconMonks.${camel(t.members[0].name)} in Flutter. Each icon page has copy-ready code for every platform.`],
     ];
     write(path, page({
       path, depth: 2,
-      title: t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`,
-      description: t.description ? t.description(n) : `${n} free ${low} icons in six weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
+      title: TOPIC_TITLE[t.slug] ? TOPIC_TITLE[t.slug](n) : t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`,
+      description: TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in six weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
       h1: `${esc(t.name)} icons`,
-      lede: `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
+      lede: TOPIC_LEDE[t.slug] ? TOPIC_LEDE[t.slug](n) : `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
       crumbs: [['Topics', 'topics/'], [`${t.name} icons`, path]],
       image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in six weights`, t.members.slice(0, 4).map((i) => i.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
         mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
       body: (up) => `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
-  <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>
+  <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>${TOPIC_AFTER[t.slug] ? `
+  ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
   <h2>At a glance</h2>
   ${factTable([
     ['Icons in this set', `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
@@ -1022,6 +1045,129 @@ const TOPIC_FAQ = {
   'glass-icons': [['How do I make liquid glass or glassmorphism icons?', 'Place a fill or duotone icon on a tile with a semi-transparent background, a thin light border and backdrop-filter: blur(). The CSS on this page does it for any Icon Monks icon.']],
   'ai-icons': [['Which icon should I use for an AI agent?', 'Use the AI agent icon for autonomous or agentic features, the sparkle for generated content and the chat icons for assistants. All are free as SVG and as React, Vue and Flutter components.']],
   'accessibility-icons': [['What is the accessibility icon?', 'It is the figure with outstretched arms in a circle, used for accessibility settings and menus. The wheelchair icon marks physical access, and both are free here as SVG in six weights.']],
+  'medical-icons': (n) => [
+    ['How many medical icons does Icon Monks have?', `This page lists ${n} medical icons, including nurse, clinic, doctor, patient, hospital, ambulance, pharmacy, pill, stethoscope, syringe and first aid kit. Each one is free in six weights.`],
+    ['Which medical icons fit appointment, records or pharmacy screens?', 'Use hospital, clinic, doctor, nurse and patient on appointment and clinic screens. Use medical-report, file-medical, folder-medical and clipboard-pulse for records. Use pharmacy, pill, prescription and medicine-bottle for pharmacy screens.'],
+    ['Do the medical icons come in different weights?', 'Yes. Every medical icon comes in thin, light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.'],
+  ],
+  'social-media-icons': (n, members) => [
+    ['Which social media platforms are included?', `This page lists ${n} social and messaging icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord, Reddit, Threads, Telegram, Messenger and Snapchat. The grid on this page shows every icon in the set.`],
+    ['Are LinkedIn, YouTube and WhatsApp icons available?', members.some((i) => i.name === 'linkedin-logo') && members.some((i) => i.name === 'youtube-logo') && members.some((i) => i.name === 'whatsapp-logo')
+      ? 'Yes. linkedin-logo, youtube-logo and whatsapp-logo are on this page, each in six weights, next to Facebook, Instagram, TikTok and the other social and messaging marks.'
+      : 'Check the grid on this page for the current list of social and messaging icons.'],
+    ['Can I use brand logo icons on my website, and what about trademarks?', 'Yes. The drawings are MIT licensed and free for personal and commercial use. Brand names and logos remain trademarks of their owners, so follow each brand\'s guidelines.'],
+    ['How do I add social media icons to a website footer?', 'Use the single-color brand icons so the footer matches the rest of the interface. In plain HTML, load the web component and add the facebook-logo icon with size 24. In React, import FacebookLogo from @icon-monks/react and set the size prop.'],
+  ],
+};
+// Extra members Atiq approved for the two topic pages AI assistants send the most visits to.
+const TOPIC_EXPAND = {
+  'medical-icons': {
+    keepLead: true,
+    names: ['ambulance', 'stretcher', 'hospital-bed', 'pharmacy', 'pill', 'pill-bottle', 'pill-clock', 'pill-slash', 'prescription', 'medicine-bottle', 'medicine-liquid',
+      'vaccine-vial', 'vaccine-vial-slash', 'iv-drip', 'bandaids', 'bandaids-slash', 'defibrillator', 'defibrillator-pads', 'mortar-pestle', 'syringe-slash', 'first-aid-kit-slash',
+      'heartbeat', 'pulse', 'monitor-heartbeat', 'blood-pressure', 'blood-bag', 'blood-type', 'clipboard-heart', 'pulse-warning', 'heart-scan', 'thermometer-infrared',
+      'tooth', 'tooth-braces', 'tooth-broken', 'tooth-slash', 'lungs', 'lungs-slash', 'x-ray', 'dna', 'virus', 'virus-slash', 'virus-magnifying-glass', 'bone-broken',
+      'wheelchair', 'wheelchair-motion', 'wheelchair-slash', 'crutches', 'crutches-slash', 'walker', 'walking-cane',
+      'asclepius', 'stethoscope-slash', 'face-mask-slash', 'thermometer', 'brain', 'physiotherapy', 'acupuncture', 'hearing-aid', 'allergy', 'awareness-ribbon'],
+  },
+  'social-media-icons': {
+    names: ['linkedin-logo', 'youtube-logo', 'whatsapp-logo', 'whatsapp-business-logo', 'messenger-logo', 'telegram-logo', 'discord-logo', 'signal-logo', 'viber-logo',
+      'wechat-logo', 'skype-logo', 'kik-logo', 'qq-logo', 'imessage-logo', 'facetime-logo', 'google-chat-logo', 'google-hangouts-logo', 'slack-logo', 'xing-logo',
+      'bumble-logo', 'tinder-logo', 'lemmy-logo', 'stumbleupon-logo', 'twitch-logo', 'medium-logo', 'dribbble-logo', 'behance-logo', 'deviantart-logo', 'letterboxd-logo',
+      'discourse-logo', 'element-logo'],
+    order: ['facebook-logo', 'instagram-logo', 'linkedin-logo', 'youtube-logo', 'tiktok-logo', 'x-logo', 'twitter-logo', 'whatsapp-logo', 'discord-logo', 'reddit-logo',
+      'threads-logo', 'messenger-logo', 'telegram-logo', 'snapchat-logo', 'pinterest-logo', 'bluesky-logo', 'mastodon-logo', 'whatsapp-business-logo', 'signal-logo',
+      'viber-logo', 'wechat-logo', 'skype-logo', 'imessage-logo', 'facetime-logo', 'google-chat-logo', 'slack-logo', 'twitch-logo', 'tumblr-logo', 'flickr-logo',
+      'weibo-logo', 'vk-logo', 'meta-logo', 'xing-logo', 'medium-logo', 'dribbble-logo', 'behance-logo', 'bumble-logo', 'tinder-logo', 'lemmy-logo', 'letterboxd-logo',
+      'deviantart-logo', 'google-hangouts-logo', 'kik-logo', 'qq-logo', 'stumbleupon-logo', 'discourse-logo', 'element-logo', 'vine-logo', 'bebo-logo'],
+  },
+};
+const TOPIC_TITLE = {
+  'medical-icons': (n) => `${n} Free Medical Icons in 6 Weights, SVG & PNG | Icon Monks`,
+  'social-media-icons': (n) => `Social Media Icons: ${n} Free SVG Brand Icons | Icon Monks`,
+};
+const TOPIC_DESC = {
+  'medical-icons': (n) => `${n} free medical icons in six weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter.`,
+  'social-media-icons': (n) => `${n} free social media icons in six weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter.`,
+};
+const TOPIC_LEDE = {
+  'medical-icons': (n) => `Icon Monks has ${n} free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.`,
+  'social-media-icons': (n) => `Icon Monks has ${n} free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.`,
+};
+const TOPIC_AFTER = {
+  'medical-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const names = (xs) => xs.filter(has).map((name) => `<a href="${up}icon/${name}/">${name}</a>`).join(', ');
+    return `<h2>What are medical icons used for?</h2>
+  <p>Medical icons mark care, records, treatment and places in a health product. Keep one weight across a clinic screen, a pharmacy flow and a patient chart. This page lists ${n} medical icons.</p>
+  <h3>Appointments and clinics</h3>
+  <p>Booking screens use place and people icons so a patient can see where to go and who they will meet. Pair ${names(['hospital', 'clinic', 'doctor', 'nurse', 'patient', 'hospital-bed'])} on appointment lists and clinician profiles.</p>
+  <h3>Records and reports</h3>
+  <p>Patient records and lab results need document icons that read as medical files. Use ${names(['medical-report', 'file-medical', 'folder-medical', 'clipboard-pulse', 'medical-id'])} in record lists and chart headers.</p>
+  <h3>Treatment and first aid</h3>
+  <p>Treatment screens cover exams, procedures and home first aid. Use ${names(['syringe', 'first-aid', 'first-aid-kit', 'stethoscope', 'scalpel', 'bandaids'])} on visit summaries and emergency instructions.</p>
+  <h3>Pharmacy and medication</h3>
+  <p>Pharmacy screens show where to fill a prescription and how to take a dose. Use ${names(['pharmacy', 'pill', 'prescription', 'medicine-bottle', 'pill-clock'])} on refill reminders and medication lists.</p>
+  <h3>Monitoring and specialty care</h3>
+  <p>Vitals, dental, imaging and mobility screens each need a clear symbol. Use ${names(['heartbeat', 'blood-pressure', 'tooth', 'lungs', 'x-ray', 'wheelchair'])} on dashboards and specialty menus.</p>
+  <h3>Telehealth and messages</h3>
+  <p>Telehealth chats need a medical message mark that still matches the rest of the chat UI. Use ${names(['chat-medical', 'face-mask', 'thermometer'])} on consult threads and visit reminders.</p>
+  <table class="wide"><thead><tr><th>Screen</th><th>Suggested icons</th></tr></thead><tbody>
+    <tr><td>Appointments and clinics</td><td>hospital, clinic, doctor, nurse, patient, hospital-bed</td></tr>
+    <tr><td>Records and reports</td><td>medical-report, file-medical, folder-medical, clipboard-pulse</td></tr>
+    <tr><td>Treatment and first aid</td><td>syringe, first-aid, first-aid-kit, stethoscope, scalpel</td></tr>
+    <tr><td>Pharmacy and medication</td><td>pharmacy, pill, prescription, medicine-bottle, pill-clock</td></tr>
+    <tr><td>Emergency and ambulance</td><td>ambulance, stretcher, defibrillator, medical-cross</td></tr>
+    <tr><td>Telehealth and messages</td><td>chat-medical, face-mask, thermometer</td></tr>
+  </tbody></table>
+  <h2>Use medical icons in your code</h2>
+  <p>The snippets below use the nurse icon. Swap in any other name from the grid. Setup steps are on the <a href="${up}react-icons/">React</a>, <a href="${up}web-components/">web components</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose</a> pages.</p>
+  <h3>React</h3>
+  ${code(`import { Nurse } from '@icon-monks/react';\n\n<Nurse size={24} />`)}
+  <h3>HTML web component</h3>
+  ${code(`<icon-monks name="nurse" size="24"></icon-monks>`)}
+  <h3>Flutter</h3>
+  ${code(`Icon(IconMonks.nurse)`)}
+  <h3>SwiftUI</h3>
+  ${code(`Image(iconMonks: .nurse)`)}
+  <h3>Jetpack Compose</h3>
+  ${code(`Icon(IconMonks.Regular.Nurse, contentDescription = null)`)}
+  <h2>Choose a weight</h2>
+  <p>Match the weight to the size and the job. The <a href="${up}guides/choose-icon-weight/">icon weight guide</a> covers the full set. Regular is the default for 24 px interface icons. Bold holds up at 16 px. Thin and light suit large display sizes. Fill marks a selected state. Duotone adds a soft tint for empty states and illustrations.</p>
+  <p>See the full <a href="${up}categories/health/">health icons</a> category, plus <a href="${up}topics/emergency-icons/">emergency icons</a> and <a href="${up}topics/heart-icons/">heart icons</a>. Read the <a href="${up}license/">MIT license</a> for reuse terms.</p>`;
+  },
+  'social-media-icons': (n, members, up) => {
+    const labels = members.slice(0, 12).map((i) => brandDisplay(i.name));
+    return `<h2>Where to use social media icons</h2>
+  <p>Social media icons mark a profile, a share action or a contact link. Single-color marks sit cleanly next to interface icons, so a footer, a share menu and a bio page can use the same weight as the rest of the product. This page lists ${n} social and messaging icons, starting with ${esc(labels.slice(0, 5).join(', '))} and ${esc(labels[5] || labels[labels.length - 1])}.</p>
+  <h3>Website footers and contact pages</h3>
+  <p>Footers and contact pages usually show a short row of profile links. Use facebook-logo, instagram-logo, linkedin-logo, youtube-logo, tiktok-logo, x-logo and whatsapp-logo when those accounts exist. Keep one size and one weight across the row so the marks line up with the surrounding text.</p>
+  <h3>Share menus</h3>
+  <p>Share menus send a page to a network or a messaging app. Pair facebook-logo, x-logo, linkedin-logo, whatsapp-logo, telegram-logo and messenger-logo with the share-network and link icons from the rest of the library. Give each icon button an accessible name, such as Share on LinkedIn.</p>
+  <h3>Author bios and link pages</h3>
+  <p>Author bios, speaker pages and link-in-bio screens list the places a person publishes. Use instagram-logo, youtube-logo, tiktok-logo, reddit-logo, discord-logo and threads-logo next to the author name.</p>
+  <table class="wide"><thead><tr><th>Screen</th><th>Suggested icons</th></tr></thead><tbody>
+    <tr><td>Website footer</td><td>facebook-logo, instagram-logo, linkedin-logo, youtube-logo, x-logo</td></tr>
+    <tr><td>Share menu</td><td>facebook-logo, x-logo, linkedin-logo, whatsapp-logo, telegram-logo</td></tr>
+    <tr><td>Author bio or link page</td><td>instagram-logo, youtube-logo, tiktok-logo, reddit-logo, discord-logo</td></tr>
+    <tr><td>Messaging and community</td><td>whatsapp-logo, messenger-logo, telegram-logo, discord-logo, signal-logo</td></tr>
+  </tbody></table>
+  <h2>Use social media icons in your code</h2>
+  <p>Each social media icon uses the same package names as the rest of Icon Monks. The snippets below use facebook-logo. Swap in any other name from the grid. Setup steps are on the <a href="${up}react-icons/">React</a>, <a href="${up}web-components/">web components</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose</a> pages.</p>
+  <h3>React</h3>
+  ${code(`import { FacebookLogo } from '@icon-monks/react';\n\n<FacebookLogo size={24} />`)}
+  <h3>HTML web component</h3>
+  ${code(`<icon-monks name="facebook-logo" size="24"></icon-monks>`)}
+  <h3>Flutter</h3>
+  ${code(`Icon(IconMonks.facebookLogo)`)}
+  <h3>SwiftUI</h3>
+  ${code(`Image(iconMonks: .facebookLogo)`)}
+  <h3>Jetpack Compose</h3>
+  ${code(`Icon(IconMonks.Regular.FacebookLogo, contentDescription = null)`)}
+  <h2>Brand logos and trademarks</h2>
+  <p>The drawings on this page are MIT licensed and free for personal and commercial use. Brand names and logos remain trademarks of their owners, so follow each brand's guidelines. These icons are single-color marks for interfaces. For an official full-color logo, use the brand's own assets. See the <a href="${up}license/">MIT license</a> for reuse terms.</p>
+  <p>Related topics include <a href="${up}topics/share-icons/">share icons</a>, <a href="${up}topics/community-icons/">community icons</a> and <a href="${up}topics/chat-icons/">chat icons</a>. The full logo set lives in the <a href="${up}categories/brands/">brand logos</a> category. Download SVG files from the <a href="${up}svg-icons/">SVG icons</a> page.</p>`;
+  },
 };
 // Topics the homepage lists first: the ones people search for most, ahead of the biggest sets.
 const FEATURED_TOPICS = ['database-icons', 'hand-icons', 'glass-icons', 'delete-icons', 'animation-icons', 'office-icons', 'gear-icons', 'bank-icons',

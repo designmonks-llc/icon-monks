@@ -129,6 +129,7 @@ This is a single-color Lemmy icon for interfaces. For the official full-color lo
 ## Collections with the lemmy logo icon
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

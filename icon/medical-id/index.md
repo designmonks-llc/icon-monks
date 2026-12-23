@@ -111,8 +111,8 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the medical id icon
 
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
 * [badge icons](https://www.iconmonks.co/topics/badge-icons/) 59
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

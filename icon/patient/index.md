@@ -111,8 +111,8 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the patient icon
 
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
 * [person icons](https://www.iconmonks.co/topics/person-icons/) 57
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

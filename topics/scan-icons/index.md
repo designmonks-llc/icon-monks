@@ -54,6 +54,7 @@ url: https://www.iconmonks.co/topics/scan-icons/
 
 ## Related topics
 
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65
@@ -65,7 +66,6 @@ url: https://www.iconmonks.co/topics/scan-icons/
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 * [image icons](https://www.iconmonks.co/topics/image-icons/) 51
 * [layout icons](https://www.iconmonks.co/topics/layout-icons/) 92
-* [link icons](https://www.iconmonks.co/topics/link-icons/) 14
 
 ## Categories with scan icons
 

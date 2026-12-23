@@ -128,6 +128,7 @@ This is a single-color Google Hangouts icon for interfaces. For the official ful
 
 ## Collections with the google hangouts logo icon
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 

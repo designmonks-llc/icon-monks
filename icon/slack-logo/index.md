@@ -129,6 +129,7 @@ This is a single-color Slack icon for interfaces. For the official full-color lo
 
 ## Collections with the slack logo icon
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags
