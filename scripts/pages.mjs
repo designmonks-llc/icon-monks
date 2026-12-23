@@ -20,6 +20,57 @@ const navKey = (path) => path.startsWith('icon/') ? 'icons' : path.startsWith('c
   : path.startsWith('guides') || path.startsWith('compare') ? 'guides' : path.startsWith('about') ? 'about' : '';
 const slug = (c) => c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const title = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join(' ');
+// Official brand styling for logo pages. Slug title-casing turns HeyGen into Heygen and MCP into Mcp.
+const BRAND_DISPLAY = {
+  'adobe-indesign-logo': 'Adobe InDesign', 'adobe-xd-logo': 'Adobe XD', 'adguard-logo': 'AdGuard', 'alpinejs-logo': 'Alpine.js',
+  'amd-logo': 'AMD', 'apple-tv-logo': 'Apple TV', 'aws-lambda-logo': 'AWS Lambda', 'aws-logo': 'AWS', 'azure-devops-logo': 'Azure DevOps',
+  'bank-of-america-logo': 'Bank of America', 'bilibili-logo': 'bilibili', 'blackberry-logo': 'BlackBerry', 'bmw-logo': 'BMW',
+  'booking-logo': 'Booking.com', 'byd-logo': 'BYD', 'centos-logo': 'CentOS', 'chatgpt-logo': 'ChatGPT', 'cinema-4d-logo': 'Cinema 4D',
+  'circleci-logo': 'CircleCI', 'citroen-logo': 'Citroën', 'clickup-logo': 'ClickUp', 'codepen-logo': 'CodePen', 'codesandbox-logo': 'CodeSandbox',
+  'comfyui-logo': 'ComfyUI', 'cplusplus-logo': 'C++', 'crypto-com-logo': 'Crypto.com', 'csharp-logo': 'C#', 'css3-logo': 'CSS3',
+  'davinci-resolve-logo': 'DaVinci Resolve', 'dbt-logo': 'dbt', 'deepmind-logo': 'DeepMind', 'deepseek-logo': 'DeepSeek',
+  'deviantart-logo': 'DeviantArt', 'digitalocean-logo': 'DigitalOcean', 'disney-plus-logo': 'Disney+', 'dominos-logo': "Domino's",
+  'doordash-logo': 'DoorDash', 'draw-io-logo': 'draw.io', 'ea-logo': 'EA', 'elevenlabs-logo': 'ElevenLabs', 'esbuild-logo': 'esbuild',
+  'eslint-logo': 'ESLint', 'facetime-logo': 'FaceTime', 'fastapi-logo': 'FastAPI', 'fireflies-logo': 'Fireflies.ai', 'freebsd-logo': 'FreeBSD',
+  'gimp-logo': 'GIMP', 'gitbook-logo': 'GitBook', 'github-copilot-logo': 'GitHub Copilot', 'github-logo': 'GitHub', 'gitkraken-logo': 'GitKraken',
+  'gitlab-logo': 'GitLab', 'gmc-logo': 'GMC', 'gnome-logo': 'GNOME', 'graphql-logo': 'GraphQL', 'h-and-m-logo': 'H&M',
+  'hackerrank-logo': 'HackerRank', 'hashicorp-logo': 'HashiCorp', 'hbo-max-logo': 'HBO Max', 'heygen-logo': 'HeyGen', 'hp-logo': 'HP',
+  'hsbc-logo': 'HSBC', 'html5-logo': 'HTML5', 'hubspot-logo': 'HubSpot', 'icloud-logo': 'iCloud', 'imessage-logo': 'iMessage',
+  'intellij-logo': 'IntelliJ IDEA', 'itch-io-logo': 'itch.io', 'javascript-logo': 'JavaScript', 'json-logo': 'JSON', 'kde-logo': 'KDE',
+  'kimi-ai-logo': 'Kimi', 'klm-logo': 'KLM', 'ko-fi-logo': 'Ko-fi', 'kucoin-logo': 'KuCoin', 'lastpass-logo': 'LastPass',
+  'launchdarkly-logo': 'LaunchDarkly', 'leetcode-logo': 'LeetCode', 'lg-logo': 'LG', 'linkedin-logo': 'LinkedIn', 'livekit-logo': 'LiveKit',
+  'llamaindex-logo': 'LlamaIndex', 'logrocket-logo': 'LogRocket', 'lottiefiles-logo': 'LottieFiles', 'mcafee-logo': 'McAfee',
+  'mcdonalds-logo': "McDonald's", 'mclaren-logo': 'McLaren', 'mcp-logo': 'MCP', 'mercedes-logo': 'Mercedes-Benz', 'metamask-logo': 'MetaMask',
+  'microsoft-powerpoint-logo': 'Microsoft PowerPoint', 'mini-logo': 'MINI', 'monday-logo': 'monday.com', 'mongodb-logo': 'MongoDB',
+  'mysql-logo': 'MySQL', 'nextjs-logo': 'Next.js', 'nfl-logo': 'NFL', 'nginx-logo': 'NGINX', 'nodejs-logo': 'Node.js', 'nordvpn-logo': 'NordVPN',
+  'notebooklm-logo': 'NotebookLM', 'npm-logo': 'npm', 'nvidia-logo': 'NVIDIA', 'obs-logo': 'OBS', 'okx-logo': 'OKX',
+  'one-password-logo': '1Password', 'onedrive-logo': 'OneDrive', 'onenote-logo': 'OneNote', 'oneplus-logo': 'OnePlus', 'opencv-logo': 'OpenCV',
+  'opensea-logo': 'OpenSea', 'openshift-logo': 'OpenShift', 'openvpn-logo': 'OpenVPN', 'opera-gx-logo': 'Opera GX', 'otter-logo': 'Otter.ai',
+  'pandas-logo': 'pandas', 'paramount-plus-logo': 'Paramount+', 'paypal-logo': 'PayPal', 'perplexity-ai-logo': 'Perplexity AI',
+  'phonepe-logo': 'PhonePe', 'php-logo': 'PHP', 'planetscale-logo': 'PlanetScale', 'playstation-logo': 'PlayStation', 'pnpm-logo': 'pnpm',
+  'postgresql-logo': 'PostgreSQL', 'posthog-logo': 'PostHog', 'power-bi-logo': 'Power BI', 'powershell-logo': 'PowerShell',
+  'producthunt-logo': 'Product Hunt', 'psg-logo': 'PSG', 'puma-logo': 'PUMA', 'pytorch-logo': 'PyTorch', 'qq-logo': 'QQ',
+  'quickbooks-logo': 'QuickBooks', 'rabbitmq-logo': 'RabbitMQ', 'rolls-royce-logo': 'Rolls-Royce', 'seat-logo': 'SEAT',
+  'sendgrid-logo': 'SendGrid', 'shadcn-logo': 'shadcn/ui', 'sharepoint-logo': 'SharePoint', 'slideshare-logo': 'SlideShare',
+  'sofi-logo': 'SoFi', 'solidjs-logo': 'SolidJS', 'soundcloud-logo': 'SoundCloud', 'stackoverflow-logo': 'Stack Overflow',
+  'stumbleupon-logo': 'StumbleUpon', 'tailwind-css-logo': 'Tailwind CSS', 'tensorflow-logo': 'TensorFlow', 'three-js-logo': 'Three.js',
+  'tiktok-logo': 'TikTok', 'tldraw-logo': 'tldraw', 'ton-logo': 'TON', 'tripadvisor-logo': 'Tripadvisor', 'tron-logo': 'TRON',
+  'typescript-logo': 'TypeScript', 'v0-logo': 'v0', 'valorant-logo': 'VALORANT', 'vk-logo': 'VK', 'vlc-logo': 'VLC', 'vsco-logo': 'VSCO',
+  'vuejs-logo': 'Vue.js', 'w3schools-logo': 'W3Schools', 'wear-os-logo': 'Wear OS', 'webassembly-logo': 'WebAssembly', 'webpack-logo': 'webpack',
+  'wechat-logo': 'WeChat', 'whatsapp-business-logo': 'WhatsApp Business', 'whatsapp-logo': 'WhatsApp', 'woocommerce-logo': 'WooCommerce',
+  'wordpress-logo': 'WordPress', 'world-of-warcraft-logo': 'World of Warcraft', 'wps-office-logo': 'WPS Office', 'wwe-logo': 'WWE',
+  'ycombinator-logo': 'Y Combinator', 'youtube-kids-logo': 'YouTube Kids', 'youtube-logo': 'YouTube', 'youtube-music-logo': 'YouTube Music',
+  'youtube-shorts-logo': 'YouTube Shorts',
+};
+const brandDisplay = (name) => BRAND_DISPLAY[name] || title(name).replace(/ Logo$/, '');
+const logoPageTitle = (brand) => {
+  const full = `${brand} Logo Icon SVG for UI, Free Download | Icon Monks`;
+  return full.length > 60 ? `${brand} Logo Icon SVG for UI, Free Download` : full;
+};
+const logoPageDescription = (brand) => {
+  const text = `Get the ${brand} logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose.`;
+  return text.length < 150 ? `${text} No sign-up.` : text;
+};
 const svgFile = (name, w) => `svg/${w}/${name}${w === 'regular' ? '' : '-' + w}.svg`;
 // Page content minus build dates, hashed: equal fingerprints mean nothing a reader sees has changed.
 // The markdown alternate link is left out too, so adding it did not move every page's <lastmod> (and IndexNow).
@@ -195,7 +246,8 @@ ${HEADER_JS}
 
   const modifier = (mod, base) => (MODIFIERS[mod] || `a ${mod.replace(/-/g, ' ')} variant of the ${base} icon`).replace(/\{b\}/g, base);
   for (const i of icons) {
-    const T = title(i.name);
+    const brandName = i.category === 'Brands' && i.name.endsWith('-logo') ? brandDisplay(i.name) : null;
+    const T = brandName ? `${brandName} Logo` : title(i.name);
     const t = T.toLowerCase();
     const tags = i.tags.filter((g) => g !== i.name);
     // Related: same category, ranked by shared name parts and tags, so house-* variants and homes come first.
@@ -231,7 +283,6 @@ ${HEADER_JS}
       : base
         ? [`What is the difference between the ${t} and ${title(base).toLowerCase()} icons?`, `The ${t} icon is ${modifier(i.name.slice(base.length + 1), title(base).toLowerCase())}. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.`]
         : [`Which weight of the ${t} icon should I use?`, `Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.`];
-    const brandName = i.category === 'Brands' && i.name.endsWith('-logo') ? T.replace(/ Logo$/, '') : null;
     // Other names, concrete uses and a Unicode twin, so pages built from one template still differ in substance.
     const lowBrand = brandName && brandName.toLowerCase();
     const aka = [...new Set((brandName
@@ -252,13 +303,14 @@ ${HEADER_JS}
         : [`Is the ${t} icon free for commercial use?`, `Yes. The ${t} icon is released under the MIT license, so you can use it in personal, client and commercial projects without paying or adding credit in your interface.`],
       [`How do I change the color and size of the ${t} icon?`, `The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.`],
       third,
+      ...(brandName ? [[`Can I use the ${brandName} logo icon in my app?`, `Yes. The drawing is MIT licensed, so you can use the ${brandName} logo icon in personal, client and commercial projects. The ${brandName} name and logo remain trademarks of their owner.`]] : []),
       ...(uni ? [[`Is there a Unicode symbol for the ${t} icon?`, `Yes. The closest Unicode character is ${uni.ch} (${uni.cp}), written ${uni.ent} in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.`]] : []),
     ];
     const path = `icon/${i.name}/`;
     // Topic pages this icon appears on, smallest (most specific) first, so link equity reaches the topic hubs.
     const inTopics = topics.filter((o) => o.set.has(i)).sort((a, b) => a.members.length - b.members.length).slice(0, 8);
-    // Brand logos: people searching "<brand> logo svg" want a download, so the title and copy say that first and
-    // the page is honest that this is a monoline redrawing, not the official full-color mark.
+    // Brand logos: people searching "<brand> logo svg" want a file for UI, so the title says logo icon and
+    // the page is honest that this is a single-color drawing, not the official full-color mark.
     const logo = brandName !== null;
     const brand = brandName;
     const cardImage = card(`icon/${i.name}`, `${T} icon`, '', [i.name], 'square');
@@ -270,13 +322,13 @@ ${HEADER_JS}
     ];
     write(path, page({
       path, depth: 2,
-      title: logo ? `${brand} Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks` : `${T} Icon: Free SVG & PNG in 6 Weights | Icon Monks`,
+      title: logo ? logoPageTitle(brand) : `${T} Icon: Free SVG & PNG in 6 Weights | Icon Monks`,
       description: logo
-        ? `Download the ${brand} logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed.`
+        ? logoPageDescription(brand)
         : `Free ${t} icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
       h1: logo ? `${esc(brand)} logo icon` : `${esc(T)} icon`,
       lede: logo
-        ? `The ${esc(brand)} logo icon is Icon Monks' single-color drawing of the ${esc(brand)} mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ${esc(brand)} name and logo remain trademarks of their owner.`
+        ? `The ${esc(brand)} logo icon is a free single-color icon of the ${esc(brand)} mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ${esc(brand)} name and logo remain trademarks of their owner.`
         : `The ${esc(t)} icon is a free ${esc(i.category.toLowerCase())} icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.`,
       crumbs: [[`${i.category} icons`, `categories/${slug(i.category)}/`], [T, path]],
       image: cardImage, square: true,
@@ -292,7 +344,10 @@ ${HEADER_JS}
   <section class="weights" aria-label="Weights">
     ${data.weights.map((w) => `<figure><img src="${up}${svgFile(i.name, w)}" alt="${esc(T)} icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption><a class="dl" href="${up}${svgFile(i.name, w)}" download>SVG</a></figure>`).join('\n    ')}
   </section>
-  <p class="actions"><a class="btn primary" href="${up}?icon=${i.name}">Open in the icon browser</a><span class="hint">Customize size and color, then download PNG, WebP or PDF.</span></p>
+  <p class="actions"><a class="btn primary" href="${up}?icon=${i.name}">Open in the icon browser</a><span class="hint">Customize size and color, then download PNG, WebP or PDF.</span></p>${logo ? `
+  <h2>Download the ${esc(brand)} logo icon</h2>
+  <p>Download the ${esc(brand)} logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.</p>
+  ${factTable(data.weights.map((w) => [w[0].toUpperCase() + w.slice(1), `<a href="${up}${svgFile(i.name, w)}" download>SVG</a>`]))}` : ''}
   <h2>About the ${esc(t)} icon</h2>
   ${ICON_NOTES[i.name] ? `<p>${esc(ICON_NOTES[i.name])}</p>` : ''}
   <p>${describe(up)}</p>
@@ -306,7 +361,9 @@ ${HEADER_JS}
   <p>Copy ${esc(uni.ch)} to type the ${esc(t)} symbol in plain text, chats or spreadsheets. In a product, use the SVG above: Unicode symbols change shape from font to font, while the icon stays the same everywhere.</p>` : ''}
   <h2>Use the ${esc(t)} icon in your code</h2>
   <div class="codes">${Object.entries(SNIP).map(([k, f]) => `<div class="code"><h3>${k}</h3><pre><code>${esc(f(i.name, 'regular'))}</code></pre></div>`).join('')}</div>
-  <p>Need setup steps? See the <a href="${up}getting-started/">getting started guide</a> or the setup page for ${list(PLATFORMS.map((p) => `<a href="${up}${p.path}">${p.short.replace(/ icons$/, '')}</a>`))}.</p>
+  <p>Need setup steps? See the <a href="${up}getting-started/">getting started guide</a> or the setup page for ${list(PLATFORMS.map((p) => `<a href="${up}${p.path}">${p.short.replace(/ icons$/, '')}</a>`))}.</p>${logo ? `
+  <h2>Official logo or icon?</h2>
+  <p>This is a single-color ${esc(brand)} icon for interfaces. For the official full-color logo, use ${esc(brand)}'s own brand assets.</p>` : ''}
   ${inTopics.length ? `<h2>Collections with the ${esc(t)} icon</h2>
   <ul class="cats">${inTopics.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
   ${tags.length ? `<h2>Tags</h2><ul class="tags">${tags.map((g) => topicOf.has(g) ? `<li><a href="${up}topics/${topicOf.get(g).slug}/">${esc(g)}</a></li>` : `<li><span>${esc(g)}</span></li>`).join('')}</ul>` : ''}
@@ -901,6 +958,13 @@ const ICON_NOTES = {
   'google-assistant-logo': 'The Google Assistant logo icon stands for Google Assistant, the voice assistant on Android and smart speakers. Use it in voice features, smart home apps and integration lists.',
   'apple-books-logo': 'The Apple Books logo icon stands for Apple Books, the reading app on iPhone, iPad and Mac. Use it in reading apps, store links and share menus.',
   'microsoft-to-do-logo': 'The Microsoft To Do logo icon stands for Microsoft To Do, the task app in Microsoft 365. Use it in task integrations, app launchers and productivity tool pickers.',
+  'final-cut-logo': 'The Final Cut logo icon stands for Final Cut, the video editing app from Apple. Use it in export menus, creator tool lists and film workflows next to other editing and media marks.',
+  'khan-academy-logo': 'The Khan Academy logo icon stands for Khan Academy, the online learning platform. Use it in education apps, course lists and classroom tools next to other learning marks.',
+  'adobe-photoshop-logo': 'The Adobe Photoshop logo icon stands for Adobe Photoshop, the image editing app. Use it in design tool stacks, export menus and creative app lists next to the other Adobe marks.',
+  'quickbooks-logo': 'The QuickBooks logo icon stands for QuickBooks, the accounting software from Intuit. Use it in billing settings, finance dashboards and integration lists next to other accounting marks.',
+  'visual-studio-code-logo': 'The Visual Studio Code logo icon stands for Visual Studio Code, the code editor from Microsoft. Use it in developer docs, extension lists and tool pickers next to other editor marks.',
+  'chatgpt-logo': 'The ChatGPT logo icon stands for ChatGPT, the AI assistant from OpenAI. Use it in model pickers, integration lists and AI feature labels next to the other AI brand marks.',
+  'bitbucket-logo': 'The Bitbucket logo icon stands for Bitbucket, the Git repository hosting service from Atlassian. Use it in CI dashboards, repo pickers and developer integration lists next to other source control marks.',
 };
 // Hand-written openings for the topic pages with the most search impressions, keyed by slug.
 const TOPIC_NOTES = {

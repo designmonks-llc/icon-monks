@@ -1,16 +1,16 @@
 ---
-title: "Codepen Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Codepen logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "CodePen Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the CodePen logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/codepen-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Codepen Logo
+3. CodePen Logo
 
-# Codepen logo icon
+# CodePen logo icon
 
-The Codepen logo icon is Icon Monks' single-color drawing of the Codepen mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Codepen name and logo remain trademarks of their owner.
+The CodePen logo icon is a free single-color icon of the CodePen mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the CodePen name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/codepen-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=codepen-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=codepen-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the CodePen logo icon
+
+Download the CodePen logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/codepen-logo-thin.svg)       |
+| ------- | -------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/codepen-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/codepen-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/codepen-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/codepen-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/codepen-logo-duotone.svg) |
+
 ## About the codepen logo icon
 
 Use it to stand for codepen, code editor and playground. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Codepen logo SVG”, “Codepen icon”, “Codepen symbol”, “code editor”, “playground”, “frontend” and “web development”.
+Also searched for as “CodePen logo SVG”, “CodePen icon”, “CodePen symbol”, “code editor”, “playground”, “frontend” and “web development”.
 
 Pairs well with the [monkey bars](https://www.iconmonks.co/icon/monkey-bars/), [playground](https://www.iconmonks.co/icon/playground/) and [sandbox](https://www.iconmonks.co/icon/sandbox/) icons, which share the “playground” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.CodepenLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color CodePen icon for interfaces. For the official full-color logo, use CodePen's own brand assets.
+
 ## Tags
 
 * codepen
@@ -159,9 +175,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the codepen logo icon
 
-### Is this the official Codepen logo?
+### Is this the official CodePen logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Codepen mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Codepen's own brand assets and follow its guidelines. The drawing is MIT licensed; the Codepen name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the CodePen mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use CodePen's own brand assets and follow its guidelines. The drawing is MIT licensed; the CodePen name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the codepen logo icon?
 
@@ -170,5 +186,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the codepen logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the CodePen logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the CodePen logo icon in personal, client and commercial projects. The CodePen name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

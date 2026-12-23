@@ -1,16 +1,16 @@
 ---
-title: "Crypto Com Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Crypto Com logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Crypto.com Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Crypto.com logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/crypto-com-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Crypto Com Logo
+3. Crypto.com Logo
 
-# Crypto Com logo icon
+# Crypto.com logo icon
 
-The Crypto Com logo icon is Icon Monks' single-color drawing of the Crypto Com mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Crypto Com name and logo remain trademarks of their owner.
+The Crypto.com logo icon is a free single-color icon of the Crypto.com mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Crypto.com name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/crypto-com-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=crypto-com-logo) 
 
@@ -40,22 +40,34 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=crypto-com-logo) Customize size and color, then download PNG, WebP or PDF.
 
-## About the crypto com logo icon
+## Download the Crypto.com logo icon
+
+Download the Crypto.com logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/crypto-com-logo-thin.svg)       |
+| ------- | ----------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/crypto-com-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/crypto-com-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/crypto-com-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/crypto-com-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/crypto-com-logo-duotone.svg) |
+
+## About the crypto.com logo icon
 
 Use it to stand for crypto.com, crypto and cryptocurrency. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Crypto Com logo SVG”, “Crypto Com icon”, “Crypto Com symbol”, “crypto.com”, “cryptocurrency”, “exchange” and “lion”.
+Also searched for as “Crypto.com logo SVG”, “Crypto.com icon”, “Crypto.com symbol”, “cryptocurrency”, “exchange” and “lion”.
 
 Pairs well with the [money bitcoin](https://www.iconmonks.co/icon/money-bitcoin/), [wallet bitcoin](https://www.iconmonks.co/icon/wallet-bitcoin/) and [currency exchange bitcoin](https://www.iconmonks.co/icon/currency-exchange-bitcoin/) icons, which share the “cryptocurrency” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the crypto com logo icon
+## When to use the crypto.com logo icon
 
 * Wallet connect screens, token lists and exchange dashboards
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the crypto com logo icon in your code
+## Use the crypto.com logo icon in your code
 
 ### React
 
@@ -110,7 +122,11 @@ Icon(IconMonks.Regular.CryptoComLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
-## Collections with the crypto com logo icon
+## Official logo or icon?
+
+This is a single-color Crypto.com icon for interfaces. For the official full-color logo, use Crypto.com's own brand assets.
+
+## Collections with the crypto.com logo icon
 
 * [exchange icons](https://www.iconmonks.co/topics/exchange-icons/) 23
 * [crypto icons](https://www.iconmonks.co/topics/crypto-icons/) 41
@@ -163,18 +179,22 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [currency](https://www.iconmonks.co/icon/currency/)
 * [currency-exchange](https://www.iconmonks.co/icon/currency-exchange/)
 
-## Questions about the crypto com logo icon
+## Questions about the crypto.com logo icon
 
-### Is this the official Crypto Com logo?
+### Is this the official Crypto.com logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Crypto Com mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Crypto Com's own brand assets and follow its guidelines. The drawing is MIT licensed; the Crypto Com name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Crypto.com mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Crypto.com's own brand assets and follow its guidelines. The drawing is MIT licensed; the Crypto.com name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the crypto com logo icon?
+### How do I change the color and size of the crypto.com logo icon?
 
 The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
 
-### Which weight of the crypto com logo icon should I use?
+### Which weight of the crypto.com logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Crypto.com logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Crypto.com logo icon in personal, client and commercial projects. The Crypto.com name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

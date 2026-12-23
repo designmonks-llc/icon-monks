@@ -1,16 +1,16 @@
 ---
-title: "Gnome Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Gnome logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "GNOME Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the GNOME logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/gnome-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Gnome Logo
+3. GNOME Logo
 
-# Gnome logo icon
+# GNOME logo icon
 
-The Gnome logo icon is Icon Monks' single-color drawing of the Gnome mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Gnome name and logo remain trademarks of their owner.
+The GNOME logo icon is a free single-color icon of the GNOME mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the GNOME name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/gnome-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=gnome-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=gnome-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the GNOME logo icon
+
+Download the GNOME logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/gnome-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------ |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/gnome-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/gnome-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/gnome-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/gnome-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/gnome-logo-duotone.svg) |
+
 ## About the gnome logo icon
 
 Use it to stand for gnome, desktop and linux. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Gnome logo SVG”, “Gnome icon”, “Gnome symbol”, “desktop”, “linux”, “foot” and “open source”.
+Also searched for as “GNOME logo SVG”, “GNOME icon”, “GNOME symbol”, “desktop”, “linux”, “foot” and “open source”.
 
 Pairs well with the [foot](https://www.iconmonks.co/icon/foot/), [copyleft](https://www.iconmonks.co/icon/copyleft/) and [code arrow down](https://www.iconmonks.co/icon/code-arrow-down/) icons, which share the “foot” theme. Use the same weight for all of them so they read as one set.
 
@@ -111,6 +123,10 @@ Icon(IconMonks.Regular.GnomeLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color GNOME icon for interfaces. For the official full-color logo, use GNOME's own brand assets.
+
 ## Collections with the gnome logo icon
 
 * [open source icons](https://www.iconmonks.co/topics/open-source-icons/) 22
@@ -166,9 +182,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the gnome logo icon
 
-### Is this the official Gnome logo?
+### Is this the official GNOME logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Gnome mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Gnome's own brand assets and follow its guidelines. The drawing is MIT licensed; the Gnome name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the GNOME mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use GNOME's own brand assets and follow its guidelines. The drawing is MIT licensed; the GNOME name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the gnome logo icon?
 
@@ -177,5 +193,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the gnome logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the GNOME logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the GNOME logo icon in personal, client and commercial projects. The GNOME name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

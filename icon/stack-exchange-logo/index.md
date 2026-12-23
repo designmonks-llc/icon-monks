@@ -1,6 +1,6 @@
 ---
-title: "Stack Exchange Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Stack Exchange logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Stack Exchange Logo Icon SVG for UI, Free Download"
+description: "Get the Stack Exchange logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/stack-exchange-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/stack-exchange-logo/
 
 # Stack Exchange logo icon
 
-The Stack Exchange logo icon is Icon Monks' single-color drawing of the Stack Exchange mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Stack Exchange name and logo remain trademarks of their owner.
+The Stack Exchange logo icon is a free single-color icon of the Stack Exchange mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Stack Exchange name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/stack-exchange-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=stack-exchange-logo) 
 
@@ -39,6 +39,18 @@ Duotone
 [SVG](https://www.iconmonks.co/svg/duotone/stack-exchange-logo-duotone.svg)
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=stack-exchange-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## Download the Stack Exchange logo icon
+
+Download the Stack Exchange logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/stack-exchange-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/stack-exchange-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/stack-exchange-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/stack-exchange-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/stack-exchange-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/stack-exchange-logo-duotone.svg) |
 
 ## About the stack exchange logo icon
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.StackExchangeLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Stack Exchange icon for interfaces. For the official full-color logo, use Stack Exchange's own brand assets.
+
 ## Collections with the stack exchange logo icon
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
@@ -177,5 +193,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### What is the difference between the stack exchange logo and stack icons?
 
 The stack exchange logo icon is a exchange logo variant of the stack icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+
+### Can I use the Stack Exchange logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Stack Exchange logo icon in personal, client and commercial projects. The Stack Exchange name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

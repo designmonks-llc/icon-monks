@@ -1,16 +1,16 @@
 ---
-title: "Intellij Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Intellij logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "IntelliJ IDEA Logo Icon SVG for UI, Free Download"
+description: "Get the IntelliJ IDEA logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/intellij-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Intellij Logo
+3. IntelliJ IDEA Logo
 
-# Intellij logo icon
+# IntelliJ IDEA logo icon
 
-The Intellij logo icon is Icon Monks' single-color drawing of the Intellij mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Intellij name and logo remain trademarks of their owner.
+The IntelliJ IDEA logo icon is a free single-color icon of the IntelliJ IDEA mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the IntelliJ IDEA name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/intellij-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=intellij-logo) 
 
@@ -40,22 +40,34 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=intellij-logo) Customize size and color, then download PNG, WebP or PDF.
 
-## About the intellij logo icon
+## Download the IntelliJ IDEA logo icon
+
+Download the IntelliJ IDEA logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/intellij-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/intellij-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/intellij-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/intellij-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/intellij-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/intellij-logo-duotone.svg) |
+
+## About the intellij idea logo icon
 
 Use it to stand for intellij, intellij idea and jetbrains. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Intellij logo SVG”, “Intellij icon”, “Intellij symbol”, “intellij idea”, “jetbrains”, “ide” and “java”.
+Also searched for as “IntelliJ IDEA logo SVG”, “IntelliJ IDEA icon”, “IntelliJ IDEA symbol”, “jetbrains”, “ide” and “java”.
 
 Pairs well with the [file java](https://www.iconmonks.co/icon/file-java/), [brain](https://www.iconmonks.co/icon/brain/) and [chat thought](https://www.iconmonks.co/icon/chat-thought/) icons, which share the “java” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the intellij logo icon
+## When to use the intellij idea logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the intellij logo icon in your code
+## Use the intellij idea logo icon in your code
 
 ### React
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.IntellijLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color IntelliJ IDEA icon for interfaces. For the official full-color logo, use IntelliJ IDEA's own brand assets.
+
 ## Tags
 
 * intellij
@@ -155,18 +171,22 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [lightbulb-slash](https://www.iconmonks.co/icon/lightbulb-slash/)
 * [lightbulb-sparkle](https://www.iconmonks.co/icon/lightbulb-sparkle/)
 
-## Questions about the intellij logo icon
+## Questions about the intellij idea logo icon
 
-### Is this the official Intellij logo?
+### Is this the official IntelliJ IDEA logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Intellij mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Intellij's own brand assets and follow its guidelines. The drawing is MIT licensed; the Intellij name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the IntelliJ IDEA mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use IntelliJ IDEA's own brand assets and follow its guidelines. The drawing is MIT licensed; the IntelliJ IDEA name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the intellij logo icon?
+### How do I change the color and size of the intellij idea logo icon?
 
 The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
 
-### Which weight of the intellij logo icon should I use?
+### Which weight of the intellij idea logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the IntelliJ IDEA logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the IntelliJ IDEA logo icon in personal, client and commercial projects. The IntelliJ IDEA name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

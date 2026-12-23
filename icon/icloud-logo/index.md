@@ -1,16 +1,16 @@
 ---
-title: "Icloud Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Icloud logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "iCloud Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the iCloud logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/icloud-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Icloud Logo
+3. iCloud Logo
 
-# Icloud logo icon
+# iCloud logo icon
 
-The Icloud logo icon is Icon Monks' single-color drawing of the Icloud mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Icloud name and logo remain trademarks of their owner.
+The iCloud logo icon is a free single-color icon of the iCloud mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the iCloud name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/icloud-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=icloud-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=icloud-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the iCloud logo icon
+
+Download the iCloud logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/icloud-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/icloud-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/icloud-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/icloud-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/icloud-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/icloud-logo-duotone.svg) |
+
 ## About the icloud logo icon
 
 Use it to stand for icloud, apple and cloud storage. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Icloud logo SVG”, “Icloud icon”, “Icloud symbol”, “apple”, “cloud storage”, “backup” and “sync”.
+Also searched for as “iCloud logo SVG”, “iCloud icon”, “iCloud symbol”, “apple”, “cloud storage”, “backup” and “sync”.
 
 Pairs well with the [cloud arrow up](https://www.iconmonks.co/icon/cloud-arrow-up/), [database sync](https://www.iconmonks.co/icon/database-sync/) and [hard drive arrow up](https://www.iconmonks.co/icon/hard-drive-arrow-up/) icons, which share the “backup” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.IcloudLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color iCloud icon for interfaces. For the official full-color logo, use iCloud's own brand assets.
+
 ## Collections with the icloud logo icon
 
 * [backup icons](https://www.iconmonks.co/topics/backup-icons/) 14
@@ -165,9 +181,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the icloud logo icon
 
-### Is this the official Icloud logo?
+### Is this the official iCloud logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Icloud mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Icloud's own brand assets and follow its guidelines. The drawing is MIT licensed; the Icloud name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the iCloud mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use iCloud's own brand assets and follow its guidelines. The drawing is MIT licensed; the iCloud name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the icloud logo icon?
 
@@ -176,5 +192,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the icloud logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the iCloud logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the iCloud logo icon in personal, client and commercial projects. The iCloud name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,16 +1,16 @@
 ---
-title: "Llamaindex Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Llamaindex logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "LlamaIndex Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the LlamaIndex logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/llamaindex-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Llamaindex Logo
+3. LlamaIndex Logo
 
-# Llamaindex logo icon
+# LlamaIndex logo icon
 
-The Llamaindex logo icon is Icon Monks' single-color drawing of the Llamaindex mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Llamaindex name and logo remain trademarks of their owner.
+The LlamaIndex logo icon is a free single-color icon of the LlamaIndex mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the LlamaIndex name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/llamaindex-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=llamaindex-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=llamaindex-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the LlamaIndex logo icon
+
+Download the LlamaIndex logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/llamaindex-logo-thin.svg)       |
+| ------- | ----------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/llamaindex-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/llamaindex-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/llamaindex-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/llamaindex-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/llamaindex-logo-duotone.svg) |
+
 ## About the llamaindex logo icon
 
 Use it to stand for llamaindex, llama and rag. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Llamaindex logo SVG”, “Llamaindex icon”, “Llamaindex symbol”, “llama”, “rag”, “ai”, “llm” and “framework”.
+Also searched for as “LlamaIndex logo SVG”, “LlamaIndex icon”, “LlamaIndex symbol”, “llama”, “rag”, “ai”, “llm” and “framework”.
 
 ## When to use the llamaindex logo icon
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.LlamaindexLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color LlamaIndex icon for interfaces. For the official full-color logo, use LlamaIndex's own brand assets.
+
 ## Collections with the llamaindex logo icon
 
 * [framework icons](https://www.iconmonks.co/topics/framework-icons/) 16
@@ -150,9 +166,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the llamaindex logo icon
 
-### Is this the official Llamaindex logo?
+### Is this the official LlamaIndex logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Llamaindex mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Llamaindex's own brand assets and follow its guidelines. The drawing is MIT licensed; the Llamaindex name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the LlamaIndex mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use LlamaIndex's own brand assets and follow its guidelines. The drawing is MIT licensed; the LlamaIndex name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the llamaindex logo icon?
 
@@ -161,5 +177,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the llamaindex logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the LlamaIndex logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the LlamaIndex logo icon in personal, client and commercial projects. The LlamaIndex name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,6 +1,6 @@
 ---
-title: "Adobe After Effects Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Adobe After Effects logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Adobe After Effects Logo Icon SVG for UI, Free Download"
+description: "Get the Adobe After Effects logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/adobe-after-effects-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/adobe-after-effects-logo/
 
 # Adobe After Effects logo icon
 
-The Adobe After Effects logo icon is Icon Monks' single-color drawing of the Adobe After Effects mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Adobe After Effects name and logo remain trademarks of their owner.
+The Adobe After Effects logo icon is a free single-color icon of the Adobe After Effects mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Adobe After Effects name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/adobe-after-effects-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=adobe-after-effects-logo) 
 
@@ -39,6 +39,18 @@ Duotone
 [SVG](https://www.iconmonks.co/svg/duotone/adobe-after-effects-logo-duotone.svg)
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=adobe-after-effects-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## Download the Adobe After Effects logo icon
+
+Download the Adobe After Effects logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/adobe-after-effects-logo-thin.svg)       |
+| ------- | -------------------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/adobe-after-effects-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/adobe-after-effects-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/adobe-after-effects-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/adobe-after-effects-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/adobe-after-effects-logo-duotone.svg) |
 
 ## About the adobe after effects logo icon
 
@@ -111,6 +123,10 @@ Icon(IconMonks.Regular.AdobeAfterEffectsLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Adobe After Effects icon for interfaces. For the official full-color logo, use Adobe After Effects's own brand assets.
+
 ## Collections with the adobe after effects logo icon
 
 * [adobe logo icons](https://www.iconmonks.co/topics/adobe-logo-icons/) 10
@@ -177,5 +193,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the adobe after effects logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Adobe After Effects logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Adobe After Effects logo icon in personal, client and commercial projects. The Adobe After Effects name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
