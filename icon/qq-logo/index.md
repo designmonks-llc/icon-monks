@@ -128,6 +128,7 @@ This is a single-color QQ icon for interfaces. For the official full-color logo,
 
 ## Collections with the qq logo icon
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags

@@ -112,7 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the chat medical icon
 
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags

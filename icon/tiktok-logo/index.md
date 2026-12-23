@@ -129,7 +129,7 @@ This is a single-color TikTok icon for interfaces. For the official full-color l
 
 ## Collections with the tiktok logo icon
 
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
 
 ## Tags

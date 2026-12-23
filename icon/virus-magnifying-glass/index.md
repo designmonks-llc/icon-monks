@@ -113,6 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
 * [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

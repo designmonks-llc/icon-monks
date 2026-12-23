@@ -128,8 +128,8 @@ This is a single-color Instagram icon for interfaces. For the official full-colo
 
 ## Collections with the instagram logo icon
 
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
 * [photo icons](https://www.iconmonks.co/topics/photo-icons/) 47
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65
 
 ## Tags

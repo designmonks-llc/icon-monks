@@ -128,6 +128,7 @@ This is a single-color LinkedIn icon for interfaces. For the official full-color
 ## Collections with the linkedin logo icon
 
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

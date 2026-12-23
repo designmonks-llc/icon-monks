@@ -68,12 +68,12 @@ url: https://www.iconmonks.co/topics/monitor-icons/
 * [display icons](https://www.iconmonks.co/topics/display-icons/) 13
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
-* [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 
 ## Categories with monitor icons
 

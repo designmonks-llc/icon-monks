@@ -63,9 +63,9 @@ url: https://www.iconmonks.co/topics/face-icons/
 ## Related topics
 
 * [smiley icons](https://www.iconmonks.co/topics/smiley-icons/) 64
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
 * [love icons](https://www.iconmonks.co/topics/love-icons/) 38
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
 * [baby icons](https://www.iconmonks.co/topics/baby-icons/) 20
 * [child icons](https://www.iconmonks.co/topics/child-icons/) 12
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53

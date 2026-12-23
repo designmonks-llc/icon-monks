@@ -111,8 +111,8 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the folder medical icon
 
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
 * [folder icons](https://www.iconmonks.co/topics/folder-icons/) 46
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

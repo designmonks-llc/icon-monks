@@ -61,7 +61,7 @@ url: https://www.iconmonks.co/topics/building-icons/
 * [gear icons](https://www.iconmonks.co/topics/gear-icons/) 75
 * [house icons](https://www.iconmonks.co/topics/house-icons/) 36
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
-* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 26
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Categories with building icons
 

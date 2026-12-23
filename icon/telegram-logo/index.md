@@ -128,6 +128,7 @@ This is a single-color Telegram icon for interfaces. For the official full-color
 
 ## Collections with the telegram logo icon
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [send icons](https://www.iconmonks.co/topics/send-icons/) 62
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 

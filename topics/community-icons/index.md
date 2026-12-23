@@ -45,9 +45,9 @@ url: https://www.iconmonks.co/topics/community-icons/
 
 ## Related topics
 
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [group icons](https://www.iconmonks.co/topics/group-icons/) 12
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
 * [ball icons](https://www.iconmonks.co/topics/ball-icons/) 23
 * [exchange icons](https://www.iconmonks.co/topics/exchange-icons/) 23
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27

@@ -113,6 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [schedule icons](https://www.iconmonks.co/topics/schedule-icons/) 37
 * [clock icons](https://www.iconmonks.co/topics/clock-icons/) 70
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

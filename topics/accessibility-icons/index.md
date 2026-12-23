@@ -39,6 +39,7 @@ Accessibility icons cover the universal access figure, wheelchairs, hearing, vis
 
 ## Related topics
 
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [animation icons](https://www.iconmonks.co/topics/animation-icons/) 22
 * [gesture icons](https://www.iconmonks.co/topics/gesture-icons/) 28
 * [language icons](https://www.iconmonks.co/topics/language-icons/) 24

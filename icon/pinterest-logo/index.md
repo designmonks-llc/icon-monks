@@ -128,7 +128,7 @@ This is a single-color Pinterest icon for interfaces. For the official full-colo
 
 ## Collections with the pinterest logo icon
 
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [pin icons](https://www.iconmonks.co/topics/pin-icons/) 74
 
 ## Tags

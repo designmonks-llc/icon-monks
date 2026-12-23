@@ -128,7 +128,7 @@ This is a single-color Meta icon for interfaces. For the official full-color log
 
 ## Collections with the meta logo icon
 
-* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 18
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

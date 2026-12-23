@@ -112,6 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the pill bottle icon
 
 * [bottle icons](https://www.iconmonks.co/topics/bottle-icons/) 17
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags
 

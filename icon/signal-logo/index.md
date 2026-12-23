@@ -129,6 +129,7 @@ This is a single-color Signal icon for interfaces. For the official full-color l
 ## Collections with the signal logo icon
 
 * [signal icons](https://www.iconmonks.co/topics/signal-icons/) 34
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

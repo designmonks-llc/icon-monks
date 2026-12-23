@@ -128,6 +128,7 @@ This is a single-color Medium icon for interfaces. For the official full-color l
 ## Collections with the medium logo icon
 
 * [writing icons](https://www.iconmonks.co/topics/writing-icons/) 14
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 

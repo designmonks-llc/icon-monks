@@ -119,6 +119,7 @@ url: https://www.iconmonks.co/topics/heart-icons/
 
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [love icons](https://www.iconmonks.co/topics/love-icons/) 38
+* [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [money icons](https://www.iconmonks.co/topics/money-icons/) 152
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
 * [support icons](https://www.iconmonks.co/topics/support-icons/) 12
@@ -128,7 +129,6 @@ url: https://www.iconmonks.co/topics/heart-icons/
 * [fitness icons](https://www.iconmonks.co/topics/fitness-icons/) 17
 * [gear icons](https://www.iconmonks.co/topics/gear-icons/) 75
 * [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
-* [hand icons](https://www.iconmonks.co/topics/hand-icons/) 50
 
 ## Categories with heart icons
 

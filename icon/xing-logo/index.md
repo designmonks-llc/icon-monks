@@ -125,6 +125,10 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Xing icon for interfaces. For the official full-color logo, use Xing's own brand assets.
 
+## Collections with the xing logo icon
+
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
+
 ## Tags
 
 * xing

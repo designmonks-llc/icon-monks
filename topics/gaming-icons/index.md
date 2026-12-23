@@ -55,6 +55,7 @@ url: https://www.iconmonks.co/topics/gaming-icons/
 ## Related topics
 
 * [game icons](https://www.iconmonks.co/topics/game-icons/) 42
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
@@ -65,7 +66,6 @@ url: https://www.iconmonks.co/topics/gaming-icons/
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
 * [play icons](https://www.iconmonks.co/topics/play-icons/) 18
 * [star icons](https://www.iconmonks.co/topics/star-icons/) 59
-* [store icons](https://www.iconmonks.co/topics/store-icons/) 17
 
 ## Categories with gaming icons
 

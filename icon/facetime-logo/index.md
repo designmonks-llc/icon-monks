@@ -129,6 +129,7 @@ This is a single-color FaceTime icon for interfaces. For the official full-color
 ## Collections with the facetime logo icon
 
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
+* [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 
 ## Tags
 
