@@ -61,7 +61,7 @@ Browser icons cover windows, tabs, address bars, bookmarks and the logos of popu
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30

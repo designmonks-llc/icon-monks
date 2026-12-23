@@ -111,7 +111,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the image magnifying glass icon
 
 * [image icons](https://www.iconmonks.co/topics/image-icons/) 51
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

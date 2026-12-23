@@ -470,7 +470,7 @@ ${HEADER_JS}
     ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { ${pascal(t.members[0].name)} } from '@icon-monks/react'</code>`],
     ['Version', `${VERSION}, released ${released}`],
   ])}
-  ${TOPIC_EXTRA[t.slug] || ''}
+  ${typeof TOPIC_EXTRA[t.slug] === 'function' ? TOPIC_EXTRA[t.slug](n, t.members, up) : TOPIC_EXTRA[t.slug] || ''}
   ${near.length ? `<h2>Related topics</h2>
   <ul class="cats">${near.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
   <h2>Categories with ${esc(low)} icons</h2>
@@ -996,7 +996,7 @@ const ICON_NOTES = {
 const TOPIC_NOTES = {
   'database-icons': 'Database icons cover the data layer of a product: databases, tables, storage, backups, queries and sync. Use them in admin panels, infrastructure dashboards, data source pickers and settings screens, and pair them with the server, cloud and file icons so the whole stack reads as one set.',
   'hand-icons': 'Hand icons show gestures and pointers: tap, swipe, grab, point, wave and hold. Use them in onboarding tours, tutorial overlays, cursor states and accessibility settings, where a hand explains an interaction faster than a sentence.',
-  'glass-icons': 'Glass icons come in two senses, and this page covers both. Glassware icons show drinking glasses, tumblers, wine, beer and cocktail glasses for menus, hydration trackers and event apps. Glass-style icons, the frosted look of glassmorphism and Apple\'s Liquid Glass, are made by placing a fill or duotone icon on a translucent, blurred surface; the CSS below turns any icon here into a glass icon.',
+  'glass-icons': 'Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile.',
   'delete-icons': 'Delete icons cover removing, clearing and discarding: trash cans, crosses, erasers and slashed variants of common objects. Use the trash can for items that can be restored and a cross or slash for immediate removal, and keep one choice consistent across a product.',
   'animation-icons': 'Animation icons cover motion, keyframes, easing, playback and transitions. Use them in video and motion design tools, prototyping apps, animation settings and the reduce motion option in accessibility menus.',
   'office-icons': 'Office icons cover desks, documents, printers, meetings and the everyday objects of office work. Use them in productivity apps, HR and admin tools, booking systems and workplace dashboards.',
@@ -1033,16 +1033,83 @@ const TOPIC_EXTRA = {
   <p>Click to select a symbol, then copy it. These are Unicode characters, so they work in documents, spreadsheets and chat without an image.</p>
   <table><tr><th>Number</th><th>Circled</th><th>Filled</th><th>Unicode</th><th>HTML</th></tr>${CIRCLED.map((c, k) => `<tr><td>${k}</td><td style="font-size:1.5em;user-select:all">${c}</td><td style="font-size:1.5em;user-select:all">${NEG[k] || ''}</td><td><code>U+${cp(c)}</code></td><td><code>&amp;#x${cp(c)};</code></td></tr>`).join('')}</table>
   <p>For buttons, step indicators and lists in an app, use the SVG icons above instead: they scale cleanly, take any color and come in six weights, from thin to fill.</p>`,
-  'glass-icons': `<h2>Make a glass (glassmorphism) icon with CSS</h2>
-  <p>Put any icon on a translucent, blurred tile. The fill and duotone weights read best on glass.</p>
-  <pre><code>${'.glass-icon {\n  display: grid; place-items: center;\n  width: 64px; height: 64px; border-radius: 18px;\n  background: rgb(255 255 255 / .18);\n  border: 1px solid rgb(255 255 255 / .35);\n  backdrop-filter: blur(16px) saturate(160%);\n  box-shadow: inset 0 1px 0 rgb(255 255 255 / .5), 0 8px 24px rgb(0 0 0 / .15);\n  color: #fff;\n}'.replace(/</g, '&lt;')}</code></pre>
-  <pre><code>&lt;span class="glass-icon"&gt;&lt;img src="https://www.iconmonks.co/svg/fill/glass-water-fill.svg" width="32" alt=""&gt;&lt;/span&gt;</code></pre>`,
+  'glass-icons': (n, members, up) => {
+    const tile = (name, weight, label) => `<figure class="glass-tile"><span class="glass-icon"><img src="${up}${svgFile(name, weight)}" width="32" height="32" alt=""></span><figcaption>${esc(label)}</figcaption></figure>`;
+    return `<h2>Make a glassmorphism icon with CSS</h2>
+  <p>Put any icon on a translucent, blurred tile. The fill and duotone weights read best on glass. This page lists ${n} glass icons, and the same recipe works for every other Icon Monks icon.</p>
+  <h3 class="sub">The CSS recipe</h3>
+  <p>The tile uses a semi-transparent white fill, a thin light border and a blurred, saturated backdrop. Add the -webkit- prefix before backdrop-filter so older Safari can paint the frost. Review contrast on your own background before you ship.</p>
+  ${code(`.glass-icon {
+  display: grid; place-items: center;
+  width: 64px; height: 64px; border-radius: 18px;
+  background: rgb(255 255 255 / .18);
+  border: 1px solid rgb(255 255 255 / .35);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  backdrop-filter: blur(16px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .5), 0 8px 24px rgb(0 0 0 / .15);
+  color: #fff;
+}`)}
+  <h3 class="sub">Live examples</h3>
+  <p>These tiles use the recipe above. The colorful background makes the blur visible. Fill and duotone icons stay readable on the frosted surface.</p>
+  <div class="glass-stage" role="img" aria-label="Frosted glassmorphism tiles with fill and duotone glass icons">
+    ${tile('glass-water', 'fill', 'glass-water, fill')}
+    ${tile('wine', 'fill', 'wine, fill')}
+    ${tile('champagne', 'fill', 'champagne, fill')}
+    ${tile('magnifying-glass', 'fill', 'magnifying-glass, fill')}
+    ${tile('glass-water', 'duotone', 'glass-water, duotone')}
+    ${tile('wine', 'duotone', 'wine, duotone')}
+  </div>
+  <p>The same glass-water tile in thin, regular, fill and duotone. Thin and regular stay quieter. Fill and duotone hold up on the frost.</p>
+  <div class="glass-stage" role="img" aria-label="Glass-water icon on frosted tiles in thin, regular, fill and duotone">
+    ${tile('glass-water', 'thin', 'thin')}
+    ${tile('glass-water', 'regular', 'regular')}
+    ${tile('glass-water', 'fill', 'fill')}
+    ${tile('glass-water', 'duotone', 'duotone')}
+  </div>
+  <h3 class="sub">HTML</h3>
+  <p>Keep the icon inside a span with the glass-icon class. An img file draws in its own document, so use inline SVG or a component when the icon needs to follow the tile color.</p>
+  ${code(`<span class="glass-icon"><img src="https://www.iconmonks.co/svg/fill/glass-water-fill.svg" width="32" alt=""></span>`)}
+  <h3 class="sub">React</h3>
+  <p>Import the icon from <a href="${up}react-icons/">@icon-monks/react</a> and place it inside the same tile. The fill weight is set with the weight prop.</p>
+  ${code(`import { GlassWater } from '@icon-monks/react';\n\n<span className="glass-icon"><GlassWater size={32} weight="fill" /></span>`)}
+  <h3 class="sub">Tailwind CSS</h3>
+  <p>A wrapper can match the recipe with Tailwind utilities. Size the React icon with className, leave out the color prop, and set weight to fill, as in the <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons guide</a>. backdrop-blur-lg is 16px. backdrop-saturate-150 is 150%, close to the 160% in the CSS recipe.</p>
+  ${code(`<span className="grid size-16 place-items-center rounded-[18px] border border-white/35 bg-white/[.18] text-white shadow-lg backdrop-blur-lg backdrop-saturate-150">\n  <GlassWater className="size-8" weight="fill" />\n</span>`)}
+  <h3 class="sub">Which weight to use on glass</h3>
+  <p>Use fill or duotone on a frosted tile. Keep thin and light for flat surfaces. Duotone adds a 20% tint behind the outline. Stroke widths and typical sizes for every weight are in the guide to <a href="${up}guides/choose-icon-weight/">choosing an icon weight</a>. Icon Monks weights are thin, light, regular, bold, fill and duotone.</p>
+  <p>backdrop-filter works in current Chrome, Edge, Firefox and Safari. Check the icon against the blurred background, because a light frost over a pale photo can hide a white glyph.</p>
+  <h2>Where to use glass icons</h2>
+  <p>Pick glassware icons when the screen is about a drink or a glass object. Pick a magnifying glass when the screen is about search. Use the frosted tile when the interface itself uses glassmorphism cards.</p>
+  <h3 class="sub">Menus, bars and drink delivery</h3>
+  <p>Menus and bar sites use wine, champagne, martini, gin-glass, pint-glass and cheers next to dish names and prices. Drink delivery apps can mark a cocktail, a toast or a glass of juice with the same weight as the rest of the cart.</p>
+  <h3 class="sub">Hydration and health trackers</h3>
+  <p>Water logs use glass, glass-water and glass-half to show a serving, a full glass or a half glass. Pair them with the water icons when the tracker also counts bottles and drops.</p>
+  <h3 class="sub">Search bars and filters</h3>
+  <p>Search fields, filter drawers and find-in-page tools use magnifying-glass and its variants. Keep those icons in regular or bold at 16 to 24 px so the handle and lens stay clear.</p>
+  <h3 class="sub">Frosted dashboards, media players and landing page cards</h3>
+  <p>Dashboards, media players and landing pages that use translucent cards can place any Icon Monks icon on a glass tile. Fill and duotone keep the glyph readable after the background blur.</p>
+  <table class="wide"><thead><tr><th>Screen</th><th>Suggested icons</th><th>Weight</th></tr></thead><tbody>
+    <tr><td>Menus, bars and drink delivery</td><td>wine, champagne, martini, gin-glass, pint-glass, cheers</td><td>regular or fill</td></tr>
+    <tr><td>Hydration and health trackers</td><td>glass, glass-water, glass-half, glass-tea</td><td>regular or fill</td></tr>
+    <tr><td>Search bars and filters</td><td>magnifying-glass, magnifying-glass-plus, text-magnifying-glass</td><td>regular or bold</td></tr>
+    <tr><td>Frosted dashboards and media cards</td><td>glass-water, wine, champagne, magnifying-glass</td><td>fill or duotone</td></tr>
+  </tbody></table>
+  <p>Download SVG files from the <a href="${up}svg-icons/">SVG icons</a> page. Open <a href="${up}icon/glass-water/">glass-water</a>, <a href="${up}icon/champagne/">champagne</a>, <a href="${up}icon/cheers/">cheers</a>, <a href="${up}icon/martini/">martini</a>, <a href="${up}icon/goblet/">goblet</a> and <a href="${up}icon/brandy/">brandy</a> for per-icon downloads and platform snippets.</p>`;
+  },
 };
 // Extra questions placed first in a topic page's FAQ, keyed by slug.
 const TOPIC_FAQ = {
   'circled-number-icons': [['How do I type a number in a circle?', 'Copy it from the table on this page, or type its Unicode code: on Windows hold Alt and type the code after pressing Alt+X in Word (for example 2460 then Alt+X gives ①), and on Mac use the Character Viewer (Ctrl+Cmd+Space) and search for "circled digit".'],
     ['What is the Unicode for 1 in a circle?', '① is U+2460 (HTML &#x2460;). The circled digits run from ① U+2460 to ⑳ U+2473, and ⓪ is U+24EA.']],
-  'glass-icons': [['How do I make liquid glass or glassmorphism icons?', 'Place a fill or duotone icon on a tile with a semi-transparent background, a thin light border and backdrop-filter: blur(). The CSS on this page does it for any Icon Monks icon.']],
+  'glass-icons': (n, members) => {
+    const mag = members.filter((i) => i.name.includes('magnifying-glass')).length;
+    return [
+      ['How do I make liquid glass or glassmorphism icons?', 'Place a fill or duotone icon on a tile with a semi-transparent white background, a thin light border and backdrop-filter: blur(16px) saturate(160%). The CSS recipe on this page does it for any Icon Monks icon.'],
+      ['What is the difference between glassware icons and glassmorphism icons?', 'Glassware icons draw drinking glasses, wine glasses and other glass objects for menus, bars and drink apps. Glassmorphism icons are any Icon Monks icon placed on a frosted, translucent tile with a blurred background. This page covers both meanings.'],
+      ['Which icon weight works best on a glass tile?', 'Fill and duotone work best on a frosted tile, because the solid or tinted shapes stay visible through the blur. Thin and light suit flat surfaces. Check that the icon still has enough contrast against the blurred background.'],
+      ['Does this page include magnifying glass icons?', `Yes. ${mag} of the ${n} icons on this page are magnifying glass icons for search. They stay on this page because their names include glass. The search icons topic groups search marks on their own.`],
+    ];
+  },
   'ai-icons': [['Which icon should I use for an AI agent?', 'Use the AI agent icon for autonomous or agentic features, the sparkle for generated content and the chat icons for assistants. All are free as SVG and as React, Vue and Flutter components.']],
   'accessibility-icons': [['What is the accessibility icon?', 'It is the figure with outstretched arms in a circle, used for accessibility settings and menus. The wheelchair icon marks physical access, and both are free here as SVG in six weights.']],
   'medical-icons': (n) => [
@@ -1059,7 +1126,7 @@ const TOPIC_FAQ = {
     ['How do I add social media icons to a website footer?', 'Use the single-color brand icons so the footer matches the rest of the interface. In plain HTML, load the web component and add the facebook-logo icon with size 24. In React, import FacebookLogo from @icon-monks/react and set the size prop.'],
   ],
 };
-// Extra members Atiq approved for the two topic pages AI assistants send the most visits to.
+// Extra members Atiq approved for topic pages whose search intent is wider than one tag.
 const TOPIC_EXPAND = {
   'medical-icons': {
     keepLead: true,
@@ -1081,18 +1148,27 @@ const TOPIC_EXPAND = {
       'weibo-logo', 'vk-logo', 'meta-logo', 'xing-logo', 'medium-logo', 'dribbble-logo', 'behance-logo', 'bumble-logo', 'tinder-logo', 'lemmy-logo', 'letterboxd-logo',
       'deviantart-logo', 'google-hangouts-logo', 'kik-logo', 'qq-logo', 'stumbleupon-logo', 'discourse-logo', 'element-logo', 'vine-logo', 'bebo-logo'],
   },
+  'glass-icons': {
+    names: ['champagne', 'cheers', 'martini', 'goblet', 'brandy'],
+    order: ['glass', 'glass-water', 'glass-half', 'glass-tea', 'glass-slash',
+      'wine', 'gin-glass', 'pint-glass', 'juice', 'champagne', 'cheers', 'martini', 'goblet', 'brandy',
+      'beaker', 'glass-broken', 'glass-fragile', 'window'],
+  },
 };
 const TOPIC_TITLE = {
   'medical-icons': (n) => `${n} Free Medical Icons in 6 Weights, SVG & PNG | Icon Monks`,
   'social-media-icons': (n) => `Social Media Icons: ${n} Free SVG Brand Icons | Icon Monks`,
+  'glass-icons': (n) => `Glass Icons: ${n} Free SVG Icons & Glassmorphism | Icon Monks`,
 };
 const TOPIC_DESC = {
   'medical-icons': (n) => `${n} free medical icons in six weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter.`,
   'social-media-icons': (n) => `${n} free social media icons in six weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter.`,
+  'glass-icons': (n) => `${n} free glass icons in six weights, from drinking glasses and wine to magnifying glasses. Download SVG or PNG, or make glassmorphism icons with the CSS recipe.`,
 };
 const TOPIC_LEDE = {
   'medical-icons': (n) => `Icon Monks has ${n} free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.`,
   'social-media-icons': (n) => `Icon Monks has ${n} free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.`,
+  'glass-icons': (n) => `Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile. This page lists ${n} free glass icons, each in six weights, with a CSS recipe that turns any of them into a glassmorphism icon.`,
 };
 const TOPIC_AFTER = {
   'medical-icons': (n, members, up) => {
@@ -1135,6 +1211,22 @@ const TOPIC_AFTER = {
   <h2>Choose a weight</h2>
   <p>Match the weight to the size and the job. The <a href="${up}guides/choose-icon-weight/">icon weight guide</a> covers the full set. Regular is the default for 24 px interface icons. Bold holds up at 16 px. Thin and light suit large display sizes. Fill marks a selected state. Duotone adds a soft tint for empty states and illustrations.</p>
   <p>See the full <a href="${up}categories/health/">health icons</a> category, plus <a href="${up}topics/emergency-icons/">emergency icons</a> and <a href="${up}topics/heart-icons/">heart icons</a>. Read the <a href="${up}license/">MIT license</a> for reuse terms.</p>`;
+  },
+  'glass-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const names = (xs) => xs.filter(has).map((name) => `<a href="${up}icon/${name}/">${name}</a>`).join(', ');
+    const mag = members.filter((i) => i.name.includes('magnifying-glass')).length;
+    return `<h2>Glassware icons</h2>
+  <p>Glassware icons draw drinking glasses, wine glasses and other glass objects. Use them on restaurant menus, bar sites, drink delivery apps and hydration trackers. This page lists ${n} glass icons, with the glassware and glass object icons first in the grid.</p>
+  <h3>Drinking glasses and tumblers</h3>
+  <p>Everyday drink screens use a tumbler or a water glass. Pair ${names(['glass', 'glass-water', 'glass-half', 'glass-tea', 'glass-slash'])} on menus, water logs and empty states.</p>
+  <h3>Wine, beer and cocktails</h3>
+  <p>Bar and event screens need stemware and toast marks. Use ${names(['wine', 'gin-glass', 'pint-glass', 'juice', 'champagne', 'cheers', 'martini', 'goblet', 'brandy'])} for drink lists, happy hour cards and celebration screens.</p>
+  <h3>Lab glass, packaging and windows</h3>
+  <p>Science, shipping and home screens use other glass objects. Use ${names(['beaker', 'glass-broken', 'glass-fragile', 'window'])} for lab tools, fragile labels and window controls.</p>
+  <p>See <a href="${up}topics/drink-icons/">drink icons</a> and <a href="${up}topics/water-icons/">water icons</a> for nearby sets. Food icons live in the <a href="${up}categories/food/">food</a> category, and packaging marks such as glass-broken sit with <a href="${up}categories/objects/">objects icons</a>.</p>
+  <h2>Magnifying glass icons for search</h2>
+  <p>${mag} of the ${n} icons on this page are magnifying glass icons for search, find and inspect actions. They stay here because their names include glass. For a search-focused set, open <a href="${up}topics/search-icons/">search icons</a>.</p>`;
   },
   'social-media-icons': (n, members, up) => {
     const labels = members.slice(0, 12).map((i) => brandDisplay(i.name));
@@ -1479,6 +1571,11 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--saffron);outline-o
 footer{border-top:1px solid var(--rule);padding-block:32px 40px;color:var(--muted);font-size:13px}.foot{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:24px}.foot h2{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.foot a{text-decoration:none}.foot a:hover{color:var(--ink);text-decoration:underline}.foot p{margin:0;max-width:46ch}
 .foot-base{margin:28px 0 0;padding-top:20px;border-top:1px solid var(--rule);max-width:none}.foot p a,.foot-base a{color:var(--ink)}.foot-base a{font-weight:500}
 @media (max-width:720px){.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot>div:first-child{grid-column:1/-1}table.facts,table.wide{display:block;overflow-x:auto;max-width:100%}table.facts th,table.facts td code{white-space:nowrap}table.facts th{width:auto}table.wide td code{white-space:normal}}
+.glass-stage{display:flex;flex-wrap:wrap;gap:18px 22px;justify-content:center;align-items:flex-start;margin:8px 0 20px;padding:28px 16px;border-radius:18px;background:radial-gradient(circle at 16% 24%,#ff7a59 0 18%,transparent 42%),radial-gradient(circle at 84% 16%,#7c5cff 0 16%,transparent 40%),radial-gradient(circle at 72% 84%,#2dd4bf 0 18%,transparent 44%),linear-gradient(135deg,#1d4ed8,#db2777 55%,#f59e0b)}
+.glass-tile{margin:0;display:grid;justify-items:center;gap:8px}
+.glass-tile figcaption{font:12px var(--mono);color:#fff;text-shadow:0 1px 8px rgb(0 0 0 / .4);text-align:center}
+.glass-icon{display:grid;place-items:center;width:64px;height:64px;border-radius:18px;background:rgb(255 255 255 / .18);border:1px solid rgb(255 255 255 / .35);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .5),0 8px 24px rgb(0 0 0 / .15);color:#fff}
+.glass-stage .glass-icon img,.glass-stage .glass-icon img[src*="/svg/"]{width:32px;height:32px;filter:brightness(0) invert(1)!important}
 `;
 
 // What a name suffix means when an icon is a variant of another ({b} is the base icon's name).

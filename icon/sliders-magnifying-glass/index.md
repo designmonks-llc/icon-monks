@@ -112,7 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [sliders icons](https://www.iconmonks.co/topics/sliders-icons/) 22
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

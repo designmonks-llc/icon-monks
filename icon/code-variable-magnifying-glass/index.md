@@ -111,7 +111,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the code variable magnifying glass icon
 
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 
 ## Tags

@@ -111,7 +111,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
 * [smiley icons](https://www.iconmonks.co/topics/smiley-icons/) 64
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

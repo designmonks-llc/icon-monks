@@ -63,7 +63,7 @@ Eye icons cover visibility, watching and privacy: show and hide a password, view
 
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91

@@ -61,7 +61,7 @@ url: https://www.iconmonks.co/topics/scan-icons/
 * [eye icons](https://www.iconmonks.co/topics/eye-icons/) 34
 * [face icons](https://www.iconmonks.co/topics/face-icons/) 35
 * [focus icons](https://www.iconmonks.co/topics/focus-icons/) 16
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [grid icons](https://www.iconmonks.co/topics/grid-icons/) 35
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 * [image icons](https://www.iconmonks.co/topics/image-icons/) 51
