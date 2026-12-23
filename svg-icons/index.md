@@ -107,16 +107,7 @@ Yes. Open the free [Icon Monks library on Figma Community](https://www.figma.com
 
 Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.
 
-## Compared with Lucide, Heroicons and Phosphor
-
-| Library                                                              | Icons | Styles                                                                   | License |
-| -------------------------------------------------------------------- | ----- | ------------------------------------------------------------------------ | ------- |
-| Icon Monks                                                           | 6,054 | Five weights: light, regular, bold, fill and duotone                     | MIT     |
-| [Lucide](https://www.iconmonks.co/compare/lucide-alternative/)       | 2,296 | One outline style with an adjustable stroke width                        | ISC     |
-| [Heroicons](https://www.iconmonks.co/compare/heroicons-alternative/) | 324   | Outline and solid at 24 px, plus solid at 20 px (mini) and 16 px (micro) | MIT     |
-| [Phosphor](https://www.iconmonks.co/compare/phosphor-alternative/)   | 1,512 | Six weights: thin, light, regular, bold, fill and duotone                | MIT     |
-
-Figures for the other libraries were counted in their npm packages on 3 November 2026\. See [all 11 comparisons](https://www.iconmonks.co/compare/), including [Tabler Icons](https://www.iconmonks.co/compare/tabler-icons-alternative/), [Font Awesome Free](https://www.iconmonks.co/compare/font-awesome-alternative/), [Material Symbols](https://www.iconmonks.co/compare/material-symbols-alternative/).
+To see how Icon Monks sits next to other sets, open [Compare icon libraries](https://www.iconmonks.co/compare/).
 
 ## Other platforms
 

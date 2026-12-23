@@ -1,6 +1,6 @@
 ---
 title: "Heroicons Alternative: Icon Monks vs Heroicons | Icon Monks"
-description: "Icon Monks vs Heroicons: 6,054 free MIT icons in five weights against 324. Compare icon count, styles, license and React, Flutter, SwiftUI and Compose packages."
+description: "Looking for a Heroicons alternative? Compare Icon Monks and Heroicons on icon count, weights, license and React, Flutter, SwiftUI and Compose support."
 url: https://www.iconmonks.co/compare/heroicons-alternative/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/compare/heroicons-alternative/
 
 # Icon Monks vs Heroicons
 
-Heroicons is a popular icon library. Here is how it compares with Icon Monks on the things that decide which set fits a product: how many icons there are, which styles, the license and the platforms you can install on.
+Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has 6,054 icons in five weights under MIT. Heroicons has 324 icons drawn for exact pixel sizes. Pick Heroicons when you build with Tailwind CSS and that small core set already covers the product.
 
 ## At a glance
 
@@ -22,23 +22,60 @@ Heroicons is a popular icon library. Here is how it compares with Icon Monks on 
 | License           | MIT, no attribution needed                                                           | MIT                                                                      |
 | Official packages | React, Vue, Web Components, Icon font, Flutter, SwiftUI, Jetpack Compose and Android | React, Vue                                                               |
 
-Heroicons figures were counted in heroicons 2.2.0 on npm on 3 November 2026\. Icon Monks figures are from version 0.5.0.
+Heroicons figures were counted in heroicons 2.2.0 on npm on 23 December 2026\. Icon Monks figures are from version 0.5.0.
 
 ## When Heroicons is the better pick
 
-You build with Tailwind CSS, need a small, carefully tuned core set, and want icons drawn for exact pixel sizes.
+You build with Tailwind CSS, need a small, carefully tuned core set, and want icons drawn for exact pixel sizes. Heroicons stays the better pick when 324 concepts already cover the screens and the product is built around that Tailwind look.
 
 ## When Icon Monks is the better pick
 
-Heroicons covers 324 concepts; Icon Monks covers 6,054, so you rarely hit a missing icon. You also get light, bold and duotone weights and native mobile packages. See [how the five weights work](https://www.iconmonks.co/guides/choose-icon-weight/) or [install it for your platform](https://www.iconmonks.co/getting-started/).
+Heroicons covers 324 concepts. Icon Monks covers 6,054, so you rarely hit a missing icon. You also get light, bold and duotone weights and native mobile packages for Flutter, SwiftUI and Jetpack Compose. See [how the five weights work](https://www.iconmonks.co/guides/choose-icon-weight/) or [install it for your platform](https://www.iconmonks.co/getting-started/).
 
 ## Switch from Heroicons to Icon Monks
 
-Install the package for your stack and change imports one file at a time; both sets can run side by side while you migrate. Setup guides: [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [plain SVG](https://www.iconmonks.co/svg-icons/), [web component](https://www.iconmonks.co/web-components/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Jetpack Compose](https://www.iconmonks.co/jetpack-compose-icons/).
+Install the Icon Monks package for your stack, then change imports one file at a time. Both sets can run side by side while you migrate. Names differ between sets, so search the [icon browser](https://www.iconmonks.co/) by concept. Setup guides: [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [plain SVG](https://www.iconmonks.co/svg-icons/), [web component](https://www.iconmonks.co/web-components/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Jetpack Compose](https://www.iconmonks.co/jetpack-compose-icons/).
 
-## Switching to Icon Monks
+### React
 
-Install the package for your platform, then replace icons screen by screen. Search the [icon browser](https://www.iconmonks.co/) by the concept rather than the old name, because names differ between sets, and keep one weight per screen so the result looks consistent. Every icon has its own page with code for each platform, like the [house icon](https://www.iconmonks.co/icon/house/).
+```
+import { House } from '@icon-monks/react';
+
+<House size={24} />
+```
+
+### HTML and web component
+
+```
+<icon-monks name="house" size="24"></icon-monks>
+```
+
+### Flutter
+
+```
+import 'package:icon_monks/icon_monks.dart';
+
+Icon(IconMonks.house)
+```
+
+### SwiftUI
+
+```
+import IconMonks
+
+Image(iconMonks: .house)
+```
+
+### Jetpack Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.House
+
+Icon(IconMonks.Regular.House, contentDescription = null)
+```
+
+Keep one weight per screen so the result looks consistent. Every icon has its own page with code for each platform, like the [house icon](https://www.iconmonks.co/icon/house/).
 
 ## Frequently asked questions
 
@@ -48,7 +85,19 @@ Yes. Icon Monks is free and open source under the MIT license, with 6,054 icons 
 
 ### How many icons does Heroicons have compared with Icon Monks?
 
-Heroicons has 324 icons (1,288 SVG files, counted in heroicons 2.2.0 on npm on 3 November 2026). Icon Monks has 6,054 icons, or 30,270 SVG files across five weights.
+Heroicons has 324 icons (1,288 SVG files, counted in heroicons 2.2.0 on npm on 23 December 2026). Icon Monks has 6,054 icons, or 30,270 SVG files across five weights.
+
+### Which weights or styles does Heroicons offer compared with Icon Monks?
+
+Heroicons offers outline and solid at 24 px, plus solid at 20 px (mini) and 16 px (micro). Icon Monks draws every icon in five weights: light, regular, bold, fill and duotone.
+
+### Which platforms does Heroicons support compared with Icon Monks?
+
+Heroicons lists official packages for React and Vue. Icon Monks ships React, Vue, Web Components, an icon font, Flutter, SwiftUI and Jetpack Compose.
+
+### How do I switch from Heroicons to Icon Monks?
+
+Install the Icon Monks package for your platform, then replace icons screen by screen. Search by concept, because names differ between sets. This page shows React, HTML, Flutter, SwiftUI and Jetpack Compose snippets for the house icon.
 
 ### Can I use Icon Monks and Heroicons together?
 
@@ -67,6 +116,6 @@ You can, since both are free to use, but mixed sets rarely match in stroke and c
 * [vs Remix Icon](https://www.iconmonks.co/compare/remix-icon-alternative/)
 * [vs Flaticon](https://www.iconmonks.co/compare/flaticon-alternative/)
 
-Heroicons is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork; every Icon Monks icon is drawn from scratch.
+Heroicons is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork. Every Icon Monks icon is drawn from scratch.
 
 Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -209,6 +209,8 @@ The Android library sets minSdk 21 in its Gradle build.
 
 Yes. The Android library is MIT licensed, free for personal and commercial use, with no attribution needed in your interface. Keep the license notice if you redistribute the icon files. Details are on the [license](https://www.iconmonks.co/license/) page.
 
+To see how Icon Monks sits next to other sets, open [Compare icon libraries](https://www.iconmonks.co/compare/).
+
 ## Other platforms
 
 * [React icons](https://www.iconmonks.co/react-icons/)

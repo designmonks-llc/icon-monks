@@ -82,6 +82,8 @@ Yes. They render as template images, so they follow foregroundStyle and tint the
 
 Yes. All five weights, including duotone, are available.
 
+To see how Icon Monks sits next to other sets, open [Compare icon libraries](https://www.iconmonks.co/compare/).
+
 ## Other platforms
 
 * [React icons](https://www.iconmonks.co/react-icons/)

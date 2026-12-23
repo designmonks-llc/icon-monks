@@ -539,12 +539,7 @@ ${HEADER_JS}
   <p class="actions"><a class="btn primary" href="${up}">Browse all ${count} icons</a><a class="btn" href="${up}categories/">Browse by category</a></p>`}
   <h2>Frequently asked questions</h2>
   <div class="faq">${p.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
-  ${p.compare ? `<h2>Compared with Lucide, Heroicons and Phosphor</h2>
-  <table class="compare"><thead><tr><th scope="col">Library</th><th scope="col">Icons</th><th scope="col">Styles</th><th scope="col">License</th></tr></thead><tbody>
-  <tr><th scope="row">Icon Monks</th><td>${unique}</td><td>Five weights: light, regular, bold, fill and duotone</td><td>MIT</td></tr>
-  ${COMPARE.filter((c) => ['lucide', 'heroicons', 'phosphor'].includes(c.slug)).map((c) => `<tr><th scope="row"><a href="${up}compare/${c.slug}-alternative/">${esc(c.name)}</a></th><td>${c.icons.toLocaleString('en-US')}</td><td>${esc(c.styles)}</td><td>${esc(c.license.split(' (')[0])}</td></tr>`).join('\n  ')}
-  </tbody></table>
-  <p>Figures for the other libraries were counted in their npm packages on ${longDate(COMPARE_CHECKED)}. See <a href="${up}compare/">all ${COMPARE.length + 1} comparisons</a>, including ${COMPARE.filter((c) => !['lucide', 'heroicons', 'phosphor'].includes(c.slug)).slice(0, 3).map((c) => `<a href="${up}compare/${c.slug}-alternative/">${esc(c.name)}</a>`).join(', ')}.</p>` : ''}
+  ${p.compareLink ? `<p>To see how Icon Monks sits next to other sets, open <a href="${up}compare/">Compare icon libraries</a>.</p>` : ''}
   <h2>Other platforms</h2>
   <ul class="cats">${PLATFORMS.filter((o) => o !== p).map((o) => `<li><a href="${up}${o.path}">${o.short}</a></li>`).join('')}</ul>`;
       },
@@ -707,25 +702,42 @@ SOFTWARE.</code></pre>`,
   const US = { styles: 'Five weights for every icon: light, regular, bold, fill and duotone', license: 'MIT, no attribution needed',
     packages: ['React', 'Vue', 'Web Components', 'Icon font', 'Flutter', 'SwiftUI', 'Jetpack Compose and Android'] };
   const ALL_COMPARE = [...COMPARE, FLATICON];
+  const listAnd = (xs) => xs.length < 2 ? (xs[0] || '') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
+  const switchSnips = (up) => `
+  <p>Install the Icon Monks package for your stack, then change imports one file at a time. Both sets can run side by side while you migrate. Names differ between sets, so search the <a href="${up}">icon browser</a> by concept. Setup guides: <a href="${up}react-icons/">React</a>, <a href="${up}vue-icons/">Vue</a>, <a href="${up}svg-icons/">plain SVG</a>, <a href="${up}web-components/">web component</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose</a>.</p>
+  <h3>React</h3>
+  ${code(`import { House } from '@icon-monks/react';\n\n<House size={24} />`)}
+  <h3>HTML and web component</h3>
+  ${code('<icon-monks name="house" size="24"></icon-monks>')}
+  <h3>Flutter</h3>
+  ${code("import 'package:icon_monks/icon_monks.dart';\n\nIcon(IconMonks.house)")}
+  <h3>SwiftUI</h3>
+  ${code('import IconMonks\n\nImage(iconMonks: .house)')}
+  <h3>Jetpack Compose</h3>
+  ${code('import com.designmonks.icons.IconMonks\nimport com.designmonks.icons.regular.House\n\nIcon(IconMonks.Regular.House, contentDescription = null)')}
+  <p>Keep one weight per screen so the result looks consistent. Every icon has its own page with code for each platform, like the <a href="${up}icon/house/">house icon</a>.</p>`;
   for (const c of COMPARE) {
     const path = `compare/${c.slug}-alternative/`;
-    const us = c.us.replace('{u}', unique);
+    const us = c.us.replaceAll('{u}', unique);
     const qa = [
       [`Is Icon Monks a free alternative to ${c.name}?`, `Yes. Icon Monks is free and open source under the MIT license, with ${unique} icons in five weights and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose. You can use it in commercial work without credit.`],
       [`How many icons does ${c.name} have compared with Icon Monks?`, `${c.name} has ${n(c.icons)} icons (${n(c.files)} SVG files, counted in ${c.pkg} on npm on ${longDate(COMPARE_CHECKED)}). Icon Monks has ${unique} icons, or ${files} SVG files across five weights.`],
+      [`Which weights or styles does ${c.name} offer compared with Icon Monks?`, `${c.name} offers ${c.styles.charAt(0).toLowerCase() + c.styles.slice(1)}. Icon Monks draws every icon in five weights: light, regular, bold, fill and duotone.`],
+      [`Which platforms does ${c.name} support compared with Icon Monks?`, `${c.name} lists official packages for ${listAnd(c.packages)}.${c.packageNote ? ` ${c.packageNote}` : ''} Icon Monks ships React, Vue, Web Components, an icon font, Flutter, SwiftUI and Jetpack Compose.`],
+      [`How do I switch from ${c.name} to Icon Monks?`, `Install the Icon Monks package for your platform, then replace icons screen by screen. Search by concept, because names differ between sets. This page shows React, HTML, Flutter, SwiftUI and Jetpack Compose snippets for the house icon.`],
       [`Can I use Icon Monks and ${c.name} together?`, `You can, since both are free to use, but mixed sets rarely match in stroke and corner style. Icon Monks is large enough that most products can use it alone.`],
     ];
     const row = (label, a, b) => `<tr><th scope="row">${label}</th><td>${a}</td><td>${b}</td></tr>`;
     write(path, page({
       path, depth: 2,
-      title: `${c.name} Alternative: Icon Monks vs ${c.name} | Icon Monks`,
-      description: `Icon Monks vs ${c.name}: ${unique} free MIT icons in five weights against ${n(c.icons)}. Compare icon count, styles, license and React, Flutter, SwiftUI and Compose packages.`,
+      title: c.title,
+      description: c.description,
       h1: `Icon Monks vs ${esc(c.name)}`,
-      lede: `${esc(c.name)} is a popular icon library. Here is how it compares with Icon Monks on the things that decide which set fits a product: how many icons there are, which styles, the license and the platforms you can install on.`,
+      lede: c.answer.replaceAll('{u}', unique).replaceAll('{n}', n(c.icons)),
       crumbs: [['Compare', 'compare/'], [`vs ${c.name}`, path]],
       type: 'article',
       image: card(`compare/${c.slug}`, `Icon Monks vs ${c.name}`, `${unique} icons in five weights, free under MIT`, ['scales', 'check-circle', 'squares-four', 'code']),
-      jsonld: [{ '@type': 'TechArticle', headline: `Icon Monks vs ${c.name}`, url: SITE + path, datePublished: COMPARE_CHECKED, dateModified: COMPARE_CHECKED > released ? COMPARE_CHECKED : released,
+      jsonld: [{ '@type': 'TechArticle', headline: `Icon Monks vs ${c.name}`, url: SITE + path, datePublished: '2026-11-03', dateModified: COMPARE_CHECKED > released ? COMPARE_CHECKED : released,
         author: ORG, publisher: ORG, isPartOf: { '@id': `${SITE}#website` }, about: [{ '@id': `${SITE}#code` }, { '@type': 'SoftwareSourceCode', name: c.name }] }, faq(qa)],
       body: (up) => `
   <h2>At a glance</h2>
@@ -736,20 +748,19 @@ SOFTWARE.</code></pre>`,
   ${row('License', US.license, esc(c.license))}
   ${row('Official packages', US.packages.join(', '), esc(c.packages.join(', ')))}
   </tbody></table>
-  <p class="hint">${esc(c.name)} figures were counted in ${esc(c.pkg)} on npm on ${longDate(COMPARE_CHECKED)}. Icon Monks figures are from version ${version}.</p>
+  <p class="hint">${esc(c.name)} figures were counted in ${esc(c.pkg)} on npm on ${longDate(COMPARE_CHECKED)}. Icon Monks figures are from version ${version}.${c.packageNote ? ` ${esc(c.packageNote)}` : ''}</p>
   <h2>When ${esc(c.name)} is the better pick</h2>
   <p>${esc(c.them)}</p>
   <h2>When Icon Monks is the better pick</h2>
   <p>${esc(us)} See <a href="${up}guides/choose-icon-weight/">how the five weights work</a> or <a href="${up}getting-started/">install it for your platform</a>.</p>
   <h2>Switch from ${esc(c.name)} to Icon Monks</h2>
-  <p>Install the package for your stack and change imports one file at a time; both sets can run side by side while you migrate. Setup guides: <a href="${up}react-icons/">React</a>, <a href="${up}vue-icons/">Vue</a>, <a href="${up}svg-icons/">plain SVG</a>, <a href="${up}web-components/">web component</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose</a>.</p>
-  <h2>Switching to Icon Monks</h2>
-  <p>Install the package for your platform, then replace icons screen by screen. Search the <a href="${up}">icon browser</a> by the concept rather than the old name, because names differ between sets, and keep one weight per screen so the result looks consistent. Every icon has its own page with code for each platform, like the <a href="${up}icon/house/">house icon</a>.</p>
+  ${switchSnips(up)}
+  ${c.licenseNote ? `<h2>License and attribution</h2>\n  <p>${esc(c.licenseNote)}</p>` : ''}
   <h2>Frequently asked questions</h2>
   <div class="faq">${qa.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>
   <h2>Other comparisons</h2>
   <ul class="cats">${ALL_COMPARE.filter((o) => o.slug !== c.slug).map((o) => `<li><a href="${up}compare/${o.slug}-alternative/">vs ${esc(o.name)}</a></li>`).join('')}</ul>
-  <p class="byline">${esc(c.name)} is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork; every Icon Monks icon is drawn from scratch.</p>`,
+  <p class="byline">${esc(c.name)} is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork. Every Icon Monks icon is drawn from scratch.</p>`,
     }));
   }
   // Flaticon is a marketplace, not an npm package, so its page has its own layout and figures from flaticon.com.
@@ -758,21 +769,22 @@ SOFTWARE.</code></pre>`,
     const path = `compare/${c.slug}-alternative/`;
     const qa = [
       ['Is there a free Flaticon alternative with no attribution?', `Yes. Icon Monks is free under the MIT license and needs no credit, even in commercial work. Its ${unique} icons download free as SVG, PNG, WebP or PDF, and there is no paid tier.`],
-      ['Do I have to credit Flaticon icons?', `On a free account, yes. Flaticon's pricing page says free members must credit the author and add a link to Flaticon. A Premium subscription (from ${c.price}) removes that requirement.`],
+      ['Do I have to credit Flaticon icons?', `On a free account, yes. Flaticon's pricing page says free members must credit the author and add a link to Flaticon. A Premium subscription on the yearly plan, from ${c.price}, removes that requirement.`],
       ['Can I get Flaticon icons as SVG for free?', `Flaticon's pricing table lists PNG for free accounts and SVG, EPS, PSD and Base64 for Premium. Every Icon Monks icon is free as SVG, and also as React, Vue, Flutter, SwiftUI and Jetpack Compose components.`],
-      ['Is Icon Monks as big as Flaticon?', `No. Flaticon lists ${c.icons} icons and stickers from many designers; Icon Monks has ${unique} icons drawn as one set. Flaticon suits one-off illustrations, while Icon Monks suits product interfaces that need every icon to match.`],
+      ['Is Icon Monks as big as Flaticon?', `No. Flaticon lists ${c.icons} from many designers. Icon Monks has ${unique} icons drawn as one set. Flaticon suits one-off illustrations, while Icon Monks suits product interfaces that need every icon to match.`],
+      ['How do I switch from Flaticon to Icon Monks?', `Search the Icon Monks icon browser by concept, because names differ from Flaticon. Then copy the SVG or install the package for React, HTML, Flutter, SwiftUI or Jetpack Compose. Keep one weight per screen so the set looks consistent.`],
     ];
     const row = (label, a, b) => `<tr><th scope="row">${label}</th><td>${a}</td><td>${b}</td></tr>`;
     write(path, page({
       path, depth: 2,
-      title: 'Flaticon Alternative: Free Icons With No Attribution | Icon Monks',
+      title: 'Flaticon Alternative: Free SVG Icons, No Credit | Icon Monks',
       description: `A free Flaticon alternative: ${unique} MIT icons in five weights with no attribution and free SVG downloads, plus React, Vue, Flutter, SwiftUI and Compose packages.`,
       h1: 'Icon Monks vs Flaticon',
-      lede: 'Flaticon is a huge icon marketplace. Icon Monks is one open source icon set built for product interfaces. Here is how they differ on license, attribution, file formats and code, so you can pick the right one.',
+      lede: `Yes. Icon Monks is a free Flaticon alternative with ${unique} MIT icons in five weights, no attribution and free SVG downloads. Flaticon is a marketplace where free accounts credit the author and SVG needs Premium.`,
       crumbs: [['Compare', 'compare/'], ['vs Flaticon', path]],
       type: 'article',
       image: card(`compare/${c.slug}`, 'Icon Monks vs Flaticon', `${unique} icons, free SVG, no attribution`, ['scales', 'check-circle', 'squares-four', 'code']),
-      jsonld: [{ '@type': 'TechArticle', headline: 'Icon Monks vs Flaticon', url: SITE + path, datePublished: c.checked, dateModified: c.checked > released ? c.checked : released,
+      jsonld: [{ '@type': 'TechArticle', headline: 'Icon Monks vs Flaticon', url: SITE + path, datePublished: '2026-11-15', dateModified: c.checked > released ? c.checked : released,
         author: ORG, publisher: ORG, isPartOf: { '@id': `${SITE}#website` }, about: [{ '@id': `${SITE}#code` }, { '@type': 'WebSite', name: 'Flaticon', url: 'https://www.flaticon.com/' }] }, faq(qa)],
       body: (up) => `
   <h2>At a glance</h2>
@@ -781,40 +793,52 @@ SOFTWARE.</code></pre>`,
   ${row('Icons', unique, esc(c.icons))}
   ${row('Styles', US.styles, esc(c.styles))}
   ${row('License', US.license, esc(c.license))}
-  ${row('Price', 'Free; there is no paid tier', esc(c.prices))}
+  ${row('Price', 'Free. There is no paid tier', esc(c.prices))}
   ${row('Free formats', 'SVG, PNG, WebP and PDF', esc(c.freeFormats))}
   ${row('Code', US.packages.join(', '), esc(c.packages))}
   </tbody></table>
-  <p class="hint">Flaticon figures are from flaticon.com (home, pricing and terms pages) as checked on ${longDate(c.checked)}. Icon Monks figures are from version ${version}.</p>
+  <p class="hint">Flaticon figures are from flaticon.com (home, pricing and terms pages) as checked on ${longDate(c.checked)}. Icon Monks figures are from version ${version}: ${unique} icons in five weights, ${files} SVG files.</p>
   <h2>When Flaticon is the better pick</h2>
   <p>You need a one-off illustration-style icon or sticker for a slide, post or printed piece, want the widest possible choice of drawing styles, and are happy to credit the author or pay for Premium.</p>
   <h2>When Icon Monks is the better pick</h2>
   <p>You are building an app or website and need hundreds of icons that match in stroke, corner and size. Every Icon Monks icon comes in the same five weights, the SVG is free, nothing needs crediting, and you can install it as code instead of downloading files one by one. See <a href="${up}guides/choose-icon-weight/">how the five weights work</a> or <a href="${up}getting-started/">install it for your platform</a>.</p>
   <h2>Switching to Icon Monks</h2>
-  <p>Search the <a href="${up}">icon browser</a> by concept, since names differ from Flaticon's, and keep one weight per screen so the result looks consistent. Copy the SVG into Figma or install the package for your platform. Every icon has its own page with code for each platform, like the <a href="${up}icon/house/">house icon</a>.</p>
+  ${switchSnips(up)}
   <h2>Frequently asked questions</h2>
   <div class="faq">${qa.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>
   <h2>Other comparisons</h2>
   <ul class="cats">${COMPARE.map((o) => `<li><a href="${up}compare/${o.slug}-alternative/">vs ${esc(o.name)}</a></li>`).join('')}</ul>
-  <p class="byline">Flaticon is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork; every Icon Monks icon is drawn from scratch.</p>`,
+  <p class="byline">Flaticon is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork. Every Icon Monks icon is drawn from scratch.</p>`,
     }));
   }
+  const hubFaq = [
+    ['Is Icon Monks free to use?', `Yes. Icon Monks is free and open source under the MIT license. You can use the ${unique} icons in personal, client and commercial work with no attribution needed in your interface.`],
+    ['How many weights does Icon Monks have?', `Icon Monks has five weights: light, regular, bold, fill and duotone. Each of the ${unique} icons is drawn in all five, which makes ${files} SVG files.`],
+    ['How are the comparison figures checked?', `Library counts come from each project's npm package on the date shown in the table. Marketplace figures come from the marketplace website on the date shown. Icon Monks figures come from version ${version}.`],
+  ];
   write('compare/', page({
     path: 'compare/', depth: 1,
-    title: 'Icon Library Comparisons: Icon Monks vs Popular Sets | Icon Monks',
-    description: `Compare Icon Monks with ${COMPARE.slice(0, 5).map((c) => c.name).join(', ')} and more: icon counts, styles, licenses and platform packages, checked against npm.`,
+    title: 'Compare Icon Libraries: Counts and Licenses | Icon Monks',
+    description: 'Compare Icon Monks with 10 popular icon libraries and one icon marketplace on icon counts, weights, licenses, pricing and platform packages, with checked dates.',
     h1: 'Compare icon libraries',
-    lede: `How Icon Monks compares with ${COMPARE.length} well-known icon libraries and the Flaticon marketplace. Figures for the other libraries were counted in their npm packages on ${longDate(COMPARE_CHECKED)}; Flaticon's come from flaticon.com on ${longDate(FLATICON.checked)}.`,
+    lede: `Icon Monks has ${unique} unique icons in five weights under MIT. The table compares it with 10 libraries and one marketplace, with the date each figure was checked.`,
     crumbs: [['Compare', 'compare/']],
     image: card('compare', 'Compare icon libraries', `Icon Monks next to ${COMPARE.length} popular sets`, ['scales', 'check-circle', 'squares-four', 'code']),
     jsonld: [{ '@type': 'CollectionPage', name: 'Icon library comparisons', url: `${SITE}compare/`, isPartOf: { '@id': `${SITE}#website` }, dateModified: COMPARE_CHECKED > released ? COMPARE_CHECKED : released,
-      mainEntity: { '@type': 'ItemList', itemListElement: ALL_COMPARE.map((c, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}compare/${c.slug}-alternative/`, name: `Icon Monks vs ${c.name}` })) } }],
+      mainEntity: { '@type': 'ItemList', itemListElement: ALL_COMPARE.map((c, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}compare/${c.slug}-alternative/`, name: `Icon Monks vs ${c.name}` })) } }, faq(hubFaq)],
     body: (up) => `
   <table class="compare"><thead><tr><th scope="col">Library</th><th scope="col">Icons</th><th scope="col">Styles</th><th scope="col">License</th></tr></thead><tbody>
   <tr><th scope="row">Icon Monks</th><td>${unique}</td><td>${US.styles}</td><td>${US.license}</td></tr>
   ${COMPARE.map((c) => `<tr><th scope="row"><a href="${up}compare/${c.slug}-alternative/">${esc(c.name)}</a></th><td>${n(c.icons)}</td><td>${esc(c.styles)}</td><td>${esc(c.license.split(' (')[0])}</td></tr>`).join('\n  ')}
   <tr><th scope="row"><a href="${up}compare/${FLATICON.slug}-alternative/">${FLATICON.name}</a> (marketplace)</th><td>${esc(FLATICON.icons)}</td><td>${esc(FLATICON.styles)}</td><td>${esc(FLATICON.licenseShort)}</td></tr>
   </tbody></table>
+  <p class="hint">Library figures were counted in npm packages on ${longDate(COMPARE_CHECKED)}. Flaticon figures come from flaticon.com on ${longDate(FLATICON.checked)}. Icon Monks figures are from version ${version}.</p>
+  <h2>How to read this comparison</h2>
+  <p>An icon is one concept, such as house or bell. An SVG file is one drawing of that concept in one style. Icon Monks has ${unique} unique icons in five weights, which makes ${files} SVG files. Other libraries count styles in their own way, so open a comparison page for SVG file counts, packages and attribution notes.</p>
+  <h2>Pick a comparison</h2>
+  <ul class="cats">${ALL_COMPARE.map((c) => `<li><a href="${up}compare/${c.slug}-alternative/">Icon Monks vs ${esc(c.name)}</a></li>`).join('')}</ul>
+  <h2>Frequently asked questions</h2>
+  <div class="faq">${hubFaq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>
   <p>Still deciding? Read <a href="${up}guides/choose-icon-library/">how to choose an open source icon library</a>.</p>
   <p class="byline">All names are trademarks of their owners. Icon Monks is not affiliated with these libraries and uses none of their artwork.</p>`,
   }));
@@ -1284,11 +1308,11 @@ const PLATFORMS = [
       ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside. The package is marked <code>sideEffects: false</code> and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.</p>'],
       ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return React import code for a named icon and weight. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
-    compare: true,
+    compareLink: true,
     faq: [['Does it work with Next.js and server components?', 'Yes. They render to plain SVG on the server, in static exports and in client components. From version 0.4.3 they also work as React Server Components in the App Router; see the Next.js guide.'],
       ['Will importing one icon bundle all of them?', 'No. Each icon is its own ES module, so bundlers such as Vite, webpack and Next.js include only the icons you import.'],
       ['Is it typed?', 'Yes. The package ships TypeScript declarations for every component and prop.'],
-      ['How do I switch from Lucide, Heroicons or Phosphor?', 'Install @icon-monks/react, then change your imports one file at a time; both libraries can live side by side while you migrate. Most icon names match the common ones (House, Gear, Trash, MagnifyingGlass), and the size and color props work the same way. See the comparison pages for each library.'],
+      ['How do I switch from another icon library?', 'Install @icon-monks/react, then change your imports one file at a time. Both sets can run side by side while you migrate. Search by concept, because names differ between libraries. The size and color props work in the usual way. See <a href="../compare/">Compare icon libraries</a> for dated figures.'],
       ['Does it work with Vite, Remix and Astro?', 'Yes. It is a plain ES module package with React as a peer dependency, so it works in any React setup, including Vite, Remix, Astro islands and Gatsby.']] },
   { path: 'vue-icons/', short: 'Vue icons', pkg: '@icon-monks/vue', lang: 'TypeScript', install: 'npm i @icon-monks/vue',
     blurb: 'Vue 3 components with provide/inject defaults.',
@@ -1303,11 +1327,11 @@ const PLATFORMS = [
       ['Use with Nuxt', '<p>Import icons in any component; they render on the server and hydrate with no extra setup. To register a few icons globally, add a plugin:</p>' + code(`// plugins/icons.ts\nimport { House, Gear } from '@icon-monks/vue';\n\nexport default defineNuxtPlugin((app) => {\n  app.vueApp.component('IconHouse', House);\n  app.vueApp.component('IconGear', Gear);\n});`)],
       ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside. The package is marked <code>sideEffects: false</code>, so Vite and webpack drop every icon you don\'t import.</p>'],
     ],
-    compare: true,
+    compareLink: true,
     faq: [['Does it work with Nuxt?', 'Yes. The components render on the server and in the browser, so they work in Nuxt pages, layouts and components.'],
       ['Does it support Vue 2?', 'The package targets Vue 3. For Vue 2 projects, use the web component or the SVG files.'],
       ['Is it tree-shakeable?', 'Yes. Each icon is a separate module, so only the icons you import end up in your bundle.'],
-      ['How do I switch from Lucide, Heroicons or Phosphor?', 'Install @icon-monks/vue and change imports one component at a time; both libraries can run side by side while you migrate. The size and color props work the same way. See the comparison pages for each library.']] },
+      ['How do I switch from another icon library?', 'Install @icon-monks/vue and change imports one component at a time. Both sets can run side by side while you migrate. The size and color props work in the usual way. See <a href="../compare/">Compare icon libraries</a> for dated figures.']] },
   { path: 'web-components/', short: 'Web components', pkg: '@icon-monks/web', lang: 'JavaScript', install: 'npm i @icon-monks/web',
     blurb: 'An <icon-monks> element for plain HTML, Angular, Svelte, Astro and WordPress.',
     title: (n) => `Web Component Icons: ${n} Free Icons for HTML | Icon Monks`,
@@ -1318,6 +1342,7 @@ const PLATFORMS = [
       ['Use an icon', code(`<icon-monks name="house"></icon-monks>\n<icon-monks name="heart" weight="fill" size="32" color="crimson" label="Favorite"></icon-monks>`)],
       ['Attributes', '<p><code>name</code>, <code>weight</code>, <code>size</code>, <code>color</code>, <code>mirrored</code> and <code>label</code>. Icons are hidden from screen readers unless you set <code>label</code>, which becomes the accessible name.</p>'],
     ],
+    compareLink: true,
     faq: [['Does it work in Angular?', 'Yes. Add CUSTOM_ELEMENTS_SCHEMA to the module or standalone component that uses it, then use the element in templates.'],
       ['Can I use it in WordPress?', 'Yes. Load the script once in your theme, then use the element in any block that accepts HTML.'],
       ['How big is the script?', 'About 3 KB. Each icon is fetched the first time a page uses it, about 1 KB per icon and weight, and cached. For offline use, import <code>@icon-monks/web/all</code>, which holds every icon in every weight up front (about 23 MB).']] },
@@ -1331,6 +1356,7 @@ const PLATFORMS = [
       ['Use an icon', code(`<i class="im im-house"></i>        <!-- regular -->\n<i class="im-bold im-house"></i>   <!-- also im-light, im-fill -->`)],
       ['Load only what you use', '<p>Each weight has its own stylesheet (<code>regular.css</code>, <code>bold.css</code> and so on), so you can skip the weights you don\'t need. Glyphs live in the Private Use Area from U+E000, and codepoints never change between releases.</p>'],
     ],
+    compareLink: true,
     faq: [['Is duotone available in the font?', 'No. Fonts are single-color, so duotone is offered in the SVG, React, Vue, web component and native packages instead.'],
       ['Can I size and color the icons with CSS?', 'Yes. Icons follow font-size and color like text.'],
       ['Which formats are included?', 'WOFF2 for the web and OTF for desktop apps and design tools.']] },
@@ -1348,7 +1374,7 @@ const PLATFORMS = [
       ['File size', '<p>A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.</p>'],
       ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return SVG for a named icon, weight, size and color. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
-    compare: true,
+    compareLink: true,
     faq: [['Are the SVGs optimized?', 'Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.'],
       ['Can I change the color?', 'Inline SVGs use currentColor and follow your CSS color. For <img> tags, pick a color in the icon browser and download a recolored file.'],
       ['Can I use them in Figma?', `Yes. Open the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>, or copy the SVG from the icon browser and paste it onto your canvas.`],
@@ -1393,7 +1419,7 @@ const PLATFORMS = [
       <p>These constants work with <code>Icon</code>, <code>IconButton</code>, <code>NavigationBar</code> and anything else that takes an icon. Add a <code>tooltip</code> when the button has no text label, so screen readers can announce it.</p>
       ${code('IconButton(icon: Icon(IconMonks.light.gear), onPressed: () {})')}
       <p>The other packages are on the <a href="${up}getting-started/">getting started</a> page.</p>`],
-        ['Which icon weights are available in Flutter?', `<p>Icon Monks for Flutter ships four weights: light, regular, bold and fill. Regular is the default, so <code>IconMonks.house</code> and <code>IconMonks.regular.house</code> show the same icon. For other weights, add the weight name, for example <code>Icon(IconMonks.bold.heart)</code> or <code>Icon(IconMonks.thin.house)</code>. Duotone is not available in the Flutter package because icon fonts are single-color.</p>
+        ['Which icon weights are available in Flutter?', `<p>Icon Monks for Flutter ships four weights: light, regular, bold and fill. Regular is the default, so <code>IconMonks.house</code> and <code>IconMonks.regular.house</code> show the same icon. For other weights, add the weight name, for example <code>Icon(IconMonks.bold.heart)</code> or <code>Icon(IconMonks.light.house)</code>. Duotone is not available in the Flutter package because icon fonts are single-color.</p>
       <h3 class="sub">Weight table</h3>
       <p>Each weight is its own bundled font. The Dart API exposes <code>IconMonks</code> plus <code>IconMonksThin</code>, <code>IconMonksLight</code>, <code>IconMonksRegular</code>, <code>IconMonksBold</code> and <code>IconMonksFill</code>. The access code column is the call you write in Dart.</p>
       ${weightTable}
@@ -1425,6 +1451,7 @@ const PLATFORMS = [
         ['Can I use duotone icons in Flutter?', `<p>Duotone is not available in the Flutter package, because icon fonts are single-color. Use the <a href="${up}svg-icons/">SVG files</a> with <a href="https://pub.dev/packages/flutter_svg">flutter_svg</a>. Every icon has a duotone SVG.</p>`],
       ];
     },
+    compareLink: true,
     faq: [
       ['Does it work on iOS, Android, web and desktop?', 'Yes. The icons are fonts bundled with the package, so they work on Android, iOS, web, macOS, Windows and Linux.'],
       ['Is duotone available?', 'Duotone is not available in the Flutter package, because icon fonts are single-color. Use the <a href="../svg-icons/">SVG files</a> with <a href="https://pub.dev/packages/flutter_svg">flutter_svg</a>.'],
@@ -1443,6 +1470,7 @@ const PLATFORMS = [
       ['Use an icon', code(`import IconMonks\n\nImage(iconMonks: .house)\n    .resizable()\n    .frame(width: 24, height: 24)\n    .foregroundStyle(.purple)   // iOS 15+; .foregroundColor on iOS 14\n\nImage(iconMonks: .heart, weight: .fill)\nlet tabIcon = IconMonk.gear.uiImage(.bold)   // UIKit`)],
       ['How it works', '<p>Icons ship as vector assets with preserved vector data and template rendering, so they stay sharp at any size and take the tint color, just like SF Symbols.</p>'],
     ],
+    compareLink: true,
     faq: [['Which platforms are supported?', 'iOS, iPadOS, macOS, tvOS and watchOS through Swift Package Manager.'],
       ['Can I use them alongside SF Symbols?', 'Yes. They render as template images, so they follow foregroundStyle and tint the same way.'],
       ['Is duotone included?', 'Yes. All five weights, including duotone, are available.']] },
@@ -1518,6 +1546,7 @@ const PLATFORMS = [
       <p>For an XML <code>ImageView</code>, set <code>android:contentDescription</code> when the icon carries meaning, and leave it unset when the icon is decorative next to text.</p>`],
       ];
     },
+    compareLink: true,
     faq: [
       ['Will all icons be added to my APK?', 'No. Each Compose icon is a separate extension property, so the icons you reference are the ones your code pulls in. In a release build, R8 code shrinking removes unused classes from the app and its libraries. Unused VectorDrawables leave the APK when resource shrinking is on. Enable both for the release build.'],
       ['Can I use them with Material 3?', 'Yes. They are standard ImageVectors, so they work with Icon, IconButton, NavigationBar and any Material 3 component.'],
@@ -1617,67 +1646,100 @@ const MODIFIERS = {
 // Comparison pages (compare/<slug>-alternative/). The owner allowed naming other icon libraries on these pages only
 // (2026-11-03). Every figure comes from each library's npm package as checked on COMPARE_CHECKED; recount before
 // changing a number. `styles` and `packages` describe the published packages, not plans or community ports.
-const COMPARE_CHECKED = '2026-11-03';
+const COMPARE_CHECKED = '2026-12-23';
 const COMPARE = [
-  { slug: 'lucide', name: 'Lucide', pkg: 'lucide-static 1.67.0', icons: 2296, files: 2296, license: 'ISC',
+  { slug: 'lucide', name: 'Lucide', pkg: 'lucide-static 1.96.0', icons: 2537, files: 2537, license: 'ISC',
+    title: 'Lucide Alternative: Icon Monks vs Lucide | Icon Monks',
+    description: 'Looking for a Lucide alternative? Compare Icon Monks and Lucide on icon count, weights, license and React, Vue, Flutter, SwiftUI and Jetpack Compose support.',
     styles: 'One outline style with an adjustable stroke width',
     packages: ['React', 'Vue', 'Svelte', 'Angular', 'Solid', 'Preact', 'React Native'],
-    them: 'You want one consistent outline style, mostly build for the web, and like being able to change the stroke width in code.',
-    us: `Icon Monks has ${'{u}'} icons to Lucide's 2,296, and each comes in five weights, including fill and duotone for selected states. It also ships native packages for Flutter, SwiftUI and Jetpack Compose.` },
+    them: 'You want one consistent outline style, mostly building for the web, and like being able to change the stroke width in code. Lucide stays a good fit when that single outline look already covers the product and the team wants to keep the current stroke control.',
+    us: `Icon Monks has ${'{u}'} icons to Lucide's 2,537, and each comes in five weights, including fill and duotone for selected states. It also ships native packages for Flutter, SwiftUI and Jetpack Compose, so the same names can travel from a web app to iOS and Android.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Lucide has {n} icons in one outline style with an adjustable stroke. Pick Lucide when you want that single outline look and stroke control on the web.` },
   { slug: 'heroicons', name: 'Heroicons', pkg: 'heroicons 2.2.0', icons: 324, files: 1288, license: 'MIT',
+    title: 'Heroicons Alternative: Icon Monks vs Heroicons | Icon Monks',
+    description: 'Looking for a Heroicons alternative? Compare Icon Monks and Heroicons on icon count, weights, license and React, Flutter, SwiftUI and Compose support.',
     styles: 'Outline and solid at 24 px, plus solid at 20 px (mini) and 16 px (micro)',
     packages: ['React', 'Vue'],
-    them: 'You build with Tailwind CSS, need a small, carefully tuned core set, and want icons drawn for exact pixel sizes.',
-    us: `Heroicons covers 324 concepts; Icon Monks covers ${'{u}'}, so you rarely hit a missing icon. You also get light, bold and duotone weights and native mobile packages.` },
+    them: 'You build with Tailwind CSS, need a small, carefully tuned core set, and want icons drawn for exact pixel sizes. Heroicons stays the better pick when 324 concepts already cover the screens and the product is built around that Tailwind look.',
+    us: `Heroicons covers 324 concepts. Icon Monks covers ${'{u}'}, so you rarely hit a missing icon. You also get light, bold and duotone weights and native mobile packages for Flutter, SwiftUI and Jetpack Compose.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Heroicons has {n} icons drawn for exact pixel sizes. Pick Heroicons when you build with Tailwind CSS and that small core set already covers the product.` },
   { slug: 'phosphor', name: 'Phosphor', pkg: '@phosphor-icons/core 2.1.1', icons: 1512, files: 9072, license: 'MIT',
-    styles: 'Six weights: thin, light, regular, bold, fill and duotone',
-    packages: ['React', 'Vue', 'Web Components', 'Flutter', 'Swift', 'Android', 'React Native'],
-    them: 'You already use Phosphor across a product and its 1,512 icons cover what you need.',
-    us: `Both come in outline, fill and duotone weights, but Icon Monks has ${'{u}'} icons, about four times as many, so screens rarely need a second icon set to fill gaps.` },
-  { slug: 'tabler-icons', name: 'Tabler Icons', pkg: '@tabler/icons 3.50.0', icons: 5203, files: 6257, license: 'MIT',
-    styles: 'Outline for every icon, plus a filled version of 1,054 icons',
+    title: 'Phosphor Alternative: Icon Monks vs Phosphor | Icon Monks',
+    description: 'Looking for a Phosphor alternative? Compare Icon Monks and Phosphor on icon count, weights, license and React, Flutter, SwiftUI and Compose support.',
+    styles: 'Outline weights plus fill and duotone, with 1,512 icons in each style',
+    packages: ['React', 'Vue', 'Web Components', 'Flutter', 'Swift'],
+    packageNote: 'React Native support is available as a community project.',
+    them: 'You already use Phosphor across a product and its 1,512 icons cover what you need. Staying put is reasonable when the current screens are consistent and a migration would touch a large codebase for little gain.',
+    us: `Both come in outline, fill and duotone weights. Icon Monks has ${'{u}'} icons, about four times as many, so screens rarely need a second icon set to fill gaps. Native Flutter, SwiftUI and Jetpack Compose packages ship with the same names.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Phosphor has {n} icons with outline, fill and duotone styles. Pick Phosphor when you already use it across a product and 1,512 icons cover what you need.` },
+  { slug: 'tabler-icons', name: 'Tabler Icons', pkg: '@tabler/icons 3.61.0', icons: 5719, files: 7095, license: 'MIT',
+    title: 'Tabler Icons Alternative: Free MIT SVG Icons | Icon Monks',
+    description: 'Looking for a Tabler Icons alternative? Compare Icon Monks and Tabler Icons on icon count, weights, license and React, Flutter, SwiftUI and Compose support.',
+    styles: 'Outline for every icon, plus a filled version of 1,376 icons',
     packages: ['React', 'Vue', 'Svelte', 'Angular', 'Preact', 'React Native', 'Web font'],
-    them: 'You want a very large outline set for the web and an adjustable stroke width.',
-    us: `Icon Monks has a filled version of every one of its ${'{u}'} icons, not just some, plus light, bold and duotone, and native Flutter, SwiftUI and Compose packages.` },
-  { slug: 'font-awesome', name: 'Font Awesome Free', pkg: '@fortawesome/fontawesome-free 7.3.1', icons: 2609, files: 2883, license: 'CC BY 4.0 for icons (attribution required), OFL 1.1 for fonts, MIT for code',
-    styles: 'Solid (2,001 icons), regular (273) and brands (609); more styles are in the paid Pro plan',
+    them: 'You want a very large outline set for the web and an adjustable stroke width. Tabler Icons stays a strong pick when the product lives on the web and a filled version of some icons is enough.',
+    us: `Icon Monks has a filled version of every one of its ${'{u}'} icons, plus light, bold and duotone, and native Flutter, SwiftUI and Compose packages. That helps when selected states need a solid icon for every concept, including ones Tabler Icons leaves as outline only.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Tabler Icons has {n} outline icons, with a filled version of 1,376. Pick Tabler Icons when you want a very large outline set for the web and an adjustable stroke width.` },
+  { slug: 'font-awesome', name: 'Font Awesome Free', pkg: '@fortawesome/fontawesome-free 7.3.1', icons: 2606, files: 2883, license: 'CC BY 4.0 for icons, OFL 1.1 for fonts, MIT for code',
+    title: 'Font Awesome Alternative: Free MIT SVG Icons | Icon Monks',
+    description: 'Looking for a Font Awesome alternative? Compare Icon Monks and Font Awesome on icon count, weights, license and React, Flutter, SwiftUI and Compose support.',
+    styles: 'Solid (2,001 icons), regular (273) and brands (609). More styles are in the paid Pro plan',
     packages: ['React', 'Vue', 'Angular'],
-    them: 'Your team already knows Font Awesome, or you need its paid Pro styles and brand coverage.',
-    us: `Every Icon Monks icon is MIT licensed with no attribution needed, and all ${'{u}'} icons come in all five weights for free; there is no paid tier.` },
-  { slug: 'material-symbols', name: 'Material Symbols', pkg: '@material-symbols/svg-400 0.48.2 (an npm build of Google\'s set)', icons: 3937, files: 23622, license: 'Apache 2.0',
-    styles: 'Outlined, rounded and sharp, each with a fill toggle; the variable font also offers weight and grade',
+    them: 'Your team already knows Font Awesome, or you need its paid Pro styles and brand coverage. Font Awesome Free stays useful when those brand marks and the familiar class names already sit in the product.',
+    us: `Every Icon Monks icon is MIT licensed with no attribution needed, and all ${'{u}'} icons come in all five weights for free. There is no paid tier. Native packages cover Flutter, SwiftUI and Jetpack Compose as well as React and Vue.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Font Awesome Free has {n} icons across solid, regular and brands. Pick Font Awesome Free when your team already knows it, or you need its paid Pro styles.`,
+    licenseNote: 'Font Awesome Free licenses icons under CC BY 4.0, fonts under OFL 1.1 and code under MIT. The license file says downloaded files already contain embedded comments with sufficient attribution, so normal use of those files needs no extra visible credit. Icon Monks is MIT licensed with no attribution needed.' },
+  { slug: 'material-symbols', name: 'Material Symbols', pkg: '@material-symbols/svg-400 0.51.0 (an npm build of Google\'s set)', icons: 3949, files: 23694, license: 'Apache 2.0',
+    title: 'Material Symbols Alternative: Free MIT Icons | Icon Monks',
+    description: 'Looking for a Material Symbols alternative? Compare Icon Monks and Material Symbols on icon count, weights, license and support for React, Flutter and SwiftUI.',
+    styles: 'Outlined, rounded and sharp, each with a fill toggle. The variable font also offers weight and grade',
     packages: ['Variable web font from Google Fonts', 'SVG files'],
-    them: 'You follow Material Design, especially on Android, and want the variable-font controls for weight, grade and fill.',
-    us: `Icon Monks has ${'{u}'} icons with a look that isn't tied to one design system, and ships ready-made components for React, Vue, Flutter, SwiftUI and Compose.` },
+    them: 'You follow Material Design, especially on Android, and want the variable-font controls for weight, grade and fill. Material Symbols stays the better pick when the product should match that system look.',
+    us: `Icon Monks has ${'{u}'} icons with a look that is independent of one design system, and ships ready-made components for React, Vue, Flutter, SwiftUI and Compose. Every icon uses the same five weights, so a mixed web and native product can keep one set of names.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Material Symbols has {n} icons in outlined, rounded and sharp styles. Pick Material Symbols when you follow Material Design and want the variable-font controls.` },
   { slug: 'feather', name: 'Feather', pkg: 'feather-icons 4.29.2', icons: 287, files: 287, license: 'MIT',
+    title: 'Feather Alternative: Icon Monks vs Feather | Icon Monks',
+    description: 'Looking for a Feather alternative? Compare Icon Monks and Feather on icon count, weights, license and React, Vue, Flutter, SwiftUI and Compose support.',
     styles: 'One outline style',
-    packages: ['JavaScript', 'React'],
-    them: 'You only need a few hundred simple outline icons and are happy with a set that rarely changes.',
-    us: `Feather has 287 icons; Icon Monks has ${'{u}'} in five weights, with regular releases and native mobile packages.` },
+    packages: ['JavaScript'],
+    them: 'You only need a few hundred simple outline icons and are happy with a set that rarely changes. Feather stays a good fit for a small marketing site that already uses those outlines and does not need fill, duotone or native mobile packages.',
+    us: `Feather has 287 icons. Icon Monks has ${'{u}'} in five weights, with regular releases and native mobile packages. That extra coverage helps once a product grows past a short list of common actions. Fill and duotone also make selected states and empty screens easier to mark without mixing in a second set.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Feather has {n} icons in one outline style. Pick Feather when you only need a few hundred simple outline icons and a set that rarely changes.` },
   { slug: 'bootstrap-icons', name: 'Bootstrap Icons', pkg: 'bootstrap-icons 1.13.2', icons: 2078, files: 2078, license: 'MIT',
+    title: 'Bootstrap Icons Alternative: Free MIT Icons | Icon Monks',
+    description: 'Looking for a Bootstrap Icons alternative? Compare Icon Monks and Bootstrap Icons on icon count, weights, license and React, Flutter and SwiftUI support.',
     styles: 'Outline, with 705 filled versions published as separate icons',
     packages: ['Web font', 'SVG files'],
-    them: 'You build on Bootstrap and want icons that match its look out of the box.',
-    us: `Icon Monks gives every one of its ${'{u}'} icons five matching weights and ships typed components for React and Vue plus Flutter, SwiftUI and Compose packages.` },
-  { slug: 'iconoir', name: 'Iconoir', pkg: 'iconoir 7.12.1', icons: 1383, files: 1671, license: 'MIT',
+    them: 'You build on Bootstrap and want icons that match its look out of the box. Bootstrap Icons stays the better pick when the product already uses Bootstrap components and that visual match matters more than native mobile packages.',
+    us: `Icon Monks gives every one of its ${'{u}'} icons five matching weights and ships typed components for React and Vue plus Flutter, SwiftUI and Compose packages. Fill is a weight of the same icon, so selected states do not need a second icon name.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Bootstrap Icons has {n} icons, with 705 filled versions published as separate icons. Pick Bootstrap Icons when you build on Bootstrap and want icons that match its look.` },
+  { slug: 'iconoir', name: 'Iconoir', pkg: 'iconoir 7.12.2', icons: 1383, files: 1671, license: 'MIT',
+    title: 'Iconoir Alternative: Icon Monks vs Iconoir | Icon Monks',
+    description: 'Looking for an Iconoir alternative? Compare Icon Monks and Iconoir on icon count, weights, license and React, Vue, Flutter, SwiftUI and Compose support.',
     styles: 'Regular for every icon, plus a solid version of 288 icons',
-    packages: ['React', 'React Native', 'Flutter', 'Swift'],
-    them: 'You like Iconoir\'s drawing style and its 1,383 icons cover your product.',
-    us: `Icon Monks has ${'{u}'} icons and a fill and duotone version of every one, plus light and bold, and a Jetpack Compose package for Android.` },
-  { slug: 'remix-icon', name: 'Remix Icon', pkg: 'remixicon 4.9.1', icons: 1539, files: 3229, license: 'Remix Icon License 1.0 (free to use, but the icons may not be resold as an icon pack; the npm listing still says Apache 2.0)',
+    packages: ['React', 'React Native', 'Vue', 'Flutter', 'Swift'],
+    them: 'You like Iconoir\'s drawing style and its 1,383 icons cover your product. Iconoir stays a good pick when that look is already approved and the missing solid variants are few.',
+    us: `Icon Monks has ${'{u}'} icons and a fill and duotone version of every one, plus light and bold, and a Jetpack Compose package for Android. Vue support is included as well, with the same icon names as the React package.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Iconoir has {n} icons, with a solid version of 288. Pick Iconoir when you like its drawing style and 1,383 icons cover your product.` },
+  { slug: 'remix-icon', name: 'Remix Icon', pkg: 'remixicon 4.9.1', icons: 1539, files: 3229, license: 'Remix Icon License 1.0 (free to use, with limits on resale as an icon pack. The npm listing still says Apache 2.0)',
+    title: 'Remix Icon Alternative, Free and MIT Licensed | Icon Monks',
+    description: 'Looking for a Remix Icon alternative? Compare Icon Monks and Remix Icon on icon count, weights, license and React, Flutter, SwiftUI and Compose support.',
     styles: 'Line and fill for every icon',
     packages: ['React', 'Vue', 'Web font'],
-    them: 'You want a neutral line-and-fill pair for web and design work and don\'t need native mobile packages.',
-    us: `Icon Monks is plain MIT with no extra conditions, has ${'{u}'} icons, and adds light, bold and duotone weights to outline and fill.` },
+    them: 'You want a neutral line-and-fill pair for web and design work and do not need native mobile packages. Remix Icon stays a good fit when that pair already matches the product and the license terms are acceptable.',
+    us: `Icon Monks is plain MIT with no extra conditions, has ${'{u}'} icons, and adds light, bold and duotone weights to outline and fill. Native Flutter, SwiftUI and Jetpack Compose packages use the same names as the web packages.`,
+    answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Remix Icon has {n} icons in line and fill. Pick Remix Icon when you want a neutral line-and-fill pair for web and design work.`,
+    licenseNote: 'Remix Icon uses Remix Icon License 1.0. The icons are free to use in products, and the license bars selling them as a standalone icon pack. Attribution is optional. The npm listing still says Apache 2.0. Icon Monks is plain MIT with no extra conditions.' },
 ];
 
 // Flaticon (compare/flaticon-alternative/) is an icon marketplace with no npm package, so its figures come from
 // flaticon.com's home, pricing and terms pages as checked on `checked`. Recheck them there before changing one.
-const FLATICON = { slug: 'flaticon', name: 'Flaticon', checked: '2026-11-15',
+const FLATICON = { slug: 'flaticon', name: 'Flaticon', checked: '2026-12-23',
   what: 'A marketplace of icons and stickers from many designers, run by Magnific AI, S.L.U.',
   icons: '18.0M+ icons and stickers',
-  styles: 'Many styles, which vary by designer; its own UIcons set has 50,400+ interface icons in 9 styles',
-  license: 'Free accounts must credit the author and link to Flaticon; Premium removes attribution',
+  styles: 'Many styles, which vary by designer. Its own UIcons set has 50,400+ interface icons in 9 styles',
+  license: 'Free accounts must credit the author and link to Flaticon. Premium removes attribution',
   licenseShort: 'Free with attribution, or Premium',
   price: '8.25 USD a month, billed 99 USD a year',
   prices: 'Free with attribution, or Premium at 12.99 USD a month or 99 USD a year',
@@ -1860,6 +1922,7 @@ const GUIDES = [
       ['Match the library to your stack', `<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names. If you pick icons with an AI coding tool, the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a> lets Claude, Cursor or VS Code search real names and insert SVG or code.</p>`],
       ['Where Icon Monks is not the best fit', '<p>There is no React Native package yet. You can render the SVG strings from <code>toSvg()</code> in <code>@icon-monks/core</code> with react-native-svg in the meantime. If you need hand-drawn or 3D styles, a different set will suit you better.</p>'],
       ['Test before you commit', '<p>List the 30 icons your product needs most, search for each one, and put them side by side at your real size, usually 20 or 24 px. Gaps and inconsistencies show up in minutes. Then check the license file in the repository, not just the website.</p>'],
+      ['Compare icon libraries', `<p>When you want dated counts, licenses and package lists side by side, open <a href="${up}compare/">Compare icon libraries</a>.</p>`],
     ],
     faq: [
       ['What is the best free icon library for React?', 'One with typed, tree-shakeable components, a permissive license and the icons your product needs. Icon Monks fits that with 6,054 icons in five weights under MIT, but test your own list of 30 icons before choosing.'],

@@ -67,7 +67,7 @@ The other packages are on the [getting started](https://www.iconmonks.co/getting
 
 ## Which icon weights are available in Flutter?
 
-Icon Monks for Flutter ships four weights: light, regular, bold and fill. Regular is the default, so `IconMonks.house` and `IconMonks.regular.house` show the same icon. For other weights, add the weight name, for example `Icon(IconMonks.bold.heart)` or `Icon(IconMonks.thin.house)`. Duotone is not available in the Flutter package because icon fonts are single-color.
+Icon Monks for Flutter ships four weights: light, regular, bold and fill. Regular is the default, so `IconMonks.house` and `IconMonks.regular.house` show the same icon. For other weights, add the weight name, for example `Icon(IconMonks.bold.heart)` or `Icon(IconMonks.light.house)`. Duotone is not available in the Flutter package because icon fonts are single-color.
 
 ### Weight table
 
@@ -209,6 +209,8 @@ icon\_monks 0.5.0 requires Dart SDK 3.0.0 or later, before 4.0.0, and Flutter 3.
 ### How do I make an icon button accessible to screen readers?
 
 Label an icon that carries meaning on its own with `semanticLabel`, for example `Icon(IconMonks.heart, semanticLabel: 'Favorite')`. TalkBack and VoiceOver announce that label, and it does not appear on screen. For an IconButton, set `tooltip`, which Flutter uses for accessibility, for example `IconButton(icon: Icon(IconMonks.x), tooltip: 'Close', onPressed: () {})`. When the icon sits next to visible text, leave `semanticLabel` unset so the text is the accessible name. The [accessible icons guide](https://www.iconmonks.co/guides/accessible-icons/) covers the same choice for the web.
+
+To see how Icon Monks sits next to other sets, open [Compare icon libraries](https://www.iconmonks.co/compare/).
 
 ## Other platforms
 

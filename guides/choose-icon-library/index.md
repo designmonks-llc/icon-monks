@@ -36,6 +36,10 @@ There is no React Native package yet. You can render the SVG strings from `toSvg
 
 List the 30 icons your product needs most, search for each one, and put them side by side at your real size, usually 20 or 24 px. Gaps and inconsistencies show up in minutes. Then check the license file in the repository, not just the website.
 
+## Compare icon libraries
+
+When you want dated counts, licenses and package lists side by side, open [Compare icon libraries](https://www.iconmonks.co/compare/).
+
 ## Frequently asked questions
 
 ### What is the best free icon library for React?
