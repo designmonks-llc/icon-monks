@@ -109,7 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24
 * [monitor icons](https://www.iconmonks.co/topics/monitor-icons/) 35
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

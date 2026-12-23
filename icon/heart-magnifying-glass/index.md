@@ -107,7 +107,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the heart magnifying glass icon
 
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 
 ## Tags

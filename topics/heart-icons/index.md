@@ -128,7 +128,7 @@ url: https://www.iconmonks.co/topics/heart-icons/
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 * [fitness icons](https://www.iconmonks.co/topics/fitness-icons/) 17
 * [gear icons](https://www.iconmonks.co/topics/gear-icons/) 75
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Categories with heart icons
 

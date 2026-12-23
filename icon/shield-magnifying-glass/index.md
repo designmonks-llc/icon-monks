@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the shield magnifying glass icon
 
 * [shield icons](https://www.iconmonks.co/topics/shield-icons/) 52
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

@@ -65,7 +65,7 @@ url: https://www.iconmonks.co/topics/book-icons/
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51
 * [font icons](https://www.iconmonks.co/topics/font-icons/) 14
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [globe icons](https://www.iconmonks.co/topics/globe-icons/) 34
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 

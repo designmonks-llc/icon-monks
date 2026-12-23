@@ -115,7 +115,7 @@ url: https://www.iconmonks.co/topics/check-icons/
 * [clipboard icons](https://www.iconmonks.co/topics/clipboard-icons/) 23
 * [clock icons](https://www.iconmonks.co/topics/clock-icons/) 70
 * [connected icons](https://www.iconmonks.co/topics/connected-icons/) 12
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41
 * [protected icons](https://www.iconmonks.co/topics/protected-icons/) 13

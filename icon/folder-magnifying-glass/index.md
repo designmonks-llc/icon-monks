@@ -106,7 +106,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the folder magnifying glass icon
 
 * [folder icons](https://www.iconmonks.co/topics/folder-icons/) 46
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

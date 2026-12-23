@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [help icons](https://www.iconmonks.co/topics/help-icons/) 42
 * [question icons](https://www.iconmonks.co/topics/question-icons/) 49
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

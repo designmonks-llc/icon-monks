@@ -53,7 +53,7 @@ url: https://www.iconmonks.co/topics/selection-icons/
 
 * [crop icons](https://www.iconmonks.co/topics/crop-icons/) 15
 * [focus icons](https://www.iconmonks.co/topics/focus-icons/) 16
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [group icons](https://www.iconmonks.co/topics/group-icons/) 12
 
 ## Categories with selection icons

@@ -59,7 +59,7 @@ url: https://www.iconmonks.co/topics/computer-icons/
 * [display icons](https://www.iconmonks.co/topics/display-icons/) 13
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51
 * [gear icons](https://www.iconmonks.co/topics/gear-icons/) 75
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 
 ## Categories with computer icons

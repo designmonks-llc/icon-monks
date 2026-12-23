@@ -83,7 +83,7 @@ url: https://www.iconmonks.co/topics/alert-icons/
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 * [notification icons](https://www.iconmonks.co/topics/notification-icons/) 26
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 * [pin icons](https://www.iconmonks.co/topics/pin-icons/) 74
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66

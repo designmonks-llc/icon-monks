@@ -147,7 +147,7 @@ url: https://www.iconmonks.co/topics/
 * [geometry icons](https://www.iconmonks.co/topics/geometry-icons/) 31
 * [gesture icons](https://www.iconmonks.co/topics/gesture-icons/) 28
 * [git icons](https://www.iconmonks.co/topics/git-icons/) 21
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [globe icons](https://www.iconmonks.co/topics/globe-icons/) 34
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 * [graph icons](https://www.iconmonks.co/topics/graph-icons/) 34

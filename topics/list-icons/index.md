@@ -75,7 +75,7 @@ url: https://www.iconmonks.co/topics/list-icons/
 * [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
 * [funnel icons](https://www.iconmonks.co/topics/funnel-icons/) 27
 * [gear icons](https://www.iconmonks.co/topics/gear-icons/) 75
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [grid icons](https://www.iconmonks.co/topics/grid-icons/) 35
 
 ## Categories with list icons

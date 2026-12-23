@@ -98,7 +98,7 @@ url: https://www.iconmonks.co/topics/shopping-icons/
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 * [percent icons](https://www.iconmonks.co/topics/percent-icons/) 22
 * [sale icons](https://www.iconmonks.co/topics/sale-icons/) 20

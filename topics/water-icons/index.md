@@ -77,7 +77,7 @@ url: https://www.iconmonks.co/topics/water-icons/
 
 * [drop icons](https://www.iconmonks.co/topics/drop-icons/) 34
 * [drink icons](https://www.iconmonks.co/topics/drink-icons/) 22
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [bottle icons](https://www.iconmonks.co/topics/bottle-icons/) 17
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [ball icons](https://www.iconmonks.co/topics/ball-icons/) 23

@@ -52,7 +52,7 @@ url: https://www.iconmonks.co/topics/window-icons/
 * [web icons](https://www.iconmonks.co/topics/web-icons/) 17
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [privacy icons](https://www.iconmonks.co/topics/privacy-icons/) 15
 * [send icons](https://www.iconmonks.co/topics/send-icons/) 62
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57

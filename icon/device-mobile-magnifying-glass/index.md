@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [mobile icons](https://www.iconmonks.co/topics/mobile-icons/) 52
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
 * [phone icons](https://www.iconmonks.co/topics/phone-icons/) 65
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

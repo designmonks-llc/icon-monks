@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [email icons](https://www.iconmonks.co/topics/email-icons/) 20
 * [envelope icons](https://www.iconmonks.co/topics/envelope-icons/) 44
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

@@ -109,7 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [bag icons](https://www.iconmonks.co/topics/bag-icons/) 29
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

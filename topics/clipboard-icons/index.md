@@ -60,7 +60,7 @@ url: https://www.iconmonks.co/topics/clipboard-icons/
 * [clock icons](https://www.iconmonks.co/topics/clock-icons/) 70
 * [data icons](https://www.iconmonks.co/topics/data-icons/) 25
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 
 ## Categories with clipboard icons
