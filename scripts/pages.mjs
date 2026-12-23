@@ -673,7 +673,7 @@ SOFTWARE.</code></pre>`,
       ...(g.steps ? [{ '@type': 'HowTo', name: g.h1, step: g.steps.map(([name, text]) => ({ '@type': 'HowToStep', name, text: /<a\s/i.test(text) ? text.replace(/<[^>]+>/g, '') : text })) }] : []),
       faq(g.faq)],
       body: (up) => `
-  ${g.steps ? `<h2>Steps</h2><ol class="steps">${g.steps.map(([name, text]) => `<li><b>${esc(name)}.</b> ${/<a\s/i.test(text) ? text : esc(text)}</li>`).join('')}</ol>` : ''}
+  ${g.steps && !g.hideSteps ? `<h2>Steps</h2><ol class="steps">${g.steps.map(([name, text]) => `<li><b>${esc(name)}.</b> ${/<a\s/i.test(text) ? text : esc(text)}</li>`).join('')}</ol>` : ''}
   ${g.sections(up).map(([h, html, id]) => `<h2${id ? ` id="${esc(id)}"` : ''}>${h}</h2>${html}`).join('\n  ')}
   <h2>Frequently asked questions</h2>
   <div class="faq">${g.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
@@ -1377,7 +1377,7 @@ const PLATFORMS = [
     compareLink: true,
     faq: [['Are the SVGs optimized?', 'Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.'],
       ['Can I change the color?', 'Inline SVGs use currentColor and follow your CSS color. For <img> tags, pick a color in the icon browser and download a recolored file.'],
-      ['Can I use them in Figma?', `Yes. Open the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>, or copy the SVG from the icon browser and paste it onto your canvas.`],
+      ['Can I use them in Figma?', `Yes. Open the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>, or copy the SVG from the icon browser and paste it onto your canvas. <a href="../guides/use-icons-in-figma/">How to use icons in Figma</a>.`],
       ['Are the SVG icons free for commercial use?', 'Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.']] },
   // Four bundled fonts in icon_monks 0.5.0. Duotone is SVG-only, so this page must not list it as a Flutter weight.
   { path: 'flutter-icons/', short: 'Flutter icons', pkg: 'icon_monks', lang: 'Dart', install: 'flutter pub add icon_monks',
@@ -1593,7 +1593,7 @@ table{border-collapse:collapse;width:100%;max-width:720px;background:var(--sheet
 .faq{display:grid;gap:8px;max-width:820px}.faq details{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:0 16px}.faq summary{cursor:pointer;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--saffron);font:500 20px/1 var(--mono)}.faq details[open] summary::after{content:"\\2212"}.faq summary h3{margin:0;font-size:15px}.faq details p{margin:0 0 16px;color:var(--muted)}
 .license{white-space:pre-wrap}
 .updated,.byline{font-size:13px;color:var(--muted);margin-top:40px}.updated a,.byline a{color:var(--saffron)}.byline{margin-top:24px}
-table.facts th{width:180px;font-weight:600;vertical-align:top}table.compare{max-width:960px;display:block;overflow-x:auto}table.compare th,table.compare td{vertical-align:top}.steps{max-width:72ch;padding-left:22px}.steps li{margin-bottom:8px}.card .card-h{font:600 16px var(--body);margin:0 0 6px}
+table.facts th{width:180px;font-weight:600;vertical-align:top}table.compare{max-width:960px;display:block;overflow-x:auto}table.compare th,table.compare td{vertical-align:top}.steps{max-width:72ch;padding-left:22px}.steps li{margin-bottom:8px}main ul{max-width:72ch;padding-left:22px}main li{margin-bottom:8px}.card .card-h{font:600 16px var(--body);margin:0 0 6px}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--saffron);outline-offset:2px}
 footer{border-top:1px solid var(--rule);padding-block:32px 40px;color:var(--muted);font-size:13px}.foot{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:24px}.foot h2{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.foot a{text-decoration:none}.foot a:hover{color:var(--ink);text-decoration:underline}.foot p{margin:0;max-width:46ch}
 .foot-base{margin:28px 0 0;padding-top:20px;border-top:1px solid var(--rule);max-width:none}.foot p a,.foot-base a{color:var(--ink)}.foot-base a{font-weight:500}
@@ -1749,27 +1749,48 @@ const FLATICON = { slug: 'flaticon', name: 'Flaticon', checked: '2026-12-23',
 // How-to articles. `published` is the first release date; dateModified follows each release.
 const GUIDES = [
   { path: 'guides/use-icons-in-figma/', short: 'Icons in Figma', published: '2026-10-28', icons: ['figma-logo', 'copy', 'download', 'palette'],
-    title: 'How to Use Free Icons in Figma, Sketch and Illustrator',
-    description: 'Open the free Icon Monks Figma library with 6,054 icons as components in five weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.',
-    h1: 'How to use Icon Monks icons in Figma',
-    lede: `The easiest way to use Icon Monks in Figma is the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>. It holds all 6,054 icons as components, and one Weight property switches each icon between light, regular, bold, fill and duotone.`,
+    title: 'Free Icons for Figma: Copy, Paste and Library | Icon Monks',
+    description: 'Free icons for Figma from Icon Monks. Open the Figma Community library with 6,054 icons in five weights, or copy any icon as SVG and paste it onto the canvas.',
+    h1: 'How to use free Icon Monks icons in Figma',
+    lede: `There are two free ways to use Icon Monks icons in Figma. Open the <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>, where all 6,054 icons are components with a Weight property for light, regular, bold, fill and duotone. Or copy any icon as SVG from <a href="https://www.iconmonks.co/">iconmonks.co</a> and paste it onto the canvas. Both give you editable vector shapes that you can resize and recolor. Icon Monks is MIT licensed, so no credit is needed.`,
+    hideSteps: true,
     steps: [
-      ['Open the library', 'Go to “70,000+ Free Icons - Icon Monks Open Source Icon Library” on Figma Community and press Open in Figma. Figma adds an editable copy to your account.'],
-      ['Insert an icon', 'Search the Assets panel by name or tag and drag the icon onto the canvas. Tags are built in, so searching for delete also finds trash.'],
-      ['Pick a weight', 'Select the icon and choose a Weight in the right panel. The size and color you set stay the same.'],
-      ['Set size and color', 'Resize with the Scale tool (K) and change the color under Selection colors.'],
+      ['Open the library', 'Go to "70,000+ Free Icons - Icon Monks Open Source Icon Library" on Figma Community and press Open in Figma. Figma adds an editable copy to your account.'],
+      ['Insert an icon from Assets', 'Search the Assets panel by name or tag and drag the icon onto the canvas. Tags are built in, so searching for delete also finds trash.'],
+      ['Switch weights with variants', 'Each icon is a component set. Select the icon and choose light, regular, bold, fill or duotone under Weight in the right panel. Size and color stay the same.'],
+      ['Use the icons in your other files', 'Publish your copy as a team library if your Figma plan includes libraries, then turn it on from the Assets panel. Without libraries, copy an icon from your copy of the file and paste it where you need it.'],
+      ['Copy and paste a single SVG', 'Open the icon browser and find the icon. Pick a weight, size and color. Press Copy SVG. Click the Figma canvas and paste with Cmd+V or Ctrl+V. The icon arrives as an editable vector layer. If paste does nothing, download the SVG file and drag it onto the canvas.'],
+      ['Download SVG files and drag them in', 'In the detail panel download the icon as SVG or PDF and drag it onto the canvas. SVG and PDF stay sharp at any size. PNG and WebP exports go up to 1024 px for slides and documents.'],
     ],
     sections: (up) => [
-      ['Use the icons in your other files', '<p>To reach the icons from every file, publish your copy as a team library if your Figma plan includes libraries, then turn it on from the Assets panel. Without libraries, copy an icon from your copy of the file and paste it where you need it.</p>'],
-      ['Paste a single icon as SVG', `<p>Need just one icon? Find it in the <a href="${up}">icon browser</a>, pick a weight, size and color, press Copy SVG and paste it onto the Figma canvas. It arrives as an editable vector layer.</p>`],
-      ['Download instead of copying', `<p>Prefer files? In the detail panel download the icon as SVG or PDF and drag it onto the canvas. SVG and PDF stay sharp at any size; PNG and WebP exports go up to 1024 px for slides and documents. Each icon page, like the <a href="${up}icon/house/">house icon</a>, also links the SVG for every weight.</p>`],
+      ['Three ways to get Icon Monks icons into Figma', '<table><tr><th>Way</th><th>Best for</th><th>What you get</th></tr>'
+        + '<tr><td>Figma Community library</td><td>Using many icons across files</td><td>Components with a Weight property</td></tr>'
+        + '<tr><td>Copy SVG and paste</td><td>One or a few icons, fast</td><td>An editable vector layer</td></tr>'
+        + '<tr><td>Download SVG and drag</td><td>Offline files or a set of files</td><td>SVG files you can keep in the repo</td></tr></table>'
+        + '<p>A public Figma plugin is in review. See the <a href="#plugin-status">plugin status section</a> below.</p>'],
+      ['Use the Figma Community library', `<h3 class="sub">Open the library</h3><p>Go to "70,000+ Free Icons - Icon Monks Open Source Icon Library" on Figma Community and press Open in Figma. Figma adds an editable copy to your account.</p>`
+        + `<h3 class="sub">Insert an icon from Assets</h3><p>Search the Assets panel by name or tag and drag the icon onto the canvas. Tags are built in, so searching for delete also finds trash.</p>`
+        + `<h3 class="sub">Switch weights with variants</h3><p>Each icon is a component set. Select the icon and choose light, regular, bold, fill or duotone under Weight in the right panel. Size and color stay the same. See <a href="${up}guides/choose-icon-weight/">how to choose an icon weight</a>.</p>`
+        + `<h3 class="sub">Use the icons in your other files</h3><p>Publish your copy as a team library if your Figma plan includes libraries, then turn it on from the Assets panel. Without libraries, copy an icon from your copy of the file and paste it where you need it.</p>`],
+      ['Copy and paste a single SVG', `<ol class="steps"><li>Open the <a href="https://www.iconmonks.co/">icon browser</a> and find the icon.</li><li>Pick a weight, size and color.</li><li>Press Copy SVG.</li><li>Click the Figma canvas and paste with Cmd+V or Ctrl+V. The icon arrives as an editable vector layer.</li><li>If paste does nothing, download the SVG file and drag it onto the canvas.</li></ol>`],
+      ['Download SVG files and drag them in', `<p>In the detail panel download the icon as SVG or PDF and drag it onto the canvas. SVG and PDF stay sharp at any size. PNG and WebP exports go up to 1024 px for slides and documents. Each icon page, like the <a href="https://www.iconmonks.co/icon/house/">house icon</a>, links the SVG for every weight.</p>`],
+      ['Filled shapes, strokes and flattening', '<ul><li>Every Icon Monks icon is a filled shape on a 256 by 256 viewBox, drawn with no strokes.</li><li>Because there are no strokes, you do not need Outline stroke or Flatten to recolor the icon. Select it and change the fill.</li><li>The stroke weight look is built into each weight, so resizing with the Scale tool (K) keeps the proportions.</li><li>If you later add your own stroke to an icon, Outline stroke turns that stroke into a filled shape.</li></ul>'],
+      ['Change color and bind variables', `<ul><li>Select the icon and change its color under Selection colors.</li><li>To recolor many icons at once, select them all and change Selection colors once.</li><li>Apply a color style or a color variable so instances follow your theme.</li><li>Duotone icons have a second layer at 20% opacity. Keep both layers when you recolor, so the lighter shape stays lighter.</li></ul><p>See <a href="${up}guides/change-icon-color-and-size/">how to change icon color and size</a>.</p>`],
+      ['Build your own components and variants', '<ul><li>Make a component from an icon you pasted, so copies stay linked.</li><li>If you paste several weights of one icon, you can combine them into a component set with your own Weight property.</li><li>The Community library already ships this setup, so most teams can skip this step.</li></ul>'],
+      ['Import many SVGs at once from GitHub or npm', `<ol class="steps"><li>Get the files from the <a href="https://github.com/designmonks-llc/icon-monks">Icon Monks GitHub repo</a> in the <code>svg/</code> folders, or install <code>@icon-monks/core</code> from npm, where the files are in <code>assets/bold</code>, <code>assets/duotone</code>, <code>assets/fill</code>, <code>assets/light</code> and <code>assets/regular</code>. See <a href="${up}svg-icons/">SVG icons</a>.</li><li>Pick one weight folder, or several.</li><li>Drag the SVG files onto the Figma canvas. Figma places each file as a vector layer.</li><li>Rename and group the layers, then make components if you want to reuse them.</li></ol><p>6,054 icons in five weights make 30,270 SVG files, so importing one weight at a time keeps the file lighter.</p>`],
+      ['Figma plugin and Community file status', '<p>Icon Monks is on Figma Community as a free library file. A Figma plugin is in review and will be linked here once it is public.</p>', 'plugin-status'],
       ['Sketch, Illustrator and Framer', '<p>The same SVG works everywhere: paste it into Sketch or Framer, or open the SVG or PDF file in Illustrator. Because every icon is one flat path with no strokes, it does not need outlining or flattening, and it looks exactly like the coded version your developers ship.</p>'],
       ['Keep design and code in sync', `<p>Use the same icon name in design and code. The <code>house</code> component in Figma is <code>&lt;House /&gt;</code> in React, <code>IconMonks.house</code> in Flutter and <code>.house</code> in SwiftUI, so handoff needs no lookup table. See <a href="${up}getting-started/">Get started</a> for each platform.</p>`],
     ],
     faq: [
-      ['Is there a Figma library for Icon Monks?', `Yes. <a href="${FIGMA_URL}">70,000+ Free Icons - Icon Monks Open Source Icon Library</a> is free on Figma Community. The file has 6,054 icons in five weights, 30,270 components in total. There is no separate plugin to install.`],
-      ['Can I change the color in Figma?', 'Yes. Select the icon and change its color under Selection colors. Icons are filled shapes, not strokes, so they recolor like any other vector layer.'],
-      ['Do I need to credit Icon Monks in my designs?', 'No. The MIT license lets you use the icons in client and commercial work with no credit needed in your interface.'],
+      ['Is there a free icon library for Figma from Icon Monks?', 'Yes. 70,000+ Free Icons - Icon Monks Open Source Icon Library is free on Figma Community. It has 6,054 icons in five weights: light, regular, bold, fill and duotone.'],
+      ['Is there an Icon Monks plugin for Figma?', 'Not publicly yet. The plugin is in review on Figma Community. Until it is public, use the Community library file or copy any icon as SVG from iconmonks.co.'],
+      ['Where do I find icons in Figma?', 'Open the Assets panel and search your copy of the Icon Monks library by name or tag. For a single icon, copy the SVG from iconmonks.co and paste it onto the canvas.'],
+      ['How do I import an SVG icon into Figma?', 'Copy the SVG from the icon browser and paste it onto the canvas, or download the SVG file and drag it in. It becomes an editable vector layer.'],
+      ['How do I change the color of an icon in Figma?', 'Select the icon and change its color under Selection colors. The icons are filled shapes, so they recolor like any other vector layer. For many icons, select them all and change the color once.'],
+      ['Do Icon Monks icons need Outline stroke in Figma?', 'No. They are filled shapes with no strokes, so they recolor and resize without outlining.'],
+      ['How do I switch an icon between weights in Figma?', 'Select the icon from the Community library and choose light, regular, bold, fill or duotone under Weight in the right panel.'],
+      ['Can I use the icons in client and commercial work without credit?', 'Yes. The MIT license lets you use the icons in client and commercial work with no credit needed in your interface.'],
     ] },
   { path: 'guides/change-icon-color-and-size/', short: 'Color and size', published: '2026-10-28', icons: ['palette', 'arrows-out', 'paint-brush', 'sliders-horizontal'],
     title: 'How to Change Icon Color and Size (React, Flutter, iOS)',

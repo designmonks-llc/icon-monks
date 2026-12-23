@@ -13,9 +13,9 @@ Short, practical answers to the questions designers and developers ask most abou
 
 [](https://www.iconmonks.co/guides/use-icons-in-figma/): 
 
-## How to use Icon Monks icons in Figma
+## How to use free Icon Monks icons in Figma
 
- Open the free Icon Monks Figma library with 6,054 icons as components in five weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.
+ Free icons for Figma from Icon Monks. Open the Figma Community library with 6,054 icons in five weights, or copy any icon as SVG and paste it onto the canvas.
 
 [](https://www.iconmonks.co/guides/change-icon-color-and-size/): 
 

@@ -101,7 +101,7 @@ Inline SVGs use currentColor and follow your CSS color. For tags, pick a color i
 
 ### Can I use them in Figma?
 
-Yes. Open the free [Icon Monks library on Figma Community](https://www.figma.com/community/file/1717134015882302138), or copy the SVG from the icon browser and paste it onto your canvas.
+Yes. Open the free [Icon Monks library on Figma Community](https://www.figma.com/community/file/1717134015882302138), or copy the SVG from the icon browser and paste it onto your canvas. [How to use icons in Figma](https://www.iconmonks.co/guides/use-icons-in-figma/).
 
 ### Are the SVG icons free for commercial use?
 

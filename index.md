@@ -56,7 +56,7 @@ Search and download every icon in the icon browser at `https://www.iconmonks.co/
 
 ## Guides
 
-- [How to use Icon Monks icons in Figma](https://www.iconmonks.co/guides/use-icons-in-figma/): Open the free Icon Monks Figma library with 6,054 icons as components in five weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.
+- [How to use free Icon Monks icons in Figma](https://www.iconmonks.co/guides/use-icons-in-figma/): Free icons for Figma from Icon Monks. Open the Figma Community library with 6,054 icons in five weights, or copy any icon as SVG and paste it onto the canvas.
 - [How to change icon color and size](https://www.iconmonks.co/guides/change-icon-color-and-size/): Change the color and size of Icon Monks icons in React, Vue, web components, CSS icon fonts, inline SVG, Flutter, SwiftUI and Jetpack Compose, with code for each.
 - [SVG icons vs icon fonts: which should you use?](https://www.iconmonks.co/guides/svg-vs-icon-font/): SVG icons and icon fonts compared on color, duotone, accessibility, performance and setup, with a clear recommendation for each kind of project.
 - [How to choose an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/): Which icon weight to use where: stroke widths, best sizes and typical uses for light, regular, bold, fill and duotone icons, with examples.
