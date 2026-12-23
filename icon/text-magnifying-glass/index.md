@@ -109,7 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the text magnifying glass icon
 
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

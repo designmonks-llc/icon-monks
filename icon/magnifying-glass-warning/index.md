@@ -113,7 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 * [warning icons](https://www.iconmonks.co/topics/warning-icons/) 72
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

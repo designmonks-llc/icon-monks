@@ -75,7 +75,7 @@ url: https://www.iconmonks.co/topics/schedule-icons/
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 * [event icons](https://www.iconmonks.co/topics/event-icons/) 14
 * [gear icons](https://www.iconmonks.co/topics/gear-icons/) 75
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Categories with schedule icons
 

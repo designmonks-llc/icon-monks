@@ -1,6 +1,6 @@
 ---
-title: "82 Free Glass Icons: SVG, PNG, React & Flutter | Icon Monks"
-description: "82 free glass icons in six weights, including glass, wine and juice. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Glass Icons: 87 Free SVG Icons & Glassmorphism | Icon Monks"
+description: "87 free glass icons in six weights, from drinking glasses and wine to magnifying glasses. Download SVG or PNG, or make glassmorphism icons with the CSS recipe."
 url: https://www.iconmonks.co/topics/glass-icons/
 ---
 
@@ -10,25 +10,30 @@ url: https://www.iconmonks.co/topics/glass-icons/
 
 # Glass icons
 
-Glass icons come in two senses, and this page covers both. Glassware icons show drinking glasses, tumblers, wine, beer and cocktail glasses for menus, hydration trackers and event apps. Glass-style icons, the frosted look of glassmorphism and Apple's Liquid Glass, are made by placing a fill or duotone icon on a translucent, blurred surface; the CSS below turns any icon here into a glass icon. 82 free glass icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the interface (26) and food (10) sets, starting with glass, wine and juice.
+Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile. This page lists 87 free glass icons, each in six weights, with a CSS recipe that turns any of them into a glassmorphism icon.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=glass) Switch weights, change color and download PNG, WebP or PDF.
 
 * [glass](https://www.iconmonks.co/icon/glass/)
+* [glass-water](https://www.iconmonks.co/icon/glass-water/)
+* [glass-half](https://www.iconmonks.co/icon/glass-half/)
+* [glass-tea](https://www.iconmonks.co/icon/glass-tea/)
+* [glass-slash](https://www.iconmonks.co/icon/glass-slash/)
 * [wine](https://www.iconmonks.co/icon/wine/)
-* [juice](https://www.iconmonks.co/icon/juice/)
-* [beaker](https://www.iconmonks.co/icon/beaker/)
-* [window](https://www.iconmonks.co/icon/window/)
 * [gin-glass](https://www.iconmonks.co/icon/gin-glass/)
 * [pint-glass](https://www.iconmonks.co/icon/pint-glass/)
-* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
-* [text-magnifying-glass](https://www.iconmonks.co/icon/text-magnifying-glass/)
-* [glass-tea](https://www.iconmonks.co/icon/glass-tea/)
-* [glass-half](https://www.iconmonks.co/icon/glass-half/)
-* [glass-slash](https://www.iconmonks.co/icon/glass-slash/)
-* [glass-water](https://www.iconmonks.co/icon/glass-water/)
+* [juice](https://www.iconmonks.co/icon/juice/)
+* [champagne](https://www.iconmonks.co/icon/champagne/)
+* [cheers](https://www.iconmonks.co/icon/cheers/)
+* [martini](https://www.iconmonks.co/icon/martini/)
+* [goblet](https://www.iconmonks.co/icon/goblet/)
+* [brandy](https://www.iconmonks.co/icon/brandy/)
+* [beaker](https://www.iconmonks.co/icon/beaker/)
 * [glass-broken](https://www.iconmonks.co/icon/glass-broken/)
 * [glass-fragile](https://www.iconmonks.co/icon/glass-fragile/)
+* [window](https://www.iconmonks.co/icon/window/)
+* [magnifying-glass](https://www.iconmonks.co/icon/magnifying-glass/)
+* [text-magnifying-glass](https://www.iconmonks.co/icon/text-magnifying-glass/)
 * [magnifying-glass-x](https://www.iconmonks.co/icon/magnifying-glass-x/)
 * [eye-magnifying-glass](https://www.iconmonks.co/icon/eye-magnifying-glass/)
 * [magnifying-glass-eye](https://www.iconmonks.co/icon/magnifying-glass-eye/)
@@ -97,9 +102,31 @@ Glass icons come in two senses, and this page covers both. Glassware icons show 
 * [magnifying-glass-currency-dollar](https://www.iconmonks.co/icon/magnifying-glass-currency-dollar/)
 * [navigation-arrow-magnifying-glass](https://www.iconmonks.co/icon/navigation-arrow-magnifying-glass/)
 
+## Glassware icons
+
+Glassware icons draw drinking glasses, wine glasses and other glass objects. Use them on restaurant menus, bar sites, drink delivery apps and hydration trackers. This page lists 87 glass icons, with the glassware and glass object icons first in the grid.
+
+### Drinking glasses and tumblers
+
+Everyday drink screens use a tumbler or a water glass. Pair [glass](https://www.iconmonks.co/icon/glass/), [glass-water](https://www.iconmonks.co/icon/glass-water/), [glass-half](https://www.iconmonks.co/icon/glass-half/), [glass-tea](https://www.iconmonks.co/icon/glass-tea/), [glass-slash](https://www.iconmonks.co/icon/glass-slash/) on menus, water logs and empty states.
+
+### Wine, beer and cocktails
+
+Bar and event screens need stemware and toast marks. Use [wine](https://www.iconmonks.co/icon/wine/), [gin-glass](https://www.iconmonks.co/icon/gin-glass/), [pint-glass](https://www.iconmonks.co/icon/pint-glass/), [juice](https://www.iconmonks.co/icon/juice/), [champagne](https://www.iconmonks.co/icon/champagne/), [cheers](https://www.iconmonks.co/icon/cheers/), [martini](https://www.iconmonks.co/icon/martini/), [goblet](https://www.iconmonks.co/icon/goblet/), [brandy](https://www.iconmonks.co/icon/brandy/) for drink lists, happy hour cards and celebration screens.
+
+### Lab glass, packaging and windows
+
+Science, shipping and home screens use other glass objects. Use [beaker](https://www.iconmonks.co/icon/beaker/), [glass-broken](https://www.iconmonks.co/icon/glass-broken/), [glass-fragile](https://www.iconmonks.co/icon/glass-fragile/), [window](https://www.iconmonks.co/icon/window/) for lab tools, fragile labels and window controls.
+
+See [drink icons](https://www.iconmonks.co/topics/drink-icons/) and [water icons](https://www.iconmonks.co/topics/water-icons/) for nearby sets. Food icons live in the [food](https://www.iconmonks.co/categories/food/) category, and packaging marks such as glass-broken sit with [objects icons](https://www.iconmonks.co/categories/objects/).
+
+## Magnifying glass icons for search
+
+69 of the 87 icons on this page are magnifying glass icons for search, find and inspect actions. They stay here because their names include glass. For a search-focused set, open [search icons](https://www.iconmonks.co/topics/search-icons/).
+
 ## At a glance
 
-| Icons in this set | 82 glass icons, from 6,054 in Icon Monks                                                      |
+| Icons in this set | 87 glass icons, from 6,054 in Icon Monks                                                      |
 | ----------------- | --------------------------------------------------------------------------------------------- |
 | Weights           | Thin, light, regular, bold, fill and duotone                                                  |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages |
@@ -107,9 +134,13 @@ Glass icons come in two senses, and this page covers both. Glassware icons show 
 | Install (React)   | npm i @icon-monks/react, then import { Glass } from '@icon-monks/react'                       |
 | Version           | 0.4.3, released 2026-11-03                                                                    |
 
-## Make a glass (glassmorphism) icon with CSS
+## Make a glassmorphism icon with CSS
 
-Put any icon on a translucent, blurred tile. The fill and duotone weights read best on glass.
+Put any icon on a translucent, blurred tile. The fill and duotone weights read best on glass. This page lists 87 glass icons, and the same recipe works for every other Icon Monks icon.
+
+### The CSS recipe
+
+The tile uses a semi-transparent white fill, a thin light border and a blurred, saturated backdrop. Add the -webkit- prefix before backdrop-filter so older Safari can paint the frost. Review contrast on your own background before you ship.
 
 ```
 .glass-icon {
@@ -117,15 +148,101 @@ Put any icon on a translucent, blurred tile. The fill and duotone weights read b
   width: 64px; height: 64px; border-radius: 18px;
   background: rgb(255 255 255 / .18);
   border: 1px solid rgb(255 255 255 / .35);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
   backdrop-filter: blur(16px) saturate(160%);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / .5), 0 8px 24px rgb(0 0 0 / .15);
   color: #fff;
 }
 ```
 
+### Live examples
+
+These tiles use the recipe above. The colorful background makes the blur visible. Fill and duotone icons stay readable on the frosted surface.
+
+glass-water, fill
+
+wine, fill
+
+champagne, fill
+
+magnifying-glass, fill
+
+glass-water, duotone
+
+wine, duotone
+
+The same glass-water tile in thin, regular, fill and duotone. Thin and regular stay quieter. Fill and duotone hold up on the frost.
+
+thin
+
+regular
+
+fill
+
+duotone
+
+### HTML
+
+Keep the icon inside a span with the glass-icon class. An img file draws in its own document, so use inline SVG or a component when the icon needs to follow the tile color.
+
 ```
 <span class="glass-icon"><img src="https://www.iconmonks.co/svg/fill/glass-water-fill.svg" width="32" alt=""></span>
 ```
+
+### React
+
+Import the icon from [@icon-monks/react](https://www.iconmonks.co/react-icons/) and place it inside the same tile. The fill weight is set with the weight prop.
+
+```
+import { GlassWater } from '@icon-monks/react';
+
+<span className="glass-icon"><GlassWater size={32} weight="fill" /></span>
+```
+
+### Tailwind CSS
+
+A wrapper can match the recipe with Tailwind utilities. Size the React icon with className, leave out the color prop, and set weight to fill, as in the [Tailwind CSS icons guide](https://www.iconmonks.co/guides/tailwind-css-icons/). backdrop-blur-lg is 16px. backdrop-saturate-150 is 150%, close to the 160% in the CSS recipe.
+
+```
+<span className="grid size-16 place-items-center rounded-[18px] border border-white/35 bg-white/[.18] text-white shadow-lg backdrop-blur-lg backdrop-saturate-150">
+  <GlassWater className="size-8" weight="fill" />
+</span>
+```
+
+### Which weight to use on glass
+
+Use fill or duotone on a frosted tile. Keep thin and light for flat surfaces. Duotone adds a 20% tint behind the outline. Stroke widths and typical sizes for every weight are in the guide to [choosing an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/). Icon Monks weights are thin, light, regular, bold, fill and duotone.
+
+backdrop-filter works in current Chrome, Edge, Firefox and Safari. Check the icon against the blurred background, because a light frost over a pale photo can hide a white glyph.
+
+## Where to use glass icons
+
+Pick glassware icons when the screen is about a drink or a glass object. Pick a magnifying glass when the screen is about search. Use the frosted tile when the interface itself uses glassmorphism cards.
+
+### Menus, bars and drink delivery
+
+Menus and bar sites use wine, champagne, martini, gin-glass, pint-glass and cheers next to dish names and prices. Drink delivery apps can mark a cocktail, a toast or a glass of juice with the same weight as the rest of the cart.
+
+### Hydration and health trackers
+
+Water logs use glass, glass-water and glass-half to show a serving, a full glass or a half glass. Pair them with the water icons when the tracker also counts bottles and drops.
+
+### Search bars and filters
+
+Search fields, filter drawers and find-in-page tools use magnifying-glass and its variants. Keep those icons in regular or bold at 16 to 24 px so the handle and lens stay clear.
+
+### Frosted dashboards, media players and landing page cards
+
+Dashboards, media players and landing pages that use translucent cards can place any Icon Monks icon on a glass tile. Fill and duotone keep the glyph readable after the background blur.
+
+| Screen                             | Suggested icons                                                | Weight          |
+| ---------------------------------- | -------------------------------------------------------------- | --------------- |
+| Menus, bars and drink delivery     | wine, champagne, martini, gin-glass, pint-glass, cheers        | regular or fill |
+| Hydration and health trackers      | glass, glass-water, glass-half, glass-tea                      | regular or fill |
+| Search bars and filters            | magnifying-glass, magnifying-glass-plus, text-magnifying-glass | regular or bold |
+| Frosted dashboards and media cards | glass-water, wine, champagne, magnifying-glass                 | fill or duotone |
+
+Download SVG files from the [SVG icons](https://www.iconmonks.co/svg-icons/) page. Open [glass-water](https://www.iconmonks.co/icon/glass-water/), [champagne](https://www.iconmonks.co/icon/champagne/), [cheers](https://www.iconmonks.co/icon/cheers/), [martini](https://www.iconmonks.co/icon/martini/), [goblet](https://www.iconmonks.co/icon/goblet/) and [brandy](https://www.iconmonks.co/icon/brandy/) for per-icon downloads and platform snippets.
 
 ## Related topics
 
@@ -145,7 +262,7 @@ Put any icon on a translucent, blurred tile. The fill and duotone weights read b
 ## Categories with glass icons
 
 * [Interface icons 26](https://www.iconmonks.co/categories/interface/)
-* [Food icons 10](https://www.iconmonks.co/categories/food/)
+* [Food icons 15](https://www.iconmonks.co/categories/food/)
 * [Devices icons 6](https://www.iconmonks.co/categories/devices/)
 * [Commerce icons 6](https://www.iconmonks.co/categories/commerce/)
 * [Communication icons 4](https://www.iconmonks.co/categories/communication/)
@@ -153,9 +270,9 @@ Put any icon on a translucent, blurred tile. The fill and duotone weights read b
 * [Development icons 3](https://www.iconmonks.co/categories/development/)
 * [Media icons 3](https://www.iconmonks.co/categories/media/)
 * [Science icons 2](https://www.iconmonks.co/categories/science/)
+* [Objects icons 2](https://www.iconmonks.co/categories/objects/)
 * [Home icons 2](https://www.iconmonks.co/categories/home/)
 * [Editor icons 2](https://www.iconmonks.co/categories/editor/)
-* [Objects icons 2](https://www.iconmonks.co/categories/objects/)
 * [Files icons 2](https://www.iconmonks.co/categories/files/)
 * [Security icons 2](https://www.iconmonks.co/categories/security/)
 * [Time icons 2](https://www.iconmonks.co/categories/time/)
@@ -169,11 +286,23 @@ Put any icon on a translucent, blurred tile. The fill and duotone weights read b
 
 ### How do I make liquid glass or glassmorphism icons?
 
-Place a fill or duotone icon on a tile with a semi-transparent background, a thin light border and backdrop-filter: blur(). The CSS on this page does it for any Icon Monks icon.
+Place a fill or duotone icon on a tile with a semi-transparent white background, a thin light border and backdrop-filter: blur(16px) saturate(160%). The CSS recipe on this page does it for any Icon Monks icon.
+
+### What is the difference between glassware icons and glassmorphism icons?
+
+Glassware icons draw drinking glasses, wine glasses and other glass objects for menus, bars and drink apps. Glassmorphism icons are any Icon Monks icon placed on a frosted, translucent tile with a blurred background. This page covers both meanings.
+
+### Which icon weight works best on a glass tile?
+
+Fill and duotone work best on a frosted tile, because the solid or tinted shapes stay visible through the blur. Thin and light suit flat surfaces. Check that the icon still has enough contrast against the blurred background.
+
+### Does this page include magnifying glass icons?
+
+Yes. 69 of the 87 icons on this page are magnifying glass icons for search. They stay on this page because their names include glass. The search icons topic groups search marks on their own.
 
 ### Are these glass icons free?
 
-Yes. All 82 glass icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.
+Yes. All 87 glass icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.
 
 ### Can I download the glass icons as SVG and PNG?
 

@@ -55,7 +55,7 @@ url: https://www.iconmonks.co/topics/email-icons/
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 * [crypto icons](https://www.iconmonks.co/topics/crypto-icons/) 41
 * [folder icons](https://www.iconmonks.co/topics/folder-icons/) 46
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 * [lightning icons](https://www.iconmonks.co/topics/lightning-icons/) 51
 * [magic icons](https://www.iconmonks.co/topics/magic-icons/) 26

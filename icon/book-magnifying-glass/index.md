@@ -112,7 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the book magnifying glass icon
 
 * [book icons](https://www.iconmonks.co/topics/book-icons/) 29
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

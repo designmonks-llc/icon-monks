@@ -71,7 +71,7 @@ url: https://www.iconmonks.co/topics/card-icons/
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65
 * [exchange icons](https://www.iconmonks.co/topics/exchange-icons/) 23
 * [finance icons](https://www.iconmonks.co/topics/finance-icons/) 26
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Categories with card icons
 

@@ -112,7 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [schedule icons](https://www.iconmonks.co/topics/schedule-icons/) 37
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

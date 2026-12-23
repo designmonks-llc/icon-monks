@@ -113,7 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [drink icons](https://www.iconmonks.co/topics/drink-icons/) 22
 * [water icons](https://www.iconmonks.co/topics/water-icons/) 48
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags
 

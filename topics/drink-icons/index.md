@@ -49,7 +49,7 @@ url: https://www.iconmonks.co/topics/drink-icons/
 
 ## Related topics
 
-* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 82
+* [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 * [bottle icons](https://www.iconmonks.co/topics/bottle-icons/) 17
 * [water icons](https://www.iconmonks.co/topics/water-icons/) 48
 * [baby icons](https://www.iconmonks.co/topics/baby-icons/) 20
