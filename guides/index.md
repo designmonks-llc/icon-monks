@@ -63,6 +63,6 @@ Short, practical answers to the questions designers and developers ask most abou
 
 ## Use Icon Monks from AI coding tools with the MCP server
 
- Add the free Icon Monks MCP server to Claude, Cursor or VS Code so your AI assistant can search 6,054 icons and insert SVG or React, Vue, Flutter, SwiftUI and Compose code.
+ Add the free Icon Monks MCP server to Claude, Cursor or VS Code. Your AI assistant can search 6,054 icons and insert SVG or code for React, Vue and Flutter.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

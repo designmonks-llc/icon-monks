@@ -62,6 +62,10 @@ Decorative icons should be hidden from screen readers with `aria-hidden="true"`.
 
 A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.
 
+## Use icons from an AI coding tool
+
+The [Icon Monks MCP server](https://www.iconmonks.co/guides/icon-mcp-server/) can search the library and return SVG for a named icon, weight, size and color. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.
+
 ## Popular icons
 
 * [house](https://www.iconmonks.co/icon/house/)

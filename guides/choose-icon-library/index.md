@@ -26,7 +26,7 @@ Pick the library whose license, coverage and packages fit your product, then sti
 
 ## Match the library to your stack
 
-For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names.
+For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names. If you pick icons with an AI coding tool, the [Icon Monks MCP server](https://www.iconmonks.co/guides/icon-mcp-server/) lets Claude, Cursor or VS Code search real names and insert SVG or code.
 
 ## Where Icon Monks is not the best fit
 
