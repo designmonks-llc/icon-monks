@@ -723,7 +723,7 @@ SOFTWARE.</code></pre>`,
       [`Is Icon Monks a free alternative to ${c.name}?`, `Yes. Icon Monks is free and open source under the MIT license, with ${unique} icons in five weights and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose. You can use it in commercial work without credit.`],
       [`How many icons does ${c.name} have compared with Icon Monks?`, `${c.name} has ${n(c.icons)} icons (${n(c.files)} SVG files, counted in ${c.pkg} on npm on ${longDate(COMPARE_CHECKED)}). Icon Monks has ${unique} icons, or ${files} SVG files across five weights.`],
       [`Which weights or styles does ${c.name} offer compared with Icon Monks?`, `${c.name} offers ${c.styles.charAt(0).toLowerCase() + c.styles.slice(1)}. Icon Monks draws every icon in five weights: light, regular, bold, fill and duotone.`],
-      [`Which platforms does ${c.name} support compared with Icon Monks?`, `${c.name} lists official packages for ${listAnd(c.packages)}. Icon Monks ships React, Vue, Web Components, an icon font, Flutter, SwiftUI and Jetpack Compose.`],
+      [`Which platforms does ${c.name} support compared with Icon Monks?`, `${c.name} lists official packages for ${listAnd(c.packages)}.${c.packageNote ? ` ${c.packageNote}` : ''} Icon Monks ships React, Vue, Web Components, an icon font, Flutter, SwiftUI and Jetpack Compose.`],
       [`How do I switch from ${c.name} to Icon Monks?`, `Install the Icon Monks package for your platform, then replace icons screen by screen. Search by concept, because names differ between sets. This page shows React, HTML, Flutter, SwiftUI and Jetpack Compose snippets for the house icon.`],
       [`Can I use Icon Monks and ${c.name} together?`, `You can, since both are free to use, but mixed sets rarely match in stroke and corner style. Icon Monks is large enough that most products can use it alone.`],
     ];
@@ -748,7 +748,7 @@ SOFTWARE.</code></pre>`,
   ${row('License', US.license, esc(c.license))}
   ${row('Official packages', US.packages.join(', '), esc(c.packages.join(', ')))}
   </tbody></table>
-  <p class="hint">${esc(c.name)} figures were counted in ${esc(c.pkg)} on npm on ${longDate(COMPARE_CHECKED)}. Icon Monks figures are from version ${version}.</p>
+  <p class="hint">${esc(c.name)} figures were counted in ${esc(c.pkg)} on npm on ${longDate(COMPARE_CHECKED)}. Icon Monks figures are from version ${version}.${c.packageNote ? ` ${esc(c.packageNote)}` : ''}</p>
   <h2>When ${esc(c.name)} is the better pick</h2>
   <p>${esc(c.them)}</p>
   <h2>When Icon Monks is the better pick</h2>
@@ -1669,6 +1669,7 @@ const COMPARE = [
     description: 'Looking for a Phosphor alternative? Compare Icon Monks and Phosphor on icon count, weights, license and React, Flutter, SwiftUI and Compose support.',
     styles: 'Outline weights plus fill and duotone, with 1,512 icons in each style',
     packages: ['React', 'Vue', 'Web Components', 'Flutter', 'Swift'],
+    packageNote: 'React Native support is available as a community project.',
     them: 'You already use Phosphor across a product and its 1,512 icons cover what you need. Staying put is reasonable when the current screens are consistent and a migration would touch a large codebase for little gain.',
     us: `Both come in outline, fill and duotone weights. Icon Monks has ${'{u}'} icons, about four times as many, so screens rarely need a second icon set to fill gaps. Native Flutter, SwiftUI and Jetpack Compose packages ship with the same names.`,
     answer: `Pick Icon Monks when you need a larger set with matching weights and native packages for Flutter, SwiftUI and Jetpack Compose. Icon Monks has {u} icons in five weights under MIT. Phosphor has {n} icons with outline, fill and duotone styles. Pick Phosphor when you already use it across a product and 1,512 icons cover what you need.` },

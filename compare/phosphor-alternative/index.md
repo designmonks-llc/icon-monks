@@ -22,7 +22,7 @@ Pick Icon Monks when you need a larger set with matching weights and native pack
 | License           | MIT, no attribution needed                                                           | MIT                                                                   |
 | Official packages | React, Vue, Web Components, Icon font, Flutter, SwiftUI, Jetpack Compose and Android | React, Vue, Web Components, Flutter, Swift                            |
 
-Phosphor figures were counted in @phosphor-icons/core 2.1.1 on npm on 23 December 2026\. Icon Monks figures are from version 0.5.0.
+Phosphor figures were counted in @phosphor-icons/core 2.1.1 on npm on 23 December 2026\. Icon Monks figures are from version 0.5.0\. React Native support is available as a community project.
 
 ## When Phosphor is the better pick
 
@@ -93,7 +93,7 @@ Phosphor offers outline weights plus fill and duotone, with 1,512 icons in each 
 
 ### Which platforms does Phosphor support compared with Icon Monks?
 
-Phosphor lists official packages for React, Vue, Web Components, Flutter and Swift. Icon Monks ships React, Vue, Web Components, an icon font, Flutter, SwiftUI and Jetpack Compose.
+Phosphor lists official packages for React, Vue, Web Components, Flutter and Swift. React Native support is available as a community project. Icon Monks ships React, Vue, Web Components, an icon font, Flutter, SwiftUI and Jetpack Compose.
 
 ### How do I switch from Phosphor to Icon Monks?
 
