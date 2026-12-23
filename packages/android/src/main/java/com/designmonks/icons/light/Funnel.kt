@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.Funnel: ImageVector
-    get() = cache ?: iconMonksVector("FunnelLight", "M26.71 37.16A6 6 0 0 0 27.36 43.8L98 130.14V216A6 6 0 0 0 106.68 221.37L154.68 197.37A6 6 0 0 0 158 192V130.14L228.64 43.8A6 6 0 0 0 224 34H32A6 6 0 0 0 26.71 37.16ZM146 128V188.29L110 206.29V128A6 6 0 0 0 108.64 124.2L44.66 46H211.34L147.36 124.2A6 6 0 0 0 146 128Z").also { cache = it }
+    get() = cache ?: iconMonksVector("FunnelLight", "M28.48 38.11A4 4 0 0 0 28.9 42.53L100 129.43V216A4 4 0 0 0 105.79 219.58L153.79 195.58A4 4 0 0 0 156 192V129.43L227.1 42.53A4 4 0 0 0 224 36H32A4 4 0 0 0 28.48 38.11ZM148 128V189.53L108 209.53V128A4 4 0 0 0 107.1 125.47L40.44 44H215.56L148.9 125.47A4 4 0 0 0 148 128Z").also { cache = it }

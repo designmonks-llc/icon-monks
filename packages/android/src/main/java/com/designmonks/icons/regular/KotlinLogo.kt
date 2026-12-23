@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.KotlinLogo: ImageVector
-    get() = cache ?: iconMonksVector("KotlinLogoRegular", "M34.34 34.34A8 8 0 0 0 32 40V216A8 8 0 0 0 40 224H216A8 8 0 0 0 221.66 210.34L139.31 128L221.66 45.66A8 8 0 0 0 216 32H40A8 8 0 0 0 34.34 34.34ZM120 128A8 8 0 0 0 122.34 133.66L196.69 208H48V48H196.69L122.34 122.34A8 8 0 0 0 120 128Z").also { cache = it }
+    get() = cache ?: iconMonksVector("KotlinLogoRegular", "M35.76 35.76A6 6 0 0 0 34 40V216A6 6 0 0 0 40 222H216A6 6 0 0 0 220.24 211.76L136.49 128L220.24 44.24A6 6 0 0 0 216 34H40A6 6 0 0 0 35.76 35.76ZM122.46 125.7A6 6 0 0 0 123.76 132.24L201.51 210H46V46H201.51L123.76 123.76A6 6 0 0 0 122.46 125.7Z").also { cache = it }

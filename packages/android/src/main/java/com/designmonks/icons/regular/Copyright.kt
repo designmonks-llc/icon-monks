@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.Copyright: ImageVector
-    get() = cache ?: iconMonksVector("CopyrightRegular", "M54.46 201.54A104 104 0 1 0 24 128A104 104 0 0 0 54.46 201.54ZM65.77 65.77A88 88 0 1 1 40 128A88 88 0 0 1 65.77 65.77ZM160.5 99.98A8 8 0 0 0 165.29 86A56 56 0 1 0 165.29 170A8 8 0 0 0 157.41 156.43A8 8 0 0 0 154.71 158A40 40 0 1 1 154.71 98A8 8 0 0 0 160.5 99.98Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CopyrightRegular", "M55.88 200.12A102 102 0 1 0 26 128A102 102 0 0 0 55.88 200.12ZM64.36 64.36A90 90 0 1 1 38 128A90 90 0 0 1 64.36 64.36ZM160.38 97.99A6 6 0 0 0 163.97 87.5A54 54 0 1 0 163.97 168.5A6 6 0 0 0 158.06 158.32A6 6 0 0 0 156.03 159.5A42 42 0 1 1 156.03 96.5A6 6 0 0 0 160.38 97.99Z").also { cache = it }

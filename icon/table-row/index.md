@@ -1,6 +1,6 @@
 ---
-title: "Table Row Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free table row icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Table Row Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free table row icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/table-row/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/table-row/
 
 # Table Row icon
 
-The table row icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The table row icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/table-row.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=table-row) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/table-row-thin.svg)
 
 Light
 
@@ -171,6 +167,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the table row icon?
 
-Yes. The table row icon has 1 variant, including table row plus. Each one keeps the same base shape and comes in all six weights.
+Yes. The table row icon has 1 variant, including table row plus. Each one keeps the same base shape and comes in all five weights.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

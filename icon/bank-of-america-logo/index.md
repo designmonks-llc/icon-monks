@@ -1,6 +1,6 @@
 ---
 title: "Bank of America Logo Icon SVG for UI, Free Download"
-description: "Get the Bank of America logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+description: "Get the Bank of America logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/bank-of-america-logo/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/bank-of-america-logo/
 
 # Bank of America logo icon
 
-The Bank of America logo icon is a free single-color icon of the Bank of America mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bank of America name and logo remain trademarks of their owner.
+The Bank of America logo icon is a free single-color icon of the Bank of America mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bank of America name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/bank-of-america-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bank-of-america-logo) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/bank-of-america-logo-thin.svg)
 
 Light
 
@@ -42,11 +38,10 @@ Duotone
 
 ## Download the Bank of America logo icon
 
-Download the Bank of America logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+Download the Bank of America logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
 
-| Thin    | [SVG](https://www.iconmonks.co/svg/thin/bank-of-america-logo-thin.svg)       |
-| ------- | ---------------------------------------------------------------------------- |
 | Light   | [SVG](https://www.iconmonks.co/svg/light/bank-of-america-logo-light.svg)     |
+| ------- | ---------------------------------------------------------------------------- |
 | Regular | [SVG](https://www.iconmonks.co/svg/regular/bank-of-america-logo.svg)         |
 | Bold    | [SVG](https://www.iconmonks.co/svg/bold/bank-of-america-logo-bold.svg)       |
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/bank-of-america-logo-fill.svg)       |
@@ -193,10 +188,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the bank of america logo and bank icons?
 
-The bank of america logo icon is a of america logo variant of the bank icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The bank of america logo icon is a of america logo variant of the bank icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
 ### Can I use the Bank of America logo icon in my app?
 
 Yes. The drawing is MIT licensed, so you can use the Bank of America logo icon in personal, client and commercial projects. The Bank of America name and logo remain trademarks of their owner.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -11,6 +11,7 @@ import json
 import math
 import os
 import re
+import shutil
 import xml.etree.ElementTree as ET
 
 import pathops
@@ -23,8 +24,8 @@ SRC = os.path.join(ROOT, 'icons')
 SVG_OUT = os.path.join(ROOT, 'svg')
 BUILD = os.path.join(ROOT, 'build')
 
-STROKES = {'thin': 8, 'light': 12, 'regular': 16, 'bold': 24}
-WEIGHTS = ['thin', 'light', 'regular', 'bold', 'fill', 'duotone']
+STROKES = {'light': 8, 'regular': 12, 'bold': 16}
+WEIGHTS = ['light', 'regular', 'bold', 'fill', 'duotone']
 DUOTONE_OPACITY = 0.2
 SLASH_GAP = 16  # clear space between a slash and the icon it crosses, in every weight
 BADGE_GAP = 16  # clear space between a corner badge (a plus, a check, a heart) and the icon it sits on
@@ -193,7 +194,7 @@ def filled(ds):
 def dots(circles, width):
     if not circles:
         return None
-    scale = (width + 8) / 32.0  # a source r of 16 renders r=12 at regular
+    scale = (width + 8) / 32.0  # a source r of 16 renders r=12 at bold
     ds = []
     for cx, cy, r in circles:
         rr = r * scale
@@ -494,7 +495,7 @@ def _slash_line(roles):
 
 
 def outline(roles):
-    """All six weights. A slash (role 'slash', one straight line) is drawn on top of the icon, and everything
+    """All five weights. A slash (role 'slash', one straight line) is drawn on top of the icon, and everything
     else keeps SLASH_GAP of clear space from it: strokes are trimmed with round ends, filled shapes are cut.
     A badge (role 'badge', a standard mark in the corner) works the same way with BADGE_GAP."""
     out = {}
@@ -540,7 +541,7 @@ def outline(roles):
                 dots(roles['dotcut'], 16)]
         out['fill'] = to_d(clear(difference(base, *cuts), 'fill'))
     else:
-        out['fill'] = out['regular']
+        out['fill'] = out['bold']  # fill and duotone are drawn with the 16-unit stroke
     area = filled(roles['area'])
     if area is not None and slash:
         area = difference(area, stroke(slash, 16 + 2 * SLASH_GAP))
@@ -548,7 +549,7 @@ def outline(roles):
         cx, cy = BADGE_CENTRE
         r = 28 + 8 + BADGE_GAP
         area = difference(area, to_path([f'M{cx - r} {cy} A{r} {r} 0 1 1 {cx + r} {cy} A{r} {r} 0 1 1 {cx - r} {cy} Z']))
-    out['duotone'] = [to_d(area) if area is not None else '', out['regular']]
+    out['duotone'] = [to_d(area) if area is not None else '', out['bold']]
     return out
 
 
@@ -568,6 +569,7 @@ def main():
     for name in names:
         roles, category, tags = load(os.path.join(SRC, name + '.svg'))
         icons.append({'name': name, 'category': category, 'tags': tags, 'paths': outline(roles)})
+    shutil.rmtree(SVG_OUT, ignore_errors=True)  # so a renamed or dropped weight leaves nothing behind
     for weight in WEIGHTS:
         os.makedirs(os.path.join(SVG_OUT, weight), exist_ok=True)
         for ic in icons:
@@ -582,7 +584,7 @@ def main():
         if any(a >= b for a, b in zip(areas, areas[1:])):
             broken.append(ic['name'])
     if broken:
-        raise SystemExit(f'weights out of order (thin < light < regular < bold): {", ".join(broken)}')
+        raise SystemExit(f'weights out of order (light < regular < bold): {", ".join(broken)}')
     os.makedirs(BUILD, exist_ok=True)
     with open(os.path.join(BUILD, 'icons.json'), 'w') as fh:
         json.dump({'weights': WEIGHTS, 'icons': icons}, fh, separators=(',', ':'))

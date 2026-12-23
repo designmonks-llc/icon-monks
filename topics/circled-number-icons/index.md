@@ -1,6 +1,6 @@
 ---
 title: "Numbers in a Circle: ① ② ③ Symbols & 20 Free SVG Icons | Icon Monks"
-description: "Copy circled number symbols ① to ⑳ and ⓪, or download 0 to 9 in a circle as free SVG and PNG icons in six weights. Includes Unicode codes, HTML entities and React code."
+description: "Copy circled number symbols ① to ⑳ and ⓪, or download 0 to 9 in a circle as free SVG and PNG icons in five weights. Includes Unicode codes, HTML entities and React code."
 url: https://www.iconmonks.co/topics/circled-number-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/circled-number-icons/
 
 # Circled Number icons
 
-20 free circled number icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. They all come from the letters & numbers set, starting with number 0 circle, number 1 circle and number 2 circle.
+20 free circled number icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. They all come from the letters & numbers set, starting with number 0 circle, number 1 circle and number 2 circle.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=number%20circle) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -39,11 +39,11 @@ url: https://www.iconmonks.co/topics/circled-number-icons/
 
 | Icons in this set | 20 circled number icons, from 6,054 in Icon Monks                                             |
 | ----------------- | --------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages |
 | License           | MIT: free for personal and commercial use, no attribution needed                              |
 | Install (React)   | npm i @icon-monks/react, then import { Number0Circle } from '@icon-monks/react'               |
-| Version           | 0.4.3, released 2026-11-03                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                    |
 
 ## Copy circled number symbols
 
@@ -73,7 +73,7 @@ Click to select a symbol, then copy it. These are Unicode characters, so they wo
 | 19     | ⑲       |        | U+2472  | &#x2472; |
 | 20     | ⑳       |        | U+2473  | &#x2473; |
 
-For buttons, step indicators and lists in an app, use the SVG icons above instead: they scale cleanly, take any color and come in six weights, from thin to fill.
+For buttons, step indicators and lists in an app, use the SVG icons above instead: they scale cleanly, take any color and come in five weights, from light to fill.
 
 ## Categories with circled number icons
 
@@ -95,10 +95,10 @@ Yes. All 20 circled number icons are free for personal and commercial use under 
 
 ### Can I download the circled number icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use circled number icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Number0Circle from @icon-monks/react or IconMonks.number0Circle in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

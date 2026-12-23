@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.StrokeStraight: ImageVector
-    get() = cache ?: iconMonksVector("StrokeStraightLight", "M42 208A6 6 0 0 0 52.24 212.24L212.24 52.24A6 6 0 0 0 205.7 42.46A6 6 0 0 0 203.76 43.76L43.76 203.76A6 6 0 0 0 42 208Z").also { cache = it }
+    get() = cache ?: iconMonksVector("StrokeStraightLight", "M44 208A4 4 0 0 0 50.83 210.83L210.83 50.83A4 4 0 0 0 206.47 44.3A4 4 0 0 0 205.17 45.17L45.17 205.17A4 4 0 0 0 44 208Z").also { cache = it }

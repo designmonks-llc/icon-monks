@@ -1,6 +1,6 @@
 ---
 title: "About Icon Monks: Free Open Source Icons by Design Monks"
-description: "Icon Monks is a free, MIT-licensed icon library by Design Monks: 6,054 icons in six weights with native packages for web, iOS and Android. Who makes it and why."
+description: "Icon Monks is a free, MIT-licensed icon library by Design Monks: 6,054 icons in five weights with native packages for web, iOS and Android. Who makes it and why."
 url: https://www.iconmonks.co/about/
 ---
 
@@ -9,16 +9,16 @@ url: https://www.iconmonks.co/about/
 
 # About Icon Monks
 
-Icon Monks is a free, open source icon library made by [Design Monks](https://www.designmonks.co/), a product design studio founded by Atiqur Rahaman. It has 6,054 icons, each drawn in six weights, with native packages for the web, iOS and Android.
+Icon Monks is a free, open source icon library made by [Design Monks](https://www.designmonks.co/), a product design studio founded by Atiqur Rahaman. It has 6,054 icons, each drawn in five weights, with native packages for the web, iOS and Android.
 
 ## Icon Monks at a glance
 
 | Icons           | 6,054 unique icons in 31 categories                                                                       |
 | --------------- | --------------------------------------------------------------------------------------------------------- |
-| Weights         | Six: thin, light, regular, bold, fill and duotone (36,324 SVG files)                                      |
+| Weights         | Five: light, regular, bold, fill and duotone (30,270 SVG files)                                           |
 | Platforms       | React, Vue 3, Web Components, icon font, SVG, Flutter, SwiftUI and UIKit, Jetpack Compose and Android XML |
 | License         | [MIT](https://www.iconmonks.co/license/), free for personal and commercial use                            |
-| Current version | 0.4.3, released 3 November 2026                                                                           |
+| Current version | 0.5.0, released 23 December 2026                                                                          |
 | Made by         | [Design Monks](https://www.designmonks.co/), Mount Arlington, New Jersey                                  |
 | Source          | [github.com/designmonks-llc/icon-monks](https://github.com/designmonks-llc/icon-monks)                    |
 | Contact         | [hello@iconmonks.co](mailto:hello@iconmonks.co)                                                           |
@@ -31,7 +31,7 @@ Icon Monks is designed and maintained by [Design Monks](https://www.designmonks.
 
 ## How the icons are drawn
 
-Every icon starts as one source drawing on a 256-unit grid. The build turns it into six weights with 8, 12, 16 and 24-unit outline strokes plus fill and duotone, then generates every package from the same files, so an icon looks the same in React, Flutter, SwiftUI and Compose. Each icon is a single clean path with no strokes left in the file, tuned to stay sharp at 16 and 24 px. The rules are written up in the [style guide](https://github.com/designmonks-llc/icon-monks/blob/main/STYLE.md).
+Every icon starts as one source drawing on a 256-unit grid. The build turns it into five weights with 8, 12 and 16-unit outline strokes plus fill and duotone, then generates every package from the same files, so an icon looks the same in React, Flutter, SwiftUI and Compose. Each icon is a single clean path with no strokes left in the file, tuned to stay sharp at 16 and 24 px. The rules are written up in the [style guide](https://github.com/designmonks-llc/icon-monks/blob/main/STYLE.md).
 
 ## Why it is free
 
@@ -54,4 +54,4 @@ Email [hello@iconmonks.co](mailto:hello@iconmonks.co) for anything about Icon Mo
 * [Design Monks on Facebook](https://www.facebook.com/designmonks.co)
 * [Atiqur Rahaman on LinkedIn](https://www.linkedin.com/in/atiq31416/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

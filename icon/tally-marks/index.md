@@ -1,6 +1,6 @@
 ---
-title: "Tally Marks Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free tally marks icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Tally Marks Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free tally marks icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/tally-marks/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/tally-marks/
 
 # Tally Marks icon
 
-The tally marks icon is a free symbols icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The tally marks icon is a free symbols icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/tally-marks.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=tally-marks) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/tally-marks-thin.svg)
 
 Light
 
@@ -167,6 +163,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the tally marks icon?
 
-Yes. The tally marks icon has 3 variants, including tally marks 2, tally marks 3 and tally marks 4\. Each one keeps the same base shape and comes in all six weights.
+Yes. The tally marks icon has 3 variants, including tally marks 2, tally marks 3 and tally marks 4\. Each one keeps the same base shape and comes in all five weights.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

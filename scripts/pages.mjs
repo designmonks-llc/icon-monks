@@ -68,7 +68,7 @@ const logoPageTitle = (brand) => {
   return full.length > 60 ? `${brand} Logo Icon SVG for UI, Free Download` : full;
 };
 const logoPageDescription = (brand) => {
-  const text = `Get the ${brand} logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose.`;
+  const text = `Get the ${brand} logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose.`;
   return text.length < 150 ? `${text} No sign-up.` : text;
 };
 const svgFile = (name, w) => `svg/${w}/${name}${w === 'regular' ? '' : '-' + w}.svg`;
@@ -179,7 +179,7 @@ ${header({ byName, up, REPO, current: navKey(path) })}
   ${path === '404.html' ? '' : `<p class="updated">Last updated <time datetime="${released}">${longDate(released)}</time> with version ${version}. <a href="${REPO}/releases">Release notes</a></p>`}
 </main>
 <footer><div class="wrap foot">
-  <div><h2>Icon Monks</h2><p>${count} free, open source icons in six weights by ${STUDIO_LINK}, released under the MIT license.</p></div>
+  <div><h2>Icon Monks</h2><p>${count} free, open source icons in five weights by ${STUDIO_LINK}, released under the MIT license.</p></div>
   <nav aria-label="Popular categories"><h2>Categories</h2><ul>${['Interface', 'Arrows', 'Commerce', 'Media', 'Communication', 'Weather'].map((c) => `<li><a href="${up}categories/${slug(c)}/">${c} icons</a></li>`).join('')}<li><a href="${up}categories/">All categories</a></li><li><a href="${up}topics/">All topics</a></li></ul></nav>
   <nav aria-label="Platforms"><h2>Platforms</h2><ul>${PLATFORMS.map((p) => `<li><a href="${up}${p.path}">${p.short}</a></li>`).join('')}</ul></nav>
   <nav aria-label="Resources"><h2>Resources</h2><ul><li><a href="${up}getting-started/">Get started</a></li><li><a href="${up}guides/">Guides</a></li><li><a href="${up}compare/">Compare</a></li><li><a href="${up}about/">About</a></li><li><a href="${up}license/">License</a></li><li><a href="${REPO}/releases">Releases</a></li><li><a href="${REPO}/issues">Request an icon</a></li><li><a href="${REPO}">GitHub</a></li></ul></nav>
@@ -299,10 +299,10 @@ ${HEADER_JS}
     ].filter(Boolean).join(' ');
     const pairNote = (up) => pairs.length ? `<p>Pairs well with the ${list(pairs.map((r) => link(r, up)))} ${pairs.length === 1 ? 'icon' : 'icons'}${shared ? `, which ${pairs.length === 1 ? 'shares' : 'share'} the “${esc(shared)}” theme` : ''}. Use the same weight for all of them so they read as one set.</p>` : '';
     const third = variants.length
-      ? [`Are there variants of the ${t} icon?`, `Yes. The ${t} icon has ${variants.length === 10 ? 'ten or more' : variants.length} ${variants.length === 1 ? 'variant' : 'variants'}, including ${list(variants.slice(0, 4).map((v) => title(v.name).toLowerCase()))}. Each one keeps the same base shape and comes in all six weights.`]
+      ? [`Are there variants of the ${t} icon?`, `Yes. The ${t} icon has ${variants.length === 10 ? 'ten or more' : variants.length} ${variants.length === 1 ? 'variant' : 'variants'}, including ${list(variants.slice(0, 4).map((v) => title(v.name).toLowerCase()))}. Each one keeps the same base shape and comes in all five weights.`]
       : base
-        ? [`What is the difference between the ${t} and ${title(base).toLowerCase()} icons?`, `The ${t} icon is ${modifier(i.name.slice(base.length + 1), title(base).toLowerCase())}. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.`]
-        : [`Which weight of the ${t} icon should I use?`, `Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.`];
+        ? [`What is the difference between the ${t} and ${title(base).toLowerCase()} icons?`, `The ${t} icon is ${modifier(i.name.slice(base.length + 1), title(base).toLowerCase())}. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.`]
+        : [`Which weight of the ${t} icon should I use?`, `Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.`];
     // Other names, concrete uses and a Unicode twin, so pages built from one template still differ in substance.
     const lowBrand = brandName && brandName.toLowerCase();
     const aka = [...new Set((brandName
@@ -342,14 +342,14 @@ ${HEADER_JS}
     ];
     write(path, page({
       path, depth: 2,
-      title: logo ? logoPageTitle(brand) : `${T} Icon: Free SVG & PNG in 6 Weights | Icon Monks`,
+      title: logo ? logoPageTitle(brand) : `${T} Icon: Free SVG & PNG in 5 Weights | Icon Monks`,
       description: logo
         ? logoPageDescription(brand)
-        : `Free ${t} icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
+        : `Free ${t} icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
       h1: logo ? `${esc(brand)} logo icon` : `${esc(T)} icon`,
       lede: logo
-        ? `The ${esc(brand)} logo icon is a free single-color icon of the ${esc(brand)} mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ${esc(brand)} name and logo remain trademarks of their owner.`
-        : `The ${esc(t)} icon is a free ${esc(i.category.toLowerCase())} icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.`,
+        ? `The ${esc(brand)} logo icon is a free single-color icon of the ${esc(brand)} mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ${esc(brand)} name and logo remain trademarks of their owner.`
+        : `The ${esc(t)} icon is a free ${esc(i.category.toLowerCase())} icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.`,
       crumbs: [[`${i.category} icons`, `categories/${slug(i.category)}/`], [T, path]],
       image: cardImage, square: true,
       jsonld: [...imageLd, faq(qa)],
@@ -366,7 +366,7 @@ ${HEADER_JS}
   </section>
   <p class="actions"><a class="btn primary" href="${up}?icon=${i.name}">Open in the icon browser</a><span class="hint">Customize size and color, then download PNG, WebP or PDF.</span></p>${logo ? `
   <h2>Download the ${esc(brand)} logo icon</h2>
-  <p>Download the ${esc(brand)} logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.</p>
+  <p>Download the ${esc(brand)} logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.</p>
   ${factTable(data.weights.map((w) => [w[0].toUpperCase() + w.slice(1), `<a href="${up}${svgFile(i.name, w)}" download>SVG</a>`]))}` : ''}
   <h2>About the ${esc(t)} icon</h2>
   ${ICON_NOTES[i.name] ? `<p>${esc(ICON_NOTES[i.name])}</p>` : ''}
@@ -411,17 +411,17 @@ ${HEADER_JS}
     write(path, page({
       path, depth: 2,
       title: `${list.length} Free ${c} Icons: SVG, React, Flutter & More | Icon Monks`,
-      description: `Browse ${list.length} free ${c.toLowerCase()} icons in six weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
+      description: `Browse ${list.length} free ${c.toLowerCase()} icons in five weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
       h1: c === 'Brands' ? 'Brand logos' : `${esc(c)} icons`,
-      lede: `${list.length} free ${c === 'Brands' ? 'brand logos and products' : esc(c.toLowerCase()) + ' icons'} for ${esc(blurb)}. Every icon comes in thin, light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.`,
+      lede: `${list.length} free ${c === 'Brands' ? 'brand logos and products' : esc(c.toLowerCase()) + ' icons'} for ${esc(blurb)}. Every icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.`,
       crumbs: [['Categories', 'categories/'], [`${c} icons`, path]],
-      image: card(`categories/${slug(c)}`, c === 'Brands' ? 'Brand logos' : `${c} icons`, `${list.length} free icons in six weights`, preview(list).slice(0, 4).map((x) => x.name)),
+      image: card(`categories/${slug(c)}`, c === 'Brands' ? 'Brand logos' : `${c} icons`, `${list.length} free icons in five weights`, preview(list).slice(0, 4).map((x) => x.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: `${c} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
         mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
       body: (up) => `
   <p class="actions"><a class="btn primary" href="${up}?category=${encodeURIComponent(c)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download in bulk-friendly formats.</span></p>
   <ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>${c === 'Health' ? `
-  <p>For clinic, hospital and pharmacy screens, see the <a href="${up}topics/medical-icons/">medical icons</a> topic. It groups the health icons people look for when they search for medical icons, each in six weights.</p>` : ''}${c === 'Brands' ? `
+  <p>For clinic, hospital and pharmacy screens, see the <a href="${up}topics/medical-icons/">medical icons</a> topic. It groups the health icons people look for when they search for medical icons, each in five weights.</p>` : ''}${c === 'Brands' ? `
   <p>For website footers, share menus and link pages, see the <a href="${up}topics/social-media-icons/">social media icons</a> topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.</p>` : ''}
   <h2>Other categories</h2>
   <ul class="cats">${cats.filter((o) => o !== c).map((o) => `<li><a href="${up}categories/${slug(o)}/">${esc(o)} icons <span>${inCat[o].length}</span></a></li>`).join('')}</ul>
@@ -444,17 +444,17 @@ ${HEADER_JS}
     const extraFaq = TOPIC_FAQ[t.slug];
     const qa = [...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq || []),
       [`Are these ${low} icons free?`, `Yes. All ${n} ${low} icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.${t.members.some((i) => i.category === 'Brands') ? ' Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.' : ''}`],
-      [`Can I download the ${low} icons as SVG and PNG?`, `Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.`],
+      [`Can I download the ${low} icons as SVG and PNG?`, `Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.`],
       [`How do I use ${low} icons in React or Flutter?`, `Install the package for your platform and import the icon by name, for example ${pascal(t.members[0].name)} from @icon-monks/react or IconMonks.${camel(t.members[0].name)} in Flutter. Each icon page has copy-ready code for every platform.`],
     ];
     write(path, page({
       path, depth: 2,
       title: TOPIC_TITLE[t.slug] ? TOPIC_TITLE[t.slug](n) : t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`,
-      description: TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in six weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
+      description: TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in five weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
       h1: `${esc(t.name)} icons`,
-      lede: TOPIC_LEDE[t.slug] ? TOPIC_LEDE[t.slug](n) : `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
+      lede: TOPIC_LEDE[t.slug] ? TOPIC_LEDE[t.slug](n) : `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
       crumbs: [['Topics', 'topics/'], [`${t.name} icons`, path]],
-      image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in six weights`, t.members.slice(0, 4).map((i) => i.name)),
+      image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
         mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
       body: (up) => `
@@ -464,7 +464,7 @@ ${HEADER_JS}
   <h2>At a glance</h2>
   ${factTable([
     ['Icons in this set', `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
-    ['Weights', 'Thin, light, regular, bold, fill and duotone'],
+    ['Weights', 'Light, regular, bold, fill and duotone'],
     ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
     ['License', `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
     ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { ${pascal(t.members[0].name)} } from '@icon-monks/react'</code>`],
@@ -485,7 +485,7 @@ ${HEADER_JS}
     title: `Icon Topics: ${topics.length} Free Icon Sets by Theme | Icon Monks`,
     description: `Free icon sets by theme: ${list(topics.slice(0, 6).map((t) => t.name.toLowerCase().replace(/\bai\b/, 'AI')))} and ${topics.length - 6} more. SVG, PNG, React, Vue, Flutter, SwiftUI and Compose.`,
     h1: 'Icon topics',
-    lede: `${topics.length} themes that cut across the <a href="../categories/">categories</a>, from ${esc(list(topics.slice(0, 4).map((t) => t.name.toLowerCase().replace(/\bai\b/, 'AI'))))} icons. Each topic page shows every matching icon in six weights.`,
+    lede: `${topics.length} themes that cut across the <a href="../categories/">categories</a>, from ${esc(list(topics.slice(0, 4).map((t) => t.name.toLowerCase().replace(/\bai\b/, 'AI'))))} icons. Each topic page shows every matching icon in five weights.`,
     crumbs: [['Topics', 'topics/']],
     image: card('topics', 'Icon topics', `${topics.length} themes, from money to AI`, topics.slice(0, 4).map((t) => t.members[0].name)),
     jsonld: [{ '@type': 'CollectionPage', name: 'Icon topics', url: `${SITE}topics/`, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
@@ -528,7 +528,7 @@ ${HEADER_JS}
     ['Package', p.packageHtml || `<code>${esc(p.pkg)}</code>`],
     ['Install', `<code>${esc(p.install)}</code>`],
     ['Icons', `${unique} icons in ${cats.length} categories`],
-    ['Weights', p.weightsLabel || 'Thin, light, regular, bold, fill and duotone'],
+    ['Weights', p.weightsLabel || 'Light, regular, bold, fill and duotone'],
     ['License', 'MIT: free for personal and commercial use, no attribution needed'],
     ['Version', `${VERSION}, released ${released}`],
     ...(p.extraFacts || []),
@@ -541,7 +541,7 @@ ${HEADER_JS}
   <div class="faq">${p.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
   ${p.compare ? `<h2>Compared with Lucide, Heroicons and Phosphor</h2>
   <table class="compare"><thead><tr><th scope="col">Library</th><th scope="col">Icons</th><th scope="col">Styles</th><th scope="col">License</th></tr></thead><tbody>
-  <tr><th scope="row">Icon Monks</th><td>${unique}</td><td>Six weights: thin, light, regular, bold, fill and duotone</td><td>MIT</td></tr>
+  <tr><th scope="row">Icon Monks</th><td>${unique}</td><td>Five weights: light, regular, bold, fill and duotone</td><td>MIT</td></tr>
   ${COMPARE.filter((c) => ['lucide', 'heroicons', 'phosphor'].includes(c.slug)).map((c) => `<tr><th scope="row"><a href="${up}compare/${c.slug}-alternative/">${esc(c.name)}</a></th><td>${c.icons.toLocaleString('en-US')}</td><td>${esc(c.styles)}</td><td>${esc(c.license.split(' (')[0])}</td></tr>`).join('\n  ')}
   </tbody></table>
   <p>Figures for the other libraries were counted in their npm packages on ${longDate(COMPARE_CHECKED)}. See <a href="${up}compare/">all ${COMPARE.length + 1} comparisons</a>, including ${COMPARE.filter((c) => !['lucide', 'heroicons', 'phosphor'].includes(c.slug)).slice(0, 3).map((c) => `<a href="${up}compare/${c.slug}-alternative/">${esc(c.name)}</a>`).join(', ')}.</p>` : ''}
@@ -556,7 +556,7 @@ ${HEADER_JS}
     title: 'Get Started with Icon Monks: Install on Any Platform',
     description: 'Add Icon Monks to a website, React or Vue app, Flutter project, iOS app or Android app in a few steps. Free, open source and MIT licensed.',
     h1: 'Getting started with Icon Monks',
-    lede: `Pick the setup that matches your project. Every option uses the same ${count} icons and six weights, so you can mix platforms freely.`,
+    lede: `Pick the setup that matches your project. Every option uses the same ${count} icons and five weights, so you can mix platforms freely.`,
     crumbs: [['Get started', 'getting-started/']],
     image: card('getting-started', 'Get started', 'Install Icon Monks on any platform', ['rocket', 'code', 'download', 'check']),
     jsonld: [{ '@type': 'HowTo', name: 'Add Icon Monks to a project', dateModified: released, step: [
@@ -570,7 +570,7 @@ ${HEADER_JS}
   <p>The web component and the icon font load from a CDN, and every icon is also a standalone SVG:</p>
   <pre><code>${esc(`<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@${VERSION}"></script>\n<icon-monks name="house"></icon-monks>\n\n<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@${VERSION}/dist/index.css">\n<i class="im im-house"></i>\n\n<img src="${SITE}svg/bold/heart-bold.svg" alt="" width="24" height="24">`)}</code></pre>
   <h2>3. Pick a weight</h2>
-  <p>Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On <a href="${up}flutter-icons/">Flutter</a>, the package ships thin, light, regular, bold and fill. On <a href="${up}jetpack-compose-icons/">Android</a>, Jetpack Compose and XML include all six weights, including duotone.</p>
+  <p>Light, regular and bold are outlines with 8, 12 and 16-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On <a href="${up}flutter-icons/">Flutter</a>, the package ships light, regular, bold and fill. On <a href="${up}jetpack-compose-icons/">Android</a>, Jetpack Compose and XML include all five weights, including duotone.</p>
   <h2>4. Find icons</h2>
   <p>Search all ${count} icons by name or tag in the <a href="${up}">icon browser</a>, or explore <a href="${up}categories/">${cats.length} categories</a>. Each icon has its own page with every weight, downloads and code for each platform.</p>
   <h2>5. Use icons from an AI coding tool</h2>
@@ -623,7 +623,7 @@ SOFTWARE.</code></pre>`,
   const founder = ABOUT.founder;
   const facts = [
     ['Icons', `${unique} unique icons in ${cats.length} categories`],
-    ['Weights', `Six: thin, light, regular, bold, fill and duotone (${files} SVG files)`],
+    ['Weights', `Five: light, regular, bold, fill and duotone (${files} SVG files)`],
     ['Platforms', 'React, Vue 3, Web Components, icon font, SVG, Flutter, SwiftUI and UIKit, Jetpack Compose and Android XML'],
     ['License', '<a href="../license/">MIT</a>, free for personal and commercial use'],
     ['Current version', `${version}, released ${longDate(released)}`],
@@ -635,9 +635,9 @@ SOFTWARE.</code></pre>`,
   write('about/', page({
     path: 'about/', depth: 1,
     title: 'About Icon Monks: Free Open Source Icons by Design Monks',
-    description: `Icon Monks is a free, MIT-licensed icon library by Design Monks: ${unique} icons in six weights with native packages for web, iOS and Android. Who makes it and why.`,
+    description: `Icon Monks is a free, MIT-licensed icon library by Design Monks: ${unique} icons in five weights with native packages for web, iOS and Android. Who makes it and why.`,
     h1: 'About Icon Monks',
-    lede: `Icon Monks is a free, open source icon library made by ${STUDIO_LINK}, a product design studio${founder.name ? ` founded by ${esc(founder.name)}` : ''}. It has ${unique} icons, each drawn in six weights, with native packages for the web, iOS and Android.`,
+    lede: `Icon Monks is a free, open source icon library made by ${STUDIO_LINK}, a product design studio${founder.name ? ` founded by ${esc(founder.name)}` : ''}. It has ${unique} icons, each drawn in five weights, with native packages for the web, iOS and Android.`,
     crumbs: [['About', 'about/']],
     type: 'profile',
     image: card('about', 'About Icon Monks', 'Free, open source icons by Design Monks', ['users', 'heart', 'palette', 'code']),
@@ -655,7 +655,7 @@ SOFTWARE.</code></pre>`,
   <p>${STUDIO_LINK} draws these icons for the websites, web apps and mobile apps it designs, and releases the same set for anyone to use.</p>
   </section>
   <h2>How the icons are drawn</h2>
-  <p>Every icon starts as one source drawing on a 256-unit grid. The build turns it into six weights with 8, 12, 16 and 24-unit outline strokes plus fill and duotone, then generates every package from the same files, so an icon looks the same in React, Flutter, SwiftUI and Compose. Each icon is a single clean path with no strokes left in the file, tuned to stay sharp at 16 and 24 px. The rules are written up in the <a href="${REPO}/blob/main/STYLE.md">style guide</a>.</p>
+  <p>Every icon starts as one source drawing on a 256-unit grid. The build turns it into five weights with 8, 12 and 16-unit outline strokes plus fill and duotone, then generates every package from the same files, so an icon looks the same in React, Flutter, SwiftUI and Compose. Each icon is a single clean path with no strokes left in the file, tuned to stay sharp at 16 and 24 px. The rules are written up in the <a href="${REPO}/blob/main/STYLE.md">style guide</a>.</p>
   <h2>Why it is free</h2>
   <p>Icons are basic building blocks, and a team should not need a subscription or a legal review to use them. The MIT license lets you use, change and ship the icons in commercial work with no credit needed in your interface.</p>
   <h2>Contact and contributing</h2>
@@ -704,27 +704,27 @@ SOFTWARE.</code></pre>`,
   // Comparison pages: Icon Monks next to other well-known icon libraries, with figures from their npm packages.
   rmSync(new URL('compare/', root), { recursive: true, force: true });
   const n = (k) => k.toLocaleString('en-US');
-  const US = { styles: 'Six weights for every icon: thin, light, regular, bold, fill and duotone', license: 'MIT, no attribution needed',
+  const US = { styles: 'Five weights for every icon: light, regular, bold, fill and duotone', license: 'MIT, no attribution needed',
     packages: ['React', 'Vue', 'Web Components', 'Icon font', 'Flutter', 'SwiftUI', 'Jetpack Compose and Android'] };
   const ALL_COMPARE = [...COMPARE, FLATICON];
   for (const c of COMPARE) {
     const path = `compare/${c.slug}-alternative/`;
     const us = c.us.replace('{u}', unique);
     const qa = [
-      [`Is Icon Monks a free alternative to ${c.name}?`, `Yes. Icon Monks is free and open source under the MIT license, with ${unique} icons in six weights and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose. You can use it in commercial work without credit.`],
-      [`How many icons does ${c.name} have compared with Icon Monks?`, `${c.name} has ${n(c.icons)} icons (${n(c.files)} SVG files, counted in ${c.pkg} on npm on ${longDate(COMPARE_CHECKED)}). Icon Monks has ${unique} icons, or ${files} SVG files across six weights.`],
+      [`Is Icon Monks a free alternative to ${c.name}?`, `Yes. Icon Monks is free and open source under the MIT license, with ${unique} icons in five weights and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose. You can use it in commercial work without credit.`],
+      [`How many icons does ${c.name} have compared with Icon Monks?`, `${c.name} has ${n(c.icons)} icons (${n(c.files)} SVG files, counted in ${c.pkg} on npm on ${longDate(COMPARE_CHECKED)}). Icon Monks has ${unique} icons, or ${files} SVG files across five weights.`],
       [`Can I use Icon Monks and ${c.name} together?`, `You can, since both are free to use, but mixed sets rarely match in stroke and corner style. Icon Monks is large enough that most products can use it alone.`],
     ];
     const row = (label, a, b) => `<tr><th scope="row">${label}</th><td>${a}</td><td>${b}</td></tr>`;
     write(path, page({
       path, depth: 2,
       title: `${c.name} Alternative: Icon Monks vs ${c.name} | Icon Monks`,
-      description: `Icon Monks vs ${c.name}: ${unique} free MIT icons in six weights against ${n(c.icons)}. Compare icon count, styles, license and React, Flutter, SwiftUI and Compose packages.`,
+      description: `Icon Monks vs ${c.name}: ${unique} free MIT icons in five weights against ${n(c.icons)}. Compare icon count, styles, license and React, Flutter, SwiftUI and Compose packages.`,
       h1: `Icon Monks vs ${esc(c.name)}`,
       lede: `${esc(c.name)} is a popular icon library. Here is how it compares with Icon Monks on the things that decide which set fits a product: how many icons there are, which styles, the license and the platforms you can install on.`,
       crumbs: [['Compare', 'compare/'], [`vs ${c.name}`, path]],
       type: 'article',
-      image: card(`compare/${c.slug}`, `Icon Monks vs ${c.name}`, `${unique} icons in six weights, free under MIT`, ['scales', 'check-circle', 'squares-four', 'code']),
+      image: card(`compare/${c.slug}`, `Icon Monks vs ${c.name}`, `${unique} icons in five weights, free under MIT`, ['scales', 'check-circle', 'squares-four', 'code']),
       jsonld: [{ '@type': 'TechArticle', headline: `Icon Monks vs ${c.name}`, url: SITE + path, datePublished: COMPARE_CHECKED, dateModified: COMPARE_CHECKED > released ? COMPARE_CHECKED : released,
         author: ORG, publisher: ORG, isPartOf: { '@id': `${SITE}#website` }, about: [{ '@id': `${SITE}#code` }, { '@type': 'SoftwareSourceCode', name: c.name }] }, faq(qa)],
       body: (up) => `
@@ -740,7 +740,7 @@ SOFTWARE.</code></pre>`,
   <h2>When ${esc(c.name)} is the better pick</h2>
   <p>${esc(c.them)}</p>
   <h2>When Icon Monks is the better pick</h2>
-  <p>${esc(us)} See <a href="${up}guides/choose-icon-weight/">how the six weights work</a> or <a href="${up}getting-started/">install it for your platform</a>.</p>
+  <p>${esc(us)} See <a href="${up}guides/choose-icon-weight/">how the five weights work</a> or <a href="${up}getting-started/">install it for your platform</a>.</p>
   <h2>Switch from ${esc(c.name)} to Icon Monks</h2>
   <p>Install the package for your stack and change imports one file at a time; both sets can run side by side while you migrate. Setup guides: <a href="${up}react-icons/">React</a>, <a href="${up}vue-icons/">Vue</a>, <a href="${up}svg-icons/">plain SVG</a>, <a href="${up}web-components/">web component</a>, <a href="${up}flutter-icons/">Flutter</a>, <a href="${up}swiftui-icons/">SwiftUI</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose</a>.</p>
   <h2>Switching to Icon Monks</h2>
@@ -766,7 +766,7 @@ SOFTWARE.</code></pre>`,
     write(path, page({
       path, depth: 2,
       title: 'Flaticon Alternative: Free Icons With No Attribution | Icon Monks',
-      description: `A free Flaticon alternative: ${unique} MIT icons in six weights with no attribution and free SVG downloads, plus React, Vue, Flutter, SwiftUI and Compose packages.`,
+      description: `A free Flaticon alternative: ${unique} MIT icons in five weights with no attribution and free SVG downloads, plus React, Vue, Flutter, SwiftUI and Compose packages.`,
       h1: 'Icon Monks vs Flaticon',
       lede: 'Flaticon is a huge icon marketplace. Icon Monks is one open source icon set built for product interfaces. Here is how they differ on license, attribution, file formats and code, so you can pick the right one.',
       crumbs: [['Compare', 'compare/'], ['vs Flaticon', path]],
@@ -789,7 +789,7 @@ SOFTWARE.</code></pre>`,
   <h2>When Flaticon is the better pick</h2>
   <p>You need a one-off illustration-style icon or sticker for a slide, post or printed piece, want the widest possible choice of drawing styles, and are happy to credit the author or pay for Premium.</p>
   <h2>When Icon Monks is the better pick</h2>
-  <p>You are building an app or website and need hundreds of icons that match in stroke, corner and size. Every Icon Monks icon comes in the same six weights, the SVG is free, nothing needs crediting, and you can install it as code instead of downloading files one by one. See <a href="${up}guides/choose-icon-weight/">how the six weights work</a> or <a href="${up}getting-started/">install it for your platform</a>.</p>
+  <p>You are building an app or website and need hundreds of icons that match in stroke, corner and size. Every Icon Monks icon comes in the same five weights, the SVG is free, nothing needs crediting, and you can install it as code instead of downloading files one by one. See <a href="${up}guides/choose-icon-weight/">how the five weights work</a> or <a href="${up}getting-started/">install it for your platform</a>.</p>
   <h2>Switching to Icon Monks</h2>
   <p>Search the <a href="${up}">icon browser</a> by concept, since names differ from Flaticon's, and keep one weight per screen so the result looks consistent. Copy the SVG into Figma or install the package for your platform. Every icon has its own page with code for each platform, like the <a href="${up}icon/house/">house icon</a>.</p>
   <h2>Frequently asked questions</h2>
@@ -1018,11 +1018,11 @@ const CURATED = [
   { tag: 'number circle', name: 'Circled Number', slug: 'circled-number-icons',
     names: [...Array(10).keys()].map((k) => `number-${k}-circle`).concat([...Array(10).keys()].map((k) => `number-${k}-square`)),
     title: (n) => `Numbers in a Circle: ① ② ③ Symbols & ${n} Free SVG Icons | Icon Monks`,
-    description: () => 'Copy circled number symbols ① to ⑳ and ⓪, or download 0 to 9 in a circle as free SVG and PNG icons in six weights. Includes Unicode codes, HTML entities and React code.' },
+    description: () => 'Copy circled number symbols ① to ⑳ and ⓪, or download 0 to 9 in a circle as free SVG and PNG icons in five weights. Includes Unicode codes, HTML entities and React code.' },
   { tag: 'adobe', name: 'Adobe Logo', slug: 'adobe-logo-icons',
     names: ['adobe-logo', 'adobe-creative-cloud-logo', 'adobe-photoshop-logo', 'adobe-illustrator-logo', 'adobe-indesign-logo', 'adobe-after-effects-logo', 'adobe-premiere-pro-logo', 'adobe-lightroom-logo', 'adobe-xd-logo', 'adobe-acrobat-logo'],
     title: (n) => `Adobe Logos SVG: ${n} Free Photoshop, Illustrator & Acrobat Icons | Icon Monks`,
-    description: (n) => `${n} free Adobe logo icons: Photoshop, Illustrator, Acrobat, InDesign, After Effects, Premiere Pro, Lightroom, XD and Creative Cloud. SVG and PNG in six weights.` },
+    description: (n) => `${n} free Adobe logo icons: Photoshop, Illustrator, Acrobat, InDesign, After Effects, Premiere Pro, Lightroom, XD and Creative Cloud. SVG and PNG in five weights.` },
 ];
 const CIRCLED = ['⓪', ...'①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'];
 const NEG = ['⓿', ...'❶❷❸❹❺❻❼❽❾❿'];
@@ -1032,7 +1032,7 @@ const TOPIC_EXTRA = {
   'circled-number-icons': `<h2>Copy circled number symbols</h2>
   <p>Click to select a symbol, then copy it. These are Unicode characters, so they work in documents, spreadsheets and chat without an image.</p>
   <table><tr><th>Number</th><th>Circled</th><th>Filled</th><th>Unicode</th><th>HTML</th></tr>${CIRCLED.map((c, k) => `<tr><td>${k}</td><td style="font-size:1.5em;user-select:all">${c}</td><td style="font-size:1.5em;user-select:all">${NEG[k] || ''}</td><td><code>U+${cp(c)}</code></td><td><code>&amp;#x${cp(c)};</code></td></tr>`).join('')}</table>
-  <p>For buttons, step indicators and lists in an app, use the SVG icons above instead: they scale cleanly, take any color and come in six weights, from thin to fill.</p>`,
+  <p>For buttons, step indicators and lists in an app, use the SVG icons above instead: they scale cleanly, take any color and come in five weights, from light to fill.</p>`,
   'glass-icons': `<h2>Make a glass (glassmorphism) icon with CSS</h2>
   <p>Put any icon on a translucent, blurred tile. The fill and duotone weights read best on glass.</p>
   <pre><code>${'.glass-icon {\n  display: grid; place-items: center;\n  width: 64px; height: 64px; border-radius: 18px;\n  background: rgb(255 255 255 / .18);\n  border: 1px solid rgb(255 255 255 / .35);\n  backdrop-filter: blur(16px) saturate(160%);\n  box-shadow: inset 0 1px 0 rgb(255 255 255 / .5), 0 8px 24px rgb(0 0 0 / .15);\n  color: #fff;\n}'.replace(/</g, '&lt;')}</code></pre>
@@ -1044,16 +1044,16 @@ const TOPIC_FAQ = {
     ['What is the Unicode for 1 in a circle?', '① is U+2460 (HTML &#x2460;). The circled digits run from ① U+2460 to ⑳ U+2473, and ⓪ is U+24EA.']],
   'glass-icons': [['How do I make liquid glass or glassmorphism icons?', 'Place a fill or duotone icon on a tile with a semi-transparent background, a thin light border and backdrop-filter: blur(). The CSS on this page does it for any Icon Monks icon.']],
   'ai-icons': [['Which icon should I use for an AI agent?', 'Use the AI agent icon for autonomous or agentic features, the sparkle for generated content and the chat icons for assistants. All are free as SVG and as React, Vue and Flutter components.']],
-  'accessibility-icons': [['What is the accessibility icon?', 'It is the figure with outstretched arms in a circle, used for accessibility settings and menus. The wheelchair icon marks physical access, and both are free here as SVG in six weights.']],
+  'accessibility-icons': [['What is the accessibility icon?', 'It is the figure with outstretched arms in a circle, used for accessibility settings and menus. The wheelchair icon marks physical access, and both are free here as SVG in five weights.']],
   'medical-icons': (n) => [
-    ['How many medical icons does Icon Monks have?', `This page lists ${n} medical icons, including nurse, clinic, doctor, patient, hospital, ambulance, pharmacy, pill, stethoscope, syringe and first aid kit. Each one is free in six weights.`],
+    ['How many medical icons does Icon Monks have?', `This page lists ${n} medical icons, including nurse, clinic, doctor, patient, hospital, ambulance, pharmacy, pill, stethoscope, syringe and first aid kit. Each one is free in five weights.`],
     ['Which medical icons fit appointment, records or pharmacy screens?', 'Use hospital, clinic, doctor, nurse and patient on appointment and clinic screens. Use medical-report, file-medical, folder-medical and clipboard-pulse for records. Use pharmacy, pill, prescription and medicine-bottle for pharmacy screens.'],
-    ['Do the medical icons come in different weights?', 'Yes. Every medical icon comes in thin, light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.'],
+    ['Do the medical icons come in different weights?', 'Yes. Every medical icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.'],
   ],
   'social-media-icons': (n, members) => [
     ['Which social media platforms are included?', `This page lists ${n} social and messaging icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord, Reddit, Threads, Telegram, Messenger and Snapchat. The grid on this page shows every icon in the set.`],
     ['Are LinkedIn, YouTube and WhatsApp icons available?', members.some((i) => i.name === 'linkedin-logo') && members.some((i) => i.name === 'youtube-logo') && members.some((i) => i.name === 'whatsapp-logo')
-      ? 'Yes. linkedin-logo, youtube-logo and whatsapp-logo are on this page, each in six weights, next to Facebook, Instagram, TikTok and the other social and messaging marks.'
+      ? 'Yes. linkedin-logo, youtube-logo and whatsapp-logo are on this page, each in five weights, next to Facebook, Instagram, TikTok and the other social and messaging marks.'
       : 'Check the grid on this page for the current list of social and messaging icons.'],
     ['Can I use brand logo icons on my website, and what about trademarks?', 'Yes. The drawings are MIT licensed and free for personal and commercial use. Brand names and logos remain trademarks of their owners, so follow each brand\'s guidelines.'],
     ['How do I add social media icons to a website footer?', 'Use the single-color brand icons so the footer matches the rest of the interface. In plain HTML, load the web component and add the facebook-logo icon with size 24. In React, import FacebookLogo from @icon-monks/react and set the size prop.'],
@@ -1083,16 +1083,16 @@ const TOPIC_EXPAND = {
   },
 };
 const TOPIC_TITLE = {
-  'medical-icons': (n) => `${n} Free Medical Icons in 6 Weights, SVG & PNG | Icon Monks`,
+  'medical-icons': (n) => `${n} Free Medical Icons in 5 Weights, SVG & PNG | Icon Monks`,
   'social-media-icons': (n) => `Social Media Icons: ${n} Free SVG Brand Icons | Icon Monks`,
 };
 const TOPIC_DESC = {
-  'medical-icons': (n) => `${n} free medical icons in six weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter.`,
-  'social-media-icons': (n) => `${n} free social media icons in six weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter.`,
+  'medical-icons': (n) => `${n} free medical icons in five weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter.`,
+  'social-media-icons': (n) => `${n} free social media icons in five weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter.`,
 };
 const TOPIC_LEDE = {
-  'medical-icons': (n) => `Icon Monks has ${n} free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.`,
-  'social-media-icons': (n) => `Icon Monks has ${n} free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.`,
+  'medical-icons': (n) => `Icon Monks has ${n} free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.`,
+  'social-media-icons': (n) => `Icon Monks has ${n} free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.`,
 };
 const TOPIC_AFTER = {
   'medical-icons': (n, members, up) => {
@@ -1133,7 +1133,7 @@ const TOPIC_AFTER = {
   <h3>Jetpack Compose</h3>
   ${code(`Icon(IconMonks.Regular.Nurse, contentDescription = null)`)}
   <h2>Choose a weight</h2>
-  <p>Match the weight to the size and the job. The <a href="${up}guides/choose-icon-weight/">icon weight guide</a> covers the full set. Regular is the default for 24 px interface icons. Bold holds up at 16 px. Thin and light suit large display sizes. Fill marks a selected state. Duotone adds a soft tint for empty states and illustrations.</p>
+  <p>Match the weight to the size and the job. The <a href="${up}guides/choose-icon-weight/">icon weight guide</a> covers the full set. Regular is the default for 24 px interface icons. Bold holds up at 16 px. Light suits large display sizes. Fill marks a selected state. Duotone adds a soft tint for empty states and illustrations.</p>
   <p>See the full <a href="${up}categories/health/">health icons</a> category, plus <a href="${up}topics/emergency-icons/">emergency icons</a> and <a href="${up}topics/heart-icons/">heart icons</a>. Read the <a href="${up}license/">MIT license</a> for reuse terms.</p>`;
   },
   'social-media-icons': (n, members, up) => {
@@ -1181,15 +1181,15 @@ const PLATFORMS = [
   { path: 'react-icons/', short: 'React icons', pkg: '@icon-monks/react', lang: 'TypeScript', install: 'npm i @icon-monks/react',
     blurb: 'Typed, tree-shakeable components with an IconContext for defaults.',
     title: (n) => `React Icon Library: ${n} Free SVG Icon Components | Icon Monks`,
-    description: (n) => `An open source React icon library with ${n} free SVG icon components in six weights. Typed, tree-shakeable, with size, color and weight props and an IconContext for defaults. MIT licensed.`,
-    h1: 'React icon library', lede: (n) => `${n} free SVG icon components for React, each in six weights. Typed for TypeScript, tree-shakeable, and styled with plain props.`,
+    description: (n) => `An open source React icon library with ${n} free SVG icon components in five weights. Typed, tree-shakeable, with size, color and weight props and an IconContext for defaults. MIT licensed.`,
+    h1: 'React icon library', lede: (n) => `${n} free SVG icon components for React, each in five weights. Typed for TypeScript, tree-shakeable, and styled with plain props.`,
     sections: [
       ['Install', code('npm install @icon-monks/react')],
       ['Use an icon', code(`import { House, Heart } from '@icon-monks/react';\n\nexport function Nav() {\n  return (\n    <>\n      <House />\n      <Heart size={32} color="crimson" weight="fill" />\n    </>\n  );\n}`)],
       ['Set defaults for a whole tree', code(`import { IconContext, House, Bell } from '@icon-monks/react';\n\n<IconContext.Provider value={{ size: 24, weight: 'duotone' }}>\n  <House /> <Bell />\n</IconContext.Provider>`)],
-      ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>thin</code> <code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p>Any other SVG attribute, such as <code>aria-label</code> or <code>className</code>, passes through to the <code>&lt;svg&gt;</code>. Every icon is also exported with an <code>Icon</code> suffix (<code>HouseIcon</code>) and as a deep import (<code>@icon-monks/react/icons/House</code>).</p>'],
+      ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p>Any other SVG attribute, such as <code>aria-label</code> or <code>className</code>, passes through to the <code>&lt;svg&gt;</code>. Every icon is also exported with an <code>Icon</code> suffix (<code>HouseIcon</code>) and as a deep import (<code>@icon-monks/react/icons/House</code>).</p>'],
       ['Accessibility', '<p>Every prop passes through to the <code>&lt;svg&gt;</code>, so you control what screen readers hear. Hide decorative icons with <code>aria-hidden</code>, label icon-only buttons on the button, and give a meaningful standalone icon <code>role="img"</code> and an <code>aria-label</code>.</p>' + code(`<House aria-hidden="true" /> Home\n<button aria-label="Delete"><Trash aria-hidden="true" /></button>\n<Warning role="img" aria-label="Warning" color="orange" />`)],
-      ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked <code>sideEffects: false</code> and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.</p>'],
+      ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside. The package is marked <code>sideEffects: false</code> and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.</p>'],
       ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return React import code for a named icon and weight. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
     compare: true,
@@ -1201,15 +1201,15 @@ const PLATFORMS = [
   { path: 'vue-icons/', short: 'Vue icons', pkg: '@icon-monks/vue', lang: 'TypeScript', install: 'npm i @icon-monks/vue',
     blurb: 'Vue 3 components with provide/inject defaults.',
     title: (n) => `Vue Icons: ${n} Free Vue 3 Icon Components | Icon Monks`,
-    description: (n) => `${n} free Vue 3 icon components in six weights, with size, color and weight props and app-wide defaults through provide/inject. Tree-shakeable and MIT licensed.`,
-    h1: 'Vue icons', lede: (n) => `${n} free icon components for Vue 3 and Nuxt, each in six weights, tree-shakeable and fully typed.`,
+    description: (n) => `${n} free Vue 3 icon components in five weights, with size, color and weight props and app-wide defaults through provide/inject. Tree-shakeable and MIT licensed.`,
+    h1: 'Vue icons', lede: (n) => `${n} free icon components for Vue 3 and Nuxt, each in five weights, tree-shakeable and fully typed.`,
     sections: [
       ['Install', code('npm install @icon-monks/vue')],
       ['Use an icon', code(`<script setup>\nimport { House, Heart } from '@icon-monks/vue';\n</script>\n\n<template>\n  <House />\n  <Heart :size="32" color="crimson" weight="fill" />\n</template>`)],
       ['Set defaults', code(`<script setup>\nimport { provide } from 'vue';\nimport { IconContextKey } from '@icon-monks/vue';\n\nprovide(IconContextKey, { size: 24, weight: 'bold' });\n</script>`)],
-      ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>thin</code> <code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p>Other attributes, such as <code>class</code> and <code>aria-label</code>, fall through to the <code>&lt;svg&gt;</code>.</p>'],
+      ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p>Other attributes, such as <code>class</code> and <code>aria-label</code>, fall through to the <code>&lt;svg&gt;</code>.</p>'],
       ['Use with Nuxt', '<p>Import icons in any component; they render on the server and hydrate with no extra setup. To register a few icons globally, add a plugin:</p>' + code(`// plugins/icons.ts\nimport { House, Gear } from '@icon-monks/vue';\n\nexport default defineNuxtPlugin((app) => {\n  app.vueApp.component('IconHouse', House);\n  app.vueApp.component('IconGear', Gear);\n});`)],
-      ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked <code>sideEffects: false</code>, so Vite and webpack drop every icon you don\'t import.</p>'],
+      ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside. The package is marked <code>sideEffects: false</code>, so Vite and webpack drop every icon you don\'t import.</p>'],
     ],
     compare: true,
     faq: [['Does it work with Nuxt?', 'Yes. The components render on the server and in the browser, so they work in Nuxt pages, layouts and components.'],
@@ -1230,13 +1230,13 @@ const PLATFORMS = [
       ['Can I use it in WordPress?', 'Yes. Load the script once in your theme, then use the element in any block that accepts HTML.'],
       ['How big is the script?', 'About 3 KB. Each icon is fetched the first time a page uses it, about 1 KB per icon and weight, and cached. For offline use, import <code>@icon-monks/web/all</code>, which holds every icon in every weight up front (about 23 MB).']] },
   { path: 'icon-font/', short: 'Icon font', pkg: '@icon-monks/font', lang: 'CSS', install: 'npm i @icon-monks/font',
-    blurb: 'OTF and WOFF2 fonts with CSS classes in five weights; duotone needs two tones, so it is SVG and components only.',
+    blurb: 'OTF and WOFF2 fonts with CSS classes in four weights; duotone needs two tones, so it is SVG and components only.',
     title: (n) => `Icon Font: ${n} Free Icons as WOFF2 and CSS | Icon Monks`,
-    description: (n) => `Use ${n} free icons as a web font with simple CSS classes. WOFF2 and OTF in thin, light, regular, bold and fill, with stable codepoints. MIT licensed.`,
-    h1: 'Icon font', lede: (n) => `All ${n} icons as a web font, with one CSS class per icon. Fonts draw in one color, so the font has five of the six weights: thin, light, regular, bold and fill. Use SVG or a component package for duotone.`,
+    description: (n) => `Use ${n} free icons as a web font with simple CSS classes. WOFF2 and OTF in light, regular, bold and fill, with stable codepoints. MIT licensed.`,
+    h1: 'Icon font', lede: (n) => `All ${n} icons as a web font, with one CSS class per icon. Fonts draw in one color, so the font has four of the four weights: light, regular, bold and fill. Use SVG or a component package for duotone.`,
     sections: [
       ['Link the stylesheet', code(`<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@${VERSION}/dist/index.css">`) + '<p>Or install it with <code>npm install @icon-monks/font</code> and add <code>import \'@icon-monks/font\';</code> to your app.</p>'],
-      ['Use an icon', code(`<i class="im im-house"></i>        <!-- regular -->\n<i class="im-bold im-house"></i>   <!-- also im-thin, im-light, im-fill -->`)],
+      ['Use an icon', code(`<i class="im im-house"></i>        <!-- regular -->\n<i class="im-bold im-house"></i>   <!-- also im-light, im-fill -->`)],
       ['Load only what you use', '<p>Each weight has its own stylesheet (<code>regular.css</code>, <code>bold.css</code> and so on), so you can skip the weights you don\'t need. Glyphs live in the Private Use Area from U+E000, and codepoints never change between releases.</p>'],
     ],
     faq: [['Is duotone available in the font?', 'No. Fonts are single-color, so duotone is offered in the SVG, React, Vue, web component and native packages instead.'],
@@ -1245,8 +1245,8 @@ const PLATFORMS = [
   { path: 'svg-icons/', short: 'SVG icons', pkg: '@icon-monks/core', lang: 'JavaScript', install: 'npm i @icon-monks/core',
     blurb: 'Raw SVG files, sprites, metadata and a toSvg() helper.',
     title: (n) => `Free SVG Icons: ${n} Open Source Icons | Icon Monks`,
-    description: (n) => `Download ${n} free SVG icons in six weights, or use SVG sprites and a toSvg() helper. Single-path, currentColor, MIT licensed and free for commercial use.`,
-    h1: 'SVG icons', lede: (n) => `${n} clean, single-path SVG icons in six weights that use currentColor, so they take your text color anywhere.`,
+    description: (n) => `Download ${n} free SVG icons in five weights, or use SVG sprites and a toSvg() helper. Single-path, currentColor, MIT licensed and free for commercial use.`,
+    h1: 'SVG icons', lede: (n) => `${n} clean, single-path SVG icons in five weights that use currentColor, so they take your text color anywhere.`,
     sections: [
       ['Download or link a file', `<p>Open any icon's page to download it, or link the file directly:</p>` + code(`<img src="${SITE_URL}svg/regular/house.svg" alt="Home" width="24" height="24">`)],
       ['Install the package', code(`npm install @icon-monks/core\n\nimport { toSvg } from '@icon-monks/core';\ndocument.body.innerHTML = toSvg('house', { weight: 'bold', size: 32, color: '#6d28d9' });`)],
@@ -1261,29 +1261,28 @@ const PLATFORMS = [
       ['Can I change the color?', 'Inline SVGs use currentColor and follow your CSS color. For <img> tags, pick a color in the icon browser and download a recolored file.'],
       ['Can I use them in Figma?', `Yes. Open the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>, or copy the SVG from the icon browser and paste it onto your canvas.`],
       ['Are the SVG icons free for commercial use?', 'Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.']] },
-  // Five bundled fonts in icon_monks 0.4.3. Duotone is SVG-only, so this page must not list it as a Flutter weight.
+  // Four bundled fonts in icon_monks 0.5.0. Duotone is SVG-only, so this page must not list it as a Flutter weight.
   { path: 'flutter-icons/', short: 'Flutter icons', pkg: 'icon_monks', lang: 'Dart', install: 'flutter pub add icon_monks',
     blurb: 'IconData constants backed by bundled fonts.',
     title: (n) => `Flutter Icons: ${n} Free IconData Icons | Icon Monks`,
-    description: () => 'Free Flutter icons as IconData for the standard Icon widget. Install icon_monks, use five weights, set size and color with IconTheme, on any Flutter platform.',
+    description: () => 'Free Flutter icons as IconData for the standard Icon widget. Install icon_monks, use four weights, set size and color with IconTheme, on any Flutter platform.',
     h1: 'Flutter icons',
-    lede: (n) => `Icon Monks has ${n} icons in 6 weights. For Flutter, icon_monks ships five weights, thin, light, regular, bold and fill, as <code>IconData</code> constants for the standard <code>Icon</code> widget.`,
+    lede: (n) => `Icon Monks has ${n} icons in 5 weights. For Flutter, icon_monks ships four weights, light, regular, bold and fill, as <code>IconData</code> constants for the standard <code>Icon</code> widget.`,
     packageHtml: '<a href="https://pub.dev/packages/icon_monks"><code>icon_monks</code></a>',
-    weightsLabel: 'Thin, light, regular, bold and fill',
+    weightsLabel: 'Light, regular, bold and fill',
     extraFacts: [['Requirements', 'Dart SDK 3.0.0 or later, before 4.0.0. Flutter 3.10.0 or later.']],
     preamble: `<p>Add the <a href="https://pub.dev/packages/icon_monks">icon_monks</a> package with <code>flutter pub add icon_monks</code>, then add the import line for <code>package:icon_monks/icon_monks.dart</code>. Use any icon with the standard <code>Icon</code> widget, for example <code>Icon(IconMonks.house)</code>. The package needs Flutter 3.10.0 or later and has no dependencies beyond Flutter itself.</p>`,
     hidePopular: true,
     sections: (up) => {
-      const flutterWeights = ['thin', 'light', 'regular', 'bold', 'fill'];
+      const flutterWeights = ['light', 'regular', 'bold', 'fill'];
       const weightRows = [
-        ['Thin', 'IconMonks.thin.house', '8-unit stroke for large display sizes.'],
-        ['Light', 'IconMonks.light.house', '12-unit stroke for airy interfaces.'],
-        ['Regular', 'IconMonks.house or IconMonks.regular.house', 'Default 16-unit stroke. The shorthand works in const widgets.'],
-        ['Bold', 'IconMonks.bold.house', '24-unit stroke for small sizes and busy screens.'],
+        ['Light', 'IconMonks.light.house', '8-unit stroke for large display sizes.'],
+        ['Regular', 'IconMonks.house or IconMonks.regular.house', 'Default 12-unit stroke. The shorthand works in const widgets.'],
+        ['Bold', 'IconMonks.bold.house', '16-unit stroke for small sizes and busy screens.'],
         ['Fill', 'IconMonks.fill.house', 'Solid shapes for selected states.'],
       ];
       const weightTable = `<table class="wide"><thead><tr><th scope="col">Weight</th><th scope="col">Access code</th><th scope="col">Notes</th></tr></thead><tbody>${weightRows.map(([w, access, note]) => `<tr><th scope="row">${w}</th><td><code>${esc(access)}</code></td><td>${note}</td></tr>`).join('')}</tbody></table>`;
-      const weightStrip = `<section class="weights" aria-label="House icon in the five Flutter weights">${flutterWeights.map((w) => `<figure><img src="${up}${svgFile('house', w)}" alt="House icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption></figure>`).join('')}</section>`;
+      const weightStrip = `<section class="weights" aria-label="House icon in the four Flutter weights">${flutterWeights.map((w) => `<figure><img src="${up}${svgFile('house', w)}" alt="House icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption></figure>`).join('')}</section>`;
       const nameRows = ['arrow-right', 'calendar-check', 'github-logo'].map((n) => [n, `IconMonks.${camel(n)}`]);
       const nameTable = `<table class="wide"><thead><tr><th scope="col">Site name</th><th scope="col">Dart name</th></tr></thead><tbody>${nameRows.map(([site, dart]) => `<tr><th scope="row"><a href="${up}icon/${site}/"><code>${esc(site)}</code></a></th><td><code>${esc(dart)}</code></td></tr>`).join('')}</tbody></table>`;
       const popular = [...POPULAR, 'calendar-check', 'github-logo'];
@@ -1302,16 +1301,16 @@ const PLATFORMS = [
       <p>These constants work with <code>Icon</code>, <code>IconButton</code>, <code>NavigationBar</code> and anything else that takes an icon. Add a <code>tooltip</code> when the button has no text label, so screen readers can announce it.</p>
       ${code('IconButton(icon: Icon(IconMonks.light.gear), onPressed: () {})')}
       <p>The other packages are on the <a href="${up}getting-started/">getting started</a> page.</p>`],
-        ['Which icon weights are available in Flutter?', `<p>Icon Monks for Flutter ships five weights: thin, light, regular, bold and fill. Regular is the default, so <code>IconMonks.house</code> and <code>IconMonks.regular.house</code> show the same icon. For other weights, add the weight name, for example <code>Icon(IconMonks.bold.heart)</code> or <code>Icon(IconMonks.thin.house)</code>. Duotone is not available in the Flutter package because icon fonts are single-color.</p>
+        ['Which icon weights are available in Flutter?', `<p>Icon Monks for Flutter ships four weights: light, regular, bold and fill. Regular is the default, so <code>IconMonks.house</code> and <code>IconMonks.regular.house</code> show the same icon. For other weights, add the weight name, for example <code>Icon(IconMonks.bold.heart)</code> or <code>Icon(IconMonks.thin.house)</code>. Duotone is not available in the Flutter package because icon fonts are single-color.</p>
       <h3 class="sub">Weight table</h3>
       <p>Each weight is its own bundled font. The Dart API exposes <code>IconMonks</code> plus <code>IconMonksThin</code>, <code>IconMonksLight</code>, <code>IconMonksRegular</code>, <code>IconMonksBold</code> and <code>IconMonksFill</code>. The access code column is the call you write in Dart.</p>
       ${weightTable}
       ${weightStrip}
       <p>The house icon in each Flutter weight.</p>
-      ${code('Icon(IconMonks.thin.house)\nIcon(IconMonks.light.house)\nIcon(IconMonks.house)                          // regular, same as IconMonks.regular.house\nIcon(IconMonks.bold.heart, color: Colors.red)\nIcon(IconMonks.fill.star, size: 32)')}
-      <p>Icon Monks ships one font file per weight: IconMonks-Thin, IconMonks-Light, IconMonks-Regular, IconMonks-Bold and IconMonks-Fill. The <code>Icon</code> widget's <code>weight</code> argument targets a variable-font axis and has no effect on these files.</p>
+      ${code('Icon(IconMonks.light.house)\nIcon(IconMonks.house)                          // regular, same as IconMonks.regular.house\nIcon(IconMonks.bold.heart, color: Colors.red)\nIcon(IconMonks.fill.star, size: 32)')}
+      <p>Icon Monks ships one font file per weight: IconMonks-Light, IconMonks-Regular, IconMonks-Bold and IconMonks-Fill. The <code>Icon</code> widget's <code>weight</code> argument targets a variable-font axis and has no effect on these files.</p>
       <h3 class="sub">When to use each weight</h3>
-      <p>Use regular for most interface icons around 24 px, bold at 16 px and below, and thin or light at large sizes. Fill marks a selected tab or toggle. Stroke widths and typical jobs for every weight are in the guide to <a href="${up}guides/choose-icon-weight/">choosing an icon weight</a>.</p>`],
+      <p>Use regular for most interface icons around 24 px, bold at 16 px and below, and light at large sizes. Fill marks a selected tab or toggle. Stroke widths and typical jobs for every weight are in the guide to <a href="${up}guides/choose-icon-weight/">choosing an icon weight</a>.</p>`],
         ['How do I find an icon and its Dart name?', `<p>The <a href="${up}">icon browser</a> at iconmonks.co lists all 6,054 icons with search, categories and a weight switcher. Names on the site use kebab-case, and Dart names use camelCase, so arrow-right becomes <code>IconMonks.arrowRight</code> and brand logos end in Logo, such as <code>IconMonks.githubLogo</code>.</p>
       <h3 class="sub">Search icons on iconmonks.co</h3>
       <p>Search by name or tag in the <a href="${up}">icon browser</a>, or open the <a href="${up}categories/">categories</a>. A full list of all 6,054 names, with category and tags, is in <a href="${up}llms-full.txt">llms-full.txt</a>. Entries there use the kebab-case site name, and the top of the file shows the Dart form, such as <code>Icon(IconMonks.shoppingCart)</code>.</p>
@@ -1339,14 +1338,14 @@ const PLATFORMS = [
       ['Is duotone available?', 'Duotone is not available in the Flutter package, because icon fonts are single-color. Use the <a href="../svg-icons/">SVG files</a> with <a href="https://pub.dev/packages/flutter_svg">flutter_svg</a>.'],
       ['Does tree shaking remove unused icons?', 'For the regular shorthands like <code>IconMonks.house</code>, yes: Flutter keeps only the glyphs your release build uses. Using another weight, like <code>IconMonks.bold.house</code>, bundles that weight\'s whole font (about 1 MB).'],
       ['Is it free for commercial use?', 'Yes. icon_monks is MIT licensed, free for personal and commercial use, with no attribution needed in your interface. Keep the license notice if you redistribute the icon files. Details are on the <a href="../license/">license</a> page.'],
-      ['Which Flutter and Dart versions are required?', 'icon_monks 0.4.3 requires Dart SDK 3.0.0 or later, before 4.0.0, and Flutter 3.10.0 or later. The only dependency is the Flutter SDK.'],
+      ['Which Flutter and Dart versions are required?', 'icon_monks 0.5.0 requires Dart SDK 3.0.0 or later, before 4.0.0, and Flutter 3.10.0 or later. The only dependency is the Flutter SDK.'],
       ['How do I make an icon button accessible to screen readers?', 'Label an icon that carries meaning on its own with <code>semanticLabel</code>, for example <code>Icon(IconMonks.heart, semanticLabel: \'Favorite\')</code>. TalkBack and VoiceOver announce that label, and it does not appear on screen. For an IconButton, set <code>tooltip</code>, which Flutter uses for accessibility, for example <code>IconButton(icon: Icon(IconMonks.x), tooltip: \'Close\', onPressed: () {})</code>. When the icon sits next to visible text, leave <code>semanticLabel</code> unset so the text is the accessible name. The <a href="../guides/accessible-icons/">accessible icons guide</a> covers the same choice for the web.'],
     ] },
   { path: 'swiftui-icons/', short: 'SwiftUI icons', pkg: 'IconMonks', lang: 'Swift', install: `.package(url: "https://github.com/designmonks-llc/icon-monks", from: "${VERSION}")`, card: 'Swift Package Manager',
     blurb: 'A Swift package with vector assets for SwiftUI and UIKit.',
     title: (n) => `SwiftUI Icons: ${n} Free Icons for iOS and macOS | Icon Monks`,
-    description: (n) => `${n} free icons for SwiftUI and UIKit as a Swift package. Vector assets in six weights with template rendering for iOS, macOS, tvOS and watchOS.`,
-    h1: 'SwiftUI and iOS icons', lede: (n) => `${n} free vector icons for SwiftUI and UIKit on iOS, macOS, tvOS and watchOS, in all six weights including duotone.`,
+    description: (n) => `${n} free icons for SwiftUI and UIKit as a Swift package. Vector assets in five weights with template rendering for iOS, macOS, tvOS and watchOS.`,
+    h1: 'SwiftUI and iOS icons', lede: (n) => `${n} free vector icons for SwiftUI and UIKit on iOS, macOS, tvOS and watchOS, in all five weights including duotone.`,
     sections: [
       ['Install', '<p>In Xcode choose File &gt; Add Package Dependencies and enter the repository URL, or add it to <code>Package.swift</code>:</p>' + code(`.package(url: "https://github.com/designmonks-llc/icon-monks", from: "${VERSION}")`)],
       ['Use an icon', code(`import IconMonks\n\nImage(iconMonks: .house)\n    .resizable()\n    .frame(width: 24, height: 24)\n    .foregroundStyle(.purple)   // iOS 15+; .foregroundColor on iOS 14\n\nImage(iconMonks: .heart, weight: .fill)\nlet tabIcon = IconMonk.gear.uiImage(.bold)   // UIKit`)],
@@ -1354,23 +1353,22 @@ const PLATFORMS = [
     ],
     faq: [['Which platforms are supported?', 'iOS, iPadOS, macOS, tvOS and watchOS through Swift Package Manager.'],
       ['Can I use them alongside SF Symbols?', 'Yes. They render as template images, so they follow foregroundStyle and tint the same way.'],
-      ['Is duotone included?', 'Yes. All six weights, including duotone, are available.']] },
-  // Six weights in the Android AAR, including duotone. Compose icons are ImageVectors and XML icons are VectorDrawables.
+      ['Is duotone included?', 'Yes. All five weights, including duotone, are available.']] },
+  // Five weights in the Android AAR, including duotone. Compose icons are ImageVectors and XML icons are VectorDrawables.
   { path: 'jetpack-compose-icons/', short: 'Android icons', pkg: 'com.github.designmonks-llc:icon-monks', lang: 'Kotlin', install: `implementation("com.github.designmonks-llc:icon-monks:v${VERSION}")`, card: 'Gradle, via JitPack',
     blurb: 'Jetpack Compose ImageVectors and XML VectorDrawables.',
-    title: () => 'Jetpack Compose Icons: Free Icons in 6 Weights for Android',
-    description: () => 'Free Jetpack Compose icons as ImageVectors, plus XML VectorDrawables for Views. Six weights, Material 3 ready, installed from JitPack for Android apps.',
+    title: () => 'Jetpack Compose Icons: Free Icons in 5 Weights for Android',
+    description: () => 'Free Jetpack Compose icons as ImageVectors, plus XML VectorDrawables for Views. Five weights, Material 3 ready, installed from JitPack for Android apps.',
     h1: 'Jetpack Compose and Android icons',
-    lede: (n) => `Icon Monks has ${n} icons in 6 weights. For Android, the library ships Compose <code>ImageVector</code>s and XML <code>VectorDrawable</code>s in all six weights, installed from JitPack.`,
+    lede: (n) => `Icon Monks has ${n} icons in 5 weights. For Android, the library ships Compose <code>ImageVector</code>s and XML <code>VectorDrawable</code>s in all five weights, installed from JitPack.`,
     packageHtml: `<a href="https://jitpack.io/#designmonks-llc/icon-monks"><code>com.github.designmonks-llc:icon-monks</code></a>`,
     extraFacts: [['Requirements', 'minSdk 21']],
-    preamble: `<p>Icon Monks gives Android apps Compose <code>ImageVector</code>s and XML <code>VectorDrawable</code>s in six weights, installed from <a href="https://jitpack.io/#designmonks-llc/icon-monks">JitPack</a> as <code>com.github.designmonks-llc:icon-monks:v${VERSION}</code>. Import one icon, such as <code>IconMonks.Regular.House</code>, and show it with the Compose <code>Icon</code> composable or an XML <code>ImageView</code>.</p>`,
+    preamble: `<p>Icon Monks gives Android apps Compose <code>ImageVector</code>s and XML <code>VectorDrawable</code>s in five weights, installed from <a href="https://jitpack.io/#designmonks-llc/icon-monks">JitPack</a> as <code>com.github.designmonks-llc:icon-monks:v${VERSION}</code>. Import one icon, such as <code>IconMonks.Regular.House</code>, and show it with the Compose <code>Icon</code> composable or an XML <code>ImageView</code>.</p>`,
     hidePopular: true,
     sections: (up) => {
-      const androidWeights = ['thin', 'light', 'regular', 'bold', 'fill', 'duotone'];
+      const androidWeights = ['light', 'regular', 'bold', 'fill', 'duotone'];
       const xmlName = (n, w) => `im_${n.replace(/-/g, '_')}${w === 'regular' ? '' : '_' + w}`;
       const weightRows = [
-        ['Thin', 'IconMonks.Thin.House', 'im_house_thin'],
         ['Light', 'IconMonks.Light.House', 'im_house_light'],
         ['Regular', 'IconMonks.Regular.House', 'im_house'],
         ['Bold', 'IconMonks.Bold.House', 'im_house_bold'],
@@ -1379,7 +1377,7 @@ const PLATFORMS = [
       ];
       const wrapCode = (s) => esc(s).replace(/([._])/g, '$1<wbr>');
       const weightTable = `<table class="wide"><thead><tr><th scope="col">Weight</th><th scope="col">Compose access</th><th scope="col">XML drawable name</th></tr></thead><tbody>${weightRows.map(([w, access, xml]) => `<tr><th scope="row">${w}</th><td><code>${wrapCode(access)}</code></td><td><code>${wrapCode(xml)}</code></td></tr>`).join('')}</tbody></table>`;
-      const weightStrip = `<section class="weights" aria-label="House icon in the six Android weights">${androidWeights.map((w) => `<figure><img src="${up}${svgFile('house', w)}" alt="House icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption></figure>`).join('')}</section>`;
+      const weightStrip = `<section class="weights" aria-label="House icon in the five Android weights">${androidWeights.map((w) => `<figure><img src="${up}${svgFile('house', w)}" alt="House icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption></figure>`).join('')}</section>`;
       const nameRows = ['arrow-right', 'calendar-check', 'github-logo'].map((n) => [n, pascal(n), xmlName(n, 'regular')]);
       const nameTable = `<table class="wide"><thead><tr><th scope="col">Site name</th><th scope="col">Compose name</th><th scope="col">XML name</th></tr></thead><tbody>${nameRows.map(([site, compose, xml]) => `<tr><th scope="row"><a href="${up}icon/${site}/"><code>${esc(site)}</code></a></th><td><code>${esc(compose)}</code></td><td><code>${esc(xml).replace(/_/g, '_<wbr>')}</code></td></tr>`).join('')}</tbody></table>`;
       const popular = [...POPULAR, 'calendar-check', 'github-logo'];
@@ -1395,18 +1393,18 @@ const PLATFORMS = [
       <p>Each icon is an extension property in the package for its weight. Import <code>IconMonks</code> and the icon, then pass it to <code>Icon</code>. Give a meaningful icon a <code>contentDescription</code>.</p>
       ${code('import com.designmonks.icons.IconMonks\nimport com.designmonks.icons.regular.House\n\nIcon(IconMonks.Regular.House, contentDescription = "Home")')}
       <p>The same <code>ImageVector</code>s work with <code>Icon</code>, <code>IconButton</code>, <code>NavigationBar</code> and other Material 3 components. The other packages are on the <a href="${up}getting-started/">getting started</a> page.</p>`],
-        ['How do I change the icon weight in Compose?', `<p>Icon Monks for Android has six weights: Thin, Light, Regular, Bold, Fill and Duotone. Pick the weight object in the call, for example <code>Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)</code> or <code>Icon(IconMonks.Duotone.Star, contentDescription = null)</code>. Import each icon from the package for its weight.</p>
-      <h3 class="sub">The six weights</h3>
-      <p>Thin, Light, Regular and Bold are outlines. Fill is solid. Duotone draws the first path at 0.2 fill alpha, then the outline on top. Stroke widths and typical jobs for every weight are in the guide to <a href="${up}guides/choose-icon-weight/">choosing an icon weight</a>.</p>
+        ['How do I change the icon weight in Compose?', `<p>Icon Monks for Android has five weights: Light, Regular, Bold, Fill and Duotone. Pick the weight object in the call, for example <code>Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)</code> or <code>Icon(IconMonks.Duotone.Star, contentDescription = null)</code>. Import each icon from the package for its weight.</p>
+      <h3 class="sub">The five weights</h3>
+      <p>Light, Regular and Bold are outlines. Fill is solid. Duotone draws the first path at 0.2 fill alpha, then the outline on top. Stroke widths and typical jobs for every weight are in the guide to <a href="${up}guides/choose-icon-weight/">choosing an icon weight</a>.</p>
       ${weightTable}
       ${weightStrip}
-      <p>The house icon in thin, light, regular, bold, fill and duotone.</p>
+      <p>The house icon in light, regular, bold, fill and duotone.</p>
       <h3 class="sub">Weight examples</h3>
       <p>Bold with a tint, and duotone from the Android package. Size and color for Compose are also covered in the guide to <a href="${up}guides/change-icon-color-and-size/">changing icon color and size</a>.</p>
       ${code('import com.designmonks.icons.IconMonks\nimport com.designmonks.icons.regular.House\nimport com.designmonks.icons.bold.Heart\nimport com.designmonks.icons.duotone.Star\n\nIcon(IconMonks.Regular.House, contentDescription = "Home")\nIcon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)\nIcon(IconMonks.Duotone.Star, contentDescription = null)')}`],
-        ['How do I use the icons in XML layouts?', `<p>The Android library includes 36,324 VectorDrawable files. Use them in Views with an <code>ImageView</code>, including layouts that still use XML.</p>
+        ['How do I use the icons in XML layouts?', `<p>The Android library includes 30,270 VectorDrawable files. Use them in Views with an <code>ImageView</code>, including layouts that still use XML.</p>
       <h3 class="sub">VectorDrawable names</h3>
-      <p>Regular icons are named <code>im_&lt;name&gt;</code>, such as <code>@drawable/im_house</code>. Other weights add the weight, such as <code>@drawable/im_heart_fill</code> or <code>@drawable/im_house_thin</code>.</p>
+      <p>Regular icons are named <code>im_&lt;name&gt;</code>, such as <code>@drawable/im_house</code>. Other weights add the weight, such as <code>@drawable/im_heart_fill</code> or <code>@drawable/im_house_light</code>.</p>
       <h3 class="sub">ImageView example with tint</h3>
       <p>Drawables use <code>?android:attr/colorControlNormal</code> as their tint, matching Material icons. Override the color with <code>app:tint</code>.</p>
       ${code('<ImageView android:src="@drawable/im_house" app:tint="@color/brand" />\n<ImageView android:src="@drawable/im_heart_fill" />')}
@@ -1432,7 +1430,7 @@ const PLATFORMS = [
       ['Will all icons be added to my APK?', 'No. Each Compose icon is a separate extension property, so the icons you reference are the ones your code pulls in. In a release build, R8 code shrinking removes unused classes from the app and its libraries. Unused VectorDrawables leave the APK when resource shrinking is on. Enable both for the release build.'],
       ['Can I use them with Material 3?', 'Yes. They are standard ImageVectors, so they work with Icon, IconButton, NavigationBar and any Material 3 component.'],
       ['Is there a version for Kotlin Multiplatform?', 'Not yet. The package targets Android. The SVG files work in other Kotlin targets.'],
-      ['Can I use them with XML Views?', 'Yes. The library includes 36,324 VectorDrawable files. Regular icons use names such as <code>im_house</code>, and other weights add the weight, such as <code>im_heart_fill</code>. Show them in an <code>ImageView</code>, for example with <code>app:tint</code> to set a color.'],
+      ['Can I use them with XML Views?', 'Yes. The library includes 30,270 VectorDrawable files. Regular icons use names such as <code>im_house</code>, and other weights add the weight, such as <code>im_heart_fill</code>. Show them in an <code>ImageView</code>, for example with <code>app:tint</code> to set a color.'],
       ['Is duotone included on Android?', 'Yes. The Android library includes duotone for Compose and for XML. In Compose, call <code>Icon(IconMonks.Duotone.Star, contentDescription = null)</code>. The first path is drawn at 0.2 fill alpha. The XML file is <code>im_star_duotone</code>.'],
       ['What is the minimum Android version?', 'The Android library sets minSdk 21 in its Gradle build.'],
       ['Is it free for commercial use?', 'Yes. The Android library is MIT licensed, free for personal and commercial use, with no attribution needed in your interface. Keep the license notice if you redistribute the icon files. Details are on the <a href="../license/">license</a> page.'],
@@ -1528,27 +1526,27 @@ const COMPARE = [
     styles: 'One outline style with an adjustable stroke width',
     packages: ['React', 'Vue', 'Svelte', 'Angular', 'Solid', 'Preact', 'React Native'],
     them: 'You want one consistent outline style, mostly build for the web, and like being able to change the stroke width in code.',
-    us: `Icon Monks has ${'{u}'} icons to Lucide's 2,296, and each comes in six weights, including fill and duotone for selected states. It also ships native packages for Flutter, SwiftUI and Jetpack Compose.` },
+    us: `Icon Monks has ${'{u}'} icons to Lucide's 2,296, and each comes in five weights, including fill and duotone for selected states. It also ships native packages for Flutter, SwiftUI and Jetpack Compose.` },
   { slug: 'heroicons', name: 'Heroicons', pkg: 'heroicons 2.2.0', icons: 324, files: 1288, license: 'MIT',
     styles: 'Outline and solid at 24 px, plus solid at 20 px (mini) and 16 px (micro)',
     packages: ['React', 'Vue'],
     them: 'You build with Tailwind CSS, need a small, carefully tuned core set, and want icons drawn for exact pixel sizes.',
-    us: `Heroicons covers 324 concepts; Icon Monks covers ${'{u}'}, so you rarely hit a missing icon. You also get thin, light, bold and duotone weights and native mobile packages.` },
+    us: `Heroicons covers 324 concepts; Icon Monks covers ${'{u}'}, so you rarely hit a missing icon. You also get light, bold and duotone weights and native mobile packages.` },
   { slug: 'phosphor', name: 'Phosphor', pkg: '@phosphor-icons/core 2.1.1', icons: 1512, files: 9072, license: 'MIT',
     styles: 'Six weights: thin, light, regular, bold, fill and duotone',
     packages: ['React', 'Vue', 'Web Components', 'Flutter', 'Swift', 'Android', 'React Native'],
     them: 'You already use Phosphor across a product and its 1,512 icons cover what you need.',
-    us: `Both use the same six weights, but Icon Monks has ${'{u}'} icons, about four times as many, so screens rarely need a second icon set to fill gaps.` },
+    us: `Both come in outline, fill and duotone weights, but Icon Monks has ${'{u}'} icons, about four times as many, so screens rarely need a second icon set to fill gaps.` },
   { slug: 'tabler-icons', name: 'Tabler Icons', pkg: '@tabler/icons 3.50.0', icons: 5203, files: 6257, license: 'MIT',
     styles: 'Outline for every icon, plus a filled version of 1,054 icons',
     packages: ['React', 'Vue', 'Svelte', 'Angular', 'Preact', 'React Native', 'Web font'],
     them: 'You want a very large outline set for the web and an adjustable stroke width.',
-    us: `Icon Monks has a filled version of every one of its ${'{u}'} icons, not just some, plus thin, light, bold and duotone, and native Flutter, SwiftUI and Compose packages.` },
+    us: `Icon Monks has a filled version of every one of its ${'{u}'} icons, not just some, plus light, bold and duotone, and native Flutter, SwiftUI and Compose packages.` },
   { slug: 'font-awesome', name: 'Font Awesome Free', pkg: '@fortawesome/fontawesome-free 7.3.1', icons: 2609, files: 2883, license: 'CC BY 4.0 for icons (attribution required), OFL 1.1 for fonts, MIT for code',
     styles: 'Solid (2,001 icons), regular (273) and brands (609); more styles are in the paid Pro plan',
     packages: ['React', 'Vue', 'Angular'],
     them: 'Your team already knows Font Awesome, or you need its paid Pro styles and brand coverage.',
-    us: `Every Icon Monks icon is MIT licensed with no attribution needed, and all ${'{u}'} icons come in all six weights for free; there is no paid tier.` },
+    us: `Every Icon Monks icon is MIT licensed with no attribution needed, and all ${'{u}'} icons come in all five weights for free; there is no paid tier.` },
   { slug: 'material-symbols', name: 'Material Symbols', pkg: '@material-symbols/svg-400 0.48.2 (an npm build of Google\'s set)', icons: 3937, files: 23622, license: 'Apache 2.0',
     styles: 'Outlined, rounded and sharp, each with a fill toggle; the variable font also offers weight and grade',
     packages: ['Variable web font from Google Fonts', 'SVG files'],
@@ -1558,22 +1556,22 @@ const COMPARE = [
     styles: 'One outline style',
     packages: ['JavaScript', 'React'],
     them: 'You only need a few hundred simple outline icons and are happy with a set that rarely changes.',
-    us: `Feather has 287 icons; Icon Monks has ${'{u}'} in six weights, with regular releases and native mobile packages.` },
+    us: `Feather has 287 icons; Icon Monks has ${'{u}'} in five weights, with regular releases and native mobile packages.` },
   { slug: 'bootstrap-icons', name: 'Bootstrap Icons', pkg: 'bootstrap-icons 1.13.2', icons: 2078, files: 2078, license: 'MIT',
     styles: 'Outline, with 705 filled versions published as separate icons',
     packages: ['Web font', 'SVG files'],
     them: 'You build on Bootstrap and want icons that match its look out of the box.',
-    us: `Icon Monks gives every one of its ${'{u}'} icons six matching weights and ships typed components for React and Vue plus Flutter, SwiftUI and Compose packages.` },
+    us: `Icon Monks gives every one of its ${'{u}'} icons five matching weights and ships typed components for React and Vue plus Flutter, SwiftUI and Compose packages.` },
   { slug: 'iconoir', name: 'Iconoir', pkg: 'iconoir 7.12.1', icons: 1383, files: 1671, license: 'MIT',
     styles: 'Regular for every icon, plus a solid version of 288 icons',
     packages: ['React', 'React Native', 'Flutter', 'Swift'],
     them: 'You like Iconoir\'s drawing style and its 1,383 icons cover your product.',
-    us: `Icon Monks has ${'{u}'} icons and a fill and duotone version of every one, plus thin, light and bold, and a Jetpack Compose package for Android.` },
+    us: `Icon Monks has ${'{u}'} icons and a fill and duotone version of every one, plus light and bold, and a Jetpack Compose package for Android.` },
   { slug: 'remix-icon', name: 'Remix Icon', pkg: 'remixicon 4.9.1', icons: 1539, files: 3229, license: 'Remix Icon License 1.0 (free to use, but the icons may not be resold as an icon pack; the npm listing still says Apache 2.0)',
     styles: 'Line and fill for every icon',
     packages: ['React', 'Vue', 'Web font'],
     them: 'You want a neutral line-and-fill pair for web and design work and don\'t need native mobile packages.',
-    us: `Icon Monks is plain MIT with no extra conditions, has ${'{u}'} icons, and adds thin, light, bold and duotone weights to outline and fill.` },
+    us: `Icon Monks is plain MIT with no extra conditions, has ${'{u}'} icons, and adds light, bold and duotone weights to outline and fill.` },
 ];
 
 // Flaticon (compare/flaticon-alternative/) is an icon marketplace with no npm package, so its figures come from
@@ -1593,9 +1591,9 @@ const FLATICON = { slug: 'flaticon', name: 'Flaticon', checked: '2026-11-15',
 const GUIDES = [
   { path: 'guides/use-icons-in-figma/', short: 'Icons in Figma', published: '2026-10-28', icons: ['figma-logo', 'copy', 'download', 'palette'],
     title: 'How to Use Free Icons in Figma, Sketch and Illustrator',
-    description: 'Open the free Icon Monks Figma library with 6,054 icons as components in six weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.',
+    description: 'Open the free Icon Monks Figma library with 6,054 icons as components in five weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.',
     h1: 'How to use Icon Monks icons in Figma',
-    lede: `The easiest way to use Icon Monks in Figma is the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>. It holds all 6,054 icons as components, and one Weight property switches each icon between thin, light, regular, bold, fill and duotone.`,
+    lede: `The easiest way to use Icon Monks in Figma is the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>. It holds all 6,054 icons as components, and one Weight property switches each icon between light, regular, bold, fill and duotone.`,
     steps: [
       ['Open the library', 'Go to “70,000+ Free Icons - Icon Monks Open Source Icon Library” on Figma Community and press Open in Figma. Figma adds an editable copy to your account.'],
       ['Insert an icon', 'Search the Assets panel by name or tag and drag the icon onto the canvas. Tags are built in, so searching for delete also finds trash.'],
@@ -1610,7 +1608,7 @@ const GUIDES = [
       ['Keep design and code in sync', `<p>Use the same icon name in design and code. The <code>house</code> component in Figma is <code>&lt;House /&gt;</code> in React, <code>IconMonks.house</code> in Flutter and <code>.house</code> in SwiftUI, so handoff needs no lookup table. See <a href="${up}getting-started/">Get started</a> for each platform.</p>`],
     ],
     faq: [
-      ['Is there a Figma library for Icon Monks?', `Yes. <a href="${FIGMA_URL}">70,000+ Free Icons - Icon Monks Open Source Icon Library</a> is free on Figma Community. The file has 6,054 icons in six weights, 36,324 components in total. There is no separate plugin to install.`],
+      ['Is there a Figma library for Icon Monks?', `Yes. <a href="${FIGMA_URL}">70,000+ Free Icons - Icon Monks Open Source Icon Library</a> is free on Figma Community. The file has 6,054 icons in five weights, 30,270 components in total. There is no separate plugin to install.`],
       ['Can I change the color in Figma?', 'Yes. Select the icon and change its color under Selection colors. Icons are filled shapes, not strokes, so they recolor like any other vector layer.'],
       ['Do I need to credit Icon Monks in my designs?', 'No. The MIT license lets you use the icons in client and commercial work with no credit needed in your interface.'],
     ] },
@@ -1638,7 +1636,7 @@ const GUIDES = [
     faq: [
       ['Why does my icon have the wrong color?', 'Icons use currentColor, so they inherit the color of their parent. Set color on the icon itself, or on the element around it.'],
       ['Can I use a gradient?', 'Yes, with inline SVG: define a linearGradient and set the path fill to it. Fonts and the native packages support a single color.'],
-      ['What size should icons be?', 'Most interfaces use 20 to 24 px. Use the bold weight at 16 px and below so lines stay readable, and thin or light at 48 px and above.'],
+      ['What size should icons be?', 'Most interfaces use 20 to 24 px. Use the bold weight at 16 px and below so lines stay readable, and light at 48 px and above.'],
     ] },
   { path: 'guides/svg-vs-icon-font/', short: 'SVG vs icon font', published: '2026-10-28', icons: ['file-svg', 'text-aa', 'scales', 'code'],
     title: 'SVG Icons vs Icon Fonts: Which Should You Use? | Icon Monks',
@@ -1649,7 +1647,7 @@ const GUIDES = [
       ['Side-by-side comparison', '<table><tr><th></th><th>SVG (components or files)</th><th>Icon font</th></tr>'
         + '<tr><td>Setup</td><td>npm package or copy a file</td><td>One stylesheet link</td></tr>'
         + '<tr><td>Colors</td><td>Any color, plus duotone</td><td>One color per icon</td></tr>'
-        + '<tr><td>Weights in Icon Monks</td><td>All six</td><td>Five (no duotone)</td></tr>'
+        + '<tr><td>Weights in Icon Monks</td><td>All five</td><td>Four (no duotone)</td></tr>'
         + '<tr><td>Bundle size</td><td>Only the icons you import</td><td>Whole font per weight, cached once</td></tr>'
         + '<tr><td>Rendering</td><td>Pixel-exact vector</td><td>Text rendering, can blur slightly at odd sizes</td></tr>'
         + '<tr><td>Accessibility</td><td>aria-label / title on the SVG</td><td>Needs aria-hidden plus a text label</td></tr>'
@@ -1663,24 +1661,23 @@ const GUIDES = [
       ['Can I use both?', 'Yes. All Icon Monks packages share the same names and shapes, so you can use the font on a marketing site and React components in the app.'],
     ] },
   { path: 'guides/choose-icon-weight/', short: 'Choosing a weight', published: '2026-10-28', icons: ['bell', 'heart', 'star', 'house'],
-    title: 'How to Choose an Icon Weight: Thin to Duotone | Icon Monks',
-    description: 'Which icon weight to use where: stroke widths, best sizes and typical uses for thin, light, regular, bold, fill and duotone icons, with examples.',
+    title: 'How to Choose an Icon Weight: Light to Duotone | Icon Monks',
+    description: 'Which icon weight to use where: stroke widths, best sizes and typical uses for light, regular, bold, fill and duotone icons, with examples.',
     h1: 'How to choose an icon weight',
-    lede: 'Match the icon weight to its size and its job. Regular suits most 24 px interface icons, bold holds up at 16 px, thin and light suit large display sizes, fill marks a selected state, and duotone adds depth to illustrations and empty states.',
+    lede: 'Match the icon weight to its size and its job. Regular suits most 24 px interface icons, bold holds up at 16 px, light suits large display sizes, fill marks a selected state, and duotone adds depth to illustrations and empty states.',
     sections: () => [
-      ['The six weights at a glance', '<table><tr><th>Weight</th><th>Stroke on the 256 grid</th><th>Best size</th><th>Use it for</th></tr>'
-        + '<tr><td>Thin</td><td>8 units</td><td>48 px and up</td><td>Large, quiet display icons and hero art</td></tr>'
-        + '<tr><td>Light</td><td>12 units</td><td>32 px and up</td><td>Airy interfaces and marketing pages</td></tr>'
-        + '<tr><td>Regular</td><td>16 units</td><td>20 to 24 px</td><td>The default for buttons, menus and lists</td></tr>'
-        + '<tr><td>Bold</td><td>24 units</td><td>16 px and below</td><td>Small sizes, dense tables and busy screens</td></tr>'
+      ['The five weights at a glance', '<table><tr><th>Weight</th><th>Stroke on the 256 grid</th><th>Best size</th><th>Use it for</th></tr>'
+        + '<tr><td>Light</td><td>8 units</td><td>48 px and up</td><td>Large, quiet display icons and hero art</td></tr>'
+        + '<tr><td>Regular</td><td>12 units</td><td>24 px and up</td><td>The default for buttons, menus and lists</td></tr>'
+        + '<tr><td>Bold</td><td>16 units</td><td>16 to 20 px</td><td>Small sizes, dense tables and busy screens</td></tr>'
         + '<tr><td>Fill</td><td>Solid</td><td>Any</td><td>Selected tabs, active states, toggles</td></tr>'
         + '<tr><td>Duotone</td><td>Outline over a 20% tint</td><td>32 px and up</td><td>Illustrations, onboarding and empty states</td></tr></table>'],
       ['Pair outline and fill for states', '<p>A common pattern is regular for inactive items and fill for the active one, for example in a bottom navigation bar. Because every weight shares the same shape, the switch reads as a state change rather than a different icon. The <a href="../../showcase/">showcase</a> uses exactly this.</p>'],
       ['Stay consistent', '<p>Pick one outline weight for a product and use it everywhere, then add fill for states and duotone for illustration. Mixing regular and bold outlines on one screen makes the interface look uneven.</p>'],
     ],
     faq: [
-      ['What is the default weight?', 'Regular, with a 16-unit stroke on the 256-unit grid, tuned for 24 px icons.'],
-      ['Which weights does the icon font include?', 'Thin, light, regular, bold and fill. Duotone needs two colors, so it is only in the SVG, React, Vue, web component and native packages.'],
+      ['What is the default weight?', 'Regular, with a 12-unit stroke on the 256-unit grid, for icons at 24 px and up.'],
+      ['Which weights does the icon font include?', 'Light, regular, bold and fill. Duotone needs two colors, so it is only in the SVG, React, Vue, web component and native packages.'],
       ['Can I switch weight in code?', 'Yes. Pass weight="bold" in React, Vue and the web component, <a href="../../flutter-icons/">IconMonks.bold.heart in Flutter</a>, weight: .bold in SwiftUI and IconMonks.Bold.Heart in Compose.'],
     ] },
   { path: 'guides/nextjs-icons/', short: 'Next.js', published: '2026-10-29', icons: ['nextjs-logo', 'react-logo', 'code', 'lightning'],
@@ -1758,7 +1755,7 @@ const GUIDES = [
       ['The checklist', '<table><tr><th>Question</th><th>Why it matters</th><th>Icon Monks</th></tr>'
         + '<tr><td>Is the license permissive?</td><td>MIT, ISC or Apache 2.0 let you ship commercially without credit</td><td>MIT</td></tr>'
         + '<tr><td>Does it cover your product?</td><td>Mixing sets to fill gaps breaks visual consistency</td><td>6,054 icons in 31 categories, including brands and emoji</td></tr>'
-        + '<tr><td>How many weights?</td><td>Fill and outline pairs show state; bold helps at small sizes</td><td>Six: thin, light, regular, bold, fill, duotone</td></tr>'
+        + '<tr><td>How many weights?</td><td>Fill and outline pairs show state; bold helps at small sizes</td><td>Five: light, regular, bold, fill, duotone</td></tr>'
         + '<tr><td>Native packages?</td><td>Same names on web, iOS and Android speed up handoff</td><td>React, Vue, web component, icon font, SVG, Flutter, SwiftUI, Jetpack Compose</td></tr>'
         + '<tr><td>Is it tree-shakeable?</td><td>Only the icons you use should reach users</td><td>Yes, one module per icon</td></tr>'
         + '<tr><td>Is it consistent?</td><td>One grid and stroke system makes icons look like a set</td><td>One path per icon on a 256-unit grid, linted on every build</td></tr>'
@@ -1768,8 +1765,8 @@ const GUIDES = [
       ['Test before you commit', '<p>List the 30 icons your product needs most, search for each one, and put them side by side at your real size, usually 20 or 24 px. Gaps and inconsistencies show up in minutes. Then check the license file in the repository, not just the website.</p>'],
     ],
     faq: [
-      ['What is the best free icon library for React?', 'One with typed, tree-shakeable components, a permissive license and the icons your product needs. Icon Monks fits that with 6,054 icons in six weights under MIT, but test your own list of 30 icons before choosing.'],
-      ['What is the best free icon library for Flutter?', 'Pick one that ships IconData constants backed by fonts, so icons work with the standard Icon widget and IconTheme. The icon_monks package on pub.dev does this in five weights; duotone is left out because font glyphs draw in one color.'],
+      ['What is the best free icon library for React?', 'One with typed, tree-shakeable components, a permissive license and the icons your product needs. Icon Monks fits that with 6,054 icons in five weights under MIT, but test your own list of 30 icons before choosing.'],
+      ['What is the best free icon library for Flutter?', 'Pick one that ships IconData constants backed by fonts, so icons work with the standard Icon widget and IconTheme. The icon_monks package on pub.dev does this in four weights; duotone is left out because font glyphs draw in one color.'],
       ['Can I mix icons from two libraries?', 'You can, but differences in grid, stroke width and corner radius show. If you must, use one library for each kind of icon, for example brand logos from one set and interface icons from another.'],
     ] },  { path: 'guides/icon-mcp-server/', short: 'MCP server', published: '2026-11-15', modified: '2026-12-23', icons: ['robot', 'magnifying-glass', 'brackets-curly', 'plugs-connected'],
     title: 'Icon MCP Server for Claude, Cursor and VS Code | Icon Monks',
@@ -1830,11 +1827,11 @@ const GUIDES = [
         '<p>The server offers four tools. Search first when you do not already know the icon name, then ask for SVG or code. The package is listed on <a href="https://www.npmjs.com/package/@icon-monks/core">npm</a>.</p>'
         + '<table class="wide"><thead><tr><th>Tool</th><th>Parameters</th><th>What it returns</th></tr></thead><tbody>'
         + '<tr><td><code>search_icons</code></td><td><code>query</code> (required). Optional <code>category</code> and <code>limit</code> from 1 to 100, default 20.</td><td>Icon names with category and tags</td></tr>'
-        + '<tr><td><code>get_icon_svg</code></td><td><code>name</code> (required). Optional <code>weight</code>, <code>size</code> from 8 to 1024 px (default 24) and <code>color</code> (default <code>currentColor</code>).</td><td>SVG markup in any of the six weights</td></tr>'
+        + '<tr><td><code>get_icon_svg</code></td><td><code>name</code> (required). Optional <code>weight</code>, <code>size</code> from 8 to 1024 px (default 24) and <code>color</code> (default <code>currentColor</code>).</td><td>SVG markup in any of the five weights</td></tr>'
         + '<tr><td><code>get_icon_code</code></td><td><code>name</code> and <code>platform</code> (required). Optional <code>weight</code>. Platforms: <code>react</code>, <code>vue</code>, <code>html</code>, <code>font</code>, <code>flutter</code>, <code>swiftui</code>, <code>compose</code>, <code>svg</code>.</td><td>Ready-to-paste code for that platform</td></tr>'
         + '<tr><td><code>list_categories</code></td><td>No parameters.</td><td>Categories with icon counts</td></tr>'
         + '</tbody></table>'
-        + `<p>Weights are thin, light, regular, bold, fill and duotone. If a name is unknown, the server replies with close matches. Platform setup for the code it returns is on <a href="${up}getting-started/">Get started</a>, with package pages for <a href="${up}react-icons/">React</a>, <a href="${up}svg-icons/">SVG</a> and <a href="${up}flutter-icons/">Flutter</a>.</p>`],
+        + `<p>Weights are light, regular, bold, fill and duotone. If a name is unknown, the server replies with close matches. Platform setup for the code it returns is on <a href="${up}getting-started/">Get started</a>, with package pages for <a href="${up}react-icons/">React</a>, <a href="${up}svg-icons/">SVG</a> and <a href="${up}flutter-icons/">Flutter</a>.</p>`],
       ['Prompts to try',
         '<p>These prompts are examples. The assistant chooses which tools to call. Naming the icon, weight and platform helps it pick a real name from the library.</p>'
         + '<p><b>Find an icon for uploading a file and add it to this button in React, bold weight.</b> This prompt can use <code>search_icons</code> and then <code>get_icon_code</code> with platform <code>react</code> and weight <code>bold</code>.</p>'
@@ -1842,7 +1839,7 @@ const GUIDES = [
         + '<p><b>List the icon categories.</b> This prompt can use <code>list_categories</code>.</p>'
         + `<p>You can also ask for Vue, HTML, the icon font, Flutter, SwiftUI, Jetpack Compose or inline SVG. Preview any result in the <a href="${up}">icon browser</a> before you ship it.</p>`,
         'prompts'],
-      ['Why use it instead of asking the model', `<p>Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package API. It runs locally over standard input and output and does not send your code anywhere. You can still browse and preview the same 6,054 icons on this site in six weights. If you are choosing a library for a product, the <a href="${up}guides/choose-icon-library/">icon library checklist</a> covers license, weights and packages.</p>`],
+      ['Why use it instead of asking the model', `<p>Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package API. It runs locally over standard input and output and does not send your code anywhere. You can still browse and preview the same 6,054 icons on this site in five weights. If you are choosing a library for a product, the <a href="${up}guides/choose-icon-library/">icon library checklist</a> covers license, weights and packages.</p>`],
       ['Limits', `<p>Duotone is not available in the icon font or the Flutter package, so the server says so and suggests SVG or a component package. The server needs Node.js and runs on your machine as a local process. Read the <a href="${up}license/">MIT license</a> for reuse terms.</p>`],
     ];
     },

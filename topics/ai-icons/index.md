@@ -1,6 +1,6 @@
 ---
 title: "67 Free AI Icons: SVG, PNG, React & Flutter | Icon Monks"
-description: "67 free AI icons in six weights, including robot, chatbot and sparkle. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "67 free AI icons in five weights, including robot, chatbot and sparkle. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/topics/ai-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/ai-icons/
 
 # AI icons
 
-AI icons cover artificial intelligence features: AI agents, sparkles for generated content, brains, chips, chat assistants, an AI gateway and model marks. Use the sparkle for any AI-generated action, the agent icon for autonomous or agentic features, and keep one AI symbol consistent across a product. 67 free AI icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the brands (37) and interface (10) sets, starting with robot, chatbot and sparkle.
+AI icons cover artificial intelligence features: AI agents, sparkles for generated content, brains, chips, chat assistants, an AI gateway and model marks. Use the sparkle for any AI-generated action, the agent icon for autonomous or agentic features, and keep one AI symbol consistent across a product. 67 free AI icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the brands (37) and interface (10) sets, starting with robot, chatbot and sparkle.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=ai) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -86,11 +86,11 @@ AI icons cover artificial intelligence features: AI agents, sparkles for generat
 
 | Icons in this set | 67 AI icons, from 6,054 in Icon Monks                                                                         |
 | ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages                 |
 | License           | MIT: free for personal and commercial use, no attribution needed; brand logos stay trademarks of their owners |
 | Install (React)   | npm i @icon-monks/react, then import { Robot } from '@icon-monks/react'                                       |
-| Version           | 0.4.3, released 2026-11-03                                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                                    |
 
 ## Related topics
 
@@ -135,10 +135,10 @@ Yes. All 67 AI icons are free for personal and commercial use under the MIT lice
 
 ### Can I download the AI icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use AI icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Robot from @icon-monks/react or IconMonks.robot in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

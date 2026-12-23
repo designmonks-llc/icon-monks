@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.CurrencyYuan: ImageVector
-    get() = cache ?: iconMonksVector("CurrencyYuanLight", "M64.66 34.04A6 6 0 0 0 59.31 43.75L122 122.1V154H80A6 6 0 0 0 77.7 165.54A6 6 0 0 0 80 166H122V216A6 6 0 0 0 133.54 218.3A6 6 0 0 0 134 216V166H176A6 6 0 0 0 178.3 154.46A6 6 0 0 0 176 154H134V122.1L196.69 43.75A6 6 0 0 0 189.11 34.74A6 6 0 0 0 187.31 36.25L128 110.4L68.69 36.25A6 6 0 0 0 64.66 34.04Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CurrencyYuanLight", "M64.44 36.02A4 4 0 0 0 60.88 42.5L124 121.4V156H80A4 4 0 0 0 78.47 163.7A4 4 0 0 0 80 164H124V216A4 4 0 0 0 131.7 217.53A4 4 0 0 0 132 216V164H176A4 4 0 0 0 177.53 156.3A4 4 0 0 0 176 156H132V121.4L195.12 42.5A4 4 0 0 0 190.07 36.5A4 4 0 0 0 188.88 37.5L128 113.6L67.12 37.5A4 4 0 0 0 64.44 36.02Z").also { cache = it }

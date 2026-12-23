@@ -1,6 +1,6 @@
 ---
-title: "Badge Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free badge icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Badge Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free badge icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/badge/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/badge/
 
 # Badge icon
 
-The badge icon is a free business icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The badge icon is a free business icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/badge.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=badge) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/badge-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the badge icon
 
-Use it to stand for id, staff and employee. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with ten or more variants for states and actions: [badge 0 plus](https://www.iconmonks.co/icon/badge-0-plus/), [badge 10 plus](https://www.iconmonks.co/icon/badge-10-plus/), [badge 12 plus](https://www.iconmonks.co/icon/badge-12-plus/), [badge 13 plus](https://www.iconmonks.co/icon/badge-13-plus/), [badge 16 plus](https://www.iconmonks.co/icon/badge-16-plus/), [badge 17 plus](https://www.iconmonks.co/icon/badge-17-plus/), [badge 18 plus](https://www.iconmonks.co/icon/badge-18-plus/), [badge 21 plus](https://www.iconmonks.co/icon/badge-21-plus/), [badge 2k](https://www.iconmonks.co/icon/badge-2k/) and [badge 3 plus](https://www.iconmonks.co/icon/badge-3-plus/).
+Use it to stand for id, staff and employee. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with ten or more variants for states and actions: [badge 0 plus](https://www.iconmonks.co/icon/badge-0-plus/), [badge 10 plus](https://www.iconmonks.co/icon/badge-10-plus/), [badge 12 plus](https://www.iconmonks.co/icon/badge-12-plus/), [badge 13 plus](https://www.iconmonks.co/icon/badge-13-plus/), [badge 16 plus](https://www.iconmonks.co/icon/badge-16-plus/), [badge 17 plus](https://www.iconmonks.co/icon/badge-17-plus/), [badge 18 plus](https://www.iconmonks.co/icon/badge-18-plus/), [badge 21 plus](https://www.iconmonks.co/icon/badge-21-plus/), [badge 2k](https://www.iconmonks.co/icon/badge-2k/) and [badge 3 plus](https://www.iconmonks.co/icon/badge-3-plus/).
 
 Also searched for as “id”, “staff”, “employee” and “rank”.
 
@@ -170,6 +166,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the badge icon?
 
-Yes. The badge icon has ten or more variants, including badge 0 plus, badge 10 plus, badge 12 plus and badge 13 plus. Each one keeps the same base shape and comes in all six weights.
+Yes. The badge icon has ten or more variants, including badge 0 plus, badge 10 plus, badge 12 plus and badge 13 plus. Each one keeps the same base shape and comes in all five weights.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

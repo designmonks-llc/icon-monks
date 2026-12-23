@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.Prohibit: ImageVector
-    get() = cache ?: iconMonksVector("ProhibitBold", "M51.63 204.37A108 108 0 1 0 20 128A108 108 0 0 0 51.63 204.37ZM128 44Q162.79 44 187.4 68.6Q212 93.21 212 128Q212 156.63 195.34 178.37L77.63 60.66Q99.37 44 128 44ZM128 212Q93.21 212 68.6 187.4Q44 162.79 44 128Q44 99.37 60.66 77.63L178.37 195.34Q156.63 212 128 212Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ProhibitBold", "M54.46 201.54A104 104 0 1 0 24 128A104 104 0 0 0 54.46 201.54ZM93.75 46.91A88.01 88.01 0 0 1 209.09 162.25A87.55 87.55 0 0 1 195.63 184.32L71.68 60.37A87.57 87.57 0 0 1 93.75 46.91ZM162.25 209.09A88.01 88.01 0 0 1 46.91 93.75A87.56 87.56 0 0 1 60.37 71.68L184.32 195.63A87.57 87.57 0 0 1 162.25 209.09Z").also { cache = it }

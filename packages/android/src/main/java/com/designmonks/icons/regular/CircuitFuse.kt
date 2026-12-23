@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.CircuitFuse: ImageVector
-    get() = cache ?: iconMonksVector("CircuitFuseRegular", "M28.94 120.61A8 8 0 0 0 32 136H64V160A8 8 0 0 0 72 168H184A8 8 0 0 0 192 160V136H224A8 8 0 0 0 227.06 120.61A8 8 0 0 0 224 120H192V96A8 8 0 0 0 184 88H72A8 8 0 0 0 64 96V120H32A8 8 0 0 0 28.94 120.61ZM80 104H176V120H80V104ZM176 152H80V136H176V152Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CircuitFuseRegular", "M29.7 122.46A6 6 0 0 0 32 134H66V160A6 6 0 0 0 72 166H184A6 6 0 0 0 190 160V134H224A6 6 0 0 0 226.3 122.46A6 6 0 0 0 224 122H190V96A6 6 0 0 0 184 90H72A6 6 0 0 0 66 96V122H32A6 6 0 0 0 29.7 122.46ZM78 102H178V122H78V102ZM178 154H78V134H178V154Z").also { cache = it }

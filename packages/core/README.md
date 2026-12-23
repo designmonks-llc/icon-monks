@@ -5,7 +5,7 @@
 
 ![Icon Monks](https://www.iconmonks.co/og-image.png)
 
-Framework-free Icon Monks: 6,054 icons in 6 weights (thin, light, regular, bold, fill, duotone) as SVG files, SVG sprites and path data, for any framework or build tool. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
+Framework-free Icon Monks: 6,054 icons in 5 weights (light, regular, bold, fill, duotone) as SVG files, SVG sprites and path data, for any framework or build tool. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
 **[iconmonks.co](https://www.iconmonks.co/)**.
 
 ## Install

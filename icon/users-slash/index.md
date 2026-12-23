@@ -1,6 +1,6 @@
 ---
-title: "Users Slash Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free users slash icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Users Slash Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free users slash icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/users-slash/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/users-slash/
 
 # Users Slash icon
 
-The users slash icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The users slash icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/users-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=users-slash) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/users-slash-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the users slash icon
 
-It is the crossed-out version of the users icon, for when it is off, blocked or unavailable, so it keeps the exact outline of the [users](https://www.iconmonks.co/icon/users/) icon. Use it to stand for group off, no users and disabled. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the crossed-out version of the users icon, for when it is off, blocked or unavailable, so it keeps the exact outline of the [users](https://www.iconmonks.co/icon/users/) icon. Use it to stand for group off, no users and disabled. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “group off”, “no users”, “disabled” and “group”.
 
@@ -168,6 +164,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the users slash and users icons?
 
-The users slash icon is the crossed-out version of the users icon, for when it is off, blocked or unavailable. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The users slash icon is the crossed-out version of the users icon, for when it is off, blocked or unavailable. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

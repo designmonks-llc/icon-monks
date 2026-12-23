@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.VercelLogo: ImageVector
-    get() = cache ?: iconMonksVector("VercelLogoRegular", "M129.09 36.07A8 8 0 0 0 121.1 39.96L25.1 203.96A8 8 0 0 0 32 216H224A8 8 0 0 0 230.9 203.96L134.9 39.96A8 8 0 0 0 129.09 36.07ZM210.05 200H45.95L128 59.84L210.05 200Z").also { cache = it }
+    get() = cache ?: iconMonksVector("VercelLogoRegular", "M128.82 38.06A6 6 0 0 0 122.82 40.97L26.82 204.97A6 6 0 0 0 32 214H224A6 6 0 0 0 229.18 204.97L133.18 40.97A6 6 0 0 0 128.82 38.06ZM213.54 202H42.46L128 55.88L213.54 202Z").also { cache = it }

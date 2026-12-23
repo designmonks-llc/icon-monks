@@ -1,6 +1,6 @@
 ---
 title: "21 Free Sun Icons: SVG, PNG, React & Flutter | Icon Monks"
-description: "21 free sun icons in six weights, including sun, desert and eclipse. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "21 free sun icons in five weights, including sun, desert and eclipse. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/topics/sun-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/sun-icons/
 
 # Sun icons
 
-21 free sun icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the weather (15) and nature (2) sets, starting with sun, desert and eclipse.
+21 free sun icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the weather (15) and nature (2) sets, starting with sun, desert and eclipse.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=sun) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -40,11 +40,11 @@ url: https://www.iconmonks.co/topics/sun-icons/
 
 | Icons in this set | 21 sun icons, from 6,054 in Icon Monks                                                        |
 | ----------------- | --------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages |
 | License           | MIT: free for personal and commercial use, no attribution needed                              |
 | Install (React)   | npm i @icon-monks/react, then import { Sun } from '@icon-monks/react'                         |
-| Version           | 0.4.3, released 2026-11-03                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                    |
 
 ## Related topics
 
@@ -73,10 +73,10 @@ Yes. All 21 sun icons are free for personal and commercial use under the MIT lic
 
 ### Can I download the sun icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use sun icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Sun from @icon-monks/react or IconMonks.sun in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

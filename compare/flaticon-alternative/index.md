@@ -1,6 +1,6 @@
 ---
 title: "Flaticon Alternative: Free Icons With No Attribution | Icon Monks"
-description: "A free Flaticon alternative: 6,054 MIT icons in six weights with no attribution and free SVG downloads, plus React, Vue, Flutter, SwiftUI and Compose packages."
+description: "A free Flaticon alternative: 6,054 MIT icons in five weights with no attribution and free SVG downloads, plus React, Vue, Flutter, SwiftUI and Compose packages."
 url: https://www.iconmonks.co/compare/flaticon-alternative/
 ---
 
@@ -18,13 +18,13 @@ Flaticon is a huge icon marketplace. Icon Monks is one open source icon set buil
 | ------------ | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
 | What it is   | One open source icon set, drawn as a family                                          | A marketplace of icons and stickers from many designers, run by Magnific AI, S.L.U.             |
 | Icons        | 6,054                                                                                | 18.0M+ icons and stickers                                                                       |
-| Styles       | Six weights for every icon: thin, light, regular, bold, fill and duotone             | Many styles, which vary by designer; its own UIcons set has 50,400+ interface icons in 9 styles |
+| Styles       | Five weights for every icon: light, regular, bold, fill and duotone                  | Many styles, which vary by designer; its own UIcons set has 50,400+ interface icons in 9 styles |
 | License      | MIT, no attribution needed                                                           | Free accounts must credit the author and link to Flaticon; Premium removes attribution          |
 | Price        | Free; there is no paid tier                                                          | Free with attribution, or Premium at 12.99 USD a month or 99 USD a year                         |
 | Free formats | SVG, PNG, WebP and PDF                                                               | PNG (SVG, EPS, PSD and Base64 need Premium)                                                     |
 | Code         | React, Vue, Web Components, Icon font, Flutter, SwiftUI, Jetpack Compose and Android | Website downloads, an icon font for UIcons, a Figma plugin and an API                           |
 
-Flaticon figures are from flaticon.com (home, pricing and terms pages) as checked on 15 November 2026\. Icon Monks figures are from version 0.4.3.
+Flaticon figures are from flaticon.com (home, pricing and terms pages) as checked on 15 November 2026\. Icon Monks figures are from version 0.5.0.
 
 ## When Flaticon is the better pick
 
@@ -32,7 +32,7 @@ You need a one-off illustration-style icon or sticker for a slide, post or print
 
 ## When Icon Monks is the better pick
 
-You are building an app or website and need hundreds of icons that match in stroke, corner and size. Every Icon Monks icon comes in the same six weights, the SVG is free, nothing needs crediting, and you can install it as code instead of downloading files one by one. See [how the six weights work](https://www.iconmonks.co/guides/choose-icon-weight/) or [install it for your platform](https://www.iconmonks.co/getting-started/).
+You are building an app or website and need hundreds of icons that match in stroke, corner and size. Every Icon Monks icon comes in the same five weights, the SVG is free, nothing needs crediting, and you can install it as code instead of downloading files one by one. See [how the five weights work](https://www.iconmonks.co/guides/choose-icon-weight/) or [install it for your platform](https://www.iconmonks.co/getting-started/).
 
 ## Switching to Icon Monks
 
@@ -71,4 +71,4 @@ No. Flaticon lists 18.0M+ icons and stickers icons and stickers from many design
 
 Flaticon is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork; every Icon Monks icon is drawn from scratch.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

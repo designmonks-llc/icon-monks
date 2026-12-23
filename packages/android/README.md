@@ -5,7 +5,7 @@
 
 ![Icon Monks](https://www.iconmonks.co/og-image.png)
 
-6,054 icons for Android in six weights, as Jetpack Compose `ImageVector`s and classic XML `VectorDrawable`s, both in one library. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
+6,054 icons for Android in five weights, as Jetpack Compose `ImageVector`s and classic XML `VectorDrawable`s, both in one library. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
 **[iconmonks.co](https://www.iconmonks.co/)**.
 
 ## Install
@@ -17,7 +17,7 @@ The library is published through JitPack. Add the repository and the dependency:
 dependencyResolutionManagement { repositories { google(); mavenCentral(); maven("https://jitpack.io") } }
 
 // app/build.gradle.kts
-implementation("com.github.designmonks-llc:icon-monks:v0.4.3")
+implementation("com.github.designmonks-llc:icon-monks:v0.5.0")
 ```
 
 ## Jetpack Compose
@@ -35,7 +35,7 @@ Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)
 Icon(IconMonks.Duotone.Star, contentDescription = null)
 ```
 
-Weights: `Thin`, `Light`, `Regular`, `Bold`, `Fill` and `Duotone`.
+Weights: `Light`, `Regular`, `Bold`, `Fill` and `Duotone`.
 
 ## Views and XML
 

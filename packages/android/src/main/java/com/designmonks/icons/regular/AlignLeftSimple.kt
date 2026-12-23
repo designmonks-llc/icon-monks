@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.AlignLeftSimple: ImageVector
-    get() = cache ?: iconMonksVector("AlignLeftSimpleRegular", "M53.66 26.34A8 8 0 0 0 40 32V224A8 8 0 0 0 55.39 227.06A8 8 0 0 0 56 224V32A8 8 0 0 0 53.66 26.34ZM72 84V172A24 24 0 0 0 96 196H192A24 24 0 0 0 216 172V84A24 24 0 0 0 192 60H96A24 24 0 0 0 72 84ZM197.66 78.34A8 8 0 0 1 200 84V172A8 8 0 0 1 192 180H96A8 8 0 0 1 88 172V84A8 8 0 0 1 96 76H192A8 8 0 0 1 197.66 78.34Z").also { cache = it }
+    get() = cache ?: iconMonksVector("AlignLeftSimpleRegular", "M52.24 27.76A6 6 0 0 0 42 32V224A6 6 0 0 0 53.54 226.3A6 6 0 0 0 54 224V32A6 6 0 0 0 52.24 27.76ZM74 84V172A22 22 0 0 0 96 194H192A22 22 0 0 0 214 172V84A22 22 0 0 0 192 62H96A22 22 0 0 0 74 84ZM199.07 76.93A10 10 0 0 1 202 84V172A10 10 0 0 1 192 182H96A10 10 0 0 1 86 172V84A10 10 0 0 1 96 74H192A10 10 0 0 1 199.07 76.93Z").also { cache = it }

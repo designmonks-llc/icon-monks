@@ -12,7 +12,6 @@ import androidx.compose.ui.unit.dp
  * `import com.designmonks.icons.regular.House` then `Icon(IconMonks.Regular.House, contentDescription = null)`.
  */
 object IconMonks {
-    object Thin
     object Light
     object Regular
     object Bold

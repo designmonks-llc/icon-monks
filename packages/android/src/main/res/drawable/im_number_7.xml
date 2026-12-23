@@ -3,5 +3,5 @@
   android:width="24dp" android:height="24dp"
   android:viewportWidth="256" android:viewportHeight="256"
   android:tint="?android:attr/colorControlNormal" android:autoMirrored="false">
-  <path android:fillColor="@android:color/white" android:pathData="M60.34 34.34A8 8 0 0 0 66 48H177.58L102.72 212.69A8 8 0 0 0 115.46 221.85A8 8 0 0 0 117.28 219.31L197.28 43.31A8 8 0 0 0 190 32H66A8 8 0 0 0 60.34 34.34Z"/>
+  <path android:fillColor="@android:color/white" android:pathData="M61.76 35.76A6 6 0 0 0 66 46H180.68L104.54 213.52A6 6 0 0 0 114.1 220.38A6 6 0 0 0 115.46 218.48L195.46 42.48A6 6 0 0 0 190 34H66A6 6 0 0 0 61.76 35.76Z"/>
 </vector>

@@ -1,6 +1,6 @@
 ---
 title: "154 Free Letters & Numbers Icons: SVG, React, Flutter & More | Icon Monks"
-description: "Browse 154 free letters & numbers icons in six weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "Browse 154 free letters & numbers icons in five weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/categories/letters-and-numbers/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/categories/letters-and-numbers/
 
 # Letters & Numbers icons
 
-154 free letters & numbers icons for labels, badges, counters and alphabets. Every icon comes in thin, light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.
+154 free letters & numbers icons for labels, badges, counters and alphabets. Every icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.
 
 [Open in the icon browser](https://www.iconmonks.co/?category=Letters%20%26%20Numbers) Switch weights, change color and download in bulk-friendly formats.
 
@@ -216,4 +216,4 @@ Install the package for your platform and import an icon by name, for example Be
 
 Yes. Every icon is in the svg folder of the GitHub repository, and the @icon-monks/core npm package includes all of them plus one SVG sprite per weight.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

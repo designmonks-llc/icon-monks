@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.Fahrenheit: ImageVector
-    get() = cache ?: iconMonksVector("FahrenheitLight", "M68 102A26 26 0 1 0 49.62 94.38A26 26 0 0 0 68 102ZM68 62A14 14 0 1 1 58.1 66.1A14 14 0 0 1 68 62ZM212.24 76.24A6 6 0 0 0 208 66H128A6 6 0 0 0 122 72V200A6 6 0 0 0 133.54 202.3A6 6 0 0 0 134 200V142H192A6 6 0 0 0 194.3 130.46A6 6 0 0 0 192 130H134V78H208A6 6 0 0 0 212.24 76.24Z").also { cache = it }
+    get() = cache ?: iconMonksVector("FahrenheitLight", "M68 100A24 24 0 1 0 51.03 92.97A24 24 0 0 0 68 100ZM68 60A16 16 0 1 1 56.69 64.69A16 16 0 0 1 68 60ZM210.83 74.83A4 4 0 0 0 208 68H128A4 4 0 0 0 124 72V200A4 4 0 0 0 131.7 201.53A4 4 0 0 0 132 200V140H192A4 4 0 0 0 193.53 132.3A4 4 0 0 0 192 132H132V76H208A4 4 0 0 0 210.83 74.83Z").also { cache = it }

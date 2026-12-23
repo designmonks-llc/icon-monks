@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.LineEndBar: ImageVector
-    get() = cache ?: iconMonksVector("LineEndBarBold", "M227.09 59.41A12 12 0 0 0 204 64V116H32A12 12 0 0 0 27.41 139.09A12 12 0 0 0 32 140H204V192A12 12 0 0 0 227.09 196.59A12 12 0 0 0 228 192V64A12 12 0 0 0 227.09 59.41Z").also { cache = it }
+    get() = cache ?: iconMonksVector("LineEndBarBold", "M223.39 60.94A8 8 0 0 0 208 64V120H32A8 8 0 0 0 28.94 135.39A8 8 0 0 0 32 136H208V192A8 8 0 0 0 223.39 195.06A8 8 0 0 0 224 192V64A8 8 0 0 0 223.39 60.94Z").also { cache = it }

@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.Zigzag: ImageVector
-    get() = cache ?: iconMonksVector("ZigzagBold", "M20.62 179.79A12 12 0 0 0 42.73 181.37L80 106.83L117.27 181.37A12 12 0 0 0 138.73 181.37L176 106.83L213.27 181.37A12 12 0 0 0 235.97 175.15A12 12 0 0 0 234.73 170.63L186.73 74.63A12 12 0 0 0 165.27 74.63L128 149.17L90.73 74.63A12 12 0 0 0 69.27 74.63L21.27 170.63A12 12 0 0 0 20.62 179.79Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ZigzagBold", "M24.41 178.53A8 8 0 0 0 39.16 179.58L80 97.89L120.84 179.58A8 8 0 0 0 135.16 179.58L176 97.89L216.84 179.58A8 8 0 0 0 231.98 175.43A8 8 0 0 0 231.16 172.42L183.16 76.42A8 8 0 0 0 168.84 76.42L128 158.11L87.16 76.42A8 8 0 0 0 72.84 76.42L24.84 172.42A8 8 0 0 0 24.41 178.53Z").also { cache = it }

@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.ArrowUp: ImageVector
-    get() = cache ?: iconMonksVector("ArrowUpRegular", "M48.61 108.94A8 8 0 0 0 61.66 117.66L120 59.31V216A8 8 0 0 0 135.39 219.06A8 8 0 0 0 136 216V59.31L194.34 117.66A8 8 0 0 0 207.39 108.94A8 8 0 0 0 205.66 106.34L133.66 34.34A8 8 0 0 0 122.34 34.34L122.33 34.35L50.34 106.34A8 8 0 0 0 48.61 108.94Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ArrowUpRegular", "M50.46 109.7A6 6 0 0 0 60.24 116.24L122 54.49V216A6 6 0 0 0 133.54 218.3A6 6 0 0 0 134 216V54.49L195.76 116.24A6 6 0 0 0 205.54 109.7A6 6 0 0 0 204.24 107.76L132.24 35.76A6 6 0 0 0 123.76 35.76H123.75L51.76 107.76A6 6 0 0 0 50.46 109.7Z").also { cache = it }

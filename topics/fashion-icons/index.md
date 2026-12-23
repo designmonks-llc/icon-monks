@@ -1,6 +1,6 @@
 ---
 title: "12 Free Fashion Icons: SVG, PNG, React & Flutter | Icon Monks"
-description: "12 free fashion icons in six weights, including hat, belt and dress. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "12 free fashion icons in five weights, including hat, belt and dress. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/topics/fashion-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/fashion-icons/
 
 # Fashion icons
 
-12 free fashion icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the objects (7) and brands (4) sets, starting with hat, belt and dress.
+12 free fashion icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the objects (7) and brands (4) sets, starting with hat, belt and dress.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=fashion) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -31,11 +31,11 @@ url: https://www.iconmonks.co/topics/fashion-icons/
 
 | Icons in this set | 12 fashion icons, from 6,054 in Icon Monks                                                                    |
 | ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages                 |
 | License           | MIT: free for personal and commercial use, no attribution needed; brand logos stay trademarks of their owners |
 | Install (React)   | npm i @icon-monks/react, then import { Hat } from '@icon-monks/react'                                         |
-| Version           | 0.4.3, released 2026-11-03                                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                                    |
 
 ## Related topics
 
@@ -56,10 +56,10 @@ Yes. All 12 fashion icons are free for personal and commercial use under the MIT
 
 ### Can I download the fashion icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use fashion icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Hat from @icon-monks/react or IconMonks.hat in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

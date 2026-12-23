@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.ClockHour9: ImageVector
-    get() = cache ?: iconMonksVector("ClockHour9Regular", "M54.46 201.54A104 104 0 1 0 24 128A104 104 0 0 0 54.46 201.54ZM65.77 65.77A88 88 0 1 1 40 128A88 88 0 0 1 65.77 65.77ZM133.66 66.34A8 8 0 0 0 120 72V120H84A8 8 0 0 0 80.94 135.39A8 8 0 0 0 84 136H128A8 8 0 0 0 136 128V72A8 8 0 0 0 133.66 66.34Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ClockHour9Regular", "M55.88 200.12A102 102 0 1 0 26 128A102 102 0 0 0 55.88 200.12ZM64.36 64.36A90 90 0 1 1 38 128A90 90 0 0 1 64.36 64.36ZM132.24 67.76A6 6 0 0 0 122 72V122H84A6 6 0 0 0 81.7 133.54A6 6 0 0 0 84 134H128A6 6 0 0 0 134 128V72A6 6 0 0 0 132.24 67.76Z").also { cache = it }

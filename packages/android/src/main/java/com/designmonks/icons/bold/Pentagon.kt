@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.Pentagon: ImageVector
-    get() = cache ?: iconMonksVector("PentagonBold", "M128 26A12 12 0 0 0 120.95 28.29L25.95 97.29A12 12 0 0 0 21.58 110.67L57.58 222.67A12 12 0 0 0 69 231H187A12 12 0 0 0 198.42 222.67L234.42 110.67A12 12 0 0 0 230.05 97.29L135.05 28.29A12 12 0 0 0 128 26ZM47.08 111.6L128 52.83L208.92 111.6L178.25 207H77.75L47.08 111.6Z").also { cache = it }
+    get() = cache ?: iconMonksVector("PentagonBold", "M123.3 31.53L28.3 100.53A8 8 0 0 0 25.38 109.45L61.38 221.45A8 8 0 0 0 69 227H187A8 8 0 0 0 194.62 221.45L230.62 109.45A8 8 0 0 0 227.7 100.53L132.7 31.53A8 8 0 0 0 123.3 31.53ZM42.39 110.07L128 47.89L213.61 110.07L181.17 211H74.83L42.39 110.07Z").also { cache = it }

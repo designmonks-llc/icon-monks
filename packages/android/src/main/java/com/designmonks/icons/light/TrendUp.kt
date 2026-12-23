@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.TrendUp: ImageVector
-    get() = cache ?: iconMonksVector("TrendUpLight", "M26 180A6 6 0 0 0 36.24 184.24L96 124.49L131.76 160.24A6 6 0 0 0 140.24 160.24L210 90.49V132A6 6 0 0 0 221.54 134.3A6 6 0 0 0 222 132V76A6 6 0 0 0 216 70H160A6 6 0 0 0 157.7 81.54A6 6 0 0 0 160 82H201.51L136 147.51L100.24 111.76A6 6 0 0 0 91.76 111.76L27.76 175.76A6 6 0 0 0 26 180Z").also { cache = it }
+    get() = cache ?: iconMonksVector("TrendUpLight", "M28 180A4 4 0 0 0 34.83 182.83L96 121.66L133.17 158.83A4 4 0 0 0 138.83 158.83L212 85.66V132A4 4 0 0 0 219.7 133.53A4 4 0 0 0 220 132V76A4 4 0 0 0 216 72H160A4 4 0 0 0 158.47 79.7A4 4 0 0 0 160 80H206.34L136 150.34L98.83 113.17A4 4 0 0 0 93.17 113.17L29.17 177.17A4 4 0 0 0 28 180Z").also { cache = it }

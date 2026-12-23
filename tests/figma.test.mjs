@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 
 const read = (f) => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 const json = (f) => JSON.parse(read(f));
-const WEIGHTS = ['thin', 'light', 'regular', 'bold', 'fill', 'duotone'];
+const WEIGHTS = ['light', 'regular', 'bold', 'fill', 'duotone'];
 const code = read('packages/figma/code.js');
 
 class Node {
@@ -87,7 +87,7 @@ test('a selected inner shape counts as its icon, and a restyle reads the icon as
   p.page.selection = [...node.children];
   p.on.selectionchange();
   assert.deepEqual([...p.sent.at(-1).items.map((i) => i.id)], [node.id]);
-  node.setSharedPluginData('iconmonks', 'icon', JSON.stringify({ name: 'house', weight: 'thin' }));
+  node.setSharedPluginData('iconmonks', 'icon', JSON.stringify({ name: 'house', weight: 'light' }));
   await p.say({ type: 'restyle', weight: 'bold' });
   assert.deepEqual([p.sent.at(-1).restyle, p.sent.at(-1).items[0].name], ['bold', 'house']);
   p.page.selection = [node.children[0]];

@@ -1,6 +1,6 @@
 ---
-title: "Browser Lock Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free browser lock icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Browser Lock Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free browser lock icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/browser-lock/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/browser-lock/
 
 # Browser Lock icon
 
-The browser lock icon is a free security icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The browser lock icon is a free security icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/browser-lock.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=browser-lock) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/browser-lock-thin.svg)
 
 Light
 
@@ -170,6 +166,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the browser lock and browser icons?
 
-The browser lock icon is the browser icon with a lock badge, for private or protected items. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The browser lock icon is the browser icon with a lock badge, for private or protected items. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

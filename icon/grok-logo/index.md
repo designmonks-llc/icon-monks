@@ -1,6 +1,6 @@
 ---
 title: "Grok Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Grok logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+description: "Get the Grok logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/grok-logo/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/grok-logo/
 
 # Grok logo icon
 
-The Grok logo icon is a free single-color icon of the Grok mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Grok name and logo remain trademarks of their owner.
+The Grok logo icon is a free single-color icon of the Grok mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Grok name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/grok-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=grok-logo) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/grok-logo-thin.svg)
 
 Light
 
@@ -42,11 +38,10 @@ Duotone
 
 ## Download the Grok logo icon
 
-Download the Grok logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+Download the Grok logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
 
-| Thin    | [SVG](https://www.iconmonks.co/svg/thin/grok-logo-thin.svg)       |
-| ------- | ----------------------------------------------------------------- |
 | Light   | [SVG](https://www.iconmonks.co/svg/light/grok-logo-light.svg)     |
+| ------- | ----------------------------------------------------------------- |
 | Regular | [SVG](https://www.iconmonks.co/svg/regular/grok-logo.svg)         |
 | Bold    | [SVG](https://www.iconmonks.co/svg/bold/grok-logo-bold.svg)       |
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/grok-logo-fill.svg)       |
@@ -185,10 +180,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Which weight of the grok logo icon should I use?
 
-Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
 ### Can I use the Grok logo icon in my app?
 
 Yes. The drawing is MIT licensed, so you can use the Grok logo icon in personal, client and commercial projects. The Grok name and logo remain trademarks of their owner.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

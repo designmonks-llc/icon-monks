@@ -1,6 +1,6 @@
 ---
 title: "181 Free Home Icons: SVG, React, Flutter & More | Icon Monks"
-description: "Browse 181 free home icons in six weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "Browse 181 free home icons in five weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/categories/home/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/categories/home/
 
 # Home icons
 
-181 free home icons for household, furniture and smart home apps. Every icon comes in thin, light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.
+181 free home icons for household, furniture and smart home apps. Every icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.
 
 [Open in the icon browser](https://www.iconmonks.co/?category=Home) Switch weights, change color and download in bulk-friendly formats.
 
@@ -243,4 +243,4 @@ Install the package for your platform and import an icon by name, for example Fa
 
 Yes. Every icon is in the svg folder of the GitHub repository, and the @icon-monks/core npm package includes all of them plus one SVG sprite per weight.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

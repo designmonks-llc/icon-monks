@@ -1,6 +1,6 @@
 ---
-title: "Jetpack Compose Icons: Free Icons in 6 Weights for Android"
-description: "Free Jetpack Compose icons as ImageVectors, plus XML VectorDrawables for Views. Six weights, Material 3 ready, installed from JitPack for Android apps."
+title: "Jetpack Compose Icons: Free Icons in 5 Weights for Android"
+description: "Free Jetpack Compose icons as ImageVectors, plus XML VectorDrawables for Views. Five weights, Material 3 ready, installed from JitPack for Android apps."
 url: https://www.iconmonks.co/jetpack-compose-icons/
 ---
 
@@ -9,17 +9,17 @@ url: https://www.iconmonks.co/jetpack-compose-icons/
 
 # Jetpack Compose and Android icons
 
-Icon Monks has 70,000+ icons in 6 weights. For Android, the library ships Compose `ImageVector`s and XML `VectorDrawable`s in all six weights, installed from JitPack.
+Icon Monks has 70,000+ icons in 5 weights. For Android, the library ships Compose `ImageVector`s and XML `VectorDrawable`s in all five weights, installed from JitPack.
 
-Icon Monks gives Android apps Compose `ImageVector`s and XML `VectorDrawable`s in six weights, installed from [JitPack](https://jitpack.io/#designmonks-llc/icon-monks) as `com.github.designmonks-llc:icon-monks:v0.4.3`. Import one icon, such as `IconMonks.Regular.House`, and show it with the Compose `Icon` composable or an XML `ImageView`.
+Icon Monks gives Android apps Compose `ImageVector`s and XML `VectorDrawable`s in five weights, installed from [JitPack](https://jitpack.io/#designmonks-llc/icon-monks) as `com.github.designmonks-llc:icon-monks:v0.5.0`. Import one icon, such as `IconMonks.Regular.House`, and show it with the Compose `Icon` composable or an XML `ImageView`.
 
 | Package      | [com.github.designmonks-llc:icon-monks](https://jitpack.io/#designmonks-llc/icon-monks) |
 | ------------ | --------------------------------------------------------------------------------------- |
-| Install      | implementation("com.github.designmonks-llc:icon-monks:v0.4.3")                          |
+| Install      | implementation("com.github.designmonks-llc:icon-monks:v0.5.0")                          |
 | Icons        | 6,054 icons in 31 categories                                                            |
-| Weights      | Thin, light, regular, bold, fill and duotone                                            |
+| Weights      | Light, regular, bold, fill and duotone                                                  |
 | License      | MIT: free for personal and commercial use, no attribution needed                        |
-| Version      | 0.4.3, released 2026-11-03                                                              |
+| Version      | 0.5.0, released 2026-12-23                                                              |
 | Requirements | minSdk 21                                                                               |
 
 ## How do I add icons in Jetpack Compose?
@@ -35,11 +35,11 @@ dependencyResolutionManagement { repositories { google(); mavenCentral(); maven(
 
 ### Add the dependency
 
-Add the implementation line to `app/build.gradle.kts`. Version 0.4.3 is the current release.
+Add the implementation line to `app/build.gradle.kts`. Version 0.5.0 is the current release.
 
 ```
 // app/build.gradle.kts
-implementation("com.github.designmonks-llc:icon-monks:v0.4.3")
+implementation("com.github.designmonks-llc:icon-monks:v0.5.0")
 ```
 
 ### Import and show an icon
@@ -57,22 +57,19 @@ The same `ImageVector`s work with `Icon`, `IconButton`, `NavigationBar` and othe
 
 ## How do I change the icon weight in Compose?
 
-Icon Monks for Android has six weights: Thin, Light, Regular, Bold, Fill and Duotone. Pick the weight object in the call, for example `Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)` or `Icon(IconMonks.Duotone.Star, contentDescription = null)`. Import each icon from the package for its weight.
+Icon Monks for Android has five weights: Light, Regular, Bold, Fill and Duotone. Pick the weight object in the call, for example `Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)` or `Icon(IconMonks.Duotone.Star, contentDescription = null)`. Import each icon from the package for its weight.
 
-### The six weights
+### The five weights
 
-Thin, Light, Regular and Bold are outlines. Fill is solid. Duotone draws the first path at 0.2 fill alpha, then the outline on top. Stroke widths and typical jobs for every weight are in the guide to [choosing an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/).
+Light, Regular and Bold are outlines. Fill is solid. Duotone draws the first path at 0.2 fill alpha, then the outline on top. Stroke widths and typical jobs for every weight are in the guide to [choosing an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/).
 
 | Weight  | Compose access          | XML drawable name  |
 | ------- | ----------------------- | ------------------ |
-| Thin    | IconMonks.Thin.House    | im\_house\_thin    |
 | Light   | IconMonks.Light.House   | im\_house\_light   |
 | Regular | IconMonks.Regular.House | im\_house          |
 | Bold    | IconMonks.Bold.House    | im\_house\_bold    |
 | Fill    | IconMonks.Fill.House    | im\_house\_fill    |
 | Duotone | IconMonks.Duotone.House | im\_house\_duotone |
-
-Thin
 
 Light
 
@@ -84,7 +81,7 @@ Fill
 
 Duotone
 
-The house icon in thin, light, regular, bold, fill and duotone.
+The house icon in light, regular, bold, fill and duotone.
 
 ### Weight examples
 
@@ -103,11 +100,11 @@ Icon(IconMonks.Duotone.Star, contentDescription = null)
 
 ## How do I use the icons in XML layouts?
 
-The Android library includes 36,324 VectorDrawable files. Use them in Views with an `ImageView`, including layouts that still use XML.
+The Android library includes 30,270 VectorDrawable files. Use them in Views with an `ImageView`, including layouts that still use XML.
 
 ### VectorDrawable names
 
-Regular icons are named `im_<name>`, such as `@drawable/im_house`. Other weights add the weight, such as `@drawable/im_heart_fill` or `@drawable/im_house_thin`.
+Regular icons are named `im_<name>`, such as `@drawable/im_house`. Other weights add the weight, such as `@drawable/im_heart_fill` or `@drawable/im_house_light`.
 
 ### ImageView example with tint
 
@@ -198,7 +195,7 @@ Not yet. The package targets Android. The SVG files work in other Kotlin targets
 
 ### Can I use them with XML Views?
 
-Yes. The library includes 36,324 VectorDrawable files. Regular icons use names such as `im_house`, and other weights add the weight, such as `im_heart_fill`. Show them in an `ImageView`, for example with `app:tint` to set a color.
+Yes. The library includes 30,270 VectorDrawable files. Regular icons use names such as `im_house`, and other weights add the weight, such as `im_heart_fill`. Show them in an `ImageView`, for example with `app:tint` to set a color.
 
 ### Is duotone included on Android?
 
@@ -222,4 +219,4 @@ Yes. The Android library is MIT licensed, free for personal and commercial use, 
 * [Flutter icons](https://www.iconmonks.co/flutter-icons/)
 * [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

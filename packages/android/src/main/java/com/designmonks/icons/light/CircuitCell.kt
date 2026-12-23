@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.CircuitCell: ImageVector
-    get() = cache ?: iconMonksVector("CircuitCellLight", "M117.54 61.7A6 6 0 0 0 106 64V122H32A6 6 0 0 0 29.7 133.54A6 6 0 0 0 32 134H106V192A6 6 0 0 0 117.54 194.3A6 6 0 0 0 118 192V64A6 6 0 0 0 117.54 61.7ZM226.3 133.54A6 6 0 0 0 224 122H150V96A6 6 0 0 0 138.46 93.7A6 6 0 0 0 138 96V160A6 6 0 0 0 149.54 162.3A6 6 0 0 0 150 160V134H224A6 6 0 0 0 226.3 133.54Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CircuitCellLight", "M115.7 62.47A4 4 0 0 0 108 64V124H32A4 4 0 0 0 30.47 131.7A4 4 0 0 0 32 132H108V192A4 4 0 0 0 115.7 193.53A4 4 0 0 0 116 192V64A4 4 0 0 0 115.7 62.47ZM225.53 131.7A4 4 0 0 0 224 124H148V96A4 4 0 0 0 140.3 94.47A4 4 0 0 0 140 96V160A4 4 0 0 0 147.7 161.53A4 4 0 0 0 148 160V132H224A4 4 0 0 0 225.53 131.7Z").also { cache = it }

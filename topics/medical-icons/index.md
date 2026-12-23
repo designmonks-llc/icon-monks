@@ -1,6 +1,6 @@
 ---
-title: "86 Free Medical Icons in 6 Weights, SVG & PNG | Icon Monks"
-description: "86 free medical icons in six weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter."
+title: "86 Free Medical Icons in 5 Weights, SVG & PNG | Icon Monks"
+description: "86 free medical icons in five weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter."
 url: https://www.iconmonks.co/topics/medical-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/medical-icons/
 
 # Medical icons
 
-Icon Monks has 86 free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.
+Icon Monks has 86 free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=medical) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -176,7 +176,7 @@ Icon(IconMonks.Regular.Nurse, contentDescription = null)
 
 ## Choose a weight
 
-Match the weight to the size and the job. The [icon weight guide](https://www.iconmonks.co/guides/choose-icon-weight/) covers the full set. Regular is the default for 24 px interface icons. Bold holds up at 16 px. Thin and light suit large display sizes. Fill marks a selected state. Duotone adds a soft tint for empty states and illustrations.
+Match the weight to the size and the job. The [icon weight guide](https://www.iconmonks.co/guides/choose-icon-weight/) covers the full set. Regular is the default for 24 px interface icons. Bold holds up at 16 px. Light suits large display sizes. Fill marks a selected state. Duotone adds a soft tint for empty states and illustrations.
 
 See the full [health icons](https://www.iconmonks.co/categories/health/) category, plus [emergency icons](https://www.iconmonks.co/topics/emergency-icons/) and [heart icons](https://www.iconmonks.co/topics/heart-icons/). Read the [MIT license](https://www.iconmonks.co/license/) for reuse terms.
 
@@ -184,11 +184,11 @@ See the full [health icons](https://www.iconmonks.co/categories/health/) categor
 
 | Icons in this set | 86 medical icons, from 6,054 in Icon Monks                                                    |
 | ----------------- | --------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages |
 | License           | MIT: free for personal and commercial use, no attribution needed                              |
 | Install (React)   | npm i @icon-monks/react, then import { Nurse } from '@icon-monks/react'                       |
-| Version           | 0.4.3, released 2026-11-03                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                    |
 
 ## Related topics
 
@@ -218,7 +218,7 @@ See the full [health icons](https://www.iconmonks.co/categories/health/) categor
 
 ### How many medical icons does Icon Monks have?
 
-This page lists 86 medical icons, including nurse, clinic, doctor, patient, hospital, ambulance, pharmacy, pill, stethoscope, syringe and first aid kit. Each one is free in six weights.
+This page lists 86 medical icons, including nurse, clinic, doctor, patient, hospital, ambulance, pharmacy, pill, stethoscope, syringe and first aid kit. Each one is free in five weights.
 
 ### Which medical icons fit appointment, records or pharmacy screens?
 
@@ -226,7 +226,7 @@ Use hospital, clinic, doctor, nurse and patient on appointment and clinic screen
 
 ### Do the medical icons come in different weights?
 
-Yes. Every medical icon comes in thin, light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.
+Yes. Every medical icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.
 
 ### Are these medical icons free?
 
@@ -234,10 +234,10 @@ Yes. All 86 medical icons are free for personal and commercial use under the MIT
 
 ### Can I download the medical icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use medical icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Nurse from @icon-monks/react or IconMonks.nurse in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

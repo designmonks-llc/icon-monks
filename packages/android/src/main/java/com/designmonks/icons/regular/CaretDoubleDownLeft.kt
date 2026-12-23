@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.CaretDoubleDownLeft: ImageVector
-    get() = cache ?: iconMonksVector("CaretDoubleDownLeftRegular", "M199.66 155.66A8 8 0 0 0 194 142H114V62A8 8 0 0 0 98.61 58.94A8 8 0 0 0 98 62V150A8 8 0 0 0 106 158H194A8 8 0 0 0 199.66 155.66ZM157.39 197.06A8 8 0 0 0 150 186H70V106A8 8 0 0 0 54.61 102.94A8 8 0 0 0 54 106V194A8 8 0 0 0 62 202H150A8 8 0 0 0 157.39 197.06Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CaretDoubleDownLeftRegular", "M198.24 154.24A6 6 0 0 0 194 144H112V62A6 6 0 0 0 100.46 59.7A6 6 0 0 0 100 62V150A6 6 0 0 0 106 156H194A6 6 0 0 0 198.24 154.24ZM155.54 196.3A6 6 0 0 0 150 188H68V106A6 6 0 0 0 56.46 103.7A6 6 0 0 0 56 106V194A6 6 0 0 0 62 200H150A6 6 0 0 0 155.54 196.3Z").also { cache = it }

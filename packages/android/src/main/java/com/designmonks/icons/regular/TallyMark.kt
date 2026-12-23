@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.TallyMark: ImageVector
-    get() = cache ?: iconMonksVector("TallyMarkRegular", "M133.66 46.34A8 8 0 0 0 120 52V204A8 8 0 0 0 135.39 207.06A8 8 0 0 0 136 204V52A8 8 0 0 0 133.66 46.34Z").also { cache = it }
+    get() = cache ?: iconMonksVector("TallyMarkRegular", "M132.24 47.76A6 6 0 0 0 122 52V204A6 6 0 0 0 133.54 206.3A6 6 0 0 0 134 204V52A6 6 0 0 0 132.24 47.76Z").also { cache = it }

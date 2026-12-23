@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.Trapezoid: ImageVector
-    get() = cache ?: iconMonksVector("TrapezoidLight", "M74.38 61.89L26.38 189.89A6 6 0 0 0 32 198H224A6 6 0 0 0 229.62 189.89L181.62 61.89A6 6 0 0 0 176 58H80A6 6 0 0 0 74.38 61.89ZM40.66 186L84.16 70H171.84L215.34 186H40.66Z").also { cache = it }
+    get() = cache ?: iconMonksVector("TrapezoidLight", "M76.25 62.6L28.25 190.6A4 4 0 0 0 32 196H224A4 4 0 0 0 227.75 190.6L179.75 62.6A4 4 0 0 0 176 60H80A4 4 0 0 0 76.25 62.6ZM37.77 188L82.77 68H173.23L218.23 188H37.77Z").also { cache = it }

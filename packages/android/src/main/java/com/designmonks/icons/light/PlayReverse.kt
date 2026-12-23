@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.PlayReverse: ImageVector
-    get() = cache ?: iconMonksVector("PlayReverseLight", "M43.11 124.52A6 6 0 0 0 44.82 133.09L172.82 213.09A6 6 0 0 0 182 208V48A6 6 0 0 0 172.82 42.91L44.82 122.91A6 6 0 0 0 43.11 124.52ZM59.32 128L170 58.83V197.17L59.32 128Z").also { cache = it }
+    get() = cache ?: iconMonksVector("PlayReverseLight", "M44.74 125.68A4 4 0 0 0 45.88 131.39L173.88 211.39A4 4 0 0 0 180 208V48A4 4 0 0 0 173.88 44.61L45.88 124.61A4 4 0 0 0 44.74 125.68ZM55.55 128L172 55.22V200.78L55.55 128Z").also { cache = it }

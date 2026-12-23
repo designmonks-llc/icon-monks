@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.Pulse: ImageVector
-    get() = cache ?: iconMonksVector("PulseLight", "M27.76 123.76A6 6 0 0 0 32 134H72A6 6 0 0 0 77.5 130.4L99.57 79.95L142.38 194.11A6 6 0 0 0 153.5 194.4L179.92 134H224A6 6 0 0 0 226.3 122.46A6 6 0 0 0 224 122H176A6 6 0 0 0 170.5 125.6L148.43 176.05L105.62 61.89A6 6 0 0 0 94.5 61.6L68.08 122H32A6 6 0 0 0 27.76 123.76Z").also { cache = it }
+    get() = cache ?: iconMonksVector("PulseLight", "M29.17 125.17A4 4 0 0 0 32 132H72A4 4 0 0 0 75.66 129.6L99.71 74.63L144.25 193.4A4 4 0 0 0 151.66 193.6L178.62 132H224A4 4 0 0 0 225.53 124.3A4 4 0 0 0 224 124H176A4 4 0 0 0 172.34 126.4L148.29 181.37L103.75 62.6A4 4 0 0 0 96.34 62.4L69.38 124H32A4 4 0 0 0 29.17 125.17Z").also { cache = it }

@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.GoogleLogo: ImageVector
-    get() = cache ?: iconMonksVector("GoogleLogoBold", "M195.98 72A12 12 0 0 0 204.5 51.53A108 108 0 1 0 236 128.03A12 12 0 0 0 224.03 116H224H128A12 12 0 0 0 123.41 139.09A12 12 0 0 0 128 140H211.17Q208.01 162.77 192.81 181.21A84 84 0 1 1 187.5 68.47A12 12 0 0 0 195.98 72Z").also { cache = it }
+    get() = cache ?: iconMonksVector("GoogleLogoBold", "M195.99 68A8 8 0 0 0 201.67 54.35A104 104 0 1 0 232 128.02A8 8 0 0 0 224.02 120H224H128A8 8 0 0 0 124.94 135.39A8 8 0 0 0 128 136H215.65Q213.33 162.6 195.89 183.75A88 88 0 1 1 190.33 65.65A8 8 0 0 0 195.99 68Z").also { cache = it }

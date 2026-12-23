@@ -1,6 +1,6 @@
 ---
-title: "Map Trifold Arrows Clockwise Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free map trifold arrows clockwise icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Map Trifold Arrows Clockwise Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free map trifold arrows clockwise icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/map-trifold-arrows-clockwise/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/map-trifold-arrows-clockwise/
 
 # Map Trifold Arrows Clockwise icon
 
-The map trifold arrows clockwise icon is a free maps icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The map trifold arrows clockwise icon is a free maps icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/map-trifold-arrows-clockwise.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=map-trifold-arrows-clockwise) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/map-trifold-arrows-clockwise-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the map trifold arrows clockwise icon
 
-It is a arrows clockwise variant of the map trifold icon, so it keeps the exact outline of the [map trifold](https://www.iconmonks.co/icon/map-trifold/) icon. Use it to stand for refresh map, reload map and update map. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a arrows clockwise variant of the map trifold icon, so it keeps the exact outline of the [map trifold](https://www.iconmonks.co/icon/map-trifold/) icon. Use it to stand for refresh map, reload map and update map. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “refresh map”, “reload map”, “update map”, “sync” and “navigation”.
 
@@ -173,6 +169,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the map trifold arrows clockwise and map trifold icons?
 
-The map trifold arrows clockwise icon is a arrows clockwise variant of the map trifold icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The map trifold arrows clockwise icon is a arrows clockwise variant of the map trifold icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

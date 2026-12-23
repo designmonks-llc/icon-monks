@@ -1,6 +1,6 @@
 ---
 title: "React Icon Library: 70,000+ Free SVG Icon Components | Icon Monks"
-description: "An open source React icon library with 70,000+ free SVG icon components in six weights. Typed, tree-shakeable, with size, color and weight props and an IconContext for defaults. MIT licensed."
+description: "An open source React icon library with 70,000+ free SVG icon components in five weights. Typed, tree-shakeable, with size, color and weight props and an IconContext for defaults. MIT licensed."
 url: https://www.iconmonks.co/react-icons/
 ---
 
@@ -9,15 +9,15 @@ url: https://www.iconmonks.co/react-icons/
 
 # React icon library
 
-70,000+ free SVG icon components for React, each in six weights. Typed for TypeScript, tree-shakeable, and styled with plain props.
+70,000+ free SVG icon components for React, each in five weights. Typed for TypeScript, tree-shakeable, and styled with plain props.
 
 | Package | @icon-monks/react                                                |
 | ------- | ---------------------------------------------------------------- |
 | Install | npm i @icon-monks/react                                          |
 | Icons   | 6,054 icons in 31 categories                                     |
-| Weights | Thin, light, regular, bold, fill and duotone                     |
+| Weights | Light, regular, bold, fill and duotone                           |
 | License | MIT: free for personal and commercial use, no attribution needed |
-| Version | 0.4.3, released 2026-11-03                                       |
+| Version | 0.5.0, released 2026-12-23                                       |
 
 ## Install
 
@@ -56,7 +56,7 @@ import { IconContext, House, Bell } from '@icon-monks/react';
 | -------- | ---------------------------------------- |
 | size     | Number or CSS length, default 1em        |
 | color    | Any CSS color, default currentColor      |
-| weight   | thin light regular bold fill duotone     |
+| weight   | light regular bold fill duotone          |
 | mirrored | Flips the icon for right-to-left layouts |
 
 Any other SVG attribute, such as `aria-label` or `className`, passes through to the `<svg>`. Every icon is also exported with an `Icon` suffix (`HouseIcon`) and as a deep import (`@icon-monks/react/icons/House`).
@@ -73,7 +73,7 @@ Every prop passes through to the `<svg>`, so you control what screen readers hea
 
 ## Bundle size
 
-The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked `sideEffects: false` and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.
+The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside. The package is marked `sideEffects: false` and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.
 
 ## Use icons from an AI coding tool
 
@@ -128,7 +128,7 @@ Yes. It is a plain ES module package with React as a peer dependency, so it work
 
 | Library                                                              | Icons | Styles                                                                   | License |
 | -------------------------------------------------------------------- | ----- | ------------------------------------------------------------------------ | ------- |
-| Icon Monks                                                           | 6,054 | Six weights: thin, light, regular, bold, fill and duotone                | MIT     |
+| Icon Monks                                                           | 6,054 | Five weights: light, regular, bold, fill and duotone                     | MIT     |
 | [Lucide](https://www.iconmonks.co/compare/lucide-alternative/)       | 2,296 | One outline style with an adjustable stroke width                        | ISC     |
 | [Heroicons](https://www.iconmonks.co/compare/heroicons-alternative/) | 324   | Outline and solid at 24 px, plus solid at 20 px (mini) and 16 px (micro) | MIT     |
 | [Phosphor](https://www.iconmonks.co/compare/phosphor-alternative/)   | 1,512 | Six weights: thin, light, regular, bold, fill and duotone                | MIT     |
@@ -145,4 +145,4 @@ Figures for the other libraries were counted in their npm packages on 3 November
 * [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
 * [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

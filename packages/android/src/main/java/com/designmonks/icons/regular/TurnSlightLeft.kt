@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.TurnSlightLeft: ImageVector
-    get() = cache ?: iconMonksVector("TurnSlightLeftRegular", "M174.34 221.66A8 8 0 0 0 188 216V145A8 8 0 0 0 185.68 139.37L95.18 48H142A8 8 0 0 0 145.06 32.61A8 8 0 0 0 142 32H76A8 8 0 0 0 68 39.96V39.98V40V107A8 8 0 0 0 83.39 110.06A8 8 0 0 0 84 107V59.45L172 148.29V216A8 8 0 0 0 174.34 221.66Z").also { cache = it }
+    get() = cache ?: iconMonksVector("TurnSlightLeftRegular", "M175.76 220.24A6 6 0 0 0 186 216V145A6 6 0 0 0 184.26 140.78L90.39 46H142A6 6 0 0 0 144.3 34.46A6 6 0 0 0 142 34H76A6 6 0 0 0 70 39.97V40V107A6 6 0 0 0 81.54 109.3A6 6 0 0 0 82 107V54.58L174 147.47V216A6 6 0 0 0 175.76 220.24Z").also { cache = it }

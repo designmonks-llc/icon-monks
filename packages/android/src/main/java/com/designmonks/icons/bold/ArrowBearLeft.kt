@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.ArrowBearLeft: ImageVector
-    get() = cache ?: iconMonksVector("ArrowBearLeftBold", "M167.51 224.49A12 12 0 0 0 188 216V144A12 12 0 0 0 184.49 135.51L108.97 60H137A12 12 0 0 0 141.59 36.91A12 12 0 0 0 137 36H80.01H80A12 12 0 0 0 68 48V105A12 12 0 0 0 91.09 109.59A12 12 0 0 0 92 105V76.97L164 148.97V216A12 12 0 0 0 167.51 224.49Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ArrowBearLeftBold", "M170.34 221.66A8 8 0 0 0 184 216V144A8 8 0 0 0 181.66 138.34L99.31 56H137A8 8 0 0 0 140.06 40.61A8 8 0 0 0 137 40H80A8 8 0 0 0 72 48V105A8 8 0 0 0 87.39 108.06A8 8 0 0 0 88 105V67.31L168 147.31V216A8 8 0 0 0 170.34 221.66Z").also { cache = it }

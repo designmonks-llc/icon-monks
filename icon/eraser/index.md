@@ -1,6 +1,6 @@
 ---
-title: "Eraser Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free eraser icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Eraser Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free eraser icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/eraser/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/eraser/
 
 # Eraser icon
 
-The eraser icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The eraser icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/eraser.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=eraser) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/eraser-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the eraser icon
 
-Use it to stand for erase, delete and remove. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with 3 variants for states and actions: [eraser plus](https://www.iconmonks.co/icon/eraser-plus/), [eraser slash](https://www.iconmonks.co/icon/eraser-slash/) and [eraser sparkle](https://www.iconmonks.co/icon/eraser-sparkle/).
+Use it to stand for erase, delete and remove. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with 3 variants for states and actions: [eraser plus](https://www.iconmonks.co/icon/eraser-plus/), [eraser slash](https://www.iconmonks.co/icon/eraser-slash/) and [eraser sparkle](https://www.iconmonks.co/icon/eraser-sparkle/).
 
 Also searched for as “erase”, “delete”, “remove”, “clear” and “rubber”.
 
@@ -171,6 +167,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the eraser icon?
 
-Yes. The eraser icon has 3 variants, including eraser plus, eraser slash and eraser sparkle. Each one keeps the same base shape and comes in all six weights.
+Yes. The eraser icon has 3 variants, including eraser plus, eraser slash and eraser sparkle. Each one keeps the same base shape and comes in all five weights.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,6 +1,6 @@
 ---
-title: "Align Center Horizontal Simple Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free align center horizontal simple icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Align Center Horizontal Simple Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free align center horizontal simple icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/align-center-horizontal-simple/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/align-center-horizontal-simple/
 
 # Align Center Horizontal Simple icon
 
-The align center horizontal simple icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The align center horizontal simple icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/align-center-horizontal-simple.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=align-center-horizontal-simple) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/align-center-horizontal-simple-thin.svg)
 
 Light
 
@@ -170,6 +166,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the align center horizontal simple and align center horizontal icons?
 
-The align center horizontal simple icon is a simplified version of the align center horizontal icon, for small sizes. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The align center horizontal simple icon is a simplified version of the align center horizontal icon, for small sizes. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

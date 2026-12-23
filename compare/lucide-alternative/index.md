@@ -1,6 +1,6 @@
 ---
 title: "Lucide Alternative: Icon Monks vs Lucide | Icon Monks"
-description: "Icon Monks vs Lucide: 6,054 free MIT icons in six weights against 2,296. Compare icon count, styles, license and React, Flutter, SwiftUI and Compose packages."
+description: "Icon Monks vs Lucide: 6,054 free MIT icons in five weights against 2,296. Compare icon count, styles, license and React, Flutter, SwiftUI and Compose packages."
 url: https://www.iconmonks.co/compare/lucide-alternative/
 ---
 
@@ -17,12 +17,12 @@ Lucide is a popular icon library. Here is how it compares with Icon Monks on the
 |                   | Icon Monks                                                                           | Lucide                                                   |
 | ----------------- | ------------------------------------------------------------------------------------ | -------------------------------------------------------- |
 | Icons             | 6,054                                                                                | 2,296                                                    |
-| SVG files         | 36,324                                                                               | 2,296                                                    |
-| Styles            | Six weights for every icon: thin, light, regular, bold, fill and duotone             | One outline style with an adjustable stroke width        |
+| SVG files         | 30,270                                                                               | 2,296                                                    |
+| Styles            | Five weights for every icon: light, regular, bold, fill and duotone                  | One outline style with an adjustable stroke width        |
 | License           | MIT, no attribution needed                                                           | ISC                                                      |
 | Official packages | React, Vue, Web Components, Icon font, Flutter, SwiftUI, Jetpack Compose and Android | React, Vue, Svelte, Angular, Solid, Preact, React Native |
 
-Lucide figures were counted in lucide-static 1.67.0 on npm on 3 November 2026\. Icon Monks figures are from version 0.4.3.
+Lucide figures were counted in lucide-static 1.67.0 on npm on 3 November 2026\. Icon Monks figures are from version 0.5.0.
 
 ## When Lucide is the better pick
 
@@ -30,7 +30,7 @@ You want one consistent outline style, mostly build for the web, and like being 
 
 ## When Icon Monks is the better pick
 
-Icon Monks has 6,054 icons to Lucide's 2,296, and each comes in six weights, including fill and duotone for selected states. It also ships native packages for Flutter, SwiftUI and Jetpack Compose. See [how the six weights work](https://www.iconmonks.co/guides/choose-icon-weight/) or [install it for your platform](https://www.iconmonks.co/getting-started/).
+Icon Monks has 6,054 icons to Lucide's 2,296, and each comes in five weights, including fill and duotone for selected states. It also ships native packages for Flutter, SwiftUI and Jetpack Compose. See [how the five weights work](https://www.iconmonks.co/guides/choose-icon-weight/) or [install it for your platform](https://www.iconmonks.co/getting-started/).
 
 ## Switch from Lucide to Icon Monks
 
@@ -44,11 +44,11 @@ Install the package for your platform, then replace icons screen by screen. Sear
 
 ### Is Icon Monks a free alternative to Lucide?
 
-Yes. Icon Monks is free and open source under the MIT license, with 6,054 icons in six weights and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose. You can use it in commercial work without credit.
+Yes. Icon Monks is free and open source under the MIT license, with 6,054 icons in five weights and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose. You can use it in commercial work without credit.
 
 ### How many icons does Lucide have compared with Icon Monks?
 
-Lucide has 2,296 icons (2,296 SVG files, counted in lucide-static 1.67.0 on npm on 3 November 2026). Icon Monks has 6,054 icons, or 36,324 SVG files across six weights.
+Lucide has 2,296 icons (2,296 SVG files, counted in lucide-static 1.67.0 on npm on 3 November 2026). Icon Monks has 6,054 icons, or 30,270 SVG files across five weights.
 
 ### Can I use Icon Monks and Lucide together?
 
@@ -69,4 +69,4 @@ You can, since both are free to use, but mixed sets rarely match in stroke and c
 
 Lucide is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork; every Icon Monks icon is drawn from scratch.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

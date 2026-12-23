@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.KeyReturn: ImageVector
-    get() = cache ?: iconMonksVector("KeyReturnBold", "M216.49 55.51A12 12 0 0 0 196 64V144Q196 148 192 148H84.97L98.49 134.49A12 12 0 0 0 85.41 114.91A12 12 0 0 0 81.51 117.51L47.53 151.5L47.51 151.51A12 12 0 0 0 47.51 168.49L81.51 202.49A12 12 0 0 0 101.09 189.41A12 12 0 0 0 98.49 185.51L84.97 172H192A28 28 0 0 0 220 144V64A12 12 0 0 0 216.49 55.51Z").also { cache = it }
+    get() = cache ?: iconMonksVector("KeyReturnBold", "M213.66 58.34A8 8 0 0 0 200 64V144A8 8 0 0 1 192 152H75.31L95.66 131.66A8 8 0 0 0 86.94 118.61A8 8 0 0 0 84.34 120.34L50.35 154.34H50.34A8 8 0 0 0 50.34 165.66L84.34 199.66A8 8 0 0 0 97.39 190.94A8 8 0 0 0 95.66 188.34L75.31 168H192A24 24 0 0 0 216 144V64A8 8 0 0 0 213.66 58.34Z").also { cache = it }

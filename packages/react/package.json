@@ -1,7 +1,7 @@
 {
   "name": "@icon-monks/react",
-  "version": "0.4.3",
-  "description": "Icon Monks for React: tree-shakeable components in six weights.",
+  "version": "0.5.0",
+  "description": "Icon Monks for React: tree-shakeable components in five weights.",
   "license": "MIT",
   "author": "Design Monks (https://www.designmonks.co)",
   "homepage": "https://www.iconmonks.co/",

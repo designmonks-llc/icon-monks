@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.Spacebar: ImageVector
-    get() = cache ?: iconMonksVector("SpacebarRegular", "M45.66 90.34A8 8 0 0 0 32 96V168A8 8 0 0 0 40 176H216A8 8 0 0 0 224 168V96A8 8 0 0 0 208.61 92.94A8 8 0 0 0 208 96V160H48V96A8 8 0 0 0 45.66 90.34Z").also { cache = it }
+    get() = cache ?: iconMonksVector("SpacebarRegular", "M44.24 91.76A6 6 0 0 0 34 96V168A6 6 0 0 0 40 174H216A6 6 0 0 0 222 168V96A6 6 0 0 0 210.46 93.7A6 6 0 0 0 210 96V162H46V96A6 6 0 0 0 44.24 91.76Z").also { cache = it }

@@ -7,7 +7,7 @@ import AppKit
 #endif
 
 public enum IconMonkWeight: String, CaseIterable, Sendable {
-    case thin, light, regular, bold, fill, duotone
+    case light, regular, bold, fill, duotone
 }
 
 public enum IconMonk: String, CaseIterable, Sendable {

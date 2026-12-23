@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.FloorLamp: ImageVector
-    get() = cache ?: iconMonksVector("FloorLampLight", "M90.38 37.89L66.38 101.89A6 6 0 0 0 72 110H122V210H88A6 6 0 0 0 85.7 221.54A6 6 0 0 0 88 222H168A6 6 0 0 0 170.3 210.46A6 6 0 0 0 168 210H134V110H184A6 6 0 0 0 189.62 101.89L165.62 37.89A6 6 0 0 0 160 34H96A6 6 0 0 0 90.38 37.89ZM100.16 46H155.84L175.34 98H80.66L100.16 46Z").also { cache = it }
+    get() = cache ?: iconMonksVector("FloorLampLight", "M92.25 38.6L68.25 102.6A4 4 0 0 0 72 108H124V212H88A4 4 0 0 0 86.47 219.7A4 4 0 0 0 88 220H168A4 4 0 0 0 169.53 212.3A4 4 0 0 0 168 212H132V108H184A4 4 0 0 0 187.75 102.6L163.75 38.6A4 4 0 0 0 160 36H96A4 4 0 0 0 92.25 38.6ZM98.77 44H157.23L178.23 100H77.77L98.77 44Z").also { cache = it }

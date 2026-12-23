@@ -1,6 +1,6 @@
 # Icon Monks: full icon list
 
-> Every icon in Icon Monks 0.4.3 (6,054 icons in 31 categories, six weights each), with its tags.
+> Every icon in Icon Monks 0.5.0 (6,054 icons in 31 categories, five weights each), with its tags.
 > Summary and install steps: https://www.iconmonks.co/llms.txt. Each icon has a page at https://www.iconmonks.co/icon/<name>/.
 
 ## How names map to code
@@ -9,14 +9,14 @@ Icon names are kebab-case, e.g. `shopping-cart`. The same icon is:
 
 - React and Vue: `import { ShoppingCart } from '@icon-monks/react'` (or `@icon-monks/vue`), then `<ShoppingCart weight="bold" size={24} />`
 - Web component: `<icon-monks name="shopping-cart" weight="bold"></icon-monks>`
-- Icon font: `<i class="im im-shopping-cart"></i>` (weights: `im-thin`, `im-light`, `im-bold`, `im-fill`; no duotone)
+- Icon font: `<i class="im im-shopping-cart"></i>` (weights: `im-light`, `im-bold`, `im-fill`; no duotone)
 - Flutter: `Icon(IconMonks.shoppingCart)`, other weights `IconMonks.bold.shoppingCart` (no duotone)
 - SwiftUI: `Image(iconMonks: .shoppingCart, weight: .bold)`
 - Jetpack Compose: `Icon(IconMonks.Bold.ShoppingCart, contentDescription = null)`
 - SVG file: `https://www.iconmonks.co/svg/<weight>/<name>[-<weight>].svg` (regular has no suffix)
 - MCP server for AI tools: `npx -y -p @icon-monks/core icon-monks-mcp` (tools: search_icons, get_icon_svg, get_icon_code)
 
-Weights: thin, light, regular, bold, fill, duotone.
+Weights: light, regular, bold, fill, duotone.
 
 ## Brands (652)
 

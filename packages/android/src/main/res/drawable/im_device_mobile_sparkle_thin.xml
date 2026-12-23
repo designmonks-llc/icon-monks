@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-  android:width="24dp" android:height="24dp"
-  android:viewportWidth="256" android:viewportHeight="256"
-  android:tint="?android:attr/colorControlNormal" android:autoMirrored="false">
-  <path android:fillColor="@android:color/white" android:pathData="M181.17 130.83A4 4 0 0 0 188 128V48A20 20 0 0 0 168 28H88A20 20 0 0 0 68 48V208A20 20 0 0 0 88 228H140A4 4 0 0 0 141.53 220.3A4 4 0 0 0 140 220H88A12 12 0 0 1 76 208V48A12 12 0 0 1 88 36H168A12 12 0 0 1 180 48V128A4 4 0 0 0 181.17 130.83ZM109.17 61.17A4 4 0 0 0 112 68H144A4 4 0 0 0 145.53 60.3A4 4 0 0 0 144 60H112A4 4 0 0 0 109.17 61.17ZM186.01 151.83Q184.57 169.1 176.84 176.84Q169.1 184.57 151.83 186.01A2 2 0 0 0 151.83 189.99Q169.1 191.43 176.84 199.16Q184.57 206.9 186.01 224.17A2 2 0 0 0 189.99 224.17Q191.43 206.9 199.16 199.16Q206.9 191.43 224.17 189.99A2 2 0 0 0 224.17 186.01Q206.9 184.57 199.16 176.84Q191.43 169.1 189.99 151.83A2 2 0 0 0 186.01 151.83Z"/>
-</vector>

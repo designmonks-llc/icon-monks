@@ -175,7 +175,7 @@ def walk(d):
 
 
 def role_shape(role, el):
-    """shape(), with dots shrunk to the radius they render at in the regular weight (0.75 r) less half a stroke,
+    """shape(), with dots shrunk to the radius they render at in the bold weight (0.75 r) less half a stroke,
     so their extent compares with stroke centrelines."""
     if role in ('dot', 'dotcut'):
         cx, cy, r = (float(el.get(k)) for k in ('cx', 'cy', 'r'))

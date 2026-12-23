@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.CircleNotch: ImageVector
-    get() = cache ?: iconMonksVector("CircleNotchLight", "M123.75 27.76A6 6 0 0 0 128.01 38A90 90 0 1 1 50.2 83A6 6 0 0 0 41.35 75.24A6 6 0 0 0 39.8 77A102 102 0 1 0 127.99 26A6 6 0 0 0 123.75 27.76Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CircleNotchLight", "M125.17 29.18A4 4 0 0 0 128.01 36A92 92 0 1 1 48.46 82A4 4 0 0 0 42.56 76.83A4 4 0 0 0 41.54 78A100 100 0 1 0 127.99 28A4 4 0 0 0 125.17 29.18Z").also { cache = it }

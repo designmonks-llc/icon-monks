@@ -1,6 +1,6 @@
 ---
-title: "Wind Turbine Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free wind turbine icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Wind Turbine Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free wind turbine icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/wind-turbine/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/wind-turbine/
 
 # Wind Turbine icon
 
-The wind turbine icon is a free science icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The wind turbine icon is a free science icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/wind-turbine.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=wind-turbine) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/wind-turbine-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the wind turbine icon
 
-It is a turbine variant of the wind icon, so it keeps the exact outline of the [wind](https://www.iconmonks.co/icon/wind/) icon. Use it to stand for wind power, renewable and energy. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a turbine variant of the wind icon, so it keeps the exact outline of the [wind](https://www.iconmonks.co/icon/wind/) icon. Use it to stand for wind power, renewable and energy. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “wind power”, “renewable” and “energy”.
 
@@ -171,6 +167,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the wind turbine and wind icons?
 
-The wind turbine icon is a turbine variant of the wind icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The wind turbine icon is a turbine variant of the wind icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

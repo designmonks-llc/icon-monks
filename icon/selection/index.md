@@ -1,6 +1,6 @@
 ---
-title: "Selection Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free selection icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Selection Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free selection icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/selection/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/selection/
 
 # Selection icon
 
-The selection icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The selection icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/selection.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=selection) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/selection-thin.svg)
 
 Light
 
@@ -173,6 +169,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the selection icon?
 
-Yes. The selection icon has ten or more variants, including selection all, selection background, selection circle and selection crop. Each one keeps the same base shape and comes in all six weights.
+Yes. The selection icon has ten or more variants, including selection all, selection background, selection circle and selection crop. Each one keeps the same base shape and comes in all five weights.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

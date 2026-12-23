@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.TextOverline: ImageVector
-    get() = cache ?: iconMonksVector("TextOverlineRegular", "M50.34 42.34A8 8 0 0 0 56 56H200A8 8 0 0 0 203.06 40.61A8 8 0 0 0 200 40H56A8 8 0 0 0 50.34 42.34ZM85.66 90.34A8 8 0 0 0 72 96V168A56 56 0 0 0 167.6 207.6A56 56 0 0 0 184 168V96A8 8 0 0 0 168.61 92.94A8 8 0 0 0 168 96V168A40 40 0 0 1 99.72 196.28A40 40 0 0 1 88 168V96A8 8 0 0 0 85.66 90.34Z").also { cache = it }
+    get() = cache ?: iconMonksVector("TextOverlineRegular", "M51.76 43.76A6 6 0 0 0 56 54H200A6 6 0 0 0 202.3 42.46A6 6 0 0 0 200 42H56A6 6 0 0 0 51.76 43.76ZM84.24 91.76A6 6 0 0 0 74 96V168A54 54 0 0 0 166.18 206.18A54 54 0 0 0 182 168V96A6 6 0 0 0 170.46 93.7A6 6 0 0 0 170 96V168A42 42 0 0 1 98.3 197.7A42 42 0 0 1 86 168V96A6 6 0 0 0 84.24 91.76Z").also { cache = it }

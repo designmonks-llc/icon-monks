@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.SelectionUnion: ImageVector
-    get() = cache ?: iconMonksVector("SelectionUnionBold", "M20.07 128A80 80 0 0 0 80.94 205.68A79.25 79.25 0 0 0 128 202.98A79.4 79.4 0 0 0 175.06 205.68A80 80 0 0 0 175.06 50.32A79.25 79.25 0 0 0 128 53.02A79.4 79.4 0 0 0 80.94 50.32A80 80 0 0 0 20.07 128ZM132.93 76.94A56 56 0 1 1 132.93 179.06A12 12 0 0 0 123.07 179.06A56 56 0 1 1 123.07 76.94A12 12 0 0 0 132.93 76.94Z").also { cache = it }
+    get() = cache ?: iconMonksVector("SelectionUnionBold", "M24.07 128A76 76 0 0 0 81.9 201.8A75.46 75.46 0 0 0 128 198.69A75.57 75.57 0 0 0 174.1 201.8A76 76 0 0 0 174.1 54.2A75.46 75.46 0 0 0 128 57.31A75.57 75.57 0 0 0 81.9 54.2A76 76 0 0 0 24.07 128ZM170.27 69.74A60 60 0 1 1 131.29 182.71A8 8 0 0 0 124.71 182.71A60 60 0 1 1 124.71 73.29A8 8 0 0 0 131.29 73.29A60 60 0 0 1 170.27 69.74Z").also { cache = it }

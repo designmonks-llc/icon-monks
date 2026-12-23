@@ -1,6 +1,6 @@
 ---
 title: "How to Use Free Icons in Figma, Sketch and Illustrator"
-description: "Open the free Icon Monks Figma library with 6,054 icons as components in six weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer."
+description: "Open the free Icon Monks Figma library with 6,054 icons as components in five weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer."
 url: https://www.iconmonks.co/guides/use-icons-in-figma/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/guides/use-icons-in-figma/
 
 # How to use Icon Monks icons in Figma
 
-The easiest way to use Icon Monks in Figma is the free [Icon Monks library on Figma Community](https://www.figma.com/community/file/1717134015882302138). It holds all 6,054 icons as components, and one Weight property switches each icon between thin, light, regular, bold, fill and duotone.
+The easiest way to use Icon Monks in Figma is the free [Icon Monks library on Figma Community](https://www.figma.com/community/file/1717134015882302138). It holds all 6,054 icons as components, and one Weight property switches each icon between light, regular, bold, fill and duotone.
 
 ## Steps
 
@@ -43,7 +43,7 @@ Use the same icon name in design and code. The `house` component in Figma is `<H
 
 ### Is there a Figma library for Icon Monks?
 
-Yes. [70,000+ Free Icons - Icon Monks Open Source Icon Library](https://www.figma.com/community/file/1717134015882302138) is free on Figma Community. The file has 6,054 icons in six weights, 36,324 components in total. There is no separate plugin to install.
+Yes. [70,000+ Free Icons - Icon Monks Open Source Icon Library](https://www.figma.com/community/file/1717134015882302138) is free on Figma Community. The file has 6,054 icons in five weights, 30,270 components in total. There is no separate plugin to install.
 
 ### Can I change the color in Figma?
 
@@ -66,4 +66,4 @@ No. The MIT license lets you use the icons in client and commercial work with no
 
 Written by Atiqur Rahaman, Founder & CEO, Design Monks & Dev Monks at [Design Monks](https://www.designmonks.co/). [About Icon Monks](https://www.iconmonks.co/about/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

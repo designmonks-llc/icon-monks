@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.WaveTriangle: ImageVector
-    get() = cache ?: iconMonksVector("WaveTriangleRegular", "M24.24 169.94A8 8 0 0 0 38.86 172.12L80 103.55L121.14 172.12A8 8 0 0 0 134.86 172.12L176 103.55L217.14 172.12A8 8 0 0 0 231.91 166.82A8 8 0 0 0 230.86 163.88L182.86 83.88A8 8 0 0 0 169.14 83.88L128 152.45L86.86 83.88A8 8 0 0 0 73.14 83.88L25.14 163.88A8 8 0 0 0 24.24 169.94Z").also { cache = it }
+    get() = cache ?: iconMonksVector("WaveTriangleRegular", "M26.18 169.46A6 6 0 0 0 37.14 171.09L80 99.66L122.86 171.09A6 6 0 0 0 133.14 171.09L176 99.66L218.86 171.09A6 6 0 0 0 229.93 167.12A6 6 0 0 0 229.14 164.91L181.14 84.91A6 6 0 0 0 170.86 84.91L128 156.34L85.14 84.91A6 6 0 0 0 74.86 84.91L26.86 164.91A6 6 0 0 0 26.18 169.46Z").also { cache = it }

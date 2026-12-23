@@ -1,6 +1,6 @@
 ---
 title: "Free SVG Icons: 70,000+ Open Source Icons | Icon Monks"
-description: "Download 70,000+ free SVG icons in six weights, or use SVG sprites and a toSvg() helper. Single-path, currentColor, MIT licensed and free for commercial use."
+description: "Download 70,000+ free SVG icons in five weights, or use SVG sprites and a toSvg() helper. Single-path, currentColor, MIT licensed and free for commercial use."
 url: https://www.iconmonks.co/svg-icons/
 ---
 
@@ -9,15 +9,15 @@ url: https://www.iconmonks.co/svg-icons/
 
 # SVG icons
 
-70,000+ clean, single-path SVG icons in six weights that use currentColor, so they take your text color anywhere.
+70,000+ clean, single-path SVG icons in five weights that use currentColor, so they take your text color anywhere.
 
 | Package | @icon-monks/core                                                 |
 | ------- | ---------------------------------------------------------------- |
 | Install | npm i @icon-monks/core                                           |
 | Icons   | 6,054 icons in 31 categories                                     |
-| Weights | Thin, light, regular, bold, fill and duotone                     |
+| Weights | Light, regular, bold, fill and duotone                           |
 | License | MIT: free for personal and commercial use, no attribution needed |
-| Version | 0.4.3, released 2026-11-03                                       |
+| Version | 0.5.0, released 2026-12-23                                       |
 
 ## Download or link a file
 
@@ -111,7 +111,7 @@ Yes. Every SVG is MIT licensed, so you can use it in commercial products and cli
 
 | Library                                                              | Icons | Styles                                                                   | License |
 | -------------------------------------------------------------------- | ----- | ------------------------------------------------------------------------ | ------- |
-| Icon Monks                                                           | 6,054 | Six weights: thin, light, regular, bold, fill and duotone                | MIT     |
+| Icon Monks                                                           | 6,054 | Five weights: light, regular, bold, fill and duotone                     | MIT     |
 | [Lucide](https://www.iconmonks.co/compare/lucide-alternative/)       | 2,296 | One outline style with an adjustable stroke width                        | ISC     |
 | [Heroicons](https://www.iconmonks.co/compare/heroicons-alternative/) | 324   | Outline and solid at 24 px, plus solid at 20 px (mini) and 16 px (micro) | MIT     |
 | [Phosphor](https://www.iconmonks.co/compare/phosphor-alternative/)   | 1,512 | Six weights: thin, light, regular, bold, fill and duotone                | MIT     |
@@ -128,4 +128,4 @@ Figures for the other libraries were counted in their npm packages on 3 November
 * [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
 * [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

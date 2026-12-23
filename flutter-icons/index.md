@@ -1,6 +1,6 @@
 ---
 title: "Flutter Icons: 70,000+ Free IconData Icons | Icon Monks"
-description: "Free Flutter icons as IconData for the standard Icon widget. Install icon_monks, use five weights, set size and color with IconTheme, on any Flutter platform."
+description: "Free Flutter icons as IconData for the standard Icon widget. Install icon_monks, use four weights, set size and color with IconTheme, on any Flutter platform."
 url: https://www.iconmonks.co/flutter-icons/
 ---
 
@@ -9,7 +9,7 @@ url: https://www.iconmonks.co/flutter-icons/
 
 # Flutter icons
 
-Icon Monks has 70,000+ icons in 6 weights. For Flutter, icon\_monks ships five weights, thin, light, regular, bold and fill, as `IconData` constants for the standard `Icon` widget.
+Icon Monks has 70,000+ icons in 5 weights. For Flutter, icon\_monks ships four weights, light, regular, bold and fill, as `IconData` constants for the standard `Icon` widget.
 
 Add the [icon\_monks](https://pub.dev/packages/icon%5Fmonks) package with `flutter pub add icon_monks`, then add the import line for `package:icon_monks/icon_monks.dart`. Use any icon with the standard `Icon` widget, for example `Icon(IconMonks.house)`. The package needs Flutter 3.10.0 or later and has no dependencies beyond Flutter itself.
 
@@ -17,16 +17,16 @@ Add the [icon\_monks](https://pub.dev/packages/icon%5Fmonks) package with `flutt
 | ------------ | ---------------------------------------------------------------- |
 | Install      | flutter pub add icon\_monks                                      |
 | Icons        | 6,054 icons in 31 categories                                     |
-| Weights      | Thin, light, regular, bold and fill                              |
+| Weights      | Light, regular, bold and fill                                    |
 | License      | MIT: free for personal and commercial use, no attribution needed |
-| Version      | 0.4.3, released 2026-11-03                                       |
+| Version      | 0.5.0, released 2026-12-23                                       |
 | Requirements | Dart SDK 3.0.0 or later, before 4.0.0\. Flutter 3.10.0 or later. |
 
 ## How do I add icons to a Flutter app?
 
 ### Install the package
 
-From the project directory, add [icon\_monks](https://pub.dev/packages/icon%5Fmonks). The command writes the dependency line for release 0.4.3.
+From the project directory, add [icon\_monks](https://pub.dev/packages/icon%5Fmonks). The command writes the dependency line for release 0.5.0.
 
 ```
 flutter pub add icon_monks
@@ -34,7 +34,7 @@ flutter pub add icon_monks
 
 ```
 dependencies:
-  icon_monks: ^0.4.3
+  icon_monks: ^0.5.0
 ```
 
 The package requires Dart SDK 3.0.0 or later, before 4.0.0, and Flutter 3.10.0 or later. That range is the environment block in the package pubspec.
@@ -67,7 +67,7 @@ The other packages are on the [getting started](https://www.iconmonks.co/getting
 
 ## Which icon weights are available in Flutter?
 
-Icon Monks for Flutter ships five weights: thin, light, regular, bold and fill. Regular is the default, so `IconMonks.house` and `IconMonks.regular.house` show the same icon. For other weights, add the weight name, for example `Icon(IconMonks.bold.heart)` or `Icon(IconMonks.thin.house)`. Duotone is not available in the Flutter package because icon fonts are single-color.
+Icon Monks for Flutter ships four weights: light, regular, bold and fill. Regular is the default, so `IconMonks.house` and `IconMonks.regular.house` show the same icon. For other weights, add the weight name, for example `Icon(IconMonks.bold.heart)` or `Icon(IconMonks.thin.house)`. Duotone is not available in the Flutter package because icon fonts are single-color.
 
 ### Weight table
 
@@ -75,13 +75,10 @@ Each weight is its own bundled font. The Dart API exposes `IconMonks` plus `Icon
 
 | Weight  | Access code                                | Notes                                                         |
 | ------- | ------------------------------------------ | ------------------------------------------------------------- |
-| Thin    | IconMonks.thin.house                       | 8-unit stroke for large display sizes.                        |
-| Light   | IconMonks.light.house                      | 12-unit stroke for airy interfaces.                           |
-| Regular | IconMonks.house or IconMonks.regular.house | Default 16-unit stroke. The shorthand works in const widgets. |
-| Bold    | IconMonks.bold.house                       | 24-unit stroke for small sizes and busy screens.              |
+| Light   | IconMonks.light.house                      | 8-unit stroke for large display sizes.                        |
+| Regular | IconMonks.house or IconMonks.regular.house | Default 12-unit stroke. The shorthand works in const widgets. |
+| Bold    | IconMonks.bold.house                       | 16-unit stroke for small sizes and busy screens.              |
 | Fill    | IconMonks.fill.house                       | Solid shapes for selected states.                             |
-
-Thin
 
 Light
 
@@ -94,18 +91,17 @@ Fill
 The house icon in each Flutter weight.
 
 ```
-Icon(IconMonks.thin.house)
 Icon(IconMonks.light.house)
 Icon(IconMonks.house)                          // regular, same as IconMonks.regular.house
 Icon(IconMonks.bold.heart, color: Colors.red)
 Icon(IconMonks.fill.star, size: 32)
 ```
 
-Icon Monks ships one font file per weight: IconMonks-Thin, IconMonks-Light, IconMonks-Regular, IconMonks-Bold and IconMonks-Fill. The `Icon` widget's `weight` argument targets a variable-font axis and has no effect on these files.
+Icon Monks ships one font file per weight: IconMonks-Light, IconMonks-Regular, IconMonks-Bold and IconMonks-Fill. The `Icon` widget's `weight` argument targets a variable-font axis and has no effect on these files.
 
 ### When to use each weight
 
-Use regular for most interface icons around 24 px, bold at 16 px and below, and thin or light at large sizes. Fill marks a selected tab or toggle. Stroke widths and typical jobs for every weight are in the guide to [choosing an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/).
+Use regular for most interface icons around 24 px, bold at 16 px and below, and light at large sizes. Fill marks a selected tab or toggle. Stroke widths and typical jobs for every weight are in the guide to [choosing an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/).
 
 ## How do I find an icon and its Dart name?
 
@@ -208,7 +204,7 @@ Yes. icon\_monks is MIT licensed, free for personal and commercial use, with no 
 
 ### Which Flutter and Dart versions are required?
 
-icon\_monks 0.4.3 requires Dart SDK 3.0.0 or later, before 4.0.0, and Flutter 3.10.0 or later. The only dependency is the Flutter SDK.
+icon\_monks 0.5.0 requires Dart SDK 3.0.0 or later, before 4.0.0, and Flutter 3.10.0 or later. The only dependency is the Flutter SDK.
 
 ### How do I make an icon button accessible to screen readers?
 
@@ -224,4 +220,4 @@ Label an icon that carries meaning on its own with `semanticLabel`, for example 
 * [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
 * [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

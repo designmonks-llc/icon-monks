@@ -23,7 +23,7 @@ input[type="search"], select { appearance: none; -webkit-appearance: none; }
 .pickcat::after { content: ""; position: absolute; right: 10px; top: 12px; width: 5px; height: 5px; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); pointer-events: none; }
 input[type="number"] { appearance: textfield; -moz-appearance: textfield; }
 input[type="number"]::-webkit-inner-spin-button { display: none; }
-.weights { display: grid; grid-template-columns: repeat(6, auto); gap: 2px; padding: 2px; background: var(--bg2); border-radius: 7px; }
+.weights { display: grid; grid-template-columns: repeat(5, auto); gap: 2px; padding: 2px; background: var(--bg2); border-radius: 7px; }
 .weights button { height: 26px; padding: 0; border: 0; border-radius: 5px; background: none; color: var(--muted); cursor: pointer; }
 .weights button:hover { color: var(--ink); }
 .weights button[aria-pressed="true"] { background: var(--accent); color: var(--on); font-weight: 600; }
@@ -74,7 +74,7 @@ input[type="number"]::-webkit-inner-spin-button { display: none; }
 </div>
 <script>
 const SITE = 'https://www.iconmonks.co/data/';
-const WEIGHTS = ['thin', 'light', 'regular', 'bold', 'fill', 'duotone'];
+const WEIGHTS = ['light', 'regular', 'bold', 'fill', 'duotone'];
 const COLS = 6, CELL = 60, HEAD = 36;
 const $ = (id) => document.getElementById(id);
 const cap = (s) => s[0].toUpperCase() + s.slice(1);

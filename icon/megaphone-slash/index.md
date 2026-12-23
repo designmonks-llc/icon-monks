@@ -1,6 +1,6 @@
 ---
-title: "Megaphone Slash Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free megaphone slash icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Megaphone Slash Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free megaphone slash icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/megaphone-slash/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/megaphone-slash/
 
 # Megaphone Slash icon
 
-The megaphone slash icon is a free communication icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The megaphone slash icon is a free communication icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/megaphone-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=megaphone-slash) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/megaphone-slash-thin.svg)
 
 Light
 
@@ -165,6 +161,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the megaphone slash and megaphone icons?
 
-The megaphone slash icon is the crossed-out version of the megaphone icon, for when it is off, blocked or unavailable. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The megaphone slash icon is the crossed-out version of the megaphone icon, for when it is off, blocked or unavailable. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

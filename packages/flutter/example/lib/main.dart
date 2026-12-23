@@ -14,13 +14,6 @@ class IconMonksExample extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final weights = <String, List<IconData>>{
-      'thin': [
-        IconMonks.thin.house,
-        IconMonks.thin.heart,
-        IconMonks.thin.star,
-        IconMonks.thin.gear,
-        IconMonks.thin.bell,
-      ],
       'light': [
         IconMonks.light.house,
         IconMonks.light.heart,

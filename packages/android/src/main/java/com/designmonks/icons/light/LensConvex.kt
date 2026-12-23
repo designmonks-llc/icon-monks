@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.LensConvex: ImageVector
-    get() = cache ?: iconMonksVector("LensConvexLight", "M124.72 26.97A120.62 120.62 0 0 0 124.72 229.03A6 6 0 0 0 131.28 229.03A120.62 120.62 0 0 0 131.28 26.97A6 6 0 0 0 124.72 26.97ZM160.89 179.73A108.19 108.19 0 0 1 128 216.75A108.49 108.49 0 0 1 128 39.25A108.6 108.6 0 0 1 160.89 179.73Z").also { cache = it }
+    get() = cache ?: iconMonksVector("LensConvexLight", "M125.81 28.65A118.62 118.62 0 0 0 125.81 227.35A4 4 0 0 0 130.19 227.35A118.62 118.62 0 0 0 130.19 28.65A4 4 0 0 0 125.81 28.65ZM162.65 180.68A110.32 110.32 0 0 1 128 219.19A110.53 110.53 0 0 1 128 36.81A110.61 110.61 0 0 1 162.65 180.68Z").also { cache = it }

@@ -9,7 +9,7 @@ url: https://www.iconmonks.co/topics/
 
 # Icon topics
 
-264 themes that cut across the [categories](https://www.iconmonks.co/categories/), from money, code, document and layout icons. Each topic page shows every matching icon in six weights.
+264 themes that cut across the [categories](https://www.iconmonks.co/categories/), from money, code, document and layout icons. Each topic page shows every matching icon in five weights.
 
 ## Most popular
 
@@ -305,4 +305,4 @@ url: https://www.iconmonks.co/topics/
 * [writing icons](https://www.iconmonks.co/topics/writing-icons/) 14
 * [zodiac icons](https://www.iconmonks.co/topics/zodiac-icons/) 17
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

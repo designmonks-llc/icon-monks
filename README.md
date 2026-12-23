@@ -16,10 +16,10 @@
 
 # Icon Monks
 
-An open source icon family, a product of [Design Monks](https://www.designmonks.co): **70,000+ icons in 6 weights** (thin, light, regular, bold, fill,
+An open source icon family, a product of [Design Monks](https://www.designmonks.co): **70,000+ icons in 5 weights** (light, regular, bold, fill,
 duotone), drawn on a 256-unit grid and generated into native packages for every major platform.
-Regular and Bold work at every size. Thin and Light are best at 24 px and up: at 16 px their strokes are only
-0.5 to 0.75 px wide.
+Bold works at every size. Regular and Light are best at 24 px and up: at 16 px their strokes are only
+0.75 and 0.5 px wide.
 Icons are grouped into 31 categories: animals, arrows, brands, business, charts, commerce, communication, design, development, devices, editor, education, emoji, files, food, health, home, interface, letters & numbers, maps, media, nature, objects, people, science, security, sports, symbols, time, transport, weather.
 
 | Platform | Package | Version | Folder |
@@ -57,7 +57,7 @@ role, which tells the build how each weight is made:
 | `slash` | stroked, with a gap cut around it | stroked, with a gap | stroked, with a gap |
 | `badge` | standard corner mark, with a round clearing cut around it | stroked; closed marks filled | stroked, with a clearing |
 
-`scripts/build.py` outlines strokes at 8 / 12 / 16 / 24 units with Skia path ops, so every output is a single flat
+`scripts/build.py` outlines strokes at 8 / 12 / 16 units with Skia path ops, so every output is a single flat
 path that renders identically in browsers, fonts, Android and Xcode. `scripts/packages.py` turns that into each package.
 
 ```sh

@@ -1,6 +1,6 @@
 ---
 title: "18 Free Play Icons: SVG, PNG, React & Flutter | Icon Monks"
-description: "18 free play icons in six weights, including play, kite and hula hoop. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "18 free play icons in five weights, including play, kite and hula hoop. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/topics/play-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/play-icons/
 
 # Play icons
 
-18 free play icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the media (9) and sports (2) sets, starting with play, kite and hula hoop.
+18 free play icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the media (9) and sports (2) sets, starting with play, kite and hula hoop.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=play) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -37,11 +37,11 @@ url: https://www.iconmonks.co/topics/play-icons/
 
 | Icons in this set | 18 play icons, from 6,054 in Icon Monks                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages                 |
 | License           | MIT: free for personal and commercial use, no attribution needed; brand logos stay trademarks of their owners |
 | Install (React)   | npm i @icon-monks/react, then import { Play } from '@icon-monks/react'                                        |
-| Version           | 0.4.3, released 2026-11-03                                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                                    |
 
 ## Related topics
 
@@ -77,10 +77,10 @@ Yes. All 18 play icons are free for personal and commercial use under the MIT li
 
 ### Can I download the play icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use play icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Play from @icon-monks/react or IconMonks.play in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

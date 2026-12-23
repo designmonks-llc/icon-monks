@@ -1,6 +1,6 @@
 ---
 title: "Google Ads Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Google Ads logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+description: "Get the Google Ads logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/google-ads-logo/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/google-ads-logo/
 
 # Google Ads logo icon
 
-The Google Ads logo icon is a free single-color icon of the Google Ads mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google Ads name and logo remain trademarks of their owner.
+The Google Ads logo icon is a free single-color icon of the Google Ads mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google Ads name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/google-ads-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-ads-logo) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/google-ads-logo-thin.svg)
 
 Light
 
@@ -42,11 +38,10 @@ Duotone
 
 ## Download the Google Ads logo icon
 
-Download the Google Ads logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+Download the Google Ads logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
 
-| Thin    | [SVG](https://www.iconmonks.co/svg/thin/google-ads-logo-thin.svg)       |
-| ------- | ----------------------------------------------------------------------- |
 | Light   | [SVG](https://www.iconmonks.co/svg/light/google-ads-logo-light.svg)     |
+| ------- | ----------------------------------------------------------------------- |
 | Regular | [SVG](https://www.iconmonks.co/svg/regular/google-ads-logo.svg)         |
 | Bold    | [SVG](https://www.iconmonks.co/svg/bold/google-ads-logo-bold.svg)       |
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/google-ads-logo-fill.svg)       |
@@ -56,7 +51,7 @@ Download the Google Ads logo icon as SVG in thin, light, regular, bold, fill or 
 
 The Google Ads logo icon stands for Google Ads, the advertising platform. Use it in marketing dashboards, integration lists and campaign settings next to the analytics and search marks.
 
-Use it to stand for google ads, adwords and google. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for google ads, adwords and google. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “Google Ads logo SVG”, “Google Ads icon”, “Google Ads symbol”, “adwords”, “advertising” and “marketing”.
 
@@ -186,10 +181,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Which weight of the google ads logo icon should I use?
 
-Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
 ### Can I use the Google Ads logo icon in my app?
 
 Yes. The drawing is MIT licensed, so you can use the Google Ads logo icon in personal, client and commercial projects. The Google Ads name and logo remain trademarks of their owner.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

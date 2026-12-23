@@ -3,16 +3,16 @@
 Write a batch script that imports these helpers, calls icon(...) for each new icon, then save().
 Each call becomes icons/<name>.svg. Roles decide how every weight is generated:
 
-  line    stroked in outline weights (8/12/16/24), merged into the fill weight
+  line    stroked in outline weights (8/12/16), merged into the fill weight
   detail  stroked in outline weights, knocked out of the fill weight (inner details of a filled shape)
   area    duotone tint (20%), merged into the fill weight; usually the closed silhouette
   hole    cut out of the fill weight only (e.g. the inside of a door)
-  dot     solid dot whose radius scales with weight, merged into fill (source r=16 renders r=12 at regular)
+  dot     solid dot whose radius scales with weight, merged into fill (source r=16 renders r=12 at bold)
   dotcut  solid dot in outline weights, knocked out of the fill weight
   slash   one line M48 48 L208 208 on <name>-slash icons; the build cuts a gap around it in every weight
   badge   the standard corner mark on <base>-<modifier> icons (lint.BADGES); the build clears a round corner for it
 
-Rules: live area 32..224 (strokes reach 24..232 at regular), 16-unit strokes, round caps and joins.
+Rules: live area 32..224 (strokes reach 24..232 at bold), 16-unit strokes, round caps and joins.
 """
 import math
 import os

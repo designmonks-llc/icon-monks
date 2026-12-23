@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.ZodiacAries: ImageVector
-    get() = cache ?: iconMonksVector("ZodiacAriesLight", "M122.46 210.3A6 6 0 0 0 134 208V88.05A33.99 33.99 0 1 1 197.75 105.1A6 6 0 0 0 206.74 112.69A6 6 0 0 0 208.25 110.9A46 46 0 0 0 130.59 61.87A48.47 48.47 0 0 0 128 65.89A46.07 46.07 0 0 0 76.15 44.2A46 46 0 0 0 47.75 110.9A6 6 0 0 0 58.96 107.33A6 6 0 0 0 58.25 105.1A34 34 0 0 1 115.65 68.86A33.83 33.83 0 0 1 122 88V88V208A6 6 0 0 0 122.46 210.3Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ZodiacAriesLight", "M124.3 209.53A4 4 0 0 0 132 208V88.03A35.99 35.99 0 1 1 199.5 106.06A4 4 0 0 0 205.49 111.13A4 4 0 0 0 206.5 109.94A44 44 0 0 0 132.22 63.04A45.12 45.12 0 0 0 128 70.22A44.06 44.06 0 0 0 76.67 46.13A44 44 0 0 0 49.5 109.94A4 4 0 0 0 56.97 107.55A4 4 0 0 0 56.5 106.06A36 36 0 0 1 117.28 67.69A35.89 35.89 0 0 1 124 88V88V208A4 4 0 0 0 124.3 209.53Z").also { cache = it }

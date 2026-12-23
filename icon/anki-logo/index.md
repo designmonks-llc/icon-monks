@@ -1,6 +1,6 @@
 ---
 title: "Anki Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Anki logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+description: "Get the Anki logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/anki-logo/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/anki-logo/
 
 # Anki logo icon
 
-The Anki logo icon is a free single-color icon of the Anki mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Anki name and logo remain trademarks of their owner.
+The Anki logo icon is a free single-color icon of the Anki mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Anki name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/anki-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=anki-logo) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/anki-logo-thin.svg)
 
 Light
 
@@ -42,11 +38,10 @@ Duotone
 
 ## Download the Anki logo icon
 
-Download the Anki logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+Download the Anki logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
 
-| Thin    | [SVG](https://www.iconmonks.co/svg/thin/anki-logo-thin.svg)       |
-| ------- | ----------------------------------------------------------------- |
 | Light   | [SVG](https://www.iconmonks.co/svg/light/anki-logo-light.svg)     |
+| ------- | ----------------------------------------------------------------- |
 | Regular | [SVG](https://www.iconmonks.co/svg/regular/anki-logo.svg)         |
 | Bold    | [SVG](https://www.iconmonks.co/svg/bold/anki-logo-bold.svg)       |
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/anki-logo-fill.svg)       |
@@ -54,7 +49,7 @@ Download the Anki logo icon as SVG in thin, light, regular, bold, fill or duoton
 
 ## About the anki logo icon
 
-Use it to stand for anki, flashcards and spaced repetition. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for anki, flashcards and spaced repetition. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “Anki logo SVG”, “Anki icon”, “Anki symbol”, “flashcards”, “spaced repetition”, “study” and “learning”.
 
@@ -185,10 +180,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Which weight of the anki logo icon should I use?
 
-Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
 ### Can I use the Anki logo icon in my app?
 
 Yes. The drawing is MIT licensed, so you can use the Anki logo icon in personal, client and commercial projects. The Anki name and logo remain trademarks of their owner.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

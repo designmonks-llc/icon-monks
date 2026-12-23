@@ -48,7 +48,7 @@ const CODE = {
 
 const WEIGHT = { type: 'string', enum: weights, description: 'Visual weight. Default regular.' };
 const TOOLS = [
-  { name: 'search_icons', description: 'Search the Icon Monks library (free, MIT, six weights) by name, concept or tag. Returns icon names with category and tags.',
+  { name: 'search_icons', description: 'Search the Icon Monks library (free, MIT, five weights) by name, concept or tag. Returns icon names with category and tags.',
     inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'What the icon should show, e.g. "settings", "upload file", "credit card".' },
       category: { type: 'string', description: 'Optional category filter, e.g. Interface, Commerce, Arrows. See list_categories.' },
       limit: { type: 'integer', minimum: 1, maximum: 100, description: 'Maximum results. Default 20.' } }, required: ['query'] } },
@@ -99,7 +99,7 @@ createInterface({ input: process.stdin }).on('line', (line) => {
   const { id, method, params = {} } = m;
   if (id === undefined || id === null) return; // notifications need no reply
   if (method === 'initialize') return send({ id, result: { protocolVersion: params.protocolVersion || '2025-06-18', capabilities: { tools: {} },
-    serverInfo: { name: 'icon-monks', version }, instructions: `Icon Monks: ${icons.length} free MIT icons in six weights. Search first, then get SVG or code by name.` } });
+    serverInfo: { name: 'icon-monks', version }, instructions: `Icon Monks: ${icons.length} free MIT icons in five weights. Search first, then get SVG or code by name.` } });
   if (method === 'ping') return send({ id, result: {} });
   if (method === 'tools/list') return send({ id, result: { tools: TOOLS } });
   if (method === 'tools/call') {

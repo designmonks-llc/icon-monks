@@ -6,7 +6,7 @@
 
 ![Icon Monks](https://www.iconmonks.co/og-image.png)
 
-6,054 open source icons for Flutter in five weights: thin, light, regular, bold and fill. Every icon is drawn on
+6,054 open source icons for Flutter in four weights: light, regular, bold and fill. Every icon is drawn on
 the same 256-unit grid, so they line up with each other and with your text. A product of
 [Design Monks](https://www.designmonks.co).
 
@@ -49,7 +49,6 @@ IconTheme(
 | Weight | Access | Notes |
 | --- | --- | --- |
 | Regular | `IconMonks.house` or `IconMonks.regular.house` | The shorthand works in `const` widgets |
-| Thin | `IconMonks.thin.house` | |
 | Light | `IconMonks.light.house` | |
 | Bold | `IconMonks.bold.house` | |
 | Fill | `IconMonks.fill.house` | Solid shapes |

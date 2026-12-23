@@ -1,6 +1,6 @@
 ---
-title: "How to Choose an Icon Weight: Thin to Duotone | Icon Monks"
-description: "Which icon weight to use where: stroke widths, best sizes and typical uses for thin, light, regular, bold, fill and duotone icons, with examples."
+title: "How to Choose an Icon Weight: Light to Duotone | Icon Monks"
+description: "Which icon weight to use where: stroke widths, best sizes and typical uses for light, regular, bold, fill and duotone icons, with examples."
 url: https://www.iconmonks.co/guides/choose-icon-weight/
 ---
 
@@ -10,18 +10,17 @@ url: https://www.iconmonks.co/guides/choose-icon-weight/
 
 # How to choose an icon weight
 
-Match the icon weight to its size and its job. Regular suits most 24 px interface icons, bold holds up at 16 px, thin and light suit large display sizes, fill marks a selected state, and duotone adds depth to illustrations and empty states.
+Match the icon weight to its size and its job. Regular suits most 24 px interface icons, bold holds up at 16 px, light suits large display sizes, fill marks a selected state, and duotone adds depth to illustrations and empty states.
 
-## The six weights at a glance
+## The five weights at a glance
 
-| Weight  | Stroke on the 256 grid  | Best size       | Use it for                                 |
-| ------- | ----------------------- | --------------- | ------------------------------------------ |
-| Thin    | 8 units                 | 48 px and up    | Large, quiet display icons and hero art    |
-| Light   | 12 units                | 32 px and up    | Airy interfaces and marketing pages        |
-| Regular | 16 units                | 20 to 24 px     | The default for buttons, menus and lists   |
-| Bold    | 24 units                | 16 px and below | Small sizes, dense tables and busy screens |
-| Fill    | Solid                   | Any             | Selected tabs, active states, toggles      |
-| Duotone | Outline over a 20% tint | 32 px and up    | Illustrations, onboarding and empty states |
+| Weight  | Stroke on the 256 grid  | Best size    | Use it for                                 |
+| ------- | ----------------------- | ------------ | ------------------------------------------ |
+| Light   | 8 units                 | 48 px and up | Large, quiet display icons and hero art    |
+| Regular | 12 units                | 24 px and up | The default for buttons, menus and lists   |
+| Bold    | 16 units                | 16 to 20 px  | Small sizes, dense tables and busy screens |
+| Fill    | Solid                   | Any          | Selected tabs, active states, toggles      |
+| Duotone | Outline over a 20% tint | 32 px and up | Illustrations, onboarding and empty states |
 
 ## Pair outline and fill for states
 
@@ -35,11 +34,11 @@ Pick one outline weight for a product and use it everywhere, then add fill for s
 
 ### What is the default weight?
 
-Regular, with a 16-unit stroke on the 256-unit grid, tuned for 24 px icons.
+Regular, with a 12-unit stroke on the 256-unit grid, for icons at 24 px and up.
 
 ### Which weights does the icon font include?
 
-Thin, light, regular, bold and fill. Duotone needs two colors, so it is only in the SVG, React, Vue, web component and native packages.
+Light, regular, bold and fill. Duotone needs two colors, so it is only in the SVG, React, Vue, web component and native packages.
 
 ### Can I switch weight in code?
 
@@ -58,4 +57,4 @@ Yes. Pass weight="bold" in React, Vue and the web component, [IconMonks.bold.hea
 
 Written by Atiqur Rahaman, Founder & CEO, Design Monks & Dev Monks at [Design Monks](https://www.designmonks.co/). [About Icon Monks](https://www.iconmonks.co/about/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

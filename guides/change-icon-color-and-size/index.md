@@ -90,7 +90,7 @@ Yes, with inline SVG: define a linearGradient and set the path fill to it. Fonts
 
 ### What size should icons be?
 
-Most interfaces use 20 to 24 px. Use the bold weight at 16 px and below so lines stay readable, and thin or light at 48 px and above.
+Most interfaces use 20 to 24 px. Use the bold weight at 16 px and below so lines stay readable, and light at 48 px and above.
 
 ## More guides
 
@@ -105,4 +105,4 @@ Most interfaces use 20 to 24 px. Use the bold weight at 16 px and below so lines
 
 Written by Atiqur Rahaman, Founder & CEO, Design Monks & Dev Monks at [Design Monks](https://www.designmonks.co/). [About Icon Monks](https://www.iconmonks.co/about/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

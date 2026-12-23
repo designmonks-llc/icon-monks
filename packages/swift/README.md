@@ -6,7 +6,7 @@
 
 ![Icon Monks](https://www.iconmonks.co/og-image.png)
 
-6,054 icons for SwiftUI and UIKit in six weights, including duotone, as a Swift package. Vector assets that stay sharp at any size and take the tint color, just like SF Symbols. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
+6,054 icons for SwiftUI and UIKit in five weights, including duotone, as a Swift package. Vector assets that stay sharp at any size and take the tint color, just like SF Symbols. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
 **[iconmonks.co](https://www.iconmonks.co/)**.
 
 ## Install
@@ -15,7 +15,7 @@ In Xcode choose **File > Add Package Dependencies** and enter `https://github.co
 to `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/designmonks-llc/icon-monks", from: "0.4.3")
+.package(url: "https://github.com/designmonks-llc/icon-monks", from: "0.5.0")
 ```
 
 Requires iOS 14, macOS 11, tvOS 14 or watchOS 7.
@@ -54,7 +54,7 @@ let tabIcon = IconMonk.gear.uiImage(.bold)    // UIKit
 let menuIcon = IconMonk.gear.nsImage(.light)  // AppKit
 ```
 
-Weights: `.thin`, `.light`, `.regular`, `.bold`, `.fill` and `.duotone`. Names on the website are kebab-case; in Swift
+Weights: `.light`, `.regular`, `.bold`, `.fill` and `.duotone`. Names on the website are kebab-case; in Swift
 they are camelCase, so `arrow-right` is `IconMonk.arrowRight`. `IconMonk.allCases` lists every icon.
 
 ## Links

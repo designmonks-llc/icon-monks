@@ -1,6 +1,6 @@
 ---
 title: "92 Free Layout Icons: SVG, PNG, React & Flutter | Icon Monks"
-description: "92 free layout icons in six weights, including layout, grid and rows. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "92 free layout icons in five weights, including layout, grid and rows. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/topics/layout-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/layout-icons/
 
 # Layout icons
 
-92 free layout icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the editor (39) and interface (30) sets, starting with layout, grid and rows.
+92 free layout icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the editor (39) and interface (30) sets, starting with layout, grid and rows.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=layout) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -111,11 +111,11 @@ url: https://www.iconmonks.co/topics/layout-icons/
 
 | Icons in this set | 92 layout icons, from 6,054 in Icon Monks                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages                 |
 | License           | MIT: free for personal and commercial use, no attribution needed; brand logos stay trademarks of their owners |
 | Install (React)   | npm i @icon-monks/react, then import { Layout } from '@icon-monks/react'                                      |
-| Version           | 0.4.3, released 2026-11-03                                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                                    |
 
 ## Related topics
 
@@ -149,10 +149,10 @@ Yes. All 92 layout icons are free for personal and commercial use under the MIT 
 
 ### Can I download the layout icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use layout icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Layout from @icon-monks/react or IconMonks.layout in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -9,8 +9,8 @@ but the same problems in a new icon fail the check.
 Icon Monks uses the same construction as Phosphor, so the two sets sit together in one UI:
 
 - **Grid**: 256 × 256, geometry inside the **32–224 live area** **[lint `live-area`]**.
-- **Stroke**: 16 units, round caps, round joins **[lint `stroke`]**. The build turns this into thin 8, light 12,
-  regular 16 and bold 24. Fill and duotone come from the roles.
+- **Stroke**: 16 units, round caps, round joins **[lint `stroke`]**. The build turns this into light 8,
+  regular 12 and bold 16. Fill and duotone come from the roles.
 - **Roles**: every shape sits in a `<g data-role>` group: `line`, `detail`, `area`, `hole`, `dot`, `dotcut`
   **[lint `role`]**. The README explains what each role does in each weight.
 - **Metadata**: one `data-category` from the 31 categories (see `CATEGORIES` in `scripts/lint.py`; `Brands` holds logos) and at least 3 `data-tags` **[lint `meta`]**.
@@ -19,7 +19,7 @@ Icon Monks uses the same construction as Phosphor, so the two sets sit together 
 
 1. **Every closed silhouette gets an `area`** **[lint `no-fill`]**. If you draw a closed shape (a path that ends
    in `Z`, a circle, a rect) and the icon has no `area`, `detail`, `hole` or `dotcut`, the fill weight is just the
-   regular outline. That's wrong. Letters, numbers and typographic symbols, where filling would close up the
+   bold outline. That's wrong. Letters, numbers and typographic symbols, where filling would close up the
    counters, stay outlined in every weight: mark them `data-fill="outline"` on the `<svg>` so it's a decision,
    not an oversight. `scripts/batches/195_fill.py` auto-fills or marks icons.
 2. **Whole-number coordinates** for straight-segment endpoints, circle centres and rect corners **[lint `off-grid`]**.
@@ -38,7 +38,7 @@ Icon Monks uses the same construction as Phosphor, so the two sets sit together 
    adds one `slash` group with `M48 48 L208 208`. Use the mirrored `M208 48 L48 208` only when the base already runs
    along that diagonal, like a magnifier handle. The build cuts a 16-unit gap around the slash in every weight, so
    never trim the icon by hand. Run `scripts/batches/194_slash.py` after changing a base icon.
-6. **Dots**: `dot` uses r=16 (renders r=12 at regular). Eyes and other `dotcut`s use r=14.
+6. **Dots**: `dot` uses r=16 (renders r=12 at bold). Eyes and other `dotcut`s use r=14.
 7. **People**:
    - Full figures copy `person`: an open head circle r=24 and limbs as single strokes.
    - Busts copy `user`: head r=44 and a shoulder curve.
@@ -74,7 +74,7 @@ Icon Monks uses the same construction as Phosphor, so the two sets sit together 
 2. Run `python3 scripts/lint.py <names>` and fix everything it reports. Then run `python3 scripts/audit.py`: it
    measures size, centring and corner radii across the whole set and should list nothing new.
 3. Render a sheet: `python3 scripts/preview.py out.png <names>`. Check the 16 px column. If you can't tell what an
-   icon is at 16 px, remove detail. Check Bold too: an opening that is open in Regular must stay open in Bold, so
+   icon is at 16 px, remove detail. Check Bold, the heaviest weight: every opening must stay open there, so
    keep about 40 units between the centrelines of strokes that face each other across a gap.
 4. Run `npm run build`.
 

@@ -1,6 +1,6 @@
 ---
 title: "SwiftUI Icons: 70,000+ Free Icons for iOS and macOS | Icon Monks"
-description: "70,000+ free icons for SwiftUI and UIKit as a Swift package. Vector assets in six weights with template rendering for iOS, macOS, tvOS and watchOS."
+description: "70,000+ free icons for SwiftUI and UIKit as a Swift package. Vector assets in five weights with template rendering for iOS, macOS, tvOS and watchOS."
 url: https://www.iconmonks.co/swiftui-icons/
 ---
 
@@ -9,22 +9,22 @@ url: https://www.iconmonks.co/swiftui-icons/
 
 # SwiftUI and iOS icons
 
-70,000+ free vector icons for SwiftUI and UIKit on iOS, macOS, tvOS and watchOS, in all six weights including duotone.
+70,000+ free vector icons for SwiftUI and UIKit on iOS, macOS, tvOS and watchOS, in all five weights including duotone.
 
 | Package | IconMonks                                                                     |
 | ------- | ----------------------------------------------------------------------------- |
-| Install | .package(url: "https://github.com/designmonks-llc/icon-monks", from: "0.4.3") |
+| Install | .package(url: "https://github.com/designmonks-llc/icon-monks", from: "0.5.0") |
 | Icons   | 6,054 icons in 31 categories                                                  |
-| Weights | Thin, light, regular, bold, fill and duotone                                  |
+| Weights | Light, regular, bold, fill and duotone                                        |
 | License | MIT: free for personal and commercial use, no attribution needed              |
-| Version | 0.4.3, released 2026-11-03                                                    |
+| Version | 0.5.0, released 2026-12-23                                                    |
 
 ## Install
 
 In Xcode choose File > Add Package Dependencies and enter the repository URL, or add it to `Package.swift`:
 
 ```
-.package(url: "https://github.com/designmonks-llc/icon-monks", from: "0.4.3")
+.package(url: "https://github.com/designmonks-llc/icon-monks", from: "0.5.0")
 ```
 
 ## Use an icon
@@ -80,7 +80,7 @@ Yes. They render as template images, so they follow foregroundStyle and tint the
 
 ### Is duotone included?
 
-Yes. All six weights, including duotone, are available.
+Yes. All five weights, including duotone, are available.
 
 ## Other platforms
 
@@ -92,4 +92,4 @@ Yes. All six weights, including duotone, are available.
 * [Flutter icons](https://www.iconmonks.co/flutter-icons/)
 * [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.Parallelogram: ImageVector
-    get() = cache ?: iconMonksVector("ParallelogramLight", "M82.34 46.02L26.34 206.02A6 6 0 0 0 32 214H168A6 6 0 0 0 173.66 209.98L229.66 49.98A6 6 0 0 0 224 42H88A6 6 0 0 0 82.34 46.02ZM40.46 202L92.26 54H215.54L163.74 202H40.46Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ParallelogramLight", "M84.22 46.68L28.22 206.68A4 4 0 0 0 32 212H168A4 4 0 0 0 171.78 209.32L227.78 49.32A4 4 0 0 0 224 44H88A4 4 0 0 0 84.22 46.68ZM37.64 204L90.84 52H218.36L165.16 204H37.64Z").also { cache = it }

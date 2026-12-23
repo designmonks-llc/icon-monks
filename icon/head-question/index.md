@@ -1,6 +1,6 @@
 ---
-title: "Head Question Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free head question icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Head Question Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free head question icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/head-question/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/head-question/
 
 # Head Question icon
 
-The head question icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The head question icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/head-question.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=head-question) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/head-question-thin.svg)
 
 Light
 
@@ -170,6 +166,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Which weight of the head question icon should I use?
 
-Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

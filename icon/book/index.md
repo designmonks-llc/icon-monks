@@ -1,6 +1,6 @@
 ---
-title: "Book Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free book icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Book Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free book icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/book/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/book/
 
 # Book icon
 
-The book icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The book icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/book.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=book) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/book-thin.svg)
 
 Light
 
@@ -171,6 +167,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the book icon?
 
-Yes. The book icon has ten or more variants, including book arrow down, book arrow up, book bookmark and book check. Each one keeps the same base shape and comes in all six weights.
+Yes. The book icon has ten or more variants, including book arrow down, book arrow up, book bookmark and book check. Each one keeps the same base shape and comes in all five weights.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

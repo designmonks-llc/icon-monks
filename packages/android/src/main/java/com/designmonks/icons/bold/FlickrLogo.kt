@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.FlickrLogo: ImageVector
-    get() = cache ?: iconMonksVector("FlickrLogoBold", "M70 178A50 50 0 1 0 34.64 163.36A50 50 0 0 0 70 178ZM186 178A50 50 0 1 0 150.64 163.36A50 50 0 0 0 186 178ZM70 102A26 26 0 1 1 51.62 109.62A26 26 0 0 1 70 102ZM186 102A26 26 0 1 1 167.62 109.62A26 26 0 0 1 186 102Z").also { cache = it }
+    get() = cache ?: iconMonksVector("FlickrLogoBold", "M70 174A46 46 0 1 0 37.47 160.53A46 46 0 0 0 70 174ZM186 174A46 46 0 1 0 153.47 160.53A46 46 0 0 0 186 174ZM70 98A30 30 0 1 1 48.79 106.79A30 30 0 0 1 70 98ZM186 98A30 30 0 1 1 164.79 106.79A30 30 0 0 1 186 98Z").also { cache = it }

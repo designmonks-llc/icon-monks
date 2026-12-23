@@ -1,6 +1,6 @@
 import type { ForwardRefExoticComponent, RefAttributes, SVGProps, Context } from 'react';
 
-export type IconWeight = 'thin' | 'light' | 'regular' | 'bold' | 'fill' | 'duotone';
+export type IconWeight = 'light' | 'regular' | 'bold' | 'fill' | 'duotone';
 export interface IconProps extends Omit<SVGProps<SVGSVGElement>, 'ref'> {
   /** Width and height. Default `1em`. */
   size?: number | string;
