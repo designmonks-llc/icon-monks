@@ -1,16 +1,16 @@
 ---
-title: "Power Bi Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Power Bi logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Power BI Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Power BI logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/power-bi-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Power Bi Logo
+3. Power BI Logo
 
-# Power Bi logo icon
+# Power BI logo icon
 
-The Power Bi logo icon is Icon Monks' single-color drawing of the Power Bi mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Power Bi name and logo remain trademarks of their owner.
+The Power BI logo icon is a free single-color icon of the Power BI mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Power BI name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/power-bi-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=power-bi-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=power-bi-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the Power BI logo icon
+
+Download the Power BI logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/power-bi-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/power-bi-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/power-bi-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/power-bi-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/power-bi-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/power-bi-logo-duotone.svg) |
+
 ## About the power bi logo icon
 
 It is a bi logo variant of the power icon, so it keeps the exact outline of the [power](https://www.iconmonks.co/icon/power/) icon. Use it to stand for power bi, microsoft power bi and microsoft. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Power Bi logo SVG”, “Power Bi icon”, “Power Bi symbol”, “microsoft power bi”, “microsoft”, “analytics”, “business intelligence” and “dashboard”.
+Also searched for as “Power BI logo SVG”, “Power BI icon”, “Power BI symbol”, “microsoft power bi”, “microsoft”, “analytics”, “business intelligence” and “dashboard”.
 
 Pairs well with the [monitor chart](https://www.iconmonks.co/icon/monitor-chart/), [badge ai](https://www.iconmonks.co/icon/badge-ai/) and [brain](https://www.iconmonks.co/icon/brain/) icons, which share the “analytics” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.PowerBiLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Power BI icon for interfaces. For the official full-color logo, use Power BI's own brand assets.
+
 ## Collections with the power bi logo icon
 
 * [dashboard icons](https://www.iconmonks.co/topics/dashboard-icons/) 12
@@ -167,9 +183,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the power bi logo icon
 
-### Is this the official Power Bi logo?
+### Is this the official Power BI logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Power Bi mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Power Bi's own brand assets and follow its guidelines. The drawing is MIT licensed; the Power Bi name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Power BI mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Power BI's own brand assets and follow its guidelines. The drawing is MIT licensed; the Power BI name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the power bi logo icon?
 
@@ -178,5 +194,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### What is the difference between the power bi logo and power icons?
 
 The power bi logo icon is a bi logo variant of the power icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+
+### Can I use the Power BI logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Power BI logo icon in personal, client and commercial projects. The Power BI name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

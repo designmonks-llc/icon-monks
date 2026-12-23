@@ -1,16 +1,16 @@
 ---
-title: "Kucoin Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Kucoin logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "KuCoin Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the KuCoin logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/kucoin-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Kucoin Logo
+3. KuCoin Logo
 
-# Kucoin logo icon
+# KuCoin logo icon
 
-The Kucoin logo icon is Icon Monks' single-color drawing of the Kucoin mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Kucoin name and logo remain trademarks of their owner.
+The KuCoin logo icon is a free single-color icon of the KuCoin mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the KuCoin name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/kucoin-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=kucoin-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=kucoin-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the KuCoin logo icon
+
+Download the KuCoin logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/kucoin-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/kucoin-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/kucoin-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/kucoin-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/kucoin-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/kucoin-logo-duotone.svg) |
+
 ## About the kucoin logo icon
 
 Use it to stand for kucoin, crypto and exchange. The regular weight is a single path made of 3 shapes.
 
-Also searched for as “Kucoin logo SVG”, “Kucoin icon”, “Kucoin symbol”, “crypto”, “exchange”, “trading” and “cryptocurrency”.
+Also searched for as “KuCoin logo SVG”, “KuCoin icon”, “KuCoin symbol”, “crypto”, “exchange”, “trading” and “cryptocurrency”.
 
 Pairs well with the [money bitcoin](https://www.iconmonks.co/icon/money-bitcoin/), [wallet bitcoin](https://www.iconmonks.co/icon/wallet-bitcoin/) and [currency exchange bitcoin](https://www.iconmonks.co/icon/currency-exchange-bitcoin/) icons, which share the “cryptocurrency” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.KucoinLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color KuCoin icon for interfaces. For the official full-color logo, use KuCoin's own brand assets.
+
 ## Collections with the kucoin logo icon
 
 * [exchange icons](https://www.iconmonks.co/topics/exchange-icons/) 23
@@ -165,9 +181,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the kucoin logo icon
 
-### Is this the official Kucoin logo?
+### Is this the official KuCoin logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Kucoin mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Kucoin's own brand assets and follow its guidelines. The drawing is MIT licensed; the Kucoin name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the KuCoin mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use KuCoin's own brand assets and follow its guidelines. The drawing is MIT licensed; the KuCoin name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the kucoin logo icon?
 
@@ -176,5 +192,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the kucoin logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the KuCoin logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the KuCoin logo icon in personal, client and commercial projects. The KuCoin name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

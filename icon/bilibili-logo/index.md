@@ -1,16 +1,16 @@
 ---
-title: "Bilibili Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Bilibili logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "bilibili Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the bilibili logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/bilibili-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Bilibili Logo
+3. bilibili Logo
 
-# Bilibili logo icon
+# bilibili logo icon
 
-The Bilibili logo icon is Icon Monks' single-color drawing of the Bilibili mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bilibili name and logo remain trademarks of their owner.
+The bilibili logo icon is a free single-color icon of the bilibili mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the bilibili name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/bilibili-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bilibili-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=bilibili-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the bilibili logo icon
+
+Download the bilibili logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/bilibili-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/bilibili-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/bilibili-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/bilibili-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/bilibili-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/bilibili-logo-duotone.svg) |
+
 ## About the bilibili logo icon
 
 Use it to stand for bilibili, video and anime. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Bilibili logo SVG”, “Bilibili icon”, “Bilibili symbol”, “video”, “anime”, “streaming” and “china”.
+Also searched for as “bilibili logo SVG”, “bilibili icon”, “bilibili symbol”, “video”, “anime”, “streaming” and “china”.
 
 Pairs well with the [great wall](https://www.iconmonks.co/icon/great-wall/), [panda](https://www.iconmonks.co/icon/panda/) and [action camera](https://www.iconmonks.co/icon/action-camera/) icons, which share the “video” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.BilibiliLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color bilibili icon for interfaces. For the official full-color logo, use bilibili's own brand assets.
+
 ## Collections with the bilibili logo icon
 
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
@@ -165,9 +181,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the bilibili logo icon
 
-### Is this the official Bilibili logo?
+### Is this the official bilibili logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Bilibili mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Bilibili's own brand assets and follow its guidelines. The drawing is MIT licensed; the Bilibili name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the bilibili mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use bilibili's own brand assets and follow its guidelines. The drawing is MIT licensed; the bilibili name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the bilibili logo icon?
 
@@ -176,5 +192,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the bilibili logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the bilibili logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the bilibili logo icon in personal, client and commercial projects. The bilibili name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,16 +1,16 @@
 ---
-title: "Chatgpt Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Chatgpt logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "ChatGPT Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the ChatGPT logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/chatgpt-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Chatgpt Logo
+3. ChatGPT Logo
 
-# Chatgpt logo icon
+# ChatGPT logo icon
 
-The Chatgpt logo icon is Icon Monks' single-color drawing of the Chatgpt mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Chatgpt name and logo remain trademarks of their owner.
+The ChatGPT logo icon is a free single-color icon of the ChatGPT mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ChatGPT name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/chatgpt-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=chatgpt-logo) 
 
@@ -40,11 +40,25 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=chatgpt-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the ChatGPT logo icon
+
+Download the ChatGPT logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/chatgpt-logo-thin.svg)       |
+| ------- | -------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/chatgpt-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/chatgpt-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/chatgpt-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/chatgpt-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/chatgpt-logo-duotone.svg) |
+
 ## About the chatgpt logo icon
+
+The ChatGPT logo icon stands for ChatGPT, the AI assistant from OpenAI. Use it in model pickers, integration lists and AI feature labels next to the other AI brand marks.
 
 Use it to stand for chatgpt, openai and ai. The regular weight is a single path made of 8 shapes.
 
-Also searched for as “Chatgpt logo SVG”, “Chatgpt icon”, “Chatgpt symbol”, “openai”, “ai”, “assistant”, “ai assistant” and “chatbot”.
+Also searched for as “ChatGPT logo SVG”, “ChatGPT icon”, “ChatGPT symbol”, “openai”, “ai”, “assistant”, “ai assistant” and “chatbot”.
 
 Pairs well with the [chat sparkle](https://www.iconmonks.co/icon/chat-sparkle/), [chatbot](https://www.iconmonks.co/icon/chatbot/) and [ai agent](https://www.iconmonks.co/icon/ai-agent/) icons, which share the “ai” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +124,10 @@ Icon(IconMonks.Regular.ChatgptLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color ChatGPT icon for interfaces. For the official full-color logo, use ChatGPT's own brand assets.
+
 ## Collections with the chatgpt logo icon
 
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
@@ -160,9 +178,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the chatgpt logo icon
 
-### Is this the official Chatgpt logo?
+### Is this the official ChatGPT logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Chatgpt mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Chatgpt's own brand assets and follow its guidelines. The drawing is MIT licensed; the Chatgpt name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the ChatGPT mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ChatGPT's own brand assets and follow its guidelines. The drawing is MIT licensed; the ChatGPT name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the chatgpt logo icon?
 
@@ -171,5 +189,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the chatgpt logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the ChatGPT logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the ChatGPT logo icon in personal, client and commercial projects. The ChatGPT name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

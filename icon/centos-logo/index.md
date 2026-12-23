@@ -1,16 +1,16 @@
 ---
-title: "Centos Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Centos logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "CentOS Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the CentOS logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/centos-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Centos Logo
+3. CentOS Logo
 
-# Centos logo icon
+# CentOS logo icon
 
-The Centos logo icon is Icon Monks' single-color drawing of the Centos mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Centos name and logo remain trademarks of their owner.
+The CentOS logo icon is a free single-color icon of the CentOS mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the CentOS name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/centos-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=centos-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=centos-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the CentOS logo icon
+
+Download the CentOS logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/centos-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/centos-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/centos-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/centos-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/centos-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/centos-logo-duotone.svg) |
+
 ## About the centos logo icon
 
 Use it to stand for centos, linux and operating system. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Centos logo SVG”, “Centos icon”, “Centos symbol”, “linux”, “operating system”, “red hat” and “open source”.
+Also searched for as “CentOS logo SVG”, “CentOS icon”, “CentOS symbol”, “linux”, “operating system”, “red hat” and “open source”.
 
 Pairs well with the [copyleft](https://www.iconmonks.co/icon/copyleft/), [envelope gift](https://www.iconmonks.co/icon/envelope-gift/) and [fire extinguisher](https://www.iconmonks.co/icon/fire-extinguisher/) icons, which share the “open source” theme. Use the same weight for all of them so they read as one set.
 
@@ -111,6 +123,10 @@ Icon(IconMonks.Regular.CentosLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color CentOS icon for interfaces. For the official full-color logo, use CentOS's own brand assets.
+
 ## Collections with the centos logo icon
 
 * [operating system icons](https://www.iconmonks.co/topics/operating-system-icons/) 12
@@ -166,9 +182,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the centos logo icon
 
-### Is this the official Centos logo?
+### Is this the official CentOS logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Centos mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Centos's own brand assets and follow its guidelines. The drawing is MIT licensed; the Centos name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the CentOS mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use CentOS's own brand assets and follow its guidelines. The drawing is MIT licensed; the CentOS name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the centos logo icon?
 
@@ -177,5 +193,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the centos logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the CentOS logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the CentOS logo icon in personal, client and commercial projects. The CentOS name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

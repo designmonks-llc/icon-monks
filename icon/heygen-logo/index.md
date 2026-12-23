@@ -1,16 +1,16 @@
 ---
-title: "Heygen Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Heygen logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "HeyGen Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the HeyGen logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/heygen-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Heygen Logo
+3. HeyGen Logo
 
-# Heygen logo icon
+# HeyGen logo icon
 
-The Heygen logo icon is Icon Monks' single-color drawing of the Heygen mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Heygen name and logo remain trademarks of their owner.
+The HeyGen logo icon is a free single-color icon of the HeyGen mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the HeyGen name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/heygen-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=heygen-logo) 
 
@@ -40,13 +40,25 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=heygen-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the HeyGen logo icon
+
+Download the HeyGen logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/heygen-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/heygen-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/heygen-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/heygen-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/heygen-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/heygen-logo-duotone.svg) |
+
 ## About the heygen logo icon
 
 The HeyGen logo icon stands for HeyGen, the AI video and avatar platform. Use it in integration lists, export menus and tool pickers next to other AI and video brand marks.
 
 Use it to stand for heygen, ai video and avatar. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Heygen logo SVG”, “Heygen icon”, “Heygen symbol”, “ai video”, “avatar”, “video generation” and “ai”.
+Also searched for as “HeyGen logo SVG”, “HeyGen icon”, “HeyGen symbol”, “ai video”, “avatar”, “video generation” and “ai”.
 
 Pairs well with the [video camera sparkle](https://www.iconmonks.co/icon/video-camera-sparkle/), [game controller sparkle](https://www.iconmonks.co/icon/game-controller-sparkle/) and [paint brush sparkle](https://www.iconmonks.co/icon/paint-brush-sparkle/) icons, which share the “ai video” theme. Use the same weight for all of them so they read as one set.
 
@@ -112,6 +124,10 @@ Icon(IconMonks.Regular.HeygenLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color HeyGen icon for interfaces. For the official full-color logo, use HeyGen's own brand assets.
+
 ## Collections with the heygen logo icon
 
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
@@ -166,9 +182,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the heygen logo icon
 
-### Is this the official Heygen logo?
+### Is this the official HeyGen logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Heygen mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Heygen's own brand assets and follow its guidelines. The drawing is MIT licensed; the Heygen name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the HeyGen mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use HeyGen's own brand assets and follow its guidelines. The drawing is MIT licensed; the HeyGen name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the heygen logo icon?
 
@@ -177,5 +193,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the heygen logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the HeyGen logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the HeyGen logo icon in personal, client and commercial projects. The HeyGen name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

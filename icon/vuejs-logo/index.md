@@ -1,16 +1,16 @@
 ---
-title: "Vuejs Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Vuejs logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Vue.js Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Vue.js logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/vuejs-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Vuejs Logo
+3. Vue.js Logo
 
-# Vuejs logo icon
+# Vue.js logo icon
 
-The Vuejs logo icon is Icon Monks' single-color drawing of the Vuejs mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Vuejs name and logo remain trademarks of their owner.
+The Vue.js logo icon is a free single-color icon of the Vue.js mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Vue.js name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/vuejs-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=vuejs-logo) 
 
@@ -40,22 +40,34 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=vuejs-logo) Customize size and color, then download PNG, WebP or PDF.
 
-## About the vuejs logo icon
+## Download the Vue.js logo icon
+
+Download the Vue.js logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/vuejs-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------ |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/vuejs-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/vuejs-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/vuejs-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/vuejs-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/vuejs-logo-duotone.svg) |
+
+## About the vue.js logo icon
 
 Use it to stand for vuejs, vue.js and vue. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Vuejs logo SVG”, “Vuejs icon”, “Vuejs symbol”, “vue.js”, “vue”, “javascript” and “framework”.
+Also searched for as “Vue.js logo SVG”, “Vue.js icon”, “Vue.js symbol”, “vue”, “javascript” and “framework”.
 
 Pairs well with the [file js](https://www.iconmonks.co/icon/file-js/) and [text js](https://www.iconmonks.co/icon/text-js/) icons, which share the “javascript” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the vuejs logo icon
+## When to use the vue.js logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the vuejs logo icon in your code
+## Use the vue.js logo icon in your code
 
 ### React
 
@@ -110,7 +122,11 @@ Icon(IconMonks.Regular.VuejsLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
-## Collections with the vuejs logo icon
+## Official logo or icon?
+
+This is a single-color Vue.js icon for interfaces. For the official full-color logo, use Vue.js's own brand assets.
+
+## Collections with the vue.js logo icon
 
 * [framework icons](https://www.iconmonks.co/topics/framework-icons/) 16
 * [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
@@ -153,18 +169,22 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [file-js](https://www.iconmonks.co/icon/file-js/)
 * [text-js](https://www.iconmonks.co/icon/text-js/)
 
-## Questions about the vuejs logo icon
+## Questions about the vue.js logo icon
 
-### Is this the official Vuejs logo?
+### Is this the official Vue.js logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Vuejs mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Vuejs's own brand assets and follow its guidelines. The drawing is MIT licensed; the Vuejs name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Vue.js mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Vue.js's own brand assets and follow its guidelines. The drawing is MIT licensed; the Vue.js name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the vuejs logo icon?
+### How do I change the color and size of the vue.js logo icon?
 
 The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
 
-### Which weight of the vuejs logo icon should I use?
+### Which weight of the vue.js logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Vue.js logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Vue.js logo icon in personal, client and commercial projects. The Vue.js name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,16 +1,16 @@
 ---
-title: "Woocommerce Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Woocommerce logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "WooCommerce Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the WooCommerce logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/woocommerce-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Woocommerce Logo
+3. WooCommerce Logo
 
-# Woocommerce logo icon
+# WooCommerce logo icon
 
-The Woocommerce logo icon is Icon Monks' single-color drawing of the Woocommerce mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Woocommerce name and logo remain trademarks of their owner.
+The WooCommerce logo icon is a free single-color icon of the WooCommerce mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the WooCommerce name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/woocommerce-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=woocommerce-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=woocommerce-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the WooCommerce logo icon
+
+Download the WooCommerce logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/woocommerce-logo-thin.svg)       |
+| ------- | ------------------------------------------------------------------------ |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/woocommerce-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/woocommerce-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/woocommerce-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/woocommerce-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/woocommerce-logo-duotone.svg) |
+
 ## About the woocommerce logo icon
 
 Use it to stand for woocommerce, woo and wordpress. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Woocommerce logo SVG”, “Woocommerce icon”, “Woocommerce symbol”, “woo”, “wordpress”, “e-commerce” and “shop”.
+Also searched for as “WooCommerce logo SVG”, “WooCommerce icon”, “WooCommerce symbol”, “woo”, “wordpress”, “e-commerce” and “shop”.
 
 Pairs well with the [cafe](https://www.iconmonks.co/icon/cafe/), [shopping bag](https://www.iconmonks.co/icon/shopping-bag/) and [sign a frame](https://www.iconmonks.co/icon/sign-a-frame/) icons, which share the “shop” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.WoocommerceLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color WooCommerce icon for interfaces. For the official full-color logo, use WooCommerce's own brand assets.
+
 ## Tags
 
 * woocommerce
@@ -159,9 +175,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the woocommerce logo icon
 
-### Is this the official Woocommerce logo?
+### Is this the official WooCommerce logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Woocommerce mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Woocommerce's own brand assets and follow its guidelines. The drawing is MIT licensed; the Woocommerce name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the WooCommerce mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use WooCommerce's own brand assets and follow its guidelines. The drawing is MIT licensed; the WooCommerce name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the woocommerce logo icon?
 
@@ -170,5 +186,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the woocommerce logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the WooCommerce logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the WooCommerce logo icon in personal, client and commercial projects. The WooCommerce name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

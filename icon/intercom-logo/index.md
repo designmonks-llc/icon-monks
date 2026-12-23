@@ -1,6 +1,6 @@
 ---
-title: "Intercom Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Intercom logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Intercom Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the Intercom logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/intercom-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/intercom-logo/
 
 # Intercom logo icon
 
-The Intercom logo icon is Icon Monks' single-color drawing of the Intercom mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Intercom name and logo remain trademarks of their owner.
+The Intercom logo icon is a free single-color icon of the Intercom mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Intercom name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/intercom-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=intercom-logo) 
 
@@ -39,6 +39,18 @@ Duotone
 [SVG](https://www.iconmonks.co/svg/duotone/intercom-logo-duotone.svg)
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=intercom-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## Download the Intercom logo icon
+
+Download the Intercom logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/intercom-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/intercom-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/intercom-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/intercom-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/intercom-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/intercom-logo-duotone.svg) |
 
 ## About the intercom logo icon
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.IntercomLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Intercom icon for interfaces. For the official full-color logo, use Intercom's own brand assets.
+
 ## Collections with the intercom logo icon
 
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
@@ -174,5 +190,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the intercom logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the Intercom logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Intercom logo icon in personal, client and commercial projects. The Intercom name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

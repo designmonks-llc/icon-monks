@@ -1,16 +1,16 @@
 ---
-title: "Youtube Shorts Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Youtube Shorts logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "YouTube Shorts Logo Icon SVG for UI, Free Download"
+description: "Get the YouTube Shorts logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/youtube-shorts-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Youtube Shorts Logo
+3. YouTube Shorts Logo
 
-# Youtube Shorts logo icon
+# YouTube Shorts logo icon
 
-The Youtube Shorts logo icon is Icon Monks' single-color drawing of the Youtube Shorts mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Youtube Shorts name and logo remain trademarks of their owner.
+The YouTube Shorts logo icon is a free single-color icon of the YouTube Shorts mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the YouTube Shorts name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/youtube-shorts-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=youtube-shorts-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=youtube-shorts-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the YouTube Shorts logo icon
+
+Download the YouTube Shorts logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/youtube-shorts-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/youtube-shorts-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/youtube-shorts-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/youtube-shorts-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/youtube-shorts-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/youtube-shorts-logo-duotone.svg) |
+
 ## About the youtube shorts logo icon
 
 Use it to stand for youtube shorts, shorts and youtube. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Youtube Shorts logo SVG”, “Youtube Shorts icon”, “Youtube Shorts symbol”, “short video” and “video”.
+Also searched for as “YouTube Shorts logo SVG”, “YouTube Shorts icon”, “YouTube Shorts symbol”, “short video” and “video”.
 
 Pairs well with the [viewport short](https://www.iconmonks.co/icon/viewport-short/), [action camera](https://www.iconmonks.co/icon/action-camera/) and [badge 4k](https://www.iconmonks.co/icon/badge-4k/) icons, which share the “video” theme. Use the same weight for all of them so they read as one set.
 
@@ -110,6 +122,10 @@ Icon(IconMonks.Regular.YoutubeShortsLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color YouTube Shorts icon for interfaces. For the official full-color logo, use YouTube Shorts's own brand assets.
+
 ## Collections with the youtube shorts logo icon
 
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
@@ -164,9 +180,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the youtube shorts logo icon
 
-### Is this the official Youtube Shorts logo?
+### Is this the official YouTube Shorts logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Youtube Shorts mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Youtube Shorts's own brand assets and follow its guidelines. The drawing is MIT licensed; the Youtube Shorts name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the YouTube Shorts mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use YouTube Shorts's own brand assets and follow its guidelines. The drawing is MIT licensed; the YouTube Shorts name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the youtube shorts logo icon?
 
@@ -175,5 +191,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the youtube shorts logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the YouTube Shorts logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the YouTube Shorts logo icon in personal, client and commercial projects. The YouTube Shorts name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

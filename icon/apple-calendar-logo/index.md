@@ -1,6 +1,6 @@
 ---
-title: "Apple Calendar Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Apple Calendar logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "Apple Calendar Logo Icon SVG for UI, Free Download"
+description: "Get the Apple Calendar logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/apple-calendar-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/apple-calendar-logo/
 
 # Apple Calendar logo icon
 
-The Apple Calendar logo icon is Icon Monks' single-color drawing of the Apple Calendar mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Apple Calendar name and logo remain trademarks of their owner.
+The Apple Calendar logo icon is a free single-color icon of the Apple Calendar mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Apple Calendar name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/apple-calendar-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=apple-calendar-logo) 
 
@@ -39,6 +39,18 @@ Duotone
 [SVG](https://www.iconmonks.co/svg/duotone/apple-calendar-logo-duotone.svg)
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=apple-calendar-logo) Customize size and color, then download PNG, WebP or PDF.
+
+## Download the Apple Calendar logo icon
+
+Download the Apple Calendar logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/apple-calendar-logo-thin.svg)       |
+| ------- | --------------------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/apple-calendar-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/apple-calendar-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/apple-calendar-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/apple-calendar-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/apple-calendar-logo-duotone.svg) |
 
 ## About the apple calendar logo icon
 
@@ -108,6 +120,10 @@ Icon(IconMonks.Regular.AppleCalendarLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color Apple Calendar icon for interfaces. For the official full-color logo, use Apple Calendar's own brand assets.
+
 ## Collections with the apple calendar logo icon
 
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
@@ -174,5 +190,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### What is the difference between the apple calendar logo and apple icons?
 
 The apple calendar logo icon is a calendar logo variant of the apple icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+
+### Can I use the Apple Calendar logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the Apple Calendar logo icon in personal, client and commercial projects. The Apple Calendar name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

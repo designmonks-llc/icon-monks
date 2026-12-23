@@ -1,16 +1,16 @@
 ---
-title: "Nfl Logo SVG & PNG: Free Icon in 6 Weights | Icon Monks"
-description: "Download the Nfl logo as a free SVG or PNG icon in thin, light, regular, bold, fill and duotone, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. Drawn by Icon Monks, MIT licensed."
+title: "NFL Logo Icon SVG for UI, Free Download | Icon Monks"
+description: "Get the NFL logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/nfl-logo/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. [Brands icons](https://www.iconmonks.co/categories/brands/)
-3. Nfl Logo
+3. NFL Logo
 
-# Nfl logo icon
+# NFL logo icon
 
-The Nfl logo icon is Icon Monks' single-color drawing of the Nfl mark, matched to the rest of the set in six weights so it sits next to interface icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Nfl name and logo remain trademarks of their owner.
+The NFL logo icon is a free single-color icon of the NFL mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the NFL name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/nfl-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=nfl-logo) 
 
@@ -40,11 +40,23 @@ Duotone
 
 [Open in the icon browser](https://www.iconmonks.co/?icon=nfl-logo) Customize size and color, then download PNG, WebP or PDF.
 
+## Download the NFL logo icon
+
+Download the NFL logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+
+| Thin    | [SVG](https://www.iconmonks.co/svg/thin/nfl-logo-thin.svg)       |
+| ------- | ---------------------------------------------------------------- |
+| Light   | [SVG](https://www.iconmonks.co/svg/light/nfl-logo-light.svg)     |
+| Regular | [SVG](https://www.iconmonks.co/svg/regular/nfl-logo.svg)         |
+| Bold    | [SVG](https://www.iconmonks.co/svg/bold/nfl-logo-bold.svg)       |
+| Fill    | [SVG](https://www.iconmonks.co/svg/fill/nfl-logo-fill.svg)       |
+| Duotone | [SVG](https://www.iconmonks.co/svg/duotone/nfl-logo-duotone.svg) |
+
 ## About the nfl logo icon
 
 Use it to stand for nfl, national football league and american football. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
-Also searched for as “Nfl logo SVG”, “Nfl icon”, “Nfl symbol”, “national football league”, “american football”, “football”, “sports” and “league”.
+Also searched for as “NFL logo SVG”, “NFL icon”, “NFL symbol”, “national football league”, “american football”, “football”, “sports” and “league”.
 
 Pairs well with the [football](https://www.iconmonks.co/icon/football/), [monument flame](https://www.iconmonks.co/icon/monument-flame/) and [cleats](https://www.iconmonks.co/icon/cleats/) icons, which share the “nfl” theme. Use the same weight for all of them so they read as one set.
 
@@ -109,6 +121,10 @@ Icon(IconMonks.Regular.NflLogo, contentDescription = null)
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
 
+## Official logo or icon?
+
+This is a single-color NFL icon for interfaces. For the official full-color logo, use NFL's own brand assets.
+
 ## Tags
 
 * nfl
@@ -160,9 +176,9 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Questions about the nfl logo icon
 
-### Is this the official Nfl logo?
+### Is this the official NFL logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Nfl mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Nfl's own brand assets and follow its guidelines. The drawing is MIT licensed; the Nfl name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the NFL mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use NFL's own brand assets and follow its guidelines. The drawing is MIT licensed; the NFL name and logo stay trademarks of their owner.
 
 ### How do I change the color and size of the nfl logo icon?
 
@@ -171,5 +187,9 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Which weight of the nfl logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+
+### Can I use the NFL logo icon in my app?
+
+Yes. The drawing is MIT licensed, so you can use the NFL logo icon in personal, client and commercial projects. The NFL name and logo remain trademarks of their owner.
 
 Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
