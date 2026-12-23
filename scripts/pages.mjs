@@ -94,7 +94,8 @@ export function toMarkdown(html, url) {
     .replace(/<img\b[^>]*>/g, '')
     .replace(/<\/a><a\b/g, '</a> · <a')
     .replace(/<\/a><span class="hint">/g, '</a> <span class="hint">')
-    .replace(/(<a\b[^>]*?\shref=")([^"#][^"]*)"/g, (_, a, h) => `${a}${new URL(unesc(h), url).href.replace(/"/g, '%22')}"`);
+    .replace(/(<a\b[^>]*?\shref=")([^"#][^"]*)"/g, (_, a, h) => `${a}${new URL(unesc(h), url).href.replace(/"/g, '%22')}"`)
+    .replace(/(<a\b[^>]*?\shref=")(#[^"]*)"/g, (_, a, h) => `${a}${new URL(h, url).href}"`);
   const front = `---\ntitle: ${JSON.stringify(meta(/<title>([^<]*)<\/title>/))}\ndescription: ${JSON.stringify(meta(/<meta name="description" content="([^"]*)"/))}\nurl: ${url}\n---\n\n`;
   return front + nhm.translate(main).trim() + '\n';
 }
@@ -548,7 +549,9 @@ ${HEADER_JS}
   <h2>3. Pick a weight</h2>
   <p>Thin, light, regular and bold are outlines with 8, 12, 16 and 24-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On <a href="${up}flutter-icons/">Flutter</a>, the package ships thin, light, regular, bold and fill. On <a href="${up}jetpack-compose-icons/">Android</a>, Jetpack Compose and XML include all six weights, including duotone.</p>
   <h2>4. Find icons</h2>
-  <p>Search all ${count} icons by name or tag in the <a href="${up}">icon browser</a>, or explore <a href="${up}categories/">${cats.length} categories</a>. Each icon has its own page with every weight, downloads and code for each platform.</p>`,
+  <p>Search all ${count} icons by name or tag in the <a href="${up}">icon browser</a>, or explore <a href="${up}categories/">${cats.length} categories</a>. Each icon has its own page with every weight, downloads and code for each platform.</p>
+  <h2>5. Use icons from an AI coding tool</h2>
+  <p>If you work in Claude, Cursor or VS Code, add the free <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a>. The assistant can search the library and insert SVG or code with the real icon names.</p>`,
   }));
 
   write('license/', page({
@@ -647,13 +650,13 @@ SOFTWARE.</code></pre>`,
       type: 'article',
       image: card(g.path.replace(/\/$/, ''), g.h1, g.short, g.icons),
       jsonld: [{ '@type': 'TechArticle', headline: g.h1, description: g.description, url: SITE + g.path, image: `${SITE}og/${g.path.replace(/\/$/, '')}.png`,
-        datePublished: g.published, dateModified: g.published > released ? g.published : released, author: founder.name ? { '@id': `${SITE}about/#founder` } : ORG, publisher: ORG, isPartOf: { '@id': `${SITE}#website` } },
+        datePublished: g.published, dateModified: g.modified || (g.published > released ? g.published : released), author: founder.name ? { '@id': `${SITE}about/#founder` } : ORG, publisher: ORG, isPartOf: { '@id': `${SITE}#website` } },
       ...(founder.name ? [founderLd(SITE)] : []),
-      ...(g.steps ? [{ '@type': 'HowTo', name: g.h1, step: g.steps.map(([name, text]) => ({ '@type': 'HowToStep', name, text })) }] : []),
+      ...(g.steps ? [{ '@type': 'HowTo', name: g.h1, step: g.steps.map(([name, text]) => ({ '@type': 'HowToStep', name, text: /<a\s/i.test(text) ? text.replace(/<[^>]+>/g, '') : text })) }] : []),
       faq(g.faq)],
       body: (up) => `
-  ${g.steps ? `<h2>Steps</h2><ol class="steps">${g.steps.map(([name, text]) => `<li><b>${esc(name)}.</b> ${esc(text)}</li>`).join('')}</ol>` : ''}
-  ${g.sections(up).map(([h, html]) => `<h2>${h}</h2>${html}`).join('\n  ')}
+  ${g.steps ? `<h2>Steps</h2><ol class="steps">${g.steps.map(([name, text]) => `<li><b>${esc(name)}.</b> ${/<a\s/i.test(text) ? text : esc(text)}</li>`).join('')}</ol>` : ''}
+  ${g.sections(up).map(([h, html, id]) => `<h2${id ? ` id="${esc(id)}"` : ''}>${h}</h2>${html}`).join('\n  ')}
   <h2>Frequently asked questions</h2>
   <div class="faq">${g.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
   <h2>More guides</h2>
@@ -1041,6 +1044,7 @@ const PLATFORMS = [
       ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>thin</code> <code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p>Any other SVG attribute, such as <code>aria-label</code> or <code>className</code>, passes through to the <code>&lt;svg&gt;</code>. Every icon is also exported with an <code>Icon</code> suffix (<code>HouseIcon</code>) and as a deep import (<code>@icon-monks/react/icons/House</code>).</p>'],
       ['Accessibility', '<p>Every prop passes through to the <code>&lt;svg&gt;</code>, so you control what screen readers hear. Hide decorative icons with <code>aria-hidden</code>, label icon-only buttons on the button, and give a meaningful standalone icon <code>role="img"</code> and an <code>aria-label</code>.</p>' + code(`<House aria-hidden="true" /> Home\n<button aria-label="Delete"><Trash aria-hidden="true" /></button>\n<Warning role="img" aria-label="Warning" color="orange" />`)],
       ['Bundle size', '<p>The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked <code>sideEffects: false</code> and every icon is its own ES module, so 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.</p>'],
+      ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return React import code for a named icon and weight. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
     compare: true,
     faq: [['Does it work with Next.js and server components?', 'Yes. They render to plain SVG on the server, in static exports and in client components. From version 0.4.3 they also work as React Server Components in the App Router; see the Next.js guide.'],
@@ -1104,6 +1108,7 @@ const PLATFORMS = [
       ['Inline SVG, img or sprite?', '<table><tr><th>Method</th><th>Best for</th><th>Color with CSS</th></tr><tr><td>Inline <code>&lt;svg&gt;</code></td><td>Interactive UI, hover states, theming</td><td>Yes, through <code>currentColor</code></td></tr><tr><td><code>&lt;img src&gt;</code></td><td>Static content, emails, CMS pages</td><td>No; download a recolored file</td></tr><tr><td>Sprite with <code>&lt;use&gt;</code></td><td>Many icons on one page, cached once</td><td>Yes</td></tr></table>'],
       ['Accessibility', '<p>Decorative icons should be hidden from screen readers with <code>aria-hidden="true"</code>. For an icon that carries meaning on its own, add <code>role="img"</code> and an <code>aria-label</code>, or an <code>alt</code> text on an <code>&lt;img&gt;</code>.</p>' + code(`<svg aria-hidden="true" ...></svg>\n<svg role="img" aria-label="Warning" ...></svg>\n<img src="/svg/regular/warning.svg" alt="Warning">`)],
       ['File size', '<p>A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.</p>'],
+      ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return SVG for a named icon, weight, size and color. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
     compare: true,
     faq: [['Are the SVGs optimized?', 'Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.'],
@@ -1306,7 +1311,7 @@ const CSS = `:root{--paper:#f4f5f8;--sheet:#fff;--ink:#1b1e3a;--muted:#5d6280;--
 main.wrap{padding-block:32px 64px}.crumbs{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0 0 20px;font-size:13px;color:var(--muted)}.crumbs li+li::before{content:"/";margin-right:6px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
 h1{font:400 clamp(34px,5vw,56px)/1.05 var(--display);margin:0 0 12px;letter-spacing:-.01em}h2{font:400 28px/1.2 var(--display);margin:48px 0 14px}h3{font:600 16px var(--body);margin:0 0 6px}h3.sub{margin:28px 0 8px;font-size:17px}h2+h3.sub{margin-top:4px}
 .lede{font-size:18px;color:var(--muted);max-width:68ch;margin:0 0 24px}p{max-width:72ch}p a,.faq a{color:var(--saffron)}
-pre{margin:0 0 12px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px;overflow-x:auto;font:13px/1.6 var(--mono)}code{font-family:var(--mono);font-size:.92em}
+pre{margin:0 0 12px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px;overflow-x:auto;font:13px/1.6 var(--mono)}code{font-family:var(--mono);font-size:.92em}p code,.lede code,.steps code{overflow-wrap:anywhere}
 table{border-collapse:collapse;width:100%;max-width:720px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden;font-size:14px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule)}
 .btn{display:inline-flex;align-items:center;font:600 14px var(--body);text-decoration:none;border-radius:10px;padding:10px 16px;border:1px solid var(--rule);background:var(--sheet)}.btn.primary{background:var(--fill);border-color:var(--fill);color:var(--on-fill)}
 .actions{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;max-width:none}.hint{font-size:14px;color:var(--muted)}
@@ -1603,7 +1608,7 @@ const GUIDES = [
     description: 'A checklist for choosing a free icon library: license, coverage, weights, platform packages, bundle size and upkeep, with honest notes on Icon Monks.',
     h1: 'How to choose an open source icon library',
     lede: 'Pick the library whose license, coverage and packages fit your product, then stick to it. The questions that matter most are: can you use it commercially, does it have the icons you need in one consistent style, does it ship native packages for every platform you build on, and is it still maintained.',
-    sections: () => [
+    sections: (up) => [
       ['The checklist', '<table><tr><th>Question</th><th>Why it matters</th><th>Icon Monks</th></tr>'
         + '<tr><td>Is the license permissive?</td><td>MIT, ISC or Apache 2.0 let you ship commercially without credit</td><td>MIT</td></tr>'
         + '<tr><td>Does it cover your product?</td><td>Mixing sets to fill gaps breaks visual consistency</td><td>6,054 icons in 31 categories, including brands and emoji</td></tr>'
@@ -1612,7 +1617,7 @@ const GUIDES = [
         + '<tr><td>Is it tree-shakeable?</td><td>Only the icons you use should reach users</td><td>Yes, one module per icon</td></tr>'
         + '<tr><td>Is it consistent?</td><td>One grid and stroke system makes icons look like a set</td><td>One path per icon on a 256-unit grid, linted on every build</td></tr>'
         + '<tr><td>Is it maintained?</td><td>Frameworks change; you want fixes and new icons</td><td>Regular releases on GitHub, npm and pub.dev</td></tr></table>'],
-      ['Match the library to your stack', '<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names.</p>'],
+      ['Match the library to your stack', `<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names. If you pick icons with an AI coding tool, the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a> lets Claude, Cursor or VS Code search real names and insert SVG or code.</p>`],
       ['Where Icon Monks is not the best fit', '<p>There is no React Native package yet. You can render the SVG strings from <code>toSvg()</code> in <code>@icon-monks/core</code> with react-native-svg in the meantime. If you need hand-drawn or 3D styles, a different set will suit you better.</p>'],
       ['Test before you commit', '<p>List the 30 icons your product needs most, search for each one, and put them side by side at your real size, usually 20 or 24 px. Gaps and inconsistencies show up in minutes. Then check the license file in the repository, not just the website.</p>'],
     ],
@@ -1620,33 +1625,86 @@ const GUIDES = [
       ['What is the best free icon library for React?', 'One with typed, tree-shakeable components, a permissive license and the icons your product needs. Icon Monks fits that with 6,054 icons in six weights under MIT, but test your own list of 30 icons before choosing.'],
       ['What is the best free icon library for Flutter?', 'Pick one that ships IconData constants backed by fonts, so icons work with the standard Icon widget and IconTheme. The icon_monks package on pub.dev does this in five weights; duotone is left out because font glyphs draw in one color.'],
       ['Can I mix icons from two libraries?', 'You can, but differences in grid, stroke width and corner radius show. If you must, use one library for each kind of icon, for example brand logos from one set and interface icons from another.'],
-    ] },  { path: 'guides/icon-mcp-server/', short: 'MCP server', published: '2026-11-15', icons: ['robot', 'magnifying-glass', 'brackets-curly', 'plugs-connected'],
-    title: 'Icon MCP Server: Let AI Coding Tools Find and Insert Icons | Icon Monks',
-    description: 'Add the free Icon Monks MCP server to Claude, Cursor or VS Code so your AI assistant can search 6,054 icons and insert SVG or React, Vue, Flutter, SwiftUI and Compose code.',
+    ] },  { path: 'guides/icon-mcp-server/', short: 'MCP server', published: '2026-11-15', modified: '2026-12-23', icons: ['robot', 'magnifying-glass', 'brackets-curly', 'plugs-connected'],
+    title: 'Icon MCP Server for Claude, Cursor and VS Code | Icon Monks',
+    description: 'Add the free Icon Monks MCP server to Claude, Cursor or VS Code. Your AI assistant can search 6,054 icons and insert SVG or code for React, Vue and Flutter.',
     h1: 'Use Icon Monks from AI coding tools with the MCP server',
-    lede: 'Icon Monks ships a Model Context Protocol (MCP) server in @icon-monks/core. Add one line to your AI assistant\'s MCP settings and it can search the whole library by concept, then write the exact SVG or import code for your platform, instead of guessing icon names that do not exist.',
+    lede: 'Icon Monks includes a free, MIT licensed MCP server in the <code>@icon-monks/core</code> npm package. Run it with <code>npx -y -p @icon-monks/core icon-monks-mcp</code> and add it to Claude Desktop, Claude Code, Cursor, VS Code or another stdio MCP client. The assistant can search 6,054 icons and insert SVG or ready-to-paste code for React, Vue, Flutter and other platforms.',
     steps: [
       ['Check you have Node.js', 'The server runs with npx, which comes with Node.js. It has no other dependencies.'],
-      ['Add the server to your MCP client', 'Use the command npx -y -p @icon-monks/core icon-monks-mcp. The snippets below show the config for common clients.'],
+      ['Add the server to your MCP client', 'Use the command npx -y -p @icon-monks/core icon-monks-mcp. The setup sections below show a copyable snippet for each client.'],
       ['Restart or reload the client', 'Most clients load MCP servers at start-up. After a restart, the icon-monks tools appear in the tool list.'],
-      ['Ask for icons in plain words', 'For example: "add an upload icon to this button in the bold weight". The assistant searches, picks a name and inserts the code.'],
+      ['Ask for icons in plain words', 'For example: "add an upload icon to this button in the bold weight". The assistant searches, picks a name and inserts the code. More examples are in <a href="#prompts">Prompts to try</a>.'],
     ],
-    sections: () => [
-      ['Config for Claude, Cursor and other clients', code(`{\n  "mcpServers": {\n    "icon-monks": {\n      "command": "npx",\n      "args": ["-y", "-p", "@icon-monks/core", "icon-monks-mcp"]\n    }\n  }\n}`)
-        + '<p>This <code>mcpServers</code> block works in Claude Desktop, Cursor (<code>.cursor/mcp.json</code>) and most other MCP clients. In Claude Code you can add it from the terminal instead:</p>'
+    sections: (up) => {
+      const mcpServers = `{
+  "mcpServers": {
+    "icon-monks": {
+      "command": "npx",
+      "args": ["-y", "-p", "@icon-monks/core", "icon-monks-mcp"]
+    }
+  }
+}`;
+      const vscode = `{
+  "servers": {
+    "icon-monks": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "-p", "@icon-monks/core", "icon-monks-mcp"]
+    }
+  }
+}`;
+      return [
+      ['Set up the Icon Monks MCP server in your client',
+        '<p>Each client stores MCP servers in a different file and uses a different top-level key. Copy the snippet for your client. The command and arguments stay the same.</p>'
+        + '<table class="wide"><thead><tr><th>Client</th><th>Config file</th><th>Top-level key</th></tr></thead><tbody>'
+        + '<tr><td>Claude Desktop</td><td><code>claude_desktop_config.json</code></td><td><code>mcpServers</code></td></tr>'
+        + '<tr><td>Claude Code</td><td>Added with <code>claude mcp add</code></td><td>Command line</td></tr>'
+        + '<tr><td>Cursor</td><td><code>.cursor/mcp.json</code> or <code>~/.cursor/mcp.json</code></td><td><code>mcpServers</code></td></tr>'
+        + '<tr><td>VS Code</td><td><code>.vscode/mcp.json</code></td><td><code>servers</code></td></tr>'
+        + '<tr><td>Other stdio MCP clients</td><td>That client\'s MCP config</td><td>Usually <code>mcpServers</code></td></tr>'
+        + '</tbody></table>'
+        + '<h3 class="sub">Claude Desktop</h3>'
+        + '<p>Open Claude Desktop settings, go to Developer, and choose Edit Config. That opens <code>claude_desktop_config.json</code>. Add the server under <code>mcpServers</code>, then fully quit and reopen Claude Desktop. The file lives at:</p>'
+        + code('macOS: ~/Library/Application Support/Claude/claude_desktop_config.json\nWindows: %APPDATA%\\Claude\\claude_desktop_config.json\nLinux: ~/.config/Claude/claude_desktop_config.json')
+        + code(mcpServers)
+        + '<h3 class="sub">Claude Code</h3>'
+        + '<p>In a terminal, add the server with this command. Then run <code>claude mcp list</code> to check that it is registered.</p>'
         + code('claude mcp add icon-monks -- npx -y -p @icon-monks/core icon-monks-mcp')
-        + '<p>VS Code reads <code>.vscode/mcp.json</code>, which names the block <code>servers</code> instead of <code>mcpServers</code>; the command and arguments are the same.</p>'],
-      ['What the server can do', '<table><tr><th>Tool</th><th>What it does</th></tr>'
-        + '<tr><td><code>search_icons</code></td><td>Finds icons by name, concept or tag, with an optional category filter</td></tr>'
-        + '<tr><td><code>get_icon_svg</code></td><td>Returns SVG markup in any of the six weights, at a size from 8 to 1024 px and in any color</td></tr>'
-        + '<tr><td><code>get_icon_code</code></td><td>Returns ready-to-paste code for React, Vue, HTML (web component), the icon font, Flutter, SwiftUI, Jetpack Compose or inline SVG</td></tr>'
-        + '<tr><td><code>list_categories</code></td><td>Lists the categories and how many icons each has</td></tr></table>'],
-      ['Why use it instead of asking the model', '<p>Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package\'s actual API. It runs locally over standard input and output and does not send your code anywhere.</p>'],
-      ['Limits', '<p>Duotone is not available in the icon font or the Flutter package, so the server says so and suggests SVG or a component package instead. The server needs Node.js; it is not a hosted service.</p>'],
-    ],
+        + code('claude mcp list')
+        + '<h3 class="sub">Cursor</h3>'
+        + '<p>Create <code>.cursor/mcp.json</code> in the project for one workspace, or <code>~/.cursor/mcp.json</code> for every project. Put the server under <code>mcpServers</code>.</p>'
+        + code(mcpServers)
+        + '<h3 class="sub">VS Code</h3>'
+        + '<p>Create <code>.vscode/mcp.json</code> in the workspace. VS Code uses the <code>servers</code> key, and a local server needs <code>"type": "stdio"</code> with <code>command</code> and <code>args</code>.</p>'
+        + code(vscode)
+        + '<h3 class="sub">Other MCP clients</h3>'
+        + '<p>Any client that can start a local stdio server can run the same command. Use <code>npx</code> as the command and <code>-y</code>, <code>-p</code>, <code>@icon-monks/core</code> and <code>icon-monks-mcp</code> as the arguments. If the client expects an <code>mcpServers</code> block, copy the Claude Desktop snippet above. After you save the config, reload the client so the four tools appear.</p>'],
+      ['What the server can do',
+        '<p>The server offers four tools. Search first when you do not already know the icon name, then ask for SVG or code. The package is listed on <a href="https://www.npmjs.com/package/@icon-monks/core">npm</a>.</p>'
+        + '<table class="wide"><thead><tr><th>Tool</th><th>Parameters</th><th>What it returns</th></tr></thead><tbody>'
+        + '<tr><td><code>search_icons</code></td><td><code>query</code> (required). Optional <code>category</code> and <code>limit</code> from 1 to 100, default 20.</td><td>Icon names with category and tags</td></tr>'
+        + '<tr><td><code>get_icon_svg</code></td><td><code>name</code> (required). Optional <code>weight</code>, <code>size</code> from 8 to 1024 px (default 24) and <code>color</code> (default <code>currentColor</code>).</td><td>SVG markup in any of the six weights</td></tr>'
+        + '<tr><td><code>get_icon_code</code></td><td><code>name</code> and <code>platform</code> (required). Optional <code>weight</code>. Platforms: <code>react</code>, <code>vue</code>, <code>html</code>, <code>font</code>, <code>flutter</code>, <code>swiftui</code>, <code>compose</code>, <code>svg</code>.</td><td>Ready-to-paste code for that platform</td></tr>'
+        + '<tr><td><code>list_categories</code></td><td>No parameters.</td><td>Categories with icon counts</td></tr>'
+        + '</tbody></table>'
+        + `<p>Weights are thin, light, regular, bold, fill and duotone. If a name is unknown, the server replies with close matches. Platform setup for the code it returns is on <a href="${up}getting-started/">Get started</a>, with package pages for <a href="${up}react-icons/">React</a>, <a href="${up}svg-icons/">SVG</a> and <a href="${up}flutter-icons/">Flutter</a>.</p>`],
+      ['Prompts to try',
+        '<p>These prompts are examples. The assistant chooses which tools to call. Naming the icon, weight and platform helps it pick a real name from the library.</p>'
+        + '<p><b>Find an icon for uploading a file and add it to this button in React, bold weight.</b> This prompt can use <code>search_icons</code> and then <code>get_icon_code</code> with platform <code>react</code> and weight <code>bold</code>.</p>'
+        + '<p><b>Give me the house icon as SVG in the duotone weight at 32 px.</b> This prompt can use <code>get_icon_svg</code> with name <code>house</code>, weight <code>duotone</code> and size 32.</p>'
+        + '<p><b>List the icon categories.</b> This prompt can use <code>list_categories</code>.</p>'
+        + `<p>You can also ask for Vue, HTML, the icon font, Flutter, SwiftUI, Jetpack Compose or inline SVG. Preview any result in the <a href="${up}">icon browser</a> before you ship it.</p>`,
+        'prompts'],
+      ['Why use it instead of asking the model', `<p>Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package API. It runs locally over standard input and output and does not send your code anywhere. You can still browse and preview the same 6,054 icons on this site in six weights. If you are choosing a library for a product, the <a href="${up}guides/choose-icon-library/">icon library checklist</a> covers license, weights and packages.</p>`],
+      ['Limits', `<p>Duotone is not available in the icon font or the Flutter package, so the server says so and suggests SVG or a component package. The server needs Node.js and runs on your machine as a local process. Read the <a href="${up}license/">MIT license</a> for reuse terms.</p>`],
+    ];
+    },
     faq: [
-      ['Is there an MCP server for icons?', 'Yes. Icon Monks includes one in the @icon-monks/core npm package. Run it with npx -y -p @icon-monks/core icon-monks-mcp and add it to Claude, Cursor, VS Code or any MCP client.'],
-      ['Is the Icon Monks MCP server free?', 'Yes. It is part of the MIT-licensed @icon-monks/core package, and the icons it returns are MIT licensed with no attribution needed.'],
-      ['Does the MCP server need an API key or internet access?', 'No API key. npx downloads the package the first time; after that the server reads icons from the installed package on your machine.'],
+      ['Is there an MCP server for icons?', 'Yes. Icon Monks includes a free, MIT licensed MCP server in the @icon-monks/core npm package. Run it with npx -y -p @icon-monks/core icon-monks-mcp and add it to Claude Desktop, Claude Code, Cursor, VS Code or another MCP client. It lets the assistant search 6,054 icons and return SVG or ready-to-paste code.'],
+      ['Is the Icon Monks MCP server free?', 'Yes. It is part of the MIT licensed @icon-monks/core package, and the icons it returns are MIT licensed with no attribution needed.'],
+      ['Does the MCP server need an API key or internet access?', 'No API key is required. npx downloads the package the first time. After that the server reads icons from the installed package on your machine.'],
+      ['How do I check that the MCP server is connected?', 'Restart or reload the client, then look for search_icons, get_icon_svg, get_icon_code and list_categories in the tool list. In Claude Code, run claude mcp list. You can also ask the assistant to list the icon categories.'],
+      ['Can it return Flutter, SwiftUI or Compose code?', 'Yes. get_icon_code accepts the platform values react, vue, html, font, flutter, swiftui, compose and svg. Ask for Flutter, SwiftUI or Jetpack Compose by those platform names. Duotone is not in the Flutter package, and the server says so when you request that combination.'],
     ] },
 ];
