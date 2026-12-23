@@ -62,7 +62,7 @@ test('vue renders props and injected defaults', async () => {
   const app = createSSRApp({
     setup() {
       provide(Vue.IconContextKey, { size: 18, weight: 'fill' });
-      return () => h('div', [h(Vue.House), h(Vue.Star, { color: 'gold', weight: 'thin', size: 40 })]);
+      return () => h('div', [h(Vue.House), h(Vue.Star, { color: 'gold', weight: 'light', size: 40 })]);
     },
   });
   const html = await renderToString(app);

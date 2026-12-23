@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.NeonLogo: ImageVector
-    get() = cache ?: iconMonksVector("NeonLogoBold", "M31.51 31.51A12 12 0 0 0 28 40V216A12 12 0 0 0 40 228H136A12 12 0 0 0 148 216V161.95L208.23 213.14A12 12 0 0 0 228 204V40A12 12 0 0 0 216 28H40A12 12 0 0 0 31.51 31.51ZM143.77 126.86A12 12 0 0 0 124 136V204H52V52H204V178.05L143.77 126.86Z").also { cache = it }
+    get() = cache ?: iconMonksVector("NeonLogoBold", "M34.34 34.34A8 8 0 0 0 32 40V216A8 8 0 0 0 40 224H136A8 8 0 0 0 144 216V153.3L210.82 210.1A8 8 0 0 0 224 204V40A8 8 0 0 0 216 32H40A8 8 0 0 0 34.34 34.34ZM141.18 129.9A8 8 0 0 0 128 136V208H48V48H208V186.7L141.18 129.9Z").also { cache = it }

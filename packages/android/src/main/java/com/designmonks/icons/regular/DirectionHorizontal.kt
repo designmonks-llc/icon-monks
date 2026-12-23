@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.DirectionHorizontal: ImageVector
-    get() = cache ?: iconMonksVector("DirectionHorizontalRegular", "M24.43 125.41A8 8 0 0 0 26.71 134L94.71 194A8 8 0 0 0 108 188V68A8 8 0 0 0 94.71 62L26.71 122A8 8 0 0 0 24.43 125.41ZM158.59 60.43A8 8 0 0 0 148 68V188A8 8 0 0 0 161.29 194L229.29 134A8 8 0 0 0 229.29 122L161.29 62A8 8 0 0 0 158.59 60.43ZM164 170.27V85.73L211.91 128L164 170.27ZM92 85.73V170.27L44.09 128L92 85.73Z").also { cache = it }
+    get() = cache ?: iconMonksVector("DirectionHorizontalRegular", "M26.32 126.05A6 6 0 0 0 28.03 132.5L96.03 192.5A6 6 0 0 0 106 188V68A6 6 0 0 0 96.03 63.5L28.03 123.5A6 6 0 0 0 26.32 126.05ZM157.95 62.32A6 6 0 0 0 150 68V188A6 6 0 0 0 159.97 192.5L227.97 132.5A6 6 0 0 0 227.97 123.5L159.97 63.5A6 6 0 0 0 157.95 62.32ZM162 174.7V81.3L214.93 128L162 174.7ZM94 81.3V174.7L41.07 128L94 81.3Z").also { cache = it }

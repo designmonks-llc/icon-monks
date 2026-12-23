@@ -1,6 +1,6 @@
 ---
-title: "Usb Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free usb icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Usb Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free usb icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/usb/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/usb/
 
 # Usb icon
 
-The usb icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The usb icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/usb.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=usb) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/usb-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the usb icon
 
-Use it to stand for port, cable and connector. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with 7 variants for states and actions: [usb bug](https://www.iconmonks.co/icon/usb-bug/), [usb drive](https://www.iconmonks.co/icon/usb-drive/), [usb key](https://www.iconmonks.co/icon/usb-key/), [usb plug](https://www.iconmonks.co/icon/usb-plug/), [usb port](https://www.iconmonks.co/icon/usb-port/), [usb slash](https://www.iconmonks.co/icon/usb-slash/) and [usb warning](https://www.iconmonks.co/icon/usb-warning/).
+Use it to stand for port, cable and connector. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline. It comes with 7 variants for states and actions: [usb bug](https://www.iconmonks.co/icon/usb-bug/), [usb drive](https://www.iconmonks.co/icon/usb-drive/), [usb key](https://www.iconmonks.co/icon/usb-key/), [usb plug](https://www.iconmonks.co/icon/usb-plug/), [usb port](https://www.iconmonks.co/icon/usb-port/), [usb slash](https://www.iconmonks.co/icon/usb-slash/) and [usb warning](https://www.iconmonks.co/icon/usb-warning/).
 
 Also searched for as “port”, “cable”, “connector” and “flash drive”.
 
@@ -166,6 +162,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the usb icon?
 
-Yes. The usb icon has 7 variants, including usb bug, usb drive, usb key and usb plug. Each one keeps the same base shape and comes in all six weights.
+Yes. The usb icon has 7 variants, including usb bug, usb drive, usb key and usb plug. Each one keeps the same base shape and comes in all five weights.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

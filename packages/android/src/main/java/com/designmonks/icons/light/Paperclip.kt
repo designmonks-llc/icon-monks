@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.Paperclip: ImageVector
-    get() = cache ?: iconMonksVector("PaperclipLight", "M140.24 107.76A6 6 0 0 0 130 112V184A26 26 0 0 1 85.62 202.38A26 26 0 0 1 78 184V96A50 50 0 0 1 163.36 60.64A50 50 0 0 1 178 96V176A6 6 0 0 0 189.54 178.3A6 6 0 0 0 190 176V96A62 62 0 0 0 84.16 52.16A62 62 0 0 0 66 96V184A38 38 0 0 0 130.87 210.87A38 38 0 0 0 142 184V112A6 6 0 0 0 140.24 107.76Z").also { cache = it }
+    get() = cache ?: iconMonksVector("PaperclipLight", "M138.83 109.17A4 4 0 0 0 132 112V184A28 28 0 0 1 84.2 203.8A28 28 0 0 1 76 184V96A52 52 0 0 1 164.77 59.23A52 52 0 0 1 180 96V176A4 4 0 0 0 187.7 177.53A4 4 0 0 0 188 176V96A60 60 0 0 0 85.57 53.57A60 60 0 0 0 68 96V184A36 36 0 0 0 129.46 209.46A36 36 0 0 0 140 184V112A4 4 0 0 0 138.83 109.17Z").also { cache = it }

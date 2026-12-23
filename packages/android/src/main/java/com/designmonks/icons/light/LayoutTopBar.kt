@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.LayoutTopBar: ImageVector
-    get() = cache ?: iconMonksVector("LayoutTopBarLight", "M26 64V192A22 22 0 0 0 48 214H208A22 22 0 0 0 230 192V64A22 22 0 0 0 208 42H48A22 22 0 0 0 26 64ZM38 64A10 10 0 0 1 48 54H208A10 10 0 0 1 218 64V90H38V64ZM218 192A10 10 0 0 1 208 202H48A10 10 0 0 1 38 192V102H218V192Z").also { cache = it }
+    get() = cache ?: iconMonksVector("LayoutTopBarLight", "M28 64V192A20 20 0 0 0 48 212H208A20 20 0 0 0 228 192V64A20 20 0 0 0 208 44H48A20 20 0 0 0 28 64ZM36 64A12 12 0 0 1 48 52H208A12 12 0 0 1 220 64V92H36V64ZM220 192A12 12 0 0 1 208 204H48A12 12 0 0 1 36 192V100H220V192Z").also { cache = it }

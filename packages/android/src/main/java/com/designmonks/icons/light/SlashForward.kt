@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.SlashForward: ImageVector
-    get() = cache ?: iconMonksVector("SlashForwardLight", "M181.76 38.31A6 6 0 0 0 170.73 37.13L74.73 213.13A6 6 0 0 0 83.77 220.67A6 6 0 0 0 85.27 218.87L181.27 42.87A6 6 0 0 0 181.76 38.31Z").also { cache = it }
+    get() = cache ?: iconMonksVector("SlashForwardLight", "M179.84 38.87A4 4 0 0 0 172.49 38.08L76.49 214.08A4 4 0 0 0 82.51 219.11A4 4 0 0 0 83.51 217.92L179.51 41.92A4 4 0 0 0 179.84 38.87Z").also { cache = it }

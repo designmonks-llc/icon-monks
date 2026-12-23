@@ -1,6 +1,6 @@
 ---
-title: "Flag Checkered Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free flag checkered icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Flag Checkered Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free flag checkered icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/flag-checkered/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/flag-checkered/
 
 # Flag Checkered icon
 
-The flag checkered icon is a free sports icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The flag checkered icon is a free sports icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/flag-checkered.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=flag-checkered) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/flag-checkered-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the flag checkered icon
 
-It is a checkered variant of the flag icon, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for finish line, race and checkered flag. The regular weight is a single path made of 18 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a checkered variant of the flag icon, so it keeps the exact outline of the [flag](https://www.iconmonks.co/icon/flag/) icon. Use it to stand for finish line, race and checkered flag. The regular weight is a single path made of 10 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “finish line”, “race”, “checkered flag” and “score”.
 
@@ -170,6 +166,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the flag checkered and flag icons?
 
-The flag checkered icon is a checkered variant of the flag icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The flag checkered icon is a checkered variant of the flag icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

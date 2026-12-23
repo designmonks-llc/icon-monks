@@ -18,7 +18,7 @@ Use SVG icons, through a component package or inline SVG, for most modern apps: 
 | --------------------- | -------------------------------- | ---------------------------------------------- |
 | Setup                 | npm package or copy a file       | One stylesheet link                            |
 | Colors                | Any color, plus duotone          | One color per icon                             |
-| Weights in Icon Monks | All six                          | Five (no duotone)                              |
+| Weights in Icon Monks | All five                         | Four (no duotone)                              |
 | Bundle size           | Only the icons you import        | Whole font per weight, cached once             |
 | Rendering             | Pixel-exact vector               | Text rendering, can blur slightly at odd sizes |
 | Accessibility         | aria-label / title on the SVG    | Needs aria-hidden plus a text label            |
@@ -59,4 +59,4 @@ Yes. All Icon Monks packages share the same names and shapes, so you can use the
 
 Written by Atiqur Rahaman, Founder & CEO, Design Monks & Dev Monks at [Design Monks](https://www.designmonks.co/). [About Icon Monks](https://www.iconmonks.co/about/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

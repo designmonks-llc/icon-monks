@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-  android:width="24dp" android:height="24dp"
-  android:viewportWidth="256" android:viewportHeight="256"
-  android:tint="?android:attr/colorControlNormal" android:autoMirrored="false">
-  <path android:fillColor="@android:color/white" android:pathData="M212.4 116.05A39 39 0 0 0 205.89 88.95A38.55 38.55 0 0 0 185.74 73.89A51.72 51.72 0 0 0 168.47 40.94A52.09 52.09 0 0 0 94.94 45.53Q81.74 60.49 81.89 80.02A35.62 35.62 0 0 0 63.6 94.14A35.97 35.97 0 0 0 96.15 150H173A38.99 38.99 0 0 0 212.4 116.05ZM76.21 136.06A28 28 0 0 1 86.95 86.89A4 4 0 0 0 89.99 82.75A44.09 44.09 0 0 1 163.17 46.94A44.09 44.09 0 0 1 178.01 77.25A4 4 0 0 0 181.05 80.89A31 31 0 0 1 193.94 134.51A31.13 31.13 0 0 1 173 142H96A4 4 0 0 0 95.7 142.01A28 28 0 0 1 76.21 136.06ZM45.17 214.17A4 4 0 0 0 48 221H190A22 22 0 1 0 168 199A4 4 0 0 0 175.7 200.53A4 4 0 0 0 176 199A14 14 0 1 1 190 213H48A4 4 0 0 0 45.17 214.17ZM69.17 178.17A4 4 0 0 0 72 185H144A4 4 0 0 0 145.53 177.3A4 4 0 0 0 144 177H72A4 4 0 0 0 69.17 178.17Z"/>
-</vector>

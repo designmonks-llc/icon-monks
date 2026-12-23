@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.CornerRadiusBottomRight: ImageVector
-    get() = cache ?: iconMonksVector("CornerRadiusBottomRightLight", "M34 200.94A20.66 20.66 0 0 0 55.06 222H128A94 94 0 0 0 222 128V55.06A20.66 20.66 0 0 0 200.94 34H55.06A20.66 20.66 0 0 0 34 55.06V200.94ZM201.14 46A8.67 8.67 0 0 1 210 54.86A5.99 5.99 0 0 0 210 55V128Q210 161.97 185.98 185.98Q161.97 210 128 210H55A9 9 0 0 1 46 201V55A9 9 0 0 1 55 46H201A6 6 0 0 0 201.14 46Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CornerRadiusBottomRightLight", "M36 200.96A18.66 18.66 0 0 0 55.04 220H128A92 92 0 0 0 220 128V55.04A18.66 18.66 0 0 0 200.96 36H55.04A18.66 18.66 0 0 0 36 55.04V200.96ZM201.09 44A10.67 10.67 0 0 1 212 54.91A3.99 3.99 0 0 0 212 55V128Q212 162.79 187.4 187.4Q162.79 212 128 212H55A11 11 0 0 1 44 201V55A11 11 0 0 1 55 44H201A3.99 3.99 0 0 0 201.09 44Z").also { cache = it }

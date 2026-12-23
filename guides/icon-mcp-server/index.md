@@ -106,11 +106,11 @@ The server offers four tools. Search first when you do not already know the icon
 | Tool             | Parameters                                                                                                        | What it returns                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
 | search\_icons    | query (required). Optional category and limit from 1 to 100, default 20.                                          | Icon names with category and tags     |
-| get\_icon\_svg   | name (required). Optional weight, size from 8 to 1024 px (default 24) and color (default currentColor).           | SVG markup in any of the six weights  |
+| get\_icon\_svg   | name (required). Optional weight, size from 8 to 1024 px (default 24) and color (default currentColor).           | SVG markup in any of the five weights |
 | get\_icon\_code  | name and platform (required). Optional weight. Platforms: react, vue, html, font, flutter, swiftui, compose, svg. | Ready-to-paste code for that platform |
 | list\_categories | No parameters.                                                                                                    | Categories with icon counts           |
 
-Weights are thin, light, regular, bold, fill and duotone. If a name is unknown, the server replies with close matches. Platform setup for the code it returns is on [Get started](https://www.iconmonks.co/getting-started/), with package pages for [React](https://www.iconmonks.co/react-icons/), [SVG](https://www.iconmonks.co/svg-icons/) and [Flutter](https://www.iconmonks.co/flutter-icons/).
+Weights are light, regular, bold, fill and duotone. If a name is unknown, the server replies with close matches. Platform setup for the code it returns is on [Get started](https://www.iconmonks.co/getting-started/), with package pages for [React](https://www.iconmonks.co/react-icons/), [SVG](https://www.iconmonks.co/svg-icons/) and [Flutter](https://www.iconmonks.co/flutter-icons/).
 
 ## Prompts to try
 
@@ -126,7 +126,7 @@ You can also ask for Vue, HTML, the icon font, Flutter, SwiftUI, Jetpack Compose
 
 ## Why use it instead of asking the model
 
-Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package API. It runs locally over standard input and output and does not send your code anywhere. You can still browse and preview the same 6,054 icons on this site in six weights. If you are choosing a library for a product, the [icon library checklist](https://www.iconmonks.co/guides/choose-icon-library/) covers license, weights and packages.
+Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package API. It runs locally over standard input and output and does not send your code anywhere. You can still browse and preview the same 6,054 icons on this site in five weights. If you are choosing a library for a product, the [icon library checklist](https://www.iconmonks.co/guides/choose-icon-library/) covers license, weights and packages.
 
 ## Limits
 
@@ -167,4 +167,4 @@ Yes. get\_icon\_code accepts the platform values react, vue, html, font, flutter
 
 Written by Atiqur Rahaman, Founder & CEO, Design Monks & Dev Monks at [Design Monks](https://www.designmonks.co/). [About Icon Monks](https://www.iconmonks.co/about/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

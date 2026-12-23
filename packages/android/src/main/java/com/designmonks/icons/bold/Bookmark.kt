@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.Bookmark: ImageVector
-    get() = cache ?: iconMonksVector("BookmarkBold", "M55.51 23.51A12 12 0 0 0 52 32V224A12 12 0 0 0 70.36 234.18L128 198.15L185.64 234.18A12 12 0 0 0 204 224V32A12 12 0 0 0 192 20H64A12 12 0 0 0 55.51 23.51ZM134.36 173.82A12 12 0 0 0 121.64 173.82L76 202.35V44H180V202.35L134.36 173.82Z").also { cache = it }
+    get() = cache ?: iconMonksVector("BookmarkBold", "M58.34 26.34A8 8 0 0 0 56 32V224A8 8 0 0 0 68.24 230.78L128 193.43L187.76 230.78A8 8 0 0 0 200 224V32A8 8 0 0 0 192 24H64A8 8 0 0 0 58.34 26.34ZM132.24 177.22A8 8 0 0 0 123.76 177.22L72 209.57V40H184V209.57L132.24 177.22Z").also { cache = it }

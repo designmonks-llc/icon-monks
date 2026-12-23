@@ -5,7 +5,7 @@
 
 ![Icon Monks](https://www.iconmonks.co/og-image.png)
 
-A dependency-free `<icon-monks>` custom element with 6,054 icons in six weights. Works in plain HTML, Angular, Svelte, Astro, WordPress or anything else that renders HTML. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
+A dependency-free `<icon-monks>` custom element with 6,054 icons in five weights. Works in plain HTML, Angular, Svelte, Astro, WordPress or anything else that renders HTML. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
 **[iconmonks.co](https://www.iconmonks.co/)**.
 
 ## Install
@@ -13,7 +13,7 @@ A dependency-free `<icon-monks>` custom element with 6,054 icons in six weights.
 From a CDN, with no build step:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@0.4.3"></script>
+<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@0.5.0"></script>
 ```
 
 Or from npm, then import it once in your app:
@@ -38,7 +38,7 @@ import '@icon-monks/web';
 | Attribute | Value | Default |
 | --- | --- | --- |
 | `name` | Icon name in kebab-case, as on the website | |
-| `weight` | `thin` `light` `regular` `bold` `fill` `duotone` | `regular` |
+| `weight` | `light` `regular` `bold` `fill` `duotone` | `regular` |
 | `size` | Any CSS length | `1em` |
 | `color` | Any CSS color | `currentColor` |
 | `mirrored` | Present to flip the icon for right-to-left layouts | |

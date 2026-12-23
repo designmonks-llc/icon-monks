@@ -1,6 +1,6 @@
 ---
 title: "C# Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the C# logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+description: "Get the C# logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/csharp-logo/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/csharp-logo/
 
 # C# logo icon
 
-The C# logo icon is a free single-color icon of the C# mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the C# name and logo remain trademarks of their owner.
+The C# logo icon is a free single-color icon of the C# mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the C# name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/csharp-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=csharp-logo) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/csharp-logo-thin.svg)
 
 Light
 
@@ -42,11 +38,10 @@ Duotone
 
 ## Download the C# logo icon
 
-Download the C# logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+Download the C# logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
 
-| Thin    | [SVG](https://www.iconmonks.co/svg/thin/csharp-logo-thin.svg)       |
-| ------- | ------------------------------------------------------------------- |
 | Light   | [SVG](https://www.iconmonks.co/svg/light/csharp-logo-light.svg)     |
+| ------- | ------------------------------------------------------------------- |
 | Regular | [SVG](https://www.iconmonks.co/svg/regular/csharp-logo.svg)         |
 | Bold    | [SVG](https://www.iconmonks.co/svg/bold/csharp-logo-bold.svg)       |
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/csharp-logo-fill.svg)       |
@@ -54,7 +49,7 @@ Download the C# logo icon as SVG in thin, light, regular, bold, fill or duotone.
 
 ## About the c# logo icon
 
-Use it to stand for c#, csharp and c sharp. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for c#, csharp and c sharp. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “C# logo SVG”, “C# icon”, “C# symbol”, “c sharp”, “programming language”, “microsoft” and “dotnet”.
 
@@ -192,10 +187,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Which weight of the c# logo icon should I use?
 
-Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
 ### Can I use the C# logo icon in my app?
 
 Yes. The drawing is MIT licensed, so you can use the C# logo icon in personal, client and commercial projects. The C# name and logo remain trademarks of their owner.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

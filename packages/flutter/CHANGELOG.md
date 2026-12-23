@@ -1,3 +1,7 @@
+## 0.5.0
+
+- **Breaking: five weights instead of six, with new names.** The old bold (24-unit stroke) is gone, and the rest move up one name: thin is now `light`, light is now `regular`, regular is now `bold`. Fill and duotone are unchanged. To keep the same look, change these in order: `regular` (or no weight) to `bold`, `light` to `regular`, then `thin` to `light`. The nearest match for the old `bold` is the new `bold`.
+
 ## 0.4.3
 
 - React components now work in Next.js Server Components. `@icon-monks/core` ships an MCP server (`npx -y -p @icon-monks/core icon-monks-mcp`) so AI assistants can search icons and get SVG or code for every platform.

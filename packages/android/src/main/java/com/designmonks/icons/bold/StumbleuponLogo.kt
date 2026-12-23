@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.StumbleuponLogo: ImageVector
-    get() = cache ?: iconMonksVector("StumbleuponLogoBold", "M31.51 176.49A12 12 0 0 0 52 168V116A32 32 0 0 1 106.63 93.37A32 32 0 0 1 116 116V140A56 56 0 0 0 211.6 179.6A56 56 0 0 0 228 140V88A12 12 0 0 0 204.91 83.41A12 12 0 0 0 204 88V140A32 32 0 0 1 149.37 162.63A32 32 0 0 1 140 140V116A56 56 0 0 0 44.4 76.4A56 56 0 0 0 28 116V168A12 12 0 0 0 31.51 176.49Z").also { cache = it }
+    get() = cache ?: iconMonksVector("StumbleuponLogoBold", "M34.34 173.66A8 8 0 0 0 48 168V116A36 36 0 0 1 109.46 90.54A36 36 0 0 1 120 116V140A52 52 0 0 0 208.77 176.77A52 52 0 0 0 224 140V88A8 8 0 0 0 208.61 84.94A8 8 0 0 0 208 88V140A36 36 0 0 1 146.54 165.46A36 36 0 0 1 136 140V116A52 52 0 0 0 47.23 79.23A52 52 0 0 0 32 116V168A8 8 0 0 0 34.34 173.66Z").also { cache = it }

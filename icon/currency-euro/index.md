@@ -1,6 +1,6 @@
 ---
-title: "Currency Euro Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free currency euro icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Currency Euro Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free currency euro icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/currency-euro/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/currency-euro/
 
 # Currency Euro icon
 
-The currency euro icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The currency euro icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/currency-euro.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=currency-euro) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/currency-euro-thin.svg)
 
 Light
 
@@ -178,10 +174,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the currency euro icon?
 
-Yes. The currency euro icon has 2 variants, including currency euro circle and currency euro slash. Each one keeps the same base shape and comes in all six weights.
+Yes. The currency euro icon has 2 variants, including currency euro circle and currency euro slash. Each one keeps the same base shape and comes in all five weights.
 
 ### Is there a Unicode symbol for the currency euro icon?
 
 Yes. The closest Unicode character is € (U+20AC), written &#x20AC; in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

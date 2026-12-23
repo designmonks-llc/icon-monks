@@ -18,7 +18,7 @@ Pick the library whose license, coverage and packages fit your product, then sti
 | --------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | Is the license permissive?  | MIT, ISC or Apache 2.0 let you ship commercially without credit | MIT                                                                          |
 | Does it cover your product? | Mixing sets to fill gaps breaks visual consistency              | 6,054 icons in 31 categories, including brands and emoji                     |
-| How many weights?           | Fill and outline pairs show state; bold helps at small sizes    | Six: thin, light, regular, bold, fill, duotone                               |
+| How many weights?           | Fill and outline pairs show state; bold helps at small sizes    | Five: light, regular, bold, fill, duotone                                    |
 | Native packages?            | Same names on web, iOS and Android speed up handoff             | React, Vue, web component, icon font, SVG, Flutter, SwiftUI, Jetpack Compose |
 | Is it tree-shakeable?       | Only the icons you use should reach users                       | Yes, one module per icon                                                     |
 | Is it consistent?           | One grid and stroke system makes icons look like a set          | One path per icon on a 256-unit grid, linted on every build                  |
@@ -40,11 +40,11 @@ List the 30 icons your product needs most, search for each one, and put them sid
 
 ### What is the best free icon library for React?
 
-One with typed, tree-shakeable components, a permissive license and the icons your product needs. Icon Monks fits that with 6,054 icons in six weights under MIT, but test your own list of 30 icons before choosing.
+One with typed, tree-shakeable components, a permissive license and the icons your product needs. Icon Monks fits that with 6,054 icons in five weights under MIT, but test your own list of 30 icons before choosing.
 
 ### What is the best free icon library for Flutter?
 
-Pick one that ships IconData constants backed by fonts, so icons work with the standard Icon widget and IconTheme. The icon\_monks package on pub.dev does this in five weights; duotone is left out because font glyphs draw in one color.
+Pick one that ships IconData constants backed by fonts, so icons work with the standard Icon widget and IconTheme. The icon\_monks package on pub.dev does this in four weights; duotone is left out because font glyphs draw in one color.
 
 ### Can I mix icons from two libraries?
 
@@ -63,4 +63,4 @@ You can, but differences in grid, stroke width and corner radius show. If you mu
 
 Written by Atiqur Rahaman, Founder & CEO, Design Monks & Dev Monks at [Design Monks](https://www.designmonks.co/). [About Icon Monks](https://www.iconmonks.co/about/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

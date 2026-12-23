@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.CaretUpRight: ImageVector
-    get() = cache ?: iconMonksVector("CaretUpRightBold", "M67.51 67.51A12 12 0 0 0 76 88H168V180A12 12 0 0 0 191.09 184.59A12 12 0 0 0 192 180V76A12 12 0 0 0 180 64H76A12 12 0 0 0 67.51 67.51Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CaretUpRightBold", "M70.34 70.34A8 8 0 0 0 76 84H172V180A8 8 0 0 0 187.39 183.06A8 8 0 0 0 188 180V76A8 8 0 0 0 180 68H76A8 8 0 0 0 70.34 70.34Z").also { cache = it }

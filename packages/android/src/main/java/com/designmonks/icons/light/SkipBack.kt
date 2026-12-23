@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.SkipBack: ImageVector
-    get() = cache ?: iconMonksVector("SkipBackLight", "M52.24 43.76A6 6 0 0 0 42 48V208A6 6 0 0 0 53.54 210.3A6 6 0 0 0 54 208V48A6 6 0 0 0 52.24 43.76ZM82.91 124.82A6 6 0 0 0 84.51 132.88L196.51 212.88A6 6 0 0 0 206 208V48A6 6 0 0 0 196.51 43.12L84.51 123.12A6 6 0 0 0 82.91 124.82ZM98.32 128L194 59.66V196.34L98.32 128Z").also { cache = it }
+    get() = cache ?: iconMonksVector("SkipBackLight", "M50.83 45.17A4 4 0 0 0 44 48V208A4 4 0 0 0 51.7 209.53A4 4 0 0 0 52 208V48A4 4 0 0 0 50.83 45.17ZM84.61 125.88A4 4 0 0 0 85.68 131.25L197.68 211.25A4 4 0 0 0 204 208V48A4 4 0 0 0 197.68 44.75L85.68 124.75A4 4 0 0 0 84.61 125.88ZM94.88 128L196 55.77V200.23L94.88 128Z").also { cache = it }

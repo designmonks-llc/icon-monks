@@ -32,8 +32,8 @@ const wordmark = fs.readFileSync(path.join(root, 'logo.svg'), 'utf8').replace(/<
 
 const names = ['house', 'heart', 'camera', 'bell', 'gear', 'rocket', 'cloud-sun', 'music-note', 'chat-circle', 'shopping-cart', 'airplane', 'leaf',
   'lightning', 'globe', 'lock', 'star', 'calendar', 'folder', 'code', 'map-pin', 'coffee', 'trophy', 'palette', 'game-controller'].filter((n) => by[n]);
-const weights = ['thin', 'light', 'regular', 'bold', 'fill', 'duotone'];
-const tiles = names.map((n, i) => `<div class="t">${ico(n, weights[i % 6], 56, '#1b1e3a')}</div>`).join('');
+const weights = ['light', 'regular', 'bold', 'fill', 'duotone'];
+const tiles = names.map((n, i) => `<div class="t">${ico(n, weights[i % weights.length], 56, '#1b1e3a')}</div>`).join('');
 const og = `<!doctype html><html><head><style>
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@500&display=swap');
 body{margin:0;width:1200px;height:630px;background:#f4f5f8;font-family:Figtree,sans-serif;color:#1b1e3a;display:grid;grid-template-columns:560px 1fr;overflow:hidden}
@@ -42,8 +42,8 @@ p{font-size:30px;line-height:1.35;color:#5d6280;margin:18px 0 0}.n{margin-top:40
 .g{display:grid;grid-template-columns:repeat(4,128px);gap:16px;padding:44px 0 0 24px;transform:rotate(-6deg);transform-origin:top left;margin-top:30px}
 .t{width:128px;height:128px;background:#fff;border:2px solid #dfe2ec;border-radius:24px;display:grid;place-items:center}
 </style></head><body><div class="l"><div class="w">${wordmark}</div><div class="e">Open source · by Design Monks</div>
-<p>Free icons in six weights for React, Vue, Flutter, iOS, Android and the web.</p>
-<div class="n"><span>${OG_COUNT}</span> icons · 6 weights</div></div><div class="g">${tiles}</div></body></html>`;
+<p>Free icons in five weights for React, Vue, Flutter, iOS, Android and the web.</p>
+<div class="n"><span>${OG_COUNT}</span> icons · 5 weights</div></div><div class="g">${tiles}</div></body></html>`;
 
 (async () => {
   const b = await chromium.launch();
@@ -55,7 +55,7 @@ p{font-size:30px;line-height:1.35;color:#5d6280;margin:18px 0 0}.n{margin-top:40
     await q.setContent(`<style>html,body{margin:0;background:transparent}svg{display:block;width:${size}px;height:${size}px}</style>${mark(rx)}`);
     await q.screenshot({ path: path.join(root, file), omitBackground: true });
   }
-  // Per-page cards. Icon pages get a small square card with the icon in the regular weight.
+  // Per-page cards. Icon pages get a small square card with the icon in the bold weight.
   const cards = [...JSON.parse(fs.readFileSync(path.join(root, 'build/og.json'), 'utf8')),
     { name: 'showcase', title: 'Icon Monks in use', sub: 'A dashboard, two mobile apps and the parts every product needs', icons: ['squares-four', 'wallet', 'chat-circle', 'bell'], kind: 'wide' }];
   const wide = await b.newPage({ viewport: { width: 1200, height: 630 } });
@@ -67,7 +67,7 @@ p{font-size:30px;line-height:1.35;color:#5d6280;margin:18px 0 0}.n{margin-top:40
     const icons = c.icons.filter((n) => by[n]);
     if (c.kind === 'square') {
       await square.setContent(`<style>body{margin:0;width:400px;height:400px;background:#f4f5f8;display:grid;place-items:center}
-.t{width:300px;height:300px;background:#fff;border:3px solid #dfe2ec;border-radius:56px;display:grid;place-items:center}</style><div class="t">${ico(icons[0], 'regular', 200, '#1b1e3a')}</div>`);
+.t{width:300px;height:300px;background:#fff;border:3px solid #dfe2ec;border-radius:56px;display:grid;place-items:center}</style><div class="t">${ico(icons[0], 'bold', 200, '#1b1e3a')}</div>`);
       await square.screenshot({ path: file });
       continue;
     }

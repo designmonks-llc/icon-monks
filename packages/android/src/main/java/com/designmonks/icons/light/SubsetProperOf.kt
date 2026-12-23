@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.SubsetProperOf: ImageVector
-    get() = cache ?: iconMonksVector("SubsetProperOfLight", "M200.24 60.24A6 6 0 0 0 196 50H128Q95.69 50 72.85 72.85Q50 95.69 50 128Q50 160.31 72.85 183.15Q95.69 206 128 206H196A6 6 0 0 0 198.3 194.46A6 6 0 0 0 196 194H128Q100.66 194 81.33 174.67Q62 155.34 62 128Q62 100.66 81.33 81.33Q100.66 62 128 62H196A6 6 0 0 0 200.24 60.24Z").also { cache = it }
+    get() = cache ?: iconMonksVector("SubsetProperOfLight", "M198.83 58.83A4 4 0 0 0 196 52H128Q96.52 52 74.26 74.26Q52 96.52 52 128Q52 159.48 74.26 181.74Q96.52 204 128 204H196A4 4 0 0 0 197.53 196.3A4 4 0 0 0 196 196H128Q99.83 196 79.92 176.08Q60 156.17 60 128Q60 99.83 79.92 79.92Q99.83 60 128 60H196A4 4 0 0 0 198.83 58.83Z").also { cache = it }

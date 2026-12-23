@@ -1,6 +1,6 @@
 ---
-title: "Cloud Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free cloud icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Cloud Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free cloud icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/cloud/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/cloud/
 
 # Cloud icon
 
-The cloud icon is a free weather icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The cloud icon is a free weather icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/cloud.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=cloud) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/cloud-thin.svg)
 
 Light
 
@@ -177,10 +173,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the cloud icon?
 
-Yes. The cloud icon has ten or more variants, including cloud arrow down, cloud arrow up, cloud arrows clockwise and cloud bitcoin. Each one keeps the same base shape and comes in all six weights.
+Yes. The cloud icon has ten or more variants, including cloud arrow down, cloud arrow up, cloud arrows clockwise and cloud bitcoin. Each one keeps the same base shape and comes in all five weights.
 
 ### Is there a Unicode symbol for the cloud icon?
 
 Yes. The closest Unicode character is ☁ (U+2601), written &#x2601; in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

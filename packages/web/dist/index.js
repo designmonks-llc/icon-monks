@@ -1,5 +1,5 @@
 
-const CDN = 'https://cdn.jsdelivr.net/npm/@icon-monks/web@0.4.3/dist/icons/';
+const CDN = 'https://cdn.jsdelivr.net/npm/@icon-monks/web@0.5.0/dist/icons/';
 let BASES = [];
 const cache = new Map();
 
@@ -26,7 +26,7 @@ function lookup(name, weight) {
 BASES = [new URL('./icons/', import.meta.url).href, CDN];
 
 const ATTRS = ['name', 'weight', 'size', 'color', 'mirrored', 'label'];
-const WEIGHTS = ["thin", "light", "regular", "bold", "fill", "duotone"];
+const WEIGHTS = ["light", "regular", "bold", "fill", "duotone"];
 
 function draw(el, d, weight) {
   const size = el.getAttribute('size') || '1em';

@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.MinusCircle: ImageVector
-    get() = cache ?: iconMonksVector("MinusCircleLight", "M55.88 200.12A102 102 0 1 0 26 128A102 102 0 0 0 55.88 200.12ZM64.36 64.36A90 90 0 1 1 38 128A90 90 0 0 1 64.36 64.36ZM78.46 125.7A6 6 0 0 0 84 134H172A6 6 0 0 0 174.3 122.46A6 6 0 0 0 172 122H84A6 6 0 0 0 78.46 125.7Z").also { cache = it }
+    get() = cache ?: iconMonksVector("MinusCircleLight", "M57.29 198.71A100 100 0 1 0 28 128A100 100 0 0 0 57.29 198.71ZM62.95 62.95A92 92 0 1 1 36 128A92 92 0 0 1 62.95 62.95ZM80.3 126.47A4 4 0 0 0 84 132H172A4 4 0 0 0 173.53 124.3A4 4 0 0 0 172 124H84A4 4 0 0 0 80.3 126.47Z").also { cache = it }

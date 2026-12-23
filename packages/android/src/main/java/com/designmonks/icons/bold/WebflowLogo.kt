@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.WebflowLogo: ImageVector
-    get() = cache ?: iconMonksVector("WebflowLogoBold", "M36.46 60.86A12 12 0 0 0 20.97 76.73L68.97 188.73A12 12 0 0 0 90.73 189.37L128 114.83L165.27 189.37A12 12 0 0 0 187.03 188.73L235.03 76.73A12 12 0 0 0 215.62 63.41A12 12 0 0 0 212.97 67.27L175.16 155.49L138.73 82.63A12 12 0 0 0 117.27 82.63L80.84 155.49L43.03 67.27A12 12 0 0 0 36.46 60.86Z").also { cache = it }
+    get() = cache ?: iconMonksVector("WebflowLogoBold", "M34.97 64.57A8 8 0 0 0 24.65 75.15L72.65 187.15A8 8 0 0 0 87.16 187.58L128 105.89L168.84 187.58A8 8 0 0 0 183.35 187.15L231.35 75.15A8 8 0 0 0 218.41 66.27A8 8 0 0 0 216.65 68.85L175.44 164.99L135.16 84.42A8 8 0 0 0 120.84 84.42L80.56 164.99L39.35 68.85A8 8 0 0 0 34.97 64.57Z").also { cache = it }

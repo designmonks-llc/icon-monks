@@ -1,6 +1,6 @@
 ---
 title: "Social Media Icons: 49 Free SVG Brand Icons | Icon Monks"
-description: "49 free social media icons in six weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter."
+description: "49 free social media icons in five weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter."
 url: https://www.iconmonks.co/topics/social-media-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/social-media-icons/
 
 # Social Media icons
 
-Icon Monks has 49 free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in six weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.
+Icon Monks has 49 free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=social%20media) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -133,11 +133,11 @@ Related topics include [share icons](https://www.iconmonks.co/topics/share-icons
 
 | Icons in this set | 49 social media icons, from 6,054 in Icon Monks                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages                 |
 | License           | MIT: free for personal and commercial use, no attribution needed; brand logos stay trademarks of their owners |
 | Install (React)   | npm i @icon-monks/react, then import { FacebookLogo } from '@icon-monks/react'                                |
-| Version           | 0.4.3, released 2026-11-03                                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                                    |
 
 ## Related topics
 
@@ -166,7 +166,7 @@ This page lists 49 social and messaging icons, including Facebook, Instagram, Li
 
 ### Are LinkedIn, YouTube and WhatsApp icons available?
 
-Yes. linkedin-logo, youtube-logo and whatsapp-logo are on this page, each in six weights, next to Facebook, Instagram, TikTok and the other social and messaging marks.
+Yes. linkedin-logo, youtube-logo and whatsapp-logo are on this page, each in five weights, next to Facebook, Instagram, TikTok and the other social and messaging marks.
 
 ### Can I use brand logo icons on my website, and what about trademarks?
 
@@ -182,10 +182,10 @@ Yes. All 49 social media icons are free for personal and commercial use under th
 
 ### Can I download the social media icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use social media icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example FacebookLogo from @icon-monks/react or IconMonks.facebookLogo in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,6 +1,6 @@
 ---
 title: "Vue Icons: 70,000+ Free Vue 3 Icon Components | Icon Monks"
-description: "70,000+ free Vue 3 icon components in six weights, with size, color and weight props and app-wide defaults through provide/inject. Tree-shakeable and MIT licensed."
+description: "70,000+ free Vue 3 icon components in five weights, with size, color and weight props and app-wide defaults through provide/inject. Tree-shakeable and MIT licensed."
 url: https://www.iconmonks.co/vue-icons/
 ---
 
@@ -9,15 +9,15 @@ url: https://www.iconmonks.co/vue-icons/
 
 # Vue icons
 
-70,000+ free icon components for Vue 3 and Nuxt, each in six weights, tree-shakeable and fully typed.
+70,000+ free icon components for Vue 3 and Nuxt, each in five weights, tree-shakeable and fully typed.
 
 | Package | @icon-monks/vue                                                  |
 | ------- | ---------------------------------------------------------------- |
 | Install | npm i @icon-monks/vue                                            |
 | Icons   | 6,054 icons in 31 categories                                     |
-| Weights | Thin, light, regular, bold, fill and duotone                     |
+| Weights | Light, regular, bold, fill and duotone                           |
 | License | MIT: free for personal and commercial use, no attribution needed |
-| Version | 0.4.3, released 2026-11-03                                       |
+| Version | 0.5.0, released 2026-12-23                                       |
 
 ## Install
 
@@ -55,7 +55,7 @@ provide(IconContextKey, { size: 24, weight: 'bold' });
 | -------- | ---------------------------------------- |
 | size     | Number or CSS length, default 1em        |
 | color    | Any CSS color, default currentColor      |
-| weight   | thin light regular bold fill duotone     |
+| weight   | light regular bold fill duotone          |
 | mirrored | Flips the icon for right-to-left layouts |
 
 Other attributes, such as `class` and `aria-label`, fall through to the `<svg>`.
@@ -76,7 +76,7 @@ export default defineNuxtPlugin((app) => {
 
 ## Bundle size
 
-The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all six weights inside. The package is marked `sideEffects: false`, so Vite and webpack drop every icon you don't import.
+The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside. The package is marked `sideEffects: false`, so Vite and webpack drop every icon you don't import.
 
 ## Popular icons
 
@@ -123,7 +123,7 @@ Install @icon-monks/vue and change imports one component at a time; both librari
 
 | Library                                                              | Icons | Styles                                                                   | License |
 | -------------------------------------------------------------------- | ----- | ------------------------------------------------------------------------ | ------- |
-| Icon Monks                                                           | 6,054 | Six weights: thin, light, regular, bold, fill and duotone                | MIT     |
+| Icon Monks                                                           | 6,054 | Five weights: light, regular, bold, fill and duotone                     | MIT     |
 | [Lucide](https://www.iconmonks.co/compare/lucide-alternative/)       | 2,296 | One outline style with an adjustable stroke width                        | ISC     |
 | [Heroicons](https://www.iconmonks.co/compare/heroicons-alternative/) | 324   | Outline and solid at 24 px, plus solid at 20 px (mini) and 16 px (micro) | MIT     |
 | [Phosphor](https://www.iconmonks.co/compare/phosphor-alternative/)   | 1,512 | Six weights: thin, light, regular, bold, fill and duotone                | MIT     |
@@ -140,4 +140,4 @@ Figures for the other libraries were counted in their npm packages on 3 November
 * [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
 * [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

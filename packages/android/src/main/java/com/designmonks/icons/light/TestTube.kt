@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.TestTube: ImageVector
-    get() = cache ?: iconMonksVector("TestTubeLight", "M77.7 34.46A6 6 0 0 0 80 46H90V180A38 38 0 0 0 154.87 206.87A38 38 0 0 0 166 180V46H176A6 6 0 0 0 178.3 34.46A6 6 0 0 0 176 34H80A6 6 0 0 0 77.7 34.46ZM102 118V46H154V118H102ZM146.38 198.38A26 26 0 0 1 102 180V130H154V180A26 26 0 0 1 146.38 198.38Z").also { cache = it }
+    get() = cache ?: iconMonksVector("TestTubeLight", "M78.47 36.3A4 4 0 0 0 80 44H92V180A36 36 0 0 0 153.46 205.46A36 36 0 0 0 164 180V44H176A4 4 0 0 0 177.53 36.3A4 4 0 0 0 176 36H80A4 4 0 0 0 78.47 36.3ZM100 120V44H156V120H100ZM147.8 199.8A28 28 0 0 1 100 180V128H156V180A28 28 0 0 1 147.8 199.8Z").also { cache = it }

@@ -1,6 +1,6 @@
 ---
-title: "Shield Eye Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free shield eye icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Shield Eye Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free shield eye icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/shield-eye/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/shield-eye/
 
 # Shield Eye icon
 
-The shield eye icon is a free security icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The shield eye icon is a free security icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/shield-eye.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=shield-eye) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/shield-eye-thin.svg)
 
 Light
 
@@ -173,6 +169,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the shield eye and shield icons?
 
-The shield eye icon is a eye variant of the shield icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The shield eye icon is a eye variant of the shield icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.TriangleRightAngle: ImageVector
-    get() = cache ?: iconMonksVector("TriangleRightAngleLight", "M34.46 218.3A6 6 0 0 0 40 222H216A6 6 0 0 0 220.24 211.76L44.24 35.76A6 6 0 0 0 34 40V216A6 6 0 0 0 34.46 218.3ZM93.54 165.7A6 6 0 0 0 88 162H46V54.49L201.51 210H94V168A6 6 0 0 0 93.54 165.7ZM82 210H46V174H82V210Z").also { cache = it }
+    get() = cache ?: iconMonksVector("TriangleRightAngleLight", "M36.3 217.53A4 4 0 0 0 40 220H216A4 4 0 0 0 218.83 213.17L42.83 37.17A4 4 0 0 0 36 40V216A4 4 0 0 0 36.3 217.53ZM91.7 166.47A4 4 0 0 0 88 164H44V49.66L206.34 212H92V168A4 4 0 0 0 91.7 166.47ZM84 212H44V172H84V212Z").also { cache = it }

@@ -1,6 +1,6 @@
 ---
-title: "Arrow Square Down Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free arrow square down icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Arrow Square Down Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free arrow square down icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/arrow-square-down/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/arrow-square-down/
 
 # Arrow Square Down icon
 
-The arrow square down icon is a free arrows icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The arrow square down icon is a free arrows icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/arrow-square-down.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=arrow-square-down) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/arrow-square-down-thin.svg)
 
 Light
 
@@ -166,6 +162,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the arrow square down icon?
 
-Yes. The arrow square down icon has 2 variants, including arrow square down left and arrow square down right. Each one keeps the same base shape and comes in all six weights.
+Yes. The arrow square down icon has 2 variants, including arrow square down left and arrow square down right. Each one keeps the same base shape and comes in all five weights.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

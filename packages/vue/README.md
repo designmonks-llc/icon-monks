@@ -5,7 +5,7 @@
 
 ![Icon Monks](https://www.iconmonks.co/og-image.png)
 
-6,054 Vue 3 icon components in six weights: thin, light, regular, bold, fill and duotone. Typed and tree-shakeable. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
+6,054 Vue 3 icon components in five weights: light, regular, bold, fill and duotone. Typed and tree-shakeable. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
 **[iconmonks.co](https://www.iconmonks.co/)**.
 
 ## Install
@@ -34,7 +34,7 @@ import { House, Heart } from '@icon-monks/vue';
 | --- | --- | --- |
 | `size` | `number \| string` | `1em` |
 | `color` | `string` | `currentColor` |
-| `weight` | `thin` `light` `regular` `bold` `fill` `duotone` | `regular` |
+| `weight` | `light` `regular` `bold` `fill` `duotone` | `regular` |
 | `mirrored` | `boolean`, flips the icon for right-to-left layouts | `false` |
 
 Other attributes fall through to the `<svg>` element.

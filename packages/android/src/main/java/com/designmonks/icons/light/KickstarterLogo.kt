@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.KickstarterLogo: ImageVector
-    get() = cache ?: iconMonksVector("KickstarterLogoLight", "M181.99 39.71A6 6 0 0 0 171.56 35.96L91.56 123.96A6 6 0 0 0 91.56 132.04L171.56 220.04A6 6 0 0 0 181.65 213.97A6 6 0 0 0 180.44 211.96L104.11 128L180.44 44.04A6 6 0 0 0 181.99 39.71ZM84.24 35.76A6 6 0 0 0 74 40V216A6 6 0 0 0 85.54 218.3A6 6 0 0 0 86 216V40A6 6 0 0 0 84.24 35.76Z").also { cache = it }
+    get() = cache ?: iconMonksVector("KickstarterLogoLight", "M180 39.81A4 4 0 0 0 173.04 37.31L93.04 125.31A4 4 0 0 0 93.04 130.69L173.04 218.69A4 4 0 0 0 179.76 214.65A4 4 0 0 0 178.96 213.31L101.41 128L178.96 42.69A4 4 0 0 0 180 39.81ZM82.83 37.17A4 4 0 0 0 76 40V216A4 4 0 0 0 83.7 217.53A4 4 0 0 0 84 216V40A4 4 0 0 0 82.83 37.17Z").also { cache = it }

@@ -1,6 +1,6 @@
 name: icon_monks
-description: Icon Monks for Flutter. 70,000+ open source icons in thin, light, regular, bold and fill weights.
-version: 0.4.3
+description: Icon Monks for Flutter. 70,000+ open source icons in light, regular, bold and fill weights.
+version: 0.5.0
 homepage: https://www.iconmonks.co/
 repository: https://github.com/designmonks-llc/icon-monks
 issue_tracker: https://github.com/designmonks-llc/icon-monks/issues
@@ -21,9 +21,6 @@ dependencies:
 
 flutter:
   fonts:
-    - family: IconMonksThin
-      fonts:
-        - asset: fonts/IconMonks-Thin.otf
     - family: IconMonksLight
       fonts:
         - asset: fonts/IconMonks-Light.otf

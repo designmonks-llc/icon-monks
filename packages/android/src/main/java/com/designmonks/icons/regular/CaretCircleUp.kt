@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.CaretCircleUp: ImageVector
-    get() = cache ?: iconMonksVector("CaretCircleUpRegular", "M54.46 201.54A104 104 0 1 0 24 128A104 104 0 0 0 54.46 201.54ZM65.77 65.77A88 88 0 1 1 40 128A88 88 0 0 1 65.77 65.77ZM168 152A8 8 0 0 0 173.66 138.34L133.66 98.34A8 8 0 0 0 122.34 98.34L82.34 138.34A8 8 0 0 0 91.06 151.39A8 8 0 0 0 93.66 149.66L128 115.31L162.34 149.66A8 8 0 0 0 168 152Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CaretCircleUpRegular", "M55.88 200.12A102 102 0 1 0 26 128A102 102 0 0 0 55.88 200.12ZM64.36 64.36A90 90 0 1 1 38 128A90 90 0 0 1 64.36 64.36ZM168 150A6 6 0 0 0 172.24 139.76L132.24 99.76A6 6 0 0 0 123.76 99.76L83.76 139.76A6 6 0 0 0 90.3 149.54A6 6 0 0 0 92.24 148.24L128 112.49L163.76 148.24A6 6 0 0 0 168 150Z").also { cache = it }

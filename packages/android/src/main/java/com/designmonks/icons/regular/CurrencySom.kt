@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.CurrencySom: ImageVector
-    get() = cache ?: iconMonksVector("CurrencySomRegular", "M187.35 75.97A8 8 0 0 0 194.1 62.82A76 76 0 1 0 194.1 161.18A8 8 0 0 0 184.35 148.88A8 8 0 0 0 181.9 150.82A60 60 0 1 1 181.9 73.18A8 8 0 0 0 187.35 75.97ZM58.34 210.34A8 8 0 0 0 64 224H192A8 8 0 0 0 195.06 208.61A8 8 0 0 0 192 208H64A8 8 0 0 0 58.34 210.34Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CurrencySomRegular", "M187.51 73.98A6 6 0 0 0 192.57 64.12A74 74 0 1 0 192.57 159.88A6 6 0 0 0 185.26 150.66A6 6 0 0 0 183.43 152.12A62 62 0 1 1 183.43 71.88A6 6 0 0 0 187.51 73.98ZM59.76 211.76A6 6 0 0 0 64 222H192A6 6 0 0 0 194.3 210.46A6 6 0 0 0 192 210H64A6 6 0 0 0 59.76 211.76Z").also { cache = it }

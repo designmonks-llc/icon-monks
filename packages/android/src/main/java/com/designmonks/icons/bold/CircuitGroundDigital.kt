@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.CircuitGroundDigital: ImageVector
-    get() = cache ?: iconMonksVector("CircuitGroundDigitalBold", "M50.73 114.45A12 12 0 0 0 48.45 131.27L118.45 223.27A12 12 0 0 0 137.55 223.27L207.55 131.27A12 12 0 0 0 198 112H140V40A12 12 0 0 0 116.91 35.41A12 12 0 0 0 116 40V112H58A12 12 0 0 0 50.73 114.45ZM128 196.18L82.21 136H173.79L128 196.18Z").also { cache = it }
+    get() = cache ?: iconMonksVector("CircuitGroundDigitalBold", "M53.16 117.63A8 8 0 0 0 51.63 128.84L121.63 220.84A8 8 0 0 0 134.37 220.84L204.37 128.84A8 8 0 0 0 198 116H136V40A8 8 0 0 0 120.61 36.94A8 8 0 0 0 120 40V116H58A8 8 0 0 0 53.16 117.63ZM128 202.79L74.14 132H181.86L128 202.79Z").also { cache = it }

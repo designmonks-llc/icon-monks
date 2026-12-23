@@ -1,6 +1,6 @@
 ---
-title: "Tree Palm Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free tree palm icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Tree Palm Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free tree palm icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/tree-palm/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/tree-palm/
 
 # Tree Palm icon
 
-The tree palm icon is a free nature icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The tree palm icon is a free nature icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/tree-palm.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=tree-palm) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/tree-palm-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the tree palm icon
 
-It is a palm variant of the tree icon, so it keeps the exact outline of the [tree](https://www.iconmonks.co/icon/tree/) icon. Use it to stand for palm tree, tropical and beach. The regular weight is a single path made of 1 shape.
+It is a palm variant of the tree icon, so it keeps the exact outline of the [tree](https://www.iconmonks.co/icon/tree/) icon. Use it to stand for palm tree, tropical and beach. The regular weight is a single path made of 3 shapes.
 
 Also searched for as “palm tree”, “tropical”, “beach” and “coconut”.
 
@@ -172,6 +168,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the tree palm and tree icons?
 
-The tree palm icon is a palm variant of the tree icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The tree palm icon is a palm variant of the tree icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

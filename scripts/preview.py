@@ -5,7 +5,7 @@
   python3 scripts/preview.py out.png --category Weather     # every icon in a category
   python3 scripts/preview.py out.png --all
 
-Each row shows thin, light, regular, bold, fill, duotone at 48px, then regular at 24px and 16px.
+Each row shows light, regular, bold, fill, duotone at 48px, then regular at 24px and 16px.
 A few reference icons (house, gear, envelope) are always included at the top for style matching.
 """
 import json

@@ -1,6 +1,6 @@
 ---
-title: "Shopping Cart Question Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free shopping cart question icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Shopping Cart Question Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free shopping cart question icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/shopping-cart-question/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/shopping-cart-question/
 
 # Shopping Cart Question icon
 
-The shopping cart question icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The shopping cart question icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/shopping-cart-question.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=shopping-cart-question) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/shopping-cart-question-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the shopping cart question icon
 
-It is the shopping cart icon with a question badge, for help or an unknown state, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, help and unknown. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is the shopping cart icon with a question badge, for help or an unknown state, so it keeps the exact outline of the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/) icon. Use it to stand for shopping cart, help and unknown. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “help”, “faq”, “support”, “basket”, “checkout”, “shopping cart” and “unknown”.
 
@@ -172,6 +168,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the shopping cart question and shopping cart icons?
 
-The shopping cart question icon is the shopping cart icon with a question badge, for help or an unknown state. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The shopping cart question icon is the shopping cart icon with a question badge, for help or an unknown state. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

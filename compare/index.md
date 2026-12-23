@@ -13,7 +13,7 @@ How Icon Monks compares with 10 well-known icon libraries and the Flaticon marke
 
 | Library                                                                            | Icons                     | Styles                                                                                               | License                           |
 | ---------------------------------------------------------------------------------- | ------------------------- | ---------------------------------------------------------------------------------------------------- | --------------------------------- |
-| Icon Monks                                                                         | 6,054                     | Six weights for every icon: thin, light, regular, bold, fill and duotone                             | MIT, no attribution needed        |
+| Icon Monks                                                                         | 6,054                     | Five weights for every icon: light, regular, bold, fill and duotone                                  | MIT, no attribution needed        |
 | [Lucide](https://www.iconmonks.co/compare/lucide-alternative/)                     | 2,296                     | One outline style with an adjustable stroke width                                                    | ISC                               |
 | [Heroicons](https://www.iconmonks.co/compare/heroicons-alternative/)               | 324                       | Outline and solid at 24 px, plus solid at 20 px (mini) and 16 px (micro)                             | MIT                               |
 | [Phosphor](https://www.iconmonks.co/compare/phosphor-alternative/)                 | 1,512                     | Six weights: thin, light, regular, bold, fill and duotone                                            | MIT                               |
@@ -30,4 +30,4 @@ Still deciding? Read [how to choose an open source icon library](https://www.ico
 
 All names are trademarks of their owners. Icon Monks is not affiliated with these libraries and uses none of their artwork.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

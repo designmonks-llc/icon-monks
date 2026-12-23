@@ -1,6 +1,6 @@
 ---
 title: "273 Free Media Icons: SVG, React, Flutter & More | Icon Monks"
-description: "Browse 273 free media icons in six weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "Browse 273 free media icons in five weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/categories/media/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/categories/media/
 
 # Media icons
 
-273 free media icons for audio, video, playback and streaming controls. Every icon comes in thin, light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.
+273 free media icons for audio, video, playback and streaming controls. Every icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.
 
 [Open in the icon browser](https://www.iconmonks.co/?category=Media) Switch weights, change color and download in bulk-friendly formats.
 
@@ -335,4 +335,4 @@ Install the package for your platform and import an icon by name, for example Di
 
 Yes. Every icon is in the svg folder of the GitHub repository, and the @icon-monks/core npm package includes all of them plus one SVG sprite per weight.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

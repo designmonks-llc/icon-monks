@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.Backslash: ImageVector
-    get() = cache ?: iconMonksVector("BackslashRegular", "M82.26 32.33A8 8 0 0 0 72.98 43.83L168.98 219.83A8 8 0 0 0 183.95 215.15A8 8 0 0 0 183.02 212.17L87.02 36.17A8 8 0 0 0 82.26 32.33Z").also { cache = it }
+    get() = cache ?: iconMonksVector("BackslashRegular", "M81.69 34.24A6 6 0 0 0 74.73 42.87L170.73 218.87A6 6 0 0 0 181.97 215.36A6 6 0 0 0 181.27 213.13L85.27 37.13A6 6 0 0 0 81.69 34.24Z").also { cache = it }

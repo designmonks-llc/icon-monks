@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.LineEndDiamond: ImageVector
-    get() = cache ?: iconMonksVector("LineEndDiamondRegular", "M172 68A8 8 0 0 0 166.34 70.34L116.69 120H32A8 8 0 0 0 28.94 135.39A8 8 0 0 0 32 136H116.69L166.34 185.66A8 8 0 0 0 177.66 185.66L229.66 133.66A8 8 0 0 0 229.66 122.34L177.66 70.34A8 8 0 0 0 172 68ZM131.31 128L172 87.31L212.69 128L172 168.69L131.31 128Z").also { cache = it }
+    get() = cache ?: iconMonksVector("LineEndDiamondRegular", "M172 70A6 6 0 0 0 167.76 71.76L117.51 122H32A6 6 0 0 0 29.7 133.54A6 6 0 0 0 32 134H117.51L167.76 184.24A6 6 0 0 0 176.24 184.24L228.24 132.24A6 6 0 0 0 228.24 123.76L176.24 71.76A6 6 0 0 0 172 70ZM128.49 128L172 84.49L215.51 128L172 171.51L128.49 128Z").also { cache = it }

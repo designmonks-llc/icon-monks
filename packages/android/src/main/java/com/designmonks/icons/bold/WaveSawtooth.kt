@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.WaveSawtooth: ImageVector
-    get() = cache ?: iconMonksVector("WaveSawtoothBold", "M20.23 178.35A12 12 0 0 0 41.98 182.66L84 119.63V176A12 12 0 0 0 105.98 182.66L148 119.63V176A12 12 0 0 0 169.98 182.66L233.98 86.66A12 12 0 0 0 217.32 70.03A12 12 0 0 0 214.02 73.34L172 136.37V80A12 12 0 0 0 150.02 73.34L108 136.37V80A12 12 0 0 0 86.02 73.34L22.02 169.34A12 12 0 0 0 20.23 178.35Z").also { cache = it }
+    get() = cache ?: iconMonksVector("WaveSawtoothBold", "M24.16 177.57A8 8 0 0 0 38.66 180.44L88 106.42V176A8 8 0 0 0 102.66 180.44L152 106.42V176A8 8 0 0 0 166.66 180.44L230.66 84.44A8 8 0 0 0 219.55 73.35A8 8 0 0 0 217.34 75.56L168 149.58V80A8 8 0 0 0 153.34 75.56L104 149.58V80A8 8 0 0 0 89.34 75.56L25.34 171.56A8 8 0 0 0 24.16 177.57Z").also { cache = it }

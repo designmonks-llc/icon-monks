@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Regular.FlaticonLogo: ImageVector
-    get() = cache ?: iconMonksVector("FlaticonLogoRegular", "M72.61 219.06A8 8 0 0 0 88 216V144H152A8 8 0 0 0 155.06 128.61A8 8 0 0 0 152 128H88V96A40 40 0 0 1 128 56H176A8 8 0 0 0 179.06 40.61A8 8 0 0 0 176 40H128A56 56 0 0 0 72 96V216A8 8 0 0 0 72.61 219.06Z").also { cache = it }
+    get() = cache ?: iconMonksVector("FlaticonLogoRegular", "M74.46 218.3A6 6 0 0 0 86 216V142H152A6 6 0 0 0 154.3 130.46A6 6 0 0 0 152 130H86V96A42 42 0 0 1 128 54H176A6 6 0 0 0 178.3 42.46A6 6 0 0 0 176 42H128A54 54 0 0 0 74 96V216A6 6 0 0 0 74.46 218.3Z").also { cache = it }

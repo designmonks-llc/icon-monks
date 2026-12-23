@@ -27,7 +27,11 @@ ICONS = DATA['icons']
 WEIGHTS = DATA['weights']
 SOLID_WEIGHTS = [w for w in WEIGHTS if w != 'duotone']
 VERSION = json.load(open(os.path.join(ROOT, 'package.json')))['version']
-CHANGELOG = ('## 0.4.3\n\n- React components now work in Next.js Server Components. `@icon-monks/core` ships an MCP server (`npx -y -p @icon-monks/core icon-monks-mcp`) so AI assistants can search icons and get SVG or code for every platform.\n\n'
+CHANGELOG = ('## 0.5.0\n\n- **Breaking: five weights instead of six, with new names.** The old bold (24-unit stroke) is gone, and the rest '
+             'move up one name: thin is now `light`, light is now `regular`, regular is now `bold`. Fill and duotone are '
+             'unchanged. To keep the same look, change these in order: `regular` (or no weight) to `bold`, `light` to '
+             '`regular`, then `thin` to `light`. The nearest match for the old `bold` is the new `bold`.\n\n'
+             '## 0.4.3\n\n- React components now work in Next.js Server Components. `@icon-monks/core` ships an MCP server (`npx -y -p @icon-monks/core icon-monks-mcp`) so AI assistants can search icons and get SVG or code for every platform.\n\n'
              '## 0.4.2\n\n- SwiftUI: new `IconMonkImage` view that scales with Dynamic Type. Icon sizes, centring and corner radii made consistent across the set.\n\n'
              '## 0.4.1\n\n- Fuller READMEs for every package. The Flutter package documents every icon, ships an example and scores 160/160 on pub.dev. Releases publish only from tags on main.\n\n'
              '## 0.4.0\n\n- Adds 1,322 icons (6,054 total) across 31 categories, including a new Brands category with 652 logos. '
@@ -178,7 +182,7 @@ const CODE = {
 
 const WEIGHT = { type: 'string', enum: weights, description: 'Visual weight. Default regular.' };
 const TOOLS = [
-  { name: 'search_icons', description: 'Search the Icon Monks library (free, MIT, six weights) by name, concept or tag. Returns icon names with category and tags.',
+  { name: 'search_icons', description: 'Search the Icon Monks library (free, MIT, five weights) by name, concept or tag. Returns icon names with category and tags.',
     inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'What the icon should show, e.g. "settings", "upload file", "credit card".' },
       category: { type: 'string', description: 'Optional category filter, e.g. Interface, Commerce, Arrows. See list_categories.' },
       limit: { type: 'integer', minimum: 1, maximum: 100, description: 'Maximum results. Default 20.' } }, required: ['query'] } },
@@ -229,7 +233,7 @@ createInterface({ input: process.stdin }).on('line', (line) => {
   const { id, method, params = {} } = m;
   if (id === undefined || id === null) return; // notifications need no reply
   if (method === 'initialize') return send({ id, result: { protocolVersion: params.protocolVersion || '2025-06-18', capabilities: { tools: {} },
-    serverInfo: { name: 'icon-monks', version }, instructions: `Icon Monks: ${icons.length} free MIT icons in six weights. Search first, then get SVG or code by name.` } });
+    serverInfo: { name: 'icon-monks', version }, instructions: `Icon Monks: ${icons.length} free MIT icons in five weights. Search first, then get SVG or code by name.` } });
   if (method === 'ping') return send({ id, result: {} });
   if (method === 'tools/list') return send({ id, result: { tools: TOOLS } });
   if (method === 'tools/call') {
@@ -290,7 +294,7 @@ export declare function toSvg(name: IconName, options?: ToSvgOptions): string;
     })
     write(os.path.join(path, 'README.md'), readme_head(
         '@icon-monks/core', npm_badge('@icon-monks/core'),
-        f'Framework-free Icon Monks: {len(ICONS):,} icons in {len(WEIGHTS)} weights (thin, light, regular, bold, fill, '
+        f'Framework-free Icon Monks: {len(ICONS):,} icons in {len(WEIGHTS)} weights (light, regular, bold, fill, '
         'duotone) as SVG files, SVG sprites and path data, for any framework or build tool.') + f"""
 ## Install
 
@@ -369,7 +373,7 @@ export function createIcon(displayName, paths) {
 
 REACT_DTS = """import type { ForwardRefExoticComponent, RefAttributes, SVGProps, Context } from 'react';
 
-export type IconWeight = 'thin' | 'light' | 'regular' | 'bold' | 'fill' | 'duotone';
+export type IconWeight = 'light' | 'regular' | 'bold' | 'fill' | 'duotone';
 export interface IconProps extends Omit<SVGProps<SVGSVGElement>, 'ref'> {
   /** Width and height. Default `1em`. */
   size?: number | string;
@@ -405,7 +409,7 @@ def react():
         dts.append(f"export declare const {n}: Icon;\nexport declare const {n}Icon: Icon;")
     write(os.path.join(path, 'dist', 'index.js'), '\n'.join(index) + '\n')
     write(os.path.join(path, 'dist', 'index.d.ts'), '\n'.join(dts) + '\n')
-    npm_package(path, '@icon-monks/react', 'Icon Monks for React: tree-shakeable components in six weights.', {
+    npm_package(path, '@icon-monks/react', 'Icon Monks for React: tree-shakeable components in five weights.', {
         'type': 'module', 'main': './dist/index.js', 'types': './dist/index.d.ts', 'sideEffects': False,
         'exports': {'.': {'types': './dist/index.d.ts', 'default': './dist/index.js'},
                     './icons/*': {'types': './dist/icons/*.d.ts', 'default': './dist/icons/*.js'}},
@@ -413,7 +417,7 @@ def react():
     })
     write(os.path.join(path, 'README.md'), readme_head(
         '@icon-monks/react', npm_badge('@icon-monks/react'),
-        f'{len(ICONS):,} React icon components in six weights: thin, light, regular, bold, fill and duotone. Typed, '
+        f'{len(ICONS):,} React icon components in five weights: light, regular, bold, fill and duotone. Typed, '
         'tree-shakeable, and server-rendering friendly.') + """
 ## Install
 
@@ -437,7 +441,7 @@ import { House, Heart } from '@icon-monks/react';
 | --- | --- | --- |
 | `size` | `number \\| string` | `1em` |
 | `color` | `string` | `currentColor` |
-| `weight` | `thin` `light` `regular` `bold` `fill` `duotone` | `regular` |
+| `weight` | `light` `regular` `bold` `fill` `duotone` | `regular` |
 | `mirrored` | `boolean`, flips the icon for right-to-left layouts | `false` |
 
 Any other prop goes to the `<svg>` element, and refs are forwarded.
@@ -498,7 +502,7 @@ def vue():
     path = fresh('vue')
     write(os.path.join(path, 'dist', 'lib.js'), VUE_LIB)
     write(os.path.join(path, 'dist', 'lib.d.ts'), """import type { DefineComponent, InjectionKey } from 'vue';
-export type IconWeight = 'thin' | 'light' | 'regular' | 'bold' | 'fill' | 'duotone';
+export type IconWeight = 'light' | 'regular' | 'bold' | 'fill' | 'duotone';
 export interface IconProps { size?: number | string; color?: string; weight?: IconWeight; mirrored?: boolean; }
 export type Icon = DefineComponent<IconProps>;
 export declare const IconContextKey: InjectionKey<IconProps>;
@@ -515,14 +519,14 @@ export declare function createIcon(name: string, paths: Record<string, string | 
         dts.append(f"export declare const {n}: Icon;\nexport declare const {n}Icon: Icon;")
     write(os.path.join(path, 'dist', 'index.js'), '\n'.join(index) + '\n')
     write(os.path.join(path, 'dist', 'index.d.ts'), '\n'.join(dts) + '\n')
-    npm_package(path, '@icon-monks/vue', 'Icon Monks for Vue 3: tree-shakeable components in six weights.', {
+    npm_package(path, '@icon-monks/vue', 'Icon Monks for Vue 3: tree-shakeable components in five weights.', {
         'type': 'module', 'main': './dist/index.js', 'types': './dist/index.d.ts', 'sideEffects': False,
         'exports': {'.': {'types': './dist/index.d.ts', 'default': './dist/index.js'}, './icons/*': './dist/icons/*.js'},
         'files': ['dist'], 'peerDependencies': {'vue': '>=3.2'},
     })
     write(os.path.join(path, 'README.md'), readme_head(
         '@icon-monks/vue', npm_badge('@icon-monks/vue'),
-        f'{len(ICONS):,} Vue 3 icon components in six weights: thin, light, regular, bold, fill and duotone. Typed and '
+        f'{len(ICONS):,} Vue 3 icon components in five weights: light, regular, bold, fill and duotone. Typed and '
         'tree-shakeable.') + """
 ## Install
 
@@ -550,7 +554,7 @@ import { House, Heart } from '@icon-monks/vue';
 | --- | --- | --- |
 | `size` | `number \\| string` | `1em` |
 | `color` | `string` | `currentColor` |
-| `weight` | `thin` `light` `regular` `bold` `fill` `duotone` | `regular` |
+| `weight` | `light` `regular` `bold` `fill` `duotone` | `regular` |
 | `mirrored` | `boolean`, flips the icon for right-to-left layouts | `false` |
 
 Other attributes fall through to the `<svg>` element.
@@ -697,7 +701,7 @@ export declare function setIconBase(url: string | URL): void;
     })
     write(os.path.join(path, 'README.md'), readme_head(
         '@icon-monks/web', npm_badge('@icon-monks/web'),
-        f'A dependency-free `<icon-monks>` custom element with {len(ICONS):,} icons in six weights. Works in plain '
+        f'A dependency-free `<icon-monks>` custom element with {len(ICONS):,} icons in five weights. Works in plain '
         'HTML, Angular, Svelte, Astro, WordPress or anything else that renders HTML.') + f"""
 ## Install
 
@@ -729,7 +733,7 @@ import '@icon-monks/web';
 | Attribute | Value | Default |
 | --- | --- | --- |
 | `name` | Icon name in kebab-case, as on the website | |
-| `weight` | `thin` `light` `regular` `bold` `fill` `duotone` | `regular` |
+| `weight` | `light` `regular` `bold` `fill` `duotone` | `regular` |
 | `size` | Any CSS length | `1em` |
 | `color` | Any CSS color | `currentColor` |
 | `mirrored` | Present to flip the icon for right-to-left layouts | |
@@ -750,7 +754,7 @@ jsDelivr copy of this version as the fallback.
 
 
 # ---------------------------------------------------------------------------- fonts
-FAMILY = {'thin': 'Thin', 'light': 'Light', 'regular': 'Regular', 'bold': 'Bold', 'fill': 'Fill'}
+FAMILY = {'light': 'Light', 'regular': 'Regular', 'bold': 'Bold', 'fill': 'Fill'}
 ASC = 224  # 256-unit em, baseline 32 units above the bottom so icons sit like text
 
 
@@ -827,7 +831,7 @@ def font(cps):
     })
     write(os.path.join(path, 'README.md'), readme_head(
         '@icon-monks/font', npm_badge('@icon-monks/font'),
-        f'Icon Monks as a web font: {len(ICONS):,} icons in five weights (thin, light, regular, bold, fill) as OTF and '
+        f'Icon Monks as a web font: {len(ICONS):,} icons in four weights (light, regular, bold, fill) as OTF and '
         'WOFF2, with ready-made CSS classes.') + f"""
 ## Install
 
@@ -844,7 +848,7 @@ single weight).
 
 ```html
 <i class="im im-house"></i>          <!-- regular -->
-<i class="im-bold im-house"></i>     <!-- im-thin, im-light, im-bold, im-fill -->
+<i class="im-bold im-house"></i>     <!-- im-light, im-bold, im-fill -->
 ```
 
 Icons size and color with the surrounding text, so `font-size` and `color` style them like any text.
@@ -869,7 +873,7 @@ def flutter(cps):
     font_yaml = '\n'.join(f"    - family: IconMonks{FAMILY[w]}\n      fonts:\n        - asset: fonts/IconMonks-{FAMILY[w]}.otf"
                           for w in SOLID_WEIGHTS)
     write(os.path.join(path, 'pubspec.yaml'), f"""name: icon_monks
-description: Icon Monks for Flutter. 70,000+ open source icons in thin, light, regular, bold and fill weights.
+description: Icon Monks for Flutter. 70,000+ open source icons in light, regular, bold and fill weights.
 version: {VERSION}
 homepage: https://www.iconmonks.co/
 repository: https://github.com/designmonks-llc/icon-monks
@@ -916,7 +920,7 @@ class {cls} {{
     write(os.path.join(path, 'lib', 'icon_monks.dart'), f"""// GENERATED by scripts/packages.py. Do not edit.
 
 /// Icon Monks for Flutter: {len(ICONS):,} open source icons as [IconData], in
-/// thin, light, regular, bold and fill weights.
+/// light, regular, bold and fill weights.
 ///
 /// Each icon's doc names it in kebab-case (`magnifying-glass`), the name it
 /// has on https://www.iconmonks.co/, where you can search and preview it.
@@ -945,7 +949,7 @@ class IconMonks {{
 
 ![Icon Monks](https://www.iconmonks.co/og-image.png)
 
-%s open source icons for Flutter in five weights: thin, light, regular, bold and fill. Every icon is drawn on
+%s open source icons for Flutter in four weights: light, regular, bold and fill. Every icon is drawn on
 the same 256-unit grid, so they line up with each other and with your text. A product of
 [Design Monks](https://www.designmonks.co).
 
@@ -988,7 +992,6 @@ IconTheme(
 | Weight | Access | Notes |
 | --- | --- | --- |
 | Regular | `IconMonks.house` or `IconMonks.regular.house` | The shorthand works in `const` widgets |
-| Thin | `IconMonks.thin.house` | |
 | Light | `IconMonks.light.house` | |
 | Bold | `IconMonks.bold.house` | |
 | Fill | `IconMonks.fill.house` | Solid shapes |
@@ -1047,13 +1050,6 @@ class IconMonksExample extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final weights = <String, List<IconData>>{
-      'thin': [
-        IconMonks.thin.house,
-        IconMonks.thin.heart,
-        IconMonks.thin.star,
-        IconMonks.thin.gear,
-        IconMonks.thin.bell,
-      ],
       'light': [
         IconMonks.light.house,
         IconMonks.light.heart,
@@ -1235,7 +1231,7 @@ afterEvaluate {{
     write(os.path.join(path, 'README.md'), readme_head(
         'Icon Monks for Android',
         '[![JitPack](https://jitpack.io/v/designmonks-llc/icon-monks.svg)](https://jitpack.io/#designmonks-llc/icon-monks)',
-        f'{len(ICONS):,} icons for Android in six weights, as Jetpack Compose `ImageVector`s and classic XML '
+        f'{len(ICONS):,} icons for Android in five weights, as Jetpack Compose `ImageVector`s and classic XML '
         '`VectorDrawable`s, both in one library.') + f"""
 ## Install
 
@@ -1264,7 +1260,7 @@ Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)
 Icon(IconMonks.Duotone.Star, contentDescription = null)
 ```
 
-Weights: `Thin`, `Light`, `Regular`, `Bold`, `Fill` and `Duotone`.
+Weights: `Light`, `Regular`, `Bold`, `Fill` and `Duotone`.
 
 ## Views and XML
 
@@ -1315,7 +1311,7 @@ import AppKit
 #endif
 
 public enum IconMonkWeight: String, CaseIterable, Sendable {{
-    case thin, light, regular, bold, fill, duotone
+    case light, regular, bold, fill, duotone
 }}
 
 public enum IconMonk: String, CaseIterable, Sendable {{
@@ -1388,7 +1384,7 @@ let package = Package(
         'Icon Monks for iOS, macOS, tvOS and watchOS',
         '[![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-orange)]'
         f'({REPO})\n[![release](https://img.shields.io/github/v/release/designmonks-llc/icon-monks)]({REPO}/releases)',
-        f'{len(ICONS):,} icons for SwiftUI and UIKit in six weights, including duotone, as a Swift package. Vector assets '
+        f'{len(ICONS):,} icons for SwiftUI and UIKit in five weights, including duotone, as a Swift package. Vector assets '
         'that stay sharp at any size and take the tint color, just like SF Symbols.') + """
 ## Install
 
@@ -1435,7 +1431,7 @@ let tabIcon = IconMonk.gear.uiImage(.bold)    // UIKit
 let menuIcon = IconMonk.gear.nsImage(.light)  // AppKit
 ```
 
-Weights: `.thin`, `.light`, `.regular`, `.bold`, `.fill` and `.duotone`. Names on the website are kebab-case; in Swift
+Weights: `.light`, `.regular`, `.bold`, `.fill` and `.duotone`. Names on the website are kebab-case; in Swift
 they are camelCase, so `arrow-right` is `IconMonk.arrowRight`. `IconMonk.allCases` lists every icon.
 """ % VERSION + README_FOOT)
 

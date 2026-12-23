@@ -15,16 +15,16 @@ One dependency-free `<icon-monks>` element gives any page access to all 70,000+ 
 | ------- | ---------------------------------------------------------------- |
 | Install | npm i @icon-monks/web                                            |
 | Icons   | 6,054 icons in 31 categories                                     |
-| Weights | Thin, light, regular, bold, fill and duotone                     |
+| Weights | Light, regular, bold, fill and duotone                           |
 | License | MIT: free for personal and commercial use, no attribution needed |
-| Version | 0.4.3, released 2026-11-03                                       |
+| Version | 0.5.0, released 2026-12-23                                       |
 
 ## Install
 
 From a CDN, with no build step:
 
 ```
-<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@0.4.3"></script>
+<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@0.5.0"></script>
 ```
 
 Or from npm:
@@ -94,4 +94,4 @@ About 3 KB. Each icon is fetched the first time a page uses it, about 1 KB per i
 * [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
 * [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

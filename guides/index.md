@@ -15,7 +15,7 @@ Short, practical answers to the questions designers and developers ask most abou
 
 ## How to use Icon Monks icons in Figma
 
- Open the free Icon Monks Figma library with 6,054 icons as components in six weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.
+ Open the free Icon Monks Figma library with 6,054 icons as components in five weights, or copy any icon as SVG into Figma, Sketch, Illustrator or Framer.
 
 [](https://www.iconmonks.co/guides/change-icon-color-and-size/): 
 
@@ -33,7 +33,7 @@ Short, practical answers to the questions designers and developers ask most abou
 
 ## How to choose an icon weight
 
- Which icon weight to use where: stroke widths, best sizes and typical uses for thin, light, regular, bold, fill and duotone icons, with examples.
+ Which icon weight to use where: stroke widths, best sizes and typical uses for light, regular, bold, fill and duotone icons, with examples.
 
 [](https://www.iconmonks.co/guides/nextjs-icons/): 
 
@@ -65,4 +65,4 @@ Short, practical answers to the questions designers and developers ask most abou
 
  Add the free Icon Monks MCP server to Claude, Cursor or VS Code. Your AI assistant can search 6,054 icons and insert SVG or code for React, Vue and Flutter.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

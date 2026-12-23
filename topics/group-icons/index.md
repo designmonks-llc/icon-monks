@@ -1,6 +1,6 @@
 ---
 title: "12 Free Group Icons: SVG, PNG, React & Flutter | Icon Monks"
-description: "12 free group icons in six weights, including users, category and object group. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "12 free group icons in five weights, including users, category and object group. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/topics/group-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/group-icons/
 
 # Group icons
 
-12 free group icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the people (7) and design (5) sets, starting with users, category and object group.
+12 free group icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the people (7) and design (5) sets, starting with users, category and object group.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=group) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -31,11 +31,11 @@ url: https://www.iconmonks.co/topics/group-icons/
 
 | Icons in this set | 12 group icons, from 6,054 in Icon Monks                                                      |
 | ----------------- | --------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages |
 | License           | MIT: free for personal and commercial use, no attribution needed                              |
 | Install (React)   | npm i @icon-monks/react, then import { Users } from '@icon-monks/react'                       |
-| Version           | 0.4.3, released 2026-11-03                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                    |
 
 ## Related topics
 
@@ -55,10 +55,10 @@ Yes. All 12 group icons are free for personal and commercial use under the MIT l
 
 ### Can I download the group icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use group icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Users from @icon-monks/react or IconMonks.users in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

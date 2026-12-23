@@ -1,6 +1,6 @@
 ---
 title: "Monzo Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Monzo logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+description: "Get the Monzo logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
 url: https://www.iconmonks.co/icon/monzo-logo/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/monzo-logo/
 
 # Monzo logo icon
 
-The Monzo logo icon is a free single-color icon of the Monzo mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Monzo name and logo remain trademarks of their owner.
+The Monzo logo icon is a free single-color icon of the Monzo mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Monzo name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/monzo-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=monzo-logo) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/monzo-logo-thin.svg)
 
 Light
 
@@ -42,11 +38,10 @@ Duotone
 
 ## Download the Monzo logo icon
 
-Download the Monzo logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+Download the Monzo logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
 
-| Thin    | [SVG](https://www.iconmonks.co/svg/thin/monzo-logo-thin.svg)       |
-| ------- | ------------------------------------------------------------------ |
 | Light   | [SVG](https://www.iconmonks.co/svg/light/monzo-logo-light.svg)     |
+| ------- | ------------------------------------------------------------------ |
 | Regular | [SVG](https://www.iconmonks.co/svg/regular/monzo-logo.svg)         |
 | Bold    | [SVG](https://www.iconmonks.co/svg/bold/monzo-logo-bold.svg)       |
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/monzo-logo-fill.svg)       |
@@ -191,10 +186,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Which weight of the monzo logo icon should I use?
 
-Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
 ### Can I use the Monzo logo icon in my app?
 
 Yes. The drawing is MIT licensed, so you can use the Monzo logo icon in personal, client and commercial projects. The Monzo name and logo remain trademarks of their owner.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

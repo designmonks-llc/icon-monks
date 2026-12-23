@@ -1,6 +1,6 @@
 ---
-title: "Watch Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free watch icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Watch Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free watch icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/watch/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/watch/
 
 # Watch icon
 
-The watch icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The watch icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/watch.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=watch) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/watch-thin.svg)
 
 Light
 
@@ -176,10 +172,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Are there variants of the watch icon?
 
-Yes. The watch icon has ten or more variants, including watch arrow down, watch arrow up, watch check and watch code. Each one keeps the same base shape and comes in all six weights.
+Yes. The watch icon has ten or more variants, including watch arrow down, watch arrow up, watch check and watch code. Each one keeps the same base shape and comes in all five weights.
 
 ### Is there a Unicode symbol for the watch icon?
 
 Yes. The closest Unicode character is ⌚ (U+231A), written &#x231A; in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

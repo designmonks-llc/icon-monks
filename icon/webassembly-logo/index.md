@@ -1,6 +1,6 @@
 ---
 title: "WebAssembly Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the WebAssembly logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+description: "Get the WebAssembly logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/webassembly-logo/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/webassembly-logo/
 
 # WebAssembly logo icon
 
-The WebAssembly logo icon is a free single-color icon of the WebAssembly mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the WebAssembly name and logo remain trademarks of their owner.
+The WebAssembly logo icon is a free single-color icon of the WebAssembly mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the WebAssembly name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/webassembly-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=webassembly-logo) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/webassembly-logo-thin.svg)
 
 Light
 
@@ -42,11 +38,10 @@ Duotone
 
 ## Download the WebAssembly logo icon
 
-Download the WebAssembly logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+Download the WebAssembly logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
 
-| Thin    | [SVG](https://www.iconmonks.co/svg/thin/webassembly-logo-thin.svg)       |
-| ------- | ------------------------------------------------------------------------ |
 | Light   | [SVG](https://www.iconmonks.co/svg/light/webassembly-logo-light.svg)     |
+| ------- | ------------------------------------------------------------------------ |
 | Regular | [SVG](https://www.iconmonks.co/svg/regular/webassembly-logo.svg)         |
 | Bold    | [SVG](https://www.iconmonks.co/svg/bold/webassembly-logo-bold.svg)       |
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/webassembly-logo-fill.svg)       |
@@ -54,7 +49,7 @@ Download the WebAssembly logo icon as SVG in thin, light, regular, bold, fill or
 
 ## About the webassembly logo icon
 
-Use it to stand for webassembly, wasm and web. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
+Use it to stand for webassembly, wasm and web. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “WebAssembly logo SVG”, “WebAssembly icon”, “WebAssembly symbol”, “wasm”, “web”, “bytecode” and “wa”.
 
@@ -189,10 +184,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Which weight of the webassembly logo icon should I use?
 
-Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
 ### Can I use the WebAssembly logo icon in my app?
 
 Yes. The drawing is MIT licensed, so you can use the WebAssembly logo icon in personal, client and commercial projects. The WebAssembly name and logo remain trademarks of their owner.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

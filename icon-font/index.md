@@ -1,6 +1,6 @@
 ---
 title: "Icon Font: 70,000+ Free Icons as WOFF2 and CSS | Icon Monks"
-description: "Use 70,000+ free icons as a web font with simple CSS classes. WOFF2 and OTF in thin, light, regular, bold and fill, with stable codepoints. MIT licensed."
+description: "Use 70,000+ free icons as a web font with simple CSS classes. WOFF2 and OTF in light, regular, bold and fill, with stable codepoints. MIT licensed."
 url: https://www.iconmonks.co/icon-font/
 ---
 
@@ -9,20 +9,20 @@ url: https://www.iconmonks.co/icon-font/
 
 # Icon font
 
-All 70,000+ icons as a web font, with one CSS class per icon. Fonts draw in one color, so the font has five of the six weights: thin, light, regular, bold and fill. Use SVG or a component package for duotone.
+All 70,000+ icons as a web font, with one CSS class per icon. Fonts draw in one color, so the font has four of the four weights: light, regular, bold and fill. Use SVG or a component package for duotone.
 
 | Package | @icon-monks/font                                                 |
 | ------- | ---------------------------------------------------------------- |
 | Install | npm i @icon-monks/font                                           |
 | Icons   | 6,054 icons in 31 categories                                     |
-| Weights | Thin, light, regular, bold, fill and duotone                     |
+| Weights | Light, regular, bold, fill and duotone                           |
 | License | MIT: free for personal and commercial use, no attribution needed |
-| Version | 0.4.3, released 2026-11-03                                       |
+| Version | 0.5.0, released 2026-12-23                                       |
 
 ## Link the stylesheet
 
 ```
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@0.4.3/dist/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@0.5.0/dist/index.css">
 ```
 
 Or install it with `npm install @icon-monks/font` and add `import '@icon-monks/font';` to your app.
@@ -31,7 +31,7 @@ Or install it with `npm install @icon-monks/font` and add `import '@icon-monks/f
 
 ```
 <i class="im im-house"></i>        <!-- regular -->
-<i class="im-bold im-house"></i>   <!-- also im-thin, im-light, im-fill -->
+<i class="im-bold im-house"></i>   <!-- also im-light, im-fill -->
 ```
 
 ## Load only what you use
@@ -85,4 +85,4 @@ WOFF2 for the web and OTF for desktop apps and design tools.
 * [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/)
 * [Android icons](https://www.iconmonks.co/jetpack-compose-icons/)
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

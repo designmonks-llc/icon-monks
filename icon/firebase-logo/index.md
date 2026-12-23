@@ -1,6 +1,6 @@
 ---
 title: "Firebase Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Firebase logo as a free single-color icon in 6 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+description: "Get the Firebase logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
 url: https://www.iconmonks.co/icon/firebase-logo/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/firebase-logo/
 
 # Firebase logo icon
 
-The Firebase logo icon is a free single-color icon of the Firebase mark for interfaces, drawn by Icon Monks and matched to the rest of the set in six weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Firebase name and logo remain trademarks of their owner.
+The Firebase logo icon is a free single-color icon of the Firebase mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Firebase name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/firebase-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=firebase-logo) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/firebase-logo-thin.svg)
 
 Light
 
@@ -42,11 +38,10 @@ Duotone
 
 ## Download the Firebase logo icon
 
-Download the Firebase logo icon as SVG in thin, light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
+Download the Firebase logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.
 
-| Thin    | [SVG](https://www.iconmonks.co/svg/thin/firebase-logo-thin.svg)       |
-| ------- | --------------------------------------------------------------------- |
 | Light   | [SVG](https://www.iconmonks.co/svg/light/firebase-logo-light.svg)     |
+| ------- | --------------------------------------------------------------------- |
 | Regular | [SVG](https://www.iconmonks.co/svg/regular/firebase-logo.svg)         |
 | Bold    | [SVG](https://www.iconmonks.co/svg/bold/firebase-logo-bold.svg)       |
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/firebase-logo-fill.svg)       |
@@ -191,10 +186,10 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### Which weight of the firebase logo icon should I use?
 
-Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, thin or light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
+Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
 ### Can I use the Firebase logo icon in my app?
 
 Yes. The drawing is MIT licensed, so you can use the Firebase logo icon in personal, client and commercial projects. The Firebase name and logo remain trademarks of their owner.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

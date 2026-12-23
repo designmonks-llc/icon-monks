@@ -1,6 +1,6 @@
 ---
-title: "Person Cane Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free person cane icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Person Cane Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free person cane icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/person-cane/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/person-cane/
 
 # Person Cane icon
 
-The person cane icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The person cane icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/person-cane.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=person-cane) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/person-cane-thin.svg)
 
 Light
 
@@ -170,6 +166,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the person cane and person icons?
 
-The person cane icon is a cane variant of the person icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The person cane icon is a cane variant of the person icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

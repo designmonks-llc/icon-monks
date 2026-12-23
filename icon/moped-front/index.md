@@ -1,6 +1,6 @@
 ---
-title: "Moped Front Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free moped front icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Moped Front Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free moped front icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/moped-front/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/moped-front/
 
 # Moped Front icon
 
-The moped front icon is a free transport icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The moped front icon is a free transport icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/moped-front.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=moped-front) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/moped-front-thin.svg)
 
 Light
 
@@ -42,7 +38,7 @@ Duotone
 
 ## About the moped front icon
 
-It is a front variant of the moped icon, so it keeps the exact outline of the [moped](https://www.iconmonks.co/icon/moped/) icon. Use it to stand for scooter, moped and vespa. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
+It is a front variant of the moped icon, so it keeps the exact outline of the [moped](https://www.iconmonks.co/icon/moped/) icon. Use it to stand for scooter, moped and vespa. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
 Also searched for as “scooter” and “vespa”.
 
@@ -161,6 +157,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the moped front and moped icons?
 
-The moped front icon is a front variant of the moped icon. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The moped front icon is a front variant of the moped icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

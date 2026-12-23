@@ -1,6 +1,6 @@
 ---
 title: "27 Free Delete Icons: SVG, PNG, React & Flutter | Icon Monks"
-description: "27 free delete icons in six weights, including trash, eraser and backspace. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+description: "27 free delete icons in five weights, including trash, eraser and backspace. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/topics/delete-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/delete-icons/
 
 # Delete icons
 
-Delete icons cover removing, clearing and discarding: trash cans, crosses, erasers and slashed variants of common objects. Use the trash can for items that can be restored and a cross or slash for immediate removal, and keep one choice consistent across a product. 27 free delete icons, each drawn in thin, light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the interface (6) and files (5) sets, starting with trash, eraser and backspace.
+Delete icons cover removing, clearing and discarding: trash cans, crosses, erasers and slashed variants of common objects. Use the trash can for items that can be restored and a cross or slash for immediate removal, and keep one choice consistent across a product. 27 free delete icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the interface (6) and files (5) sets, starting with trash, eraser and backspace.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=delete) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -46,11 +46,11 @@ Delete icons cover removing, clearing and discarding: trash cans, crosses, erase
 
 | Icons in this set | 27 delete icons, from 6,054 in Icon Monks                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages |
 | License           | MIT: free for personal and commercial use, no attribution needed                              |
 | Install (React)   | npm i @icon-monks/react, then import { Trash } from '@icon-monks/react'                       |
-| Version           | 0.4.3, released 2026-11-03                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                    |
 
 ## Related topics
 
@@ -91,10 +91,10 @@ Yes. All 27 delete icons are free for personal and commercial use under the MIT 
 
 ### Can I download the delete icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use delete icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Trash from @icon-monks/react or IconMonks.trash in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

@@ -1,6 +1,6 @@
 ---
 title: "Glass Icons: 87 Free SVG Icons & Glassmorphism | Icon Monks"
-description: "87 free glass icons in six weights, from drinking glasses and wine to magnifying glasses. Download SVG or PNG, or make glassmorphism icons with the CSS recipe."
+description: "87 free glass icons in five weights, from drinking glasses and wine to magnifying glasses. Download SVG or PNG, or make glassmorphism icons with the CSS recipe."
 url: https://www.iconmonks.co/topics/glass-icons/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/glass-icons/
 
 # Glass icons
 
-Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile. This page lists 87 free glass icons, each in six weights, with a CSS recipe that turns any of them into a glassmorphism icon.
+Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile. This page lists 87 free glass icons, each in five weights, with a CSS recipe that turns any of them into a glassmorphism icon.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=glass) Switch weights, change color and download PNG, WebP or PDF.
 
@@ -128,11 +128,11 @@ See [drink icons](https://www.iconmonks.co/topics/drink-icons/) and [water icons
 
 | Icons in this set | 87 glass icons, from 6,054 in Icon Monks                                                      |
 | ----------------- | --------------------------------------------------------------------------------------------- |
-| Weights           | Thin, light, regular, bold, fill and duotone                                                  |
+| Weights           | Light, regular, bold, fill and duotone                                                        |
 | Formats           | SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages |
 | License           | MIT: free for personal and commercial use, no attribution needed                              |
 | Install (React)   | npm i @icon-monks/react, then import { Glass } from '@icon-monks/react'                       |
-| Version           | 0.4.3, released 2026-11-03                                                                    |
+| Version           | 0.5.0, released 2026-12-23                                                                    |
 
 ## Make a glassmorphism icon with CSS
 
@@ -171,9 +171,9 @@ glass-water, duotone
 
 wine, duotone
 
-The same glass-water tile in thin, regular, fill and duotone. Thin and regular stay quieter. Fill and duotone hold up on the frost.
+The same glass-water tile in light, regular, fill and duotone. Light and regular stay quieter. Fill and duotone hold up on the frost.
 
-thin
+light
 
 regular
 
@@ -211,7 +211,7 @@ A wrapper can match the recipe with Tailwind utilities. Size the React icon with
 
 ### Which weight to use on glass
 
-Use fill or duotone on a frosted tile. Keep thin and light for flat surfaces. Duotone adds a 20% tint behind the outline. Stroke widths and typical sizes for every weight are in the guide to [choosing an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/). Icon Monks weights are thin, light, regular, bold, fill and duotone.
+Use fill or duotone on a frosted tile. Keep light for flat surfaces. Duotone adds a 20% tint behind the outline. Stroke widths and typical sizes for every weight are in the guide to [choosing an icon weight](https://www.iconmonks.co/guides/choose-icon-weight/). Icon Monks weights are light, regular, bold, fill and duotone.
 
 backdrop-filter works in current Chrome, Edge, Firefox and Safari. Check the icon against the blurred background, because a light frost over a pale photo can hide a white glyph.
 
@@ -294,7 +294,7 @@ Glassware icons draw drinking glasses, wine glasses and other glass objects for 
 
 ### Which icon weight works best on a glass tile?
 
-Fill and duotone work best on a frosted tile, because the solid or tinted shapes stay visible through the blur. Thin and light suit flat surfaces. Check that the icon still has enough contrast against the blurred background.
+Fill and duotone work best on a frosted tile, because the solid or tinted shapes stay visible through the blur. Light suits flat surfaces. Check that the icon still has enough contrast against the blurred background.
 
 ### Does this page include magnifying glass icons?
 
@@ -306,10 +306,10 @@ Yes. All 87 glass icons are free for personal and commercial use under the MIT l
 
 ### Can I download the glass icons as SVG and PNG?
 
-Yes. Open any icon to download it as SVG in six weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
+Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.
 
 ### How do I use glass icons in React or Flutter?
 
 Install the package for your platform and import the icon by name, for example Glass from @icon-monks/react or IconMonks.glass in Flutter. Each icon page has copy-ready code for every platform.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

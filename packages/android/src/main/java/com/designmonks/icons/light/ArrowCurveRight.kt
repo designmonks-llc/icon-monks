@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.ArrowCurveRight: ImageVector
-    get() = cache ?: iconMonksVector("ArrowCurveRightLight", "M58 216A6 6 0 0 0 69.54 218.3A6 6 0 0 0 70 216Q70 151.28 99.43 119.05Q125.86 90.1 177.01 86.51L147.76 115.76A6 6 0 0 0 154.3 125.54A6 6 0 0 0 156.24 124.24L196.24 84.24A6 6 0 0 0 196.24 75.76V75.75L156.24 35.76A6 6 0 0 0 146.46 42.3A6 6 0 0 0 147.76 44.24L177.94 74.42Q120.71 77.94 90.57 110.95Q58 146.63 58 216Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ArrowCurveRightLight", "M153.53 36.3A4 4 0 0 0 149.17 42.83L182.53 76.19Q60 81.12 60 216A4 4 0 0 0 67.7 217.53A4 4 0 0 0 68 216Q68 150.5 97.95 117.7Q126.27 86.68 182.13 84.21L149.17 117.17A4 4 0 0 0 153.53 123.7A4 4 0 0 0 154.83 122.83L194.83 82.83A4 4 0 0 0 194.83 77.17L154.83 37.17A4 4 0 0 0 153.53 36.3Z").also { cache = it }

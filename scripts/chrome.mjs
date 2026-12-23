@@ -7,8 +7,8 @@ const pick = (byName, name, weight) => {
   const d = byName[name].paths[weight];
   return Array.isArray(d) ? d[1] : d;
 };
-// One inline icon from the set; `weight` defaults to regular.
-export const icon = (byName, name, size = 18, weight = 'regular') =>
+// One inline icon from the set; `weight` defaults to bold, which holds up at these small sizes.
+export const icon = (byName, name, size = 18, weight = 'bold') =>
   `<svg class="ui-i" viewBox="0 0 256 256" width="${size}" height="${size}" fill="currentColor" aria-hidden="true"><path d="${pick(byName, name, weight)}"/></svg>`;
 
 // Icon Monks is a product of Design Monks; every page credits the studio in its footer.

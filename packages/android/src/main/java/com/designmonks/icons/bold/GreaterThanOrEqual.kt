@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Bold.GreaterThanOrEqual: ImageVector
-    get() = cache ?: iconMonksVector("GreaterThanOrEqualBold", "M59.92 28.72A12 12 0 0 0 58.91 50.87L163.73 100L58.91 149.13A12 12 0 0 0 64.55 171.99A12 12 0 0 0 69.09 170.87L197.09 110.87A12 12 0 0 0 197.09 89.13L69.09 29.13A12 12 0 0 0 59.92 28.72ZM55.51 199.51A12 12 0 0 0 64 220H192A12 12 0 0 0 196.59 196.91A12 12 0 0 0 192 196H64A12 12 0 0 0 55.51 199.51Z").also { cache = it }
+    get() = cache ?: iconMonksVector("GreaterThanOrEqualBold", "M61.28 32.48A8 8 0 0 0 60.6 47.24L173.15 100L60.6 152.76A8 8 0 0 0 64.36 167.99A8 8 0 0 0 67.4 167.24L195.4 107.24A8 8 0 0 0 195.4 92.76L67.4 32.76A8 8 0 0 0 61.28 32.48ZM58.34 202.34A8 8 0 0 0 64 216H192A8 8 0 0 0 195.06 200.61A8 8 0 0 0 192 200H64A8 8 0 0 0 58.34 202.34Z").also { cache = it }

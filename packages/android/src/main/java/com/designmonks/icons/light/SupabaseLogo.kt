@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.SupabaseLogo: ImageVector
-    get() = cache ?: iconMonksVector("SupabaseLogoLight", "M38.27 146.23A6 6 0 0 0 44 154H114V224A6 6 0 0 0 124.7 227.73L216.7 111.73A6 6 0 0 0 212 102H146V32A6 6 0 0 0 135.38 28.17L39.38 144.17A6 6 0 0 0 38.27 146.23ZM135.76 112.24A6 6 0 0 0 140 114H199.58L126 206.78V148A6 6 0 0 0 120 142H56.75L134 48.66V108A6 6 0 0 0 135.76 112.24Z").also { cache = it }
+    get() = cache ?: iconMonksVector("SupabaseLogoLight", "M40.18 146.82A4 4 0 0 0 44 152H116V224A4 4 0 0 0 123.13 226.49L215.13 110.49A4 4 0 0 0 212 104H144V32A4 4 0 0 0 136.92 29.45L40.92 145.45A4 4 0 0 0 40.18 146.82ZM137.17 110.83A4 4 0 0 0 140 112H203.72L124 212.52V148A4 4 0 0 0 120 144H52.5L136 43.11V108A4 4 0 0 0 137.17 110.83Z").also { cache = it }

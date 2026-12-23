@@ -1,6 +1,6 @@
 ---
-title: "Crop Square Icon: Free SVG & PNG in 6 Weights | Icon Monks"
-description: "Free crop square icon in thin, light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
+title: "Crop Square Icon: Free SVG & PNG in 5 Weights | Icon Monks"
+description: "Free crop square icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed."
 url: https://www.iconmonks.co/icon/crop-square/
 ---
 
@@ -10,13 +10,9 @@ url: https://www.iconmonks.co/icon/crop-square/
 
 # Crop Square icon
 
-The crop square icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in six weights. It is free for personal and commercial use under the MIT license.
+The crop square icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/crop-square.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=crop-square) 
-
-Thin
-
-[SVG](https://www.iconmonks.co/svg/thin/crop-square-thin.svg)
 
 Light
 
@@ -163,6 +159,6 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 
 ### What is the difference between the crop square and crop icons?
 
-The crop square icon is the crop icon set inside a square, for app-style tiles. Both share the same outline and come in all six weights, so you can swap one for the other to show a change of state.
+The crop square icon is the crop icon set inside a square, for app-style tiles. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

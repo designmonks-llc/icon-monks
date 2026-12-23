@@ -73,4 +73,4 @@ url: https://www.iconmonks.co/categories/
 
 [Animals icons](https://www.iconmonks.co/categories/animals/): 46 icons
 
-Last updated 3 November 2026 with version 0.4.3\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
+Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)

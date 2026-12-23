@@ -1,6 +1,6 @@
 ---
 title: "Icon Monks in Use: Dashboard, Mobile App and UI Examples"
-description: "See Icon Monks in real interfaces: a dashboard, a wallet app, a chat app, navbars, bottom navs, menus, toolbars and cards, in six weights. Free, MIT licensed."
+description: "See Icon Monks in real interfaces: a dashboard, a wallet app, a chat app, navbars, bottom navs, menus, toolbars and cards, in five weights. Free, MIT licensed."
 url: https://www.iconmonks.co/showcase/
 ---
 

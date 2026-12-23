@@ -5,7 +5,7 @@
 
 ![Icon Monks](https://www.iconmonks.co/og-image.png)
 
-Icon Monks as a web font: 6,054 icons in five weights (thin, light, regular, bold, fill) as OTF and WOFF2, with ready-made CSS classes. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
+Icon Monks as a web font: 6,054 icons in four weights (light, regular, bold, fill) as OTF and WOFF2, with ready-made CSS classes. A product of [Design Monks](https://www.designmonks.co). Browse and search every icon at
 **[iconmonks.co](https://www.iconmonks.co/)**.
 
 ## Install
@@ -13,7 +13,7 @@ Icon Monks as a web font: 6,054 icons in five weights (thin, light, regular, bol
 From a CDN:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@0.4.3/dist/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@0.5.0/dist/index.css">
 ```
 
 Or `npm install @icon-monks/font` and `import '@icon-monks/font';` in your app (or `'@icon-monks/font/bold.css'` for a
@@ -23,7 +23,7 @@ single weight).
 
 ```html
 <i class="im im-house"></i>          <!-- regular -->
-<i class="im-bold im-house"></i>     <!-- im-thin, im-light, im-bold, im-fill -->
+<i class="im-bold im-house"></i>     <!-- im-light, im-bold, im-fill -->
 ```
 
 Icons size and color with the surrounding text, so `font-size` and `color` style them like any text.

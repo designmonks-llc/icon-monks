@@ -8,4 +8,4 @@ import com.designmonks.icons.iconMonksVector
 private var cache: ImageVector? = null
 
 val IconMonks.Light.ChartPie: ImageVector
-    get() = cache ?: iconMonksVector("ChartPieLight", "M55.88 200.12A102 102 0 1 0 26 128A102 102 0 0 0 55.88 200.12ZM122.8 131A6 6 0 0 0 125 133.19L202.76 178.16A90.02 90.02 0 0 1 45.07 163.03A89.83 89.83 0 0 1 122 38.19V128A6 6 0 0 0 122.8 131ZM134 38.19A89.99 89.99 0 0 1 218 128A90.11 90.11 0 0 1 208.76 167.77L134 124.54V38.19Z").also { cache = it }
+    get() = cache ?: iconMonksVector("ChartPieLight", "M57.29 198.71A100 100 0 1 0 28 128A100 100 0 0 0 57.29 198.71ZM126 131.46L205.59 177.49A92.02 92.02 0 1 1 92.19 43.23A91.47 91.47 0 0 1 124 36.08V128A4 4 0 0 0 126 131.46ZM132 36.08A92.02 92.02 0 0 1 212.77 163.81A93.2 93.2 0 0 1 209.59 170.56L132 125.69V36.08Z").also { cache = it }
