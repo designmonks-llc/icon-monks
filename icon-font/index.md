@@ -75,6 +75,8 @@ Yes. Icons follow font-size and color like text.
 
 WOFF2 for the web and OTF for desktop apps and design tools.
 
+To see how Icon Monks sits next to other sets, open [Compare icon libraries](https://www.iconmonks.co/compare/).
+
 ## Other platforms
 
 * [React icons](https://www.iconmonks.co/react-icons/)

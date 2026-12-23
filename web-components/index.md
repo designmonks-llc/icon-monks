@@ -84,6 +84,8 @@ Yes. Load the script once in your theme, then use the element in any block that 
 
 About 3 KB. Each icon is fetched the first time a page uses it, about 1 KB per icon and weight, and cached. For offline use, import `@icon-monks/web/all`, which holds every icon in every weight up front (about 23 MB).
 
+To see how Icon Monks sits next to other sets, open [Compare icon libraries](https://www.iconmonks.co/compare/).
+
 ## Other platforms
 
 * [React icons](https://www.iconmonks.co/react-icons/)

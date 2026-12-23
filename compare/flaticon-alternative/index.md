@@ -1,5 +1,5 @@
 ---
-title: "Flaticon Alternative: Free Icons With No Attribution | Icon Monks"
+title: "Flaticon Alternative: Free SVG Icons, No Credit | Icon Monks"
 description: "A free Flaticon alternative: 6,054 MIT icons in five weights with no attribution and free SVG downloads, plus React, Vue, Flutter, SwiftUI and Compose packages."
 url: https://www.iconmonks.co/compare/flaticon-alternative/
 ---
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/compare/flaticon-alternative/
 
 # Icon Monks vs Flaticon
 
-Flaticon is a huge icon marketplace. Icon Monks is one open source icon set built for product interfaces. Here is how they differ on license, attribution, file formats and code, so you can pick the right one.
+Yes. Icon Monks is a free Flaticon alternative with 6,054 MIT icons in five weights, no attribution and free SVG downloads. Flaticon is a marketplace where free accounts credit the author and SVG needs Premium.
 
 ## At a glance
 
@@ -18,13 +18,13 @@ Flaticon is a huge icon marketplace. Icon Monks is one open source icon set buil
 | ------------ | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
 | What it is   | One open source icon set, drawn as a family                                          | A marketplace of icons and stickers from many designers, run by Magnific AI, S.L.U.             |
 | Icons        | 6,054                                                                                | 18.0M+ icons and stickers                                                                       |
-| Styles       | Five weights for every icon: light, regular, bold, fill and duotone                  | Many styles, which vary by designer; its own UIcons set has 50,400+ interface icons in 9 styles |
-| License      | MIT, no attribution needed                                                           | Free accounts must credit the author and link to Flaticon; Premium removes attribution          |
-| Price        | Free; there is no paid tier                                                          | Free with attribution, or Premium at 12.99 USD a month or 99 USD a year                         |
+| Styles       | Five weights for every icon: light, regular, bold, fill and duotone                  | Many styles, which vary by designer. Its own UIcons set has 50,400+ interface icons in 9 styles |
+| License      | MIT, no attribution needed                                                           | Free accounts must credit the author and link to Flaticon. Premium removes attribution          |
+| Price        | Free. There is no paid tier                                                          | Free with attribution, or Premium at 12.99 USD a month or 99 USD a year                         |
 | Free formats | SVG, PNG, WebP and PDF                                                               | PNG (SVG, EPS, PSD and Base64 need Premium)                                                     |
 | Code         | React, Vue, Web Components, Icon font, Flutter, SwiftUI, Jetpack Compose and Android | Website downloads, an icon font for UIcons, a Figma plugin and an API                           |
 
-Flaticon figures are from flaticon.com (home, pricing and terms pages) as checked on 15 November 2026\. Icon Monks figures are from version 0.5.0.
+Flaticon figures are from flaticon.com (home, pricing and terms pages) as checked on 23 December 2026\. Icon Monks figures are from version 0.5.0: 6,054 icons in five weights, 30,270 SVG files.
 
 ## When Flaticon is the better pick
 
@@ -36,7 +36,48 @@ You are building an app or website and need hundreds of icons that match in stro
 
 ## Switching to Icon Monks
 
-Search the [icon browser](https://www.iconmonks.co/) by concept, since names differ from Flaticon's, and keep one weight per screen so the result looks consistent. Copy the SVG into Figma or install the package for your platform. Every icon has its own page with code for each platform, like the [house icon](https://www.iconmonks.co/icon/house/).
+Install the Icon Monks package for your stack, then change imports one file at a time. Both sets can run side by side while you migrate. Names differ between sets, so search the [icon browser](https://www.iconmonks.co/) by concept. Setup guides: [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [plain SVG](https://www.iconmonks.co/svg-icons/), [web component](https://www.iconmonks.co/web-components/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Jetpack Compose](https://www.iconmonks.co/jetpack-compose-icons/).
+
+### React
+
+```
+import { House } from '@icon-monks/react';
+
+<House size={24} />
+```
+
+### HTML and web component
+
+```
+<icon-monks name="house" size="24"></icon-monks>
+```
+
+### Flutter
+
+```
+import 'package:icon_monks/icon_monks.dart';
+
+Icon(IconMonks.house)
+```
+
+### SwiftUI
+
+```
+import IconMonks
+
+Image(iconMonks: .house)
+```
+
+### Jetpack Compose
+
+```
+import com.designmonks.icons.IconMonks
+import com.designmonks.icons.regular.House
+
+Icon(IconMonks.Regular.House, contentDescription = null)
+```
+
+Keep one weight per screen so the result looks consistent. Every icon has its own page with code for each platform, like the [house icon](https://www.iconmonks.co/icon/house/).
 
 ## Frequently asked questions
 
@@ -46,7 +87,7 @@ Yes. Icon Monks is free under the MIT license and needs no credit, even in comme
 
 ### Do I have to credit Flaticon icons?
 
-On a free account, yes. Flaticon's pricing page says free members must credit the author and add a link to Flaticon. A Premium subscription (from 8.25 USD a month, billed 99 USD a year) removes that requirement.
+On a free account, yes. Flaticon's pricing page says free members must credit the author and add a link to Flaticon. A Premium subscription on the yearly plan, from 8.25 USD a month, billed 99 USD a year, removes that requirement.
 
 ### Can I get Flaticon icons as SVG for free?
 
@@ -54,7 +95,11 @@ Flaticon's pricing table lists PNG for free accounts and SVG, EPS, PSD and Base6
 
 ### Is Icon Monks as big as Flaticon?
 
-No. Flaticon lists 18.0M+ icons and stickers icons and stickers from many designers; Icon Monks has 6,054 icons drawn as one set. Flaticon suits one-off illustrations, while Icon Monks suits product interfaces that need every icon to match.
+No. Flaticon lists 18.0M+ icons and stickers from many designers. Icon Monks has 6,054 icons drawn as one set. Flaticon suits one-off illustrations, while Icon Monks suits product interfaces that need every icon to match.
+
+### How do I switch from Flaticon to Icon Monks?
+
+Search the Icon Monks icon browser by concept, because names differ from Flaticon. Then copy the SVG or install the package for React, HTML, Flutter, SwiftUI or Jetpack Compose. Keep one weight per screen so the set looks consistent.
 
 ## Other comparisons
 
@@ -69,6 +114,6 @@ No. Flaticon lists 18.0M+ icons and stickers icons and stickers from many design
 * [vs Iconoir](https://www.iconmonks.co/compare/iconoir-alternative/)
 * [vs Remix Icon](https://www.iconmonks.co/compare/remix-icon-alternative/)
 
-Flaticon is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork; every Icon Monks icon is drawn from scratch.
+Flaticon is a trademark of its owners. Icon Monks is not affiliated with it and uses none of its artwork. Every Icon Monks icon is drawn from scratch.
 
 Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
