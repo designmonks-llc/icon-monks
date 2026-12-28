@@ -55,9 +55,9 @@ Short, practical answers to the questions designers and developers ask most abou
 
 [](https://www.iconmonks.co/guides/choose-icon-library/): 
 
-## How to choose an open source icon library
+## How to choose an icon library
 
- A checklist for choosing a free icon library: license, coverage, weights, platform packages, bundle size and upkeep, with honest notes on Icon Monks.
+ How to choose an icon library: check the license, coverage, weights, platform packages, bundle size and upkeep, then test your own list of icons first.
 
 [](https://www.iconmonks.co/guides/icon-mcp-server/): 
 

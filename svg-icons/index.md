@@ -1,15 +1,15 @@
 ---
-title: "Free SVG Icons: 70,000+ Open Source Icons | Icon Monks"
-description: "Download 70,000+ free SVG icons in five weights, or use SVG sprites and a toSvg() helper. Single-path, currentColor, MIT licensed and free for commercial use."
+title: "Free SVG Icons: Download, Sprites and Usage | Icon Monks"
+description: "Download free SVG icons from Icon Monks: 6,054 icons in five weights, as single files, sprites or npm. currentColor, MIT licensed and free for commercial use."
 url: https://www.iconmonks.co/svg-icons/
 ---
 
 1. [Icon Monks](https://www.iconmonks.co/)
 2. SVG icons
 
-# SVG icons
+# Free SVG icons
 
-70,000+ clean, single-path SVG icons in five weights that use currentColor, so they take your text color anywhere.
+Icon Monks has 6,054 free SVG icons, each drawn in five weights: light, regular, bold, fill and duotone. Download any icon as SVG from its icon page, link the file directly, or install @icon-monks/core from npm for SVG files, sprites and a toSvg() helper. The icons use currentColor and are MIT licensed, so they are free for commercial use.
 
 | Package | @icon-monks/core                                                 |
 | ------- | ---------------------------------------------------------------- |
@@ -19,15 +19,23 @@ url: https://www.iconmonks.co/svg-icons/
 | License | MIT: free for personal and commercial use, no attribution needed |
 | Version | 0.5.0, released 2026-12-23                                       |
 
-## Download or link a file
+## Download free SVG icons
 
-Open any icon's page to download it, or link the file directly:
+### Download from an icon page
+
+Open any icon page on iconmonks.co and download the SVG for the weight you need. Each page lists light, regular, bold, fill and duotone, with a download for that file.
+
+### Link an SVG file directly
+
+You can also link the file from your HTML:
 
 ```
 <img src="https://www.iconmonks.co/svg/regular/house.svg" alt="Home" width="24" height="24">
 ```
 
-## Install the package
+If you want the full setup path, start with [Get started](https://www.iconmonks.co/getting-started/).
+
+## Install the SVG package from npm
 
 ```
 npm install @icon-monks/core
@@ -36,7 +44,7 @@ import { toSvg } from '@icon-monks/core';
 document.body.innerHTML = toSvg('house', { weight: 'bold', size: 32, color: '#6d28d9' });
 ```
 
-## Sprites and metadata
+## SVG sprites and metadata
 
 The package also includes one SVG sprite per weight (`<use href="sprite/regular.svg#house"/>`) and `icons.json` with names, categories and tags for building your own search.
 
@@ -47,6 +55,14 @@ The package also includes one SVG sprite per weight (`<use href="sprite/regular.
 | Inline <svg>      | Interactive UI, hover states, theming | Yes, through currentColor     |
 | <img src>         | Static content, emails, CMS pages     | No; download a recolored file |
 | Sprite with <use> | Many icons on one page, cached once   | Yes                           |
+
+## SVG or PNG for icons?
+
+SVG stays sharp at any size, so it is the right format for interfaces. PNG and WebP exports go up to 1024 px for slides and documents when a tool cannot show SVG.
+
+## Change SVG icon color with currentColor
+
+Icon Monks SVGs use `currentColor`, so an inline icon follows the CSS `color` of its parent. Set color on the button, link or text around the icon. For image tags, pick a color in the icon browser and download a recolored file.
 
 ## Accessibility
 
@@ -61,6 +77,10 @@ Decorative icons should be hidden from screen readers with `aria-hidden="true"`.
 ## File size
 
 A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.
+
+## Five weights in SVG
+
+Every SVG icon is drawn in five weights: `light`, `regular`, `bold`, `fill` and `duotone`. Pick one weight for a product and stay with it. See [choosing a weight](https://www.iconmonks.co/guides/choose-icon-weight/).
 
 ## Use icons from an AI coding tool
 
@@ -89,7 +109,25 @@ The [Icon Monks MCP server](https://www.iconmonks.co/guides/icon-mcp-server/) ca
 
 [Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
 
+## Open source and license
+
+Icon Monks is open source under the MIT license. See the [open source icons](https://www.iconmonks.co/topics/open-source-icons/) page for the license, source and project logos. The full terms are on the [MIT license](https://www.iconmonks.co/license/) page.
+
+If you are still choosing a set, read [how to choose an icon library](https://www.iconmonks.co/guides/choose-icon-library/).
+
 ## Frequently asked questions
+
+### Where can I download free SVG icons?
+
+Open any icon page on iconmonks.co and download the SVG, or install @icon-monks/core from npm to get every SVG file.
+
+### What is an SVG icon?
+
+An SVG icon is a vector image written as XML. It stays sharp at any size and can be styled with CSS.
+
+### Are the SVG icons free for commercial use?
+
+Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.
 
 ### Are the SVGs optimized?
 
@@ -103,9 +141,9 @@ Inline SVGs use currentColor and follow your CSS color. For tags, pick a color i
 
 Yes. Open the free [Icon Monks library on Figma Community](https://www.figma.com/community/file/1717134015882302138), or copy the SVG from the icon browser and paste it onto your canvas. [How to use icons in Figma](https://www.iconmonks.co/guides/use-icons-in-figma/).
 
-### Are the SVG icons free for commercial use?
+### SVG or PNG for icons?
 
-Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.
+Use SVG for interfaces, because it stays sharp at any size and can follow your text color. Use PNG or WebP when a tool cannot show SVG.
 
 To see how Icon Monks sits next to other sets, open [Compare icon libraries](https://www.iconmonks.co/compare/).
 

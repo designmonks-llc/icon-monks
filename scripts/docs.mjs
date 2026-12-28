@@ -231,6 +231,7 @@ ${pages.PLATFORMS.map((p) => `- [${p.short}](${SITE}${p.path}): ${p.blurb.replac
 - [Get started](${SITE}getting-started/)
 - [Categories](${SITE}categories/)
 - [Topics](${SITE}topics/): ${pages.topics.length} themed sets such as ${pages.topics.slice(0, 5).map((t) => t.tag).join(', ')}
+- [Open source icons](${SITE}topics/open-source-icons/): Icon Monks is open source under the MIT license.
 - [License](${SITE}license/)
 - [About Icon Monks](${SITE}about/)
 - [Full icon list](${SITE}llms-full.txt): every icon name with its category and tags

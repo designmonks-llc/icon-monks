@@ -442,41 +442,66 @@ ${HEADER_JS}
       .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name)).slice(0, 12).map(([o]) => o);
     const top = t.members.slice(0, 3).map((i) => title(i.name).toLowerCase());
     const extraFaq = TOPIC_FAQ[t.slug];
-    const qa = [...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq || []),
+    const defaultFaq = [
       [`Are these ${low} icons free?`, `Yes. All ${n} ${low} icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.${t.members.some((i) => i.category === 'Brands') ? ' Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.' : ''}`],
       [`Can I download the ${low} icons as SVG and PNG?`, `Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.`],
       [`How do I use ${low} icons in React or Flutter?`, `Install the package for your platform and import the icon by name, for example ${pascal(t.members[0].name)} from @icon-monks/react or IconMonks.${camel(t.members[0].name)} in Flutter. Each icon page has copy-ready code for every platform.`],
     ];
+    // open-source-icons supplies a full FAQ so the visible list and FAQPage stay in the approved order.
+    const qa = t.slug === 'open-source-icons' && extraFaq
+      ? (typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)
+      : [...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq || []), ...defaultFaq];
+    const topicTitle = TOPIC_TITLE[t.slug] ? TOPIC_TITLE[t.slug](n) : t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`;
+    const topicDesc = TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in five weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
+    const topicH1 = t.slug === 'open-source-icons' ? 'Open source icons' : `${esc(t.name)} icons`;
+    const glance = factTable([
+      ['Icons in this set', `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
+      ['Weights', 'Light, regular, bold, fill and duotone'],
+      ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
+      ['License', `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
+      ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { ${pascal(t.members[0].name)} } from '@icon-monks/react'</code>`],
+      ['Version', `${VERSION}, released ${released}`],
+    ]);
     write(path, page({
       path, depth: 2,
-      title: TOPIC_TITLE[t.slug] ? TOPIC_TITLE[t.slug](n) : t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`,
-      description: TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in five weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
-      h1: `${esc(t.name)} icons`,
+      title: topicTitle,
+      description: topicDesc,
+      h1: topicH1,
       lede: TOPIC_LEDE[t.slug] ? TOPIC_LEDE[t.slug](n) : `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
-      crumbs: [['Topics', 'topics/'], [`${t.name} icons`, path]],
+      crumbs: [['Topics', 'topics/'], [t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, path]],
       image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
-      jsonld: [faq(qa), { '@type': 'CollectionPage', name: `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
+      jsonld: [faq(qa), { '@type': 'CollectionPage', name: t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
+        ...(t.slug === 'open-source-icons' ? { description: topicDesc } : {}),
         mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
-      body: (up) => `
-  <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
-  <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>${TOPIC_AFTER[t.slug] ? `
-  ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
-  <h2>At a glance</h2>
-  ${factTable([
-    ['Icons in this set', `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
-    ['Weights', 'Light, regular, bold, fill and duotone'],
-    ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
-    ['License', `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
-    ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { ${pascal(t.members[0].name)} } from '@icon-monks/react'</code>`],
-    ['Version', `${VERSION}, released ${released}`],
-  ])}
-  ${typeof TOPIC_EXTRA[t.slug] === 'function' ? TOPIC_EXTRA[t.slug](n, t.members, up) : TOPIC_EXTRA[t.slug] || ''}
-  ${near.length ? `<h2>Related topics</h2>
+      body: (up) => {
+        const related = `${near.length ? `<h2>Related topics</h2>
   <ul class="cats">${near.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
   <h2>Categories with ${esc(low)} icons</h2>
   <ul class="cats">${from.map(([c, k]) => `<li><a href="${up}categories/${slug(c)}/">${esc(c)} icons <span>${k}</span></a></li>`).join('')}</ul>
   <h2>Frequently asked questions</h2>
-  <div class="faq">${qa.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>`,
+  <div class="faq">${qa.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>`;
+        return t.slug === 'open-source-icons' ? `
+  <h2>What makes Icon Monks open source</h2>
+  <p>Icon Monks is released under the <a href="${up}license/">MIT license</a> and is free for commercial use. The source is on <a href="${REPO}">GitHub</a>. The library has ${unique} designs, each drawn in five weights, which makes ${files} SVG files.</p>
+  <h2>Logos of open source projects</h2>
+  <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
+  <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>
+  <p>Brand logos stay trademarks of their owners.</p>
+  <h2>At a glance</h2>
+  ${glance}
+  <h2>Download and use open source icons</h2>
+  <p>You can <a href="${up}svg-icons/">download SVG icons</a> from each icon page, or follow <a href="${up}getting-started/">Get started</a> to install a package for your stack.</p>
+  <h2>Choosing an open source icon library</h2>
+  <p>If you are comparing sets for a product, read <a href="${up}guides/choose-icon-library/">choosing an open source icon library</a>.</p>
+  ${related}` : `
+  <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
+  <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>${TOPIC_AFTER[t.slug] ? `
+  ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
+  <h2>At a glance</h2>
+  ${glance}
+  ${typeof TOPIC_EXTRA[t.slug] === 'function' ? TOPIC_EXTRA[t.slug](n, t.members, up) : TOPIC_EXTRA[t.slug] || ''}
+  ${related}`;
+      },
     }));
   }
   const byFirst = topics.slice().sort((a, b) => a.name.localeCompare(b.name));
@@ -537,7 +562,7 @@ ${HEADER_JS}
   ${p.hidePopular ? '' : `<h2>Popular icons</h2>
   <ul class="tiles">${POPULAR.filter((n) => byName[n]).map((n) => tile(byName[n], up)).join('')}</ul>
   <p class="actions"><a class="btn primary" href="${up}">Browse all ${count} icons</a><a class="btn" href="${up}categories/">Browse by category</a></p>`}
-  <h2>Frequently asked questions</h2>
+  ${p.afterPopular ? `${typeof p.afterPopular === 'function' ? p.afterPopular(up) : p.afterPopular}\n  ` : ''}<h2>Frequently asked questions</h2>
   <div class="faq">${p.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
   ${p.compareLink ? `<p>To see how Icon Monks sits next to other sets, open <a href="${up}compare/">Compare icon libraries</a>.</p>` : ''}
   <h2>Other platforms</h2>
@@ -581,13 +606,14 @@ ${HEADER_JS}
     crumbs: [['License', 'license/']],
     image: card('license', 'MIT license', 'Free for personal and commercial use', ['scales', 'check-circle', 'shield-check', 'code']),
     jsonld: [faq(LICENSE_FAQ)],
-    body: () => `
+    body: (up) => `
   <h2>What the license allows</h2>
   <div class="cards">
     <div class="card"><h3>You can</h3><p>Use the icons in websites, apps, products, templates, presentations, print and merchandise. Modify them, recolor them and redistribute them, including in paid products.</p></div>
     <div class="card"><h3>You don't need to</h3><p>Pay, sign up, or credit Icon Monks in your interface. A mention is always appreciated but never required.</p></div>
     <div class="card"><h3>Please</h3><p>Keep the license file when you redistribute the icon files or packages themselves, for example in an open source project or another icon set.</p></div>
   </div>
+  <p>See the <a href="${up}topics/open-source-icons/">open source icons</a> page and the guide on <a href="${up}guides/choose-icon-library/">how to choose an icon library</a>.</p>
   <h2>Frequently asked questions</h2>
   <div class="faq">${LICENSE_FAQ.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
   <h2>Full license text</h2>
@@ -1141,6 +1167,13 @@ const TOPIC_FAQ = {
     ['Which medical icons fit appointment, records or pharmacy screens?', 'Use hospital, clinic, doctor, nurse and patient on appointment and clinic screens. Use medical-report, file-medical, folder-medical and clipboard-pulse for records. Use pharmacy, pill, prescription and medicine-bottle for pharmacy screens.'],
     ['Do the medical icons come in different weights?', 'Yes. Every medical icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.'],
   ],
+  'open-source-icons': [
+    ['Is Icon Monks an open source icon library?', 'Yes. Icon Monks is open source under the MIT license, with 6,054 icons in five weights. The source is on GitHub.'],
+    ['Are these open source icons free?', 'Yes. All 22 open source icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface. Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.'],
+    ['Can I use open source icons in commercial projects?', 'Yes. The MIT license allows personal, client and commercial use with no attribution in your interface.'],
+    ['Can I download the open source icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
+    ['How do I use open source icons in React or Flutter?', 'Install the package for your platform and import the icon by name, for example Copyleft from @icon-monks/react or IconMonks.copyleft in Flutter. Each icon page has copy-ready code for every platform.'],
+  ],
   'social-media-icons': (n, members) => [
     ['Which social media platforms are included?', `This page lists ${n} social and messaging icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord, Reddit, Threads, Telegram, Messenger and Snapchat. The grid on this page shows every icon in the set.`],
     ['Are LinkedIn, YouTube and WhatsApp icons available?', members.some((i) => i.name === 'linkedin-logo') && members.some((i) => i.name === 'youtube-logo') && members.some((i) => i.name === 'whatsapp-logo')
@@ -1183,16 +1216,19 @@ const TOPIC_TITLE = {
   'medical-icons': (n) => `${n} Free Medical Icons in 5 Weights, SVG & PNG | Icon Monks`,
   'social-media-icons': (n) => `Social Media Icons: ${n} Free SVG Brand Icons | Icon Monks`,
   'glass-icons': (n) => `Glass Icons: ${n} Free SVG Icons & Glassmorphism | Icon Monks`,
+  'open-source-icons': () => 'Open Source Icons and Open Source Project Logos | Icon Monks',
 };
 const TOPIC_DESC = {
   'medical-icons': (n) => `${n} free medical icons in five weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter.`,
   'social-media-icons': (n) => `${n} free social media icons in five weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter.`,
   'glass-icons': (n) => `${n} free glass icons in five weights, from drinking glasses and wine to magnifying glasses. Download SVG or PNG, or make glassmorphism icons with the CSS recipe.`,
+  'open-source-icons': () => 'Open source icons from Icon Monks, MIT licensed and free for commercial use: 6,054 icons in five weights, plus 22 logos of open source projects.',
 };
 const TOPIC_LEDE = {
   'medical-icons': (n) => `Icon Monks has ${n} free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.`,
   'social-media-icons': (n) => `Icon Monks has ${n} free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.`,
   'glass-icons': (n) => `Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile. This page lists ${n} free glass icons, each in five weights, with a CSS recipe that turns any of them into a glassmorphism icon.`,
+  'open-source-icons': () => 'Icon Monks is a free, open source icon library released under the MIT license. It has 6,054 icons, each drawn in five weights: light, regular, bold, fill and duotone. You can use the icons in personal, client and commercial work with no credit in your interface. This page also collects 22 icons for open source projects, mostly their logos.',
 };
 const TOPIC_AFTER = {
   'medical-icons': (n, members, up) => {
@@ -1362,23 +1398,31 @@ const PLATFORMS = [
       ['Which formats are included?', 'WOFF2 for the web and OTF for desktop apps and design tools.']] },
   { path: 'svg-icons/', short: 'SVG icons', pkg: '@icon-monks/core', lang: 'JavaScript', install: 'npm i @icon-monks/core',
     blurb: 'Raw SVG files, sprites, metadata and a toSvg() helper.',
-    title: (n) => `Free SVG Icons: ${n} Open Source Icons | Icon Monks`,
-    description: (n) => `Download ${n} free SVG icons in five weights, or use SVG sprites and a toSvg() helper. Single-path, currentColor, MIT licensed and free for commercial use.`,
-    h1: 'SVG icons', lede: (n) => `${n} clean, single-path SVG icons in five weights that use currentColor, so they take your text color anywhere.`,
+    title: () => 'Free SVG Icons: Download, Sprites and Usage | Icon Monks',
+    description: () => 'Download free SVG icons from Icon Monks: 6,054 icons in five weights, as single files, sprites or npm. currentColor, MIT licensed and free for commercial use.',
+    h1: 'Free SVG icons',
+    lede: () => 'Icon Monks has 6,054 free SVG icons, each drawn in five weights: light, regular, bold, fill and duotone. Download any icon as SVG from its icon page, link the file directly, or install @icon-monks/core from npm for SVG files, sprites and a toSvg() helper. The icons use currentColor and are MIT licensed, so they are free for commercial use.',
     sections: [
-      ['Download or link a file', `<p>Open any icon's page to download it, or link the file directly:</p>` + code(`<img src="${SITE_URL}svg/regular/house.svg" alt="Home" width="24" height="24">`)],
-      ['Install the package', code(`npm install @icon-monks/core\n\nimport { toSvg } from '@icon-monks/core';\ndocument.body.innerHTML = toSvg('house', { weight: 'bold', size: 32, color: '#6d28d9' });`)],
-      ['Sprites and metadata', '<p>The package also includes one SVG sprite per weight (<code>&lt;use href="sprite/regular.svg#house"/&gt;</code>) and <code>icons.json</code> with names, categories and tags for building your own search.</p>'],
+      ['Download free SVG icons', `<h3 class="sub">Download from an icon page</h3><p>Open any icon page on iconmonks.co and download the SVG for the weight you need. Each page lists light, regular, bold, fill and duotone, with a download for that file.</p><h3 class="sub">Link an SVG file directly</h3><p>You can also link the file from your HTML:</p>` + code(`<img src="${SITE_URL}svg/regular/house.svg" alt="Home" width="24" height="24">`) + '<p>If you want the full setup path, start with <a href="../getting-started/">Get started</a>.</p>'],
+      ['Install the SVG package from npm', code(`npm install @icon-monks/core\n\nimport { toSvg } from '@icon-monks/core';\ndocument.body.innerHTML = toSvg('house', { weight: 'bold', size: 32, color: '#6d28d9' });`)],
+      ['SVG sprites and metadata', '<p>The package also includes one SVG sprite per weight (<code>&lt;use href="sprite/regular.svg#house"/&gt;</code>) and <code>icons.json</code> with names, categories and tags for building your own search.</p>'],
       ['Inline SVG, img or sprite?', '<table><tr><th>Method</th><th>Best for</th><th>Color with CSS</th></tr><tr><td>Inline <code>&lt;svg&gt;</code></td><td>Interactive UI, hover states, theming</td><td>Yes, through <code>currentColor</code></td></tr><tr><td><code>&lt;img src&gt;</code></td><td>Static content, emails, CMS pages</td><td>No; download a recolored file</td></tr><tr><td>Sprite with <code>&lt;use&gt;</code></td><td>Many icons on one page, cached once</td><td>Yes</td></tr></table>'],
+      ['SVG or PNG for icons?', '<p>SVG stays sharp at any size, so it is the right format for interfaces. PNG and WebP exports go up to 1024 px for slides and documents when a tool cannot show SVG.</p>'],
+      ['Change SVG icon color with currentColor', '<p>Icon Monks SVGs use <code>currentColor</code>, so an inline icon follows the CSS <code>color</code> of its parent. Set color on the button, link or text around the icon. For image tags, pick a color in the icon browser and download a recolored file.</p>'],
       ['Accessibility', '<p>Decorative icons should be hidden from screen readers with <code>aria-hidden="true"</code>. For an icon that carries meaning on its own, add <code>role="img"</code> and an <code>aria-label</code>, or an <code>alt</code> text on an <code>&lt;img&gt;</code>.</p>' + code(`<svg aria-hidden="true" ...></svg>\n<svg role="img" aria-label="Warning" ...></svg>\n<img src="/svg/regular/warning.svg" alt="Warning">`)],
       ['File size', '<p>A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.</p>'],
+      ['Five weights in SVG', '<p>Every SVG icon is drawn in five weights: <code>light</code>, <code>regular</code>, <code>bold</code>, <code>fill</code> and <code>duotone</code>. Pick one weight for a product and stay with it. See <a href="../guides/choose-icon-weight/">choosing a weight</a>.</p>'],
       ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return SVG for a named icon, weight, size and color. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
+    afterPopular: (up) => `<h2>Open source and license</h2><p>Icon Monks is open source under the MIT license. See the <a href="${up}topics/open-source-icons/">open source icons</a> page for the license, source and project logos. The full terms are on the <a href="${up}license/">MIT license</a> page.</p><p>If you are still choosing a set, read <a href="${up}guides/choose-icon-library/">how to choose an icon library</a>.</p>`,
     compareLink: true,
-    faq: [['Are the SVGs optimized?', 'Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.'],
+    faq: [['Where can I download free SVG icons?', 'Open any icon page on iconmonks.co and download the SVG, or install @icon-monks/core from npm to get every SVG file.'],
+      ['What is an SVG icon?', 'An SVG icon is a vector image written as XML. It stays sharp at any size and can be styled with CSS.'],
+      ['Are the SVG icons free for commercial use?', 'Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.'],
+      ['Are the SVGs optimized?', 'Yes. Each icon is a single flat path on a 256-unit viewBox with no strokes, so it renders the same everywhere and stays small.'],
       ['Can I change the color?', 'Inline SVGs use currentColor and follow your CSS color. For <img> tags, pick a color in the icon browser and download a recolored file.'],
       ['Can I use them in Figma?', `Yes. Open the free <a href="${FIGMA_URL}">Icon Monks library on Figma Community</a>, or copy the SVG from the icon browser and paste it onto your canvas. <a href="../guides/use-icons-in-figma/">How to use icons in Figma</a>.`],
-      ['Are the SVG icons free for commercial use?', 'Yes. Every SVG is MIT licensed, so you can use it in commercial products and client work with no attribution in your interface.']] },
+      ['SVG or PNG for icons?', 'Use SVG for interfaces, because it stays sharp at any size and can follow your text color. Use PNG or WebP when a tool cannot show SVG.']] },
   // Four bundled fonts in icon_monks 0.5.0. Duotone is SVG-only, so this page must not list it as a Flutter weight.
   { path: 'flutter-icons/', short: 'Flutter icons', pkg: 'icon_monks', lang: 'Dart', install: 'flutter pub add icon_monks',
     blurb: 'IconData constants backed by bundled fonts.',
@@ -1927,10 +1971,10 @@ const GUIDES = [
       ['Can I use Icon Monks with Tailwind in Next.js or Nuxt?', 'Yes. Install the React or Vue package and add classes as shown above. See the Next.js guide for Server Component setup.'],
     ] },
   { path: 'guides/choose-icon-library/', short: 'Choosing a library', published: '2026-10-29', icons: ['list-checks', 'scales', 'stack', 'device-mobile'],
-    title: 'How to Choose an Open Source Icon Library | Icon Monks',
-    description: 'A checklist for choosing a free icon library: license, coverage, weights, platform packages, bundle size and upkeep, with honest notes on Icon Monks.',
-    h1: 'How to choose an open source icon library',
-    lede: 'Pick the library whose license, coverage and packages fit your product, then stick to it. The questions that matter most are: can you use it commercially, does it have the icons you need in one consistent style, does it ship native packages for every platform you build on, and is it still maintained.',
+    title: 'How to Choose an Icon Library: A Checklist | Icon Monks',
+    description: 'How to choose an icon library: check the license, coverage, weights, platform packages, bundle size and upkeep, then test your own list of icons first.',
+    h1: 'How to choose an icon library',
+    lede: 'To choose an icon library, check six things: the license allows commercial use, the set covers the icons your product needs, the styles and weights fit your design, native packages exist for your platforms, only the icons you use reach users, and the library is still maintained. Then test your own list of about 30 icons at the size you use.',
     sections: (up) => [
       ['The checklist', '<table><tr><th>Question</th><th>Why it matters</th><th>Icon Monks</th></tr>'
         + '<tr><td>Is the license permissive?</td><td>MIT, ISC or Apache 2.0 let you ship commercially without credit</td><td>MIT</td></tr>'
@@ -1938,14 +1982,23 @@ const GUIDES = [
         + '<tr><td>How many weights?</td><td>Fill and outline pairs show state; bold helps at small sizes</td><td>Five: light, regular, bold, fill, duotone</td></tr>'
         + '<tr><td>Native packages?</td><td>Same names on web, iOS and Android speed up handoff</td><td>React, Vue, web component, icon font, SVG, Flutter, SwiftUI, Jetpack Compose</td></tr>'
         + '<tr><td>Is it tree-shakeable?</td><td>Only the icons you use should reach users</td><td>Yes, one module per icon</td></tr>'
+        + '<tr><td>What is the bundle size?</td><td>Only the icons you ship should add weight to the app</td><td>Tree-shakeable, one module per icon</td></tr>'
+        + '<tr><td>Can you read the license file?</td><td>The file in the repository is the source of truth</td><td>LICENSE on GitHub</td></tr>'
         + '<tr><td>Is it consistent?</td><td>One grid and stroke system makes icons look like a set</td><td>One path per icon on a 256-unit grid, linted on every build</td></tr>'
         + '<tr><td>Is it maintained?</td><td>Frameworks change; you want fixes and new icons</td><td>Regular releases on GitHub, npm and pub.dev</td></tr></table>'],
+      ['Check the license', `<h3 class="sub">Permissive licenses and commercial use</h3><p>A permissive license such as MIT, ISC or Apache 2.0 lets you ship in commercial products without credit in the interface. Confirm that client work and paid apps are allowed.</p><h3 class="sub">Read the license file in the repository</h3><p>Read the license file in the repository, and do not rely on a marketing page alone. Icon Monks publishes the <a href="${up}license/">MIT license</a> in full.</p>`],
+      ['Check coverage and consistency', '<h3 class="sub">List the icons your product needs</h3><p>Write the icons your product needs before you compare libraries. Search each name and note any gaps.</p><h3 class="sub">One grid and one style</h3><p>Icons from one library should share a grid, stroke system and corner style. Mixing sets to fill gaps makes the interface look uneven. Icon Monks draws 6,054 icons on one 256-unit grid.</p>'],
+      ['Check styles and weights', `<p>Check that the library has the styles and weights your design uses, such as outline, bold and fill. Icon Monks ships five weights: light, regular, bold, fill and duotone. See <a href="${up}guides/choose-icon-weight/">how to choose an icon weight</a>.</p>`],
       ['Match the library to your stack', `<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names. If you pick icons with an AI coding tool, the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a> lets Claude, Cursor or VS Code search real names and insert SVG or code.</p>`],
-      ['Where Icon Monks is not the best fit', '<p>There is no React Native package yet. You can render the SVG strings from <code>toSvg()</code> in <code>@icon-monks/core</code> with react-native-svg in the meantime. If you need hand-drawn or 3D styles, a different set will suit you better.</p>'],
+      ['Check bundle size and tree shaking', `<p>Only the icons you use should reach users. Prefer a library that exports each icon as its own module so the bundler can drop the rest. Raw <a href="${up}svg-icons/">SVG icons</a> also let you ship a single file per icon.</p>`],
+      ['Check upkeep', `<p>Frameworks change, so the library should still get fixes and new icons. Look at recent releases on GitHub, npm or the package registry for your stack. Then follow <a href="${up}getting-started/">Get started</a> and try the package in a small branch. If you need a free set you can inspect, see the <a href="${up}topics/open-source-icons/">open source icons</a> page.</p>`],
       ['Test before you commit', '<p>List the 30 icons your product needs most, search for each one, and put them side by side at your real size, usually 20 or 24 px. Gaps and inconsistencies show up in minutes. Then check the license file in the repository, not just the website.</p>'],
+      ['Where Icon Monks is not the best fit', '<p>There is no React Native package yet. You can render the SVG strings from <code>toSvg()</code> in <code>@icon-monks/core</code> with react-native-svg in the meantime. If you need hand-drawn or 3D styles, a different set will suit you better.</p>'],
       ['Compare icon libraries', `<p>When you want dated counts, licenses and package lists side by side, open <a href="${up}compare/">Compare icon libraries</a>.</p>`],
     ],
     faq: [
+      ['How do I choose an icon library?', 'Check the license, coverage, styles and weights, platform packages, bundle size and upkeep, then test your own list of icons at your real size.'],
+      ['What license should an icon library have?', 'A permissive license such as MIT, ISC or Apache 2.0 lets you ship commercially without credit. Read the license file in the repository.'],
       ['What is the best free icon library for React?', 'One with typed, tree-shakeable components, a permissive license and the icons your product needs. Icon Monks fits that with 6,054 icons in five weights under MIT, but test your own list of 30 icons before choosing.'],
       ['What is the best free icon library for Flutter?', 'Pick one that ships IconData constants backed by fonts, so icons work with the standard Icon widget and IconTheme. The icon_monks package on pub.dev does this in four weights; duotone is left out because font glyphs draw in one color.'],
       ['Can I mix icons from two libraries?', 'You can, but differences in grid, stroke width and corner radius show. If you must, use one library for each kind of icon, for example brand logos from one set and interface icons from another.'],

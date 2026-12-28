@@ -25,6 +25,8 @@ Pay, sign up, or credit Icon Monks in your interface. A mention is always apprec
 
 Keep the license file when you redistribute the icon files or packages themselves, for example in an open source project or another icon set.
 
+See the [open source icons](https://www.iconmonks.co/topics/open-source-icons/) page and the guide on [how to choose an icon library](https://www.iconmonks.co/guides/choose-icon-library/).
+
 ## Frequently asked questions
 
 ### Can I use Icon Monks in commercial projects?
