@@ -44,7 +44,7 @@
 <main class="wrap">
   <ol class="crumbs"><li><a href="../../">Icon Monks</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">Next.js</li></ol>
   <h1>How to use icons in Next.js</h1>
-  <p class="lede">Install @icon-monks/react and import icons by name. From version 0.4.3 the icons work as React Server Components, so you can use them in App Router pages and layouts. They render to plain SVG in the server HTML with no client JavaScript, and only the icons you import are bundled.</p>
+  <p class="lede">Install <code>@icon-monks/react</code> and import icons by name. From version 0.4.3 the icons work as React Server Components, so you can use them in App Router pages and layouts. They render to plain SVG in the server HTML with no client JavaScript, and only the icons you import are bundled.</p>
   
   <h2>Steps</h2><ol class="steps"><li><b>Install the package.</b> Run npm install @icon-monks/react (or the pnpm, yarn or bun equivalent) in your Next.js project.</li><li><b>Import an icon.</b> Import icons by name, for example import { House } from '@icon-monks/react', in any page, layout or component.</li><li><b>Render it.</b> Use it like any component: &lt;House size={24} /&gt;. Set weight, size and color with props.</li><li><b>Label meaningful icons.</b> Add aria-label to icons that carry meaning on their own and aria-hidden=&quot;true&quot; to icons next to text.</li></ol>
   <h2>Server Components and the App Router</h2><pre><code>// app/page.tsx (a Server Component)
@@ -57,7 +57,7 @@ export default function Page() {
       &lt;a href=&quot;/settings&quot;&gt;&lt;Gear aria-hidden=&quot;true&quot; /&gt; Settings&lt;/a&gt;
     &lt;/nav&gt;
   );
-}</code></pre><p>From version 0.4.3 the icons need no <code>'use client'</code>: a Server Component renders them straight to SVG in the first HTML and sends no JavaScript for them. On version 0.4.2 and earlier, import them from a file that starts with <code>'use client'</code> instead.</p>
+}</code></pre><p>From version 0.4.3 the icons need no <code>'use client'</code>. A Server Component renders them straight to SVG in the first HTML and sends no JavaScript for them. On version 0.4.2 and earlier, import them from a file that starts with <code>'use client'</code> instead.</p>
   <h2>Set defaults with IconContext</h2><pre><code>// app/icon-defaults.tsx
 'use client';
 import { IconContext } from '@icon-monks/react';
@@ -66,9 +66,9 @@ export function IconDefaults({ children }) {
   return &lt;IconContext.Provider value={{ size: 20, weight: 'bold' }}&gt;{children}&lt;/IconContext.Provider&gt;;
 }
 
-// app/layout.tsx: wrap {children} in &lt;IconDefaults&gt;</code></pre><p>A context provider has to live in a client component, so put it in its own small file. Server Components cannot read context, so the defaults apply to icons rendered inside client components; pass props to icons in Server Components.</p>
-  <h2>Keep the bundle small</h2><p>Each icon is its own ES module and the package declares <code>sideEffects: false</code>, so Next.js only bundles the icons you import. Icons used only in Server Components add nothing to the browser bundle; in client components each costs about 1 KB. Deep imports such as <code>@icon-monks/react/icons/House</code> work too.</p>
-  <h2>Pages Router, static export and Vercel</h2><p>Nothing changes in the Pages Router: import and render icons as usual. Static export (<code>output: 'export'</code>) and deploys to Vercel or any Node host work the same way, because the icons render to plain SVG.</p>
+// app/layout.tsx: wrap {children} in &lt;IconDefaults&gt;</code></pre><p>A context provider has to live in a client component, so put it in its own small file. Server Components cannot read context, so the defaults apply to icons rendered inside client components. Pass props to icons in Server Components. For the full list of props and <code>IconContext.Provider</code> defaults, see <a href="../../react-icons/">React icons</a>.</p>
+  <h2>Keep the bundle small</h2><p>Each icon is its own ES module and the package declares <code>sideEffects: false</code>, so Next.js only bundles the icons you import. Icons used only in Server Components add nothing to the browser bundle. In client components each costs about 1 KB. Deep imports such as <code>@icon-monks/react/icons/House</code> work too.</p>
+  <h2>Pages Router, static export and Vercel</h2><p>Nothing changes in the Pages Router. Import and render icons as usual. Static export (<code>output: 'export'</code>) and deploys to Vercel or any Node host work the same way, because the icons render to plain SVG.</p>
   <h2>Frequently asked questions</h2>
   <div class="faq"><details><summary><h3>Do Icon Monks icons work in React Server Components?</h3></summary><p>Yes, from version 0.4.3. Import them in a Server Component and they render to SVG in the server HTML with no client JavaScript.</p></details><details><summary><h3>Why do I get a createContext error in Next.js?</h3></summary><p>You are on @icon-monks/react 0.4.2 or earlier. Update to 0.4.3 or later, or import the icons from a file that starts with 'use client'.</p></details><details><summary><h3>Can I use the icon font in Next.js instead?</h3></summary><p>Yes. Import @icon-monks/font once in your root layout, then give any i or span element the classes im im-house. It is one color only, so use the React package if you need duotone.</p></details></div>
   <h2>More guides</h2>
