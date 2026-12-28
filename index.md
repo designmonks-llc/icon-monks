@@ -49,6 +49,7 @@ Search and download every icon in the icon browser at `https://www.iconmonks.co/
 - [Get started](https://www.iconmonks.co/getting-started/)
 - [Categories](https://www.iconmonks.co/categories/)
 - [Topics](https://www.iconmonks.co/topics/): 264 themed sets such as money, code, document, layout, music
+- [Open source icons](https://www.iconmonks.co/topics/open-source-icons/): Icon Monks is open source under the MIT license.
 - [License](https://www.iconmonks.co/license/)
 - [About Icon Monks](https://www.iconmonks.co/about/)
 - [Full icon list](https://www.iconmonks.co/llms-full.txt): every icon name with its category and tags
@@ -63,7 +64,7 @@ Search and download every icon in the icon browser at `https://www.iconmonks.co/
 - [How to use icons in Next.js](https://www.iconmonks.co/guides/nextjs-icons/): Add Icon Monks icons to a Next.js app: install the React package, use icons in Server and Client Components, set defaults, and keep the bundle small.
 - [How to make icons accessible](https://www.iconmonks.co/guides/accessible-icons/): When to hide icons with aria-hidden, when to label them with aria-label, and the contrast and size rules to follow, with code for web, iOS and Android.
 - [How to use icons with Tailwind CSS](https://www.iconmonks.co/guides/tailwind-css-icons/): Style icons with Tailwind CSS: size with size-6, color with text-*, plus hover and dark mode, in React, Vue, plain HTML and the Icon Monks icon font.
-- [How to choose an open source icon library](https://www.iconmonks.co/guides/choose-icon-library/): A checklist for choosing a free icon library: license, coverage, weights, platform packages, bundle size and upkeep, with honest notes on Icon Monks.
+- [How to choose an icon library](https://www.iconmonks.co/guides/choose-icon-library/): How to choose an icon library: check the license, coverage, weights, platform packages, bundle size and upkeep, then test your own list of icons first.
 - [Use Icon Monks from AI coding tools with the MCP server](https://www.iconmonks.co/guides/icon-mcp-server/): Add the free Icon Monks MCP server to Claude, Cursor or VS Code. Your AI assistant can search 6,054 icons and insert SVG or code for React, Vue and Flutter.
 - [Source code](https://github.com/designmonks-llc/icon-monks)
 
