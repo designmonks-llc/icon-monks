@@ -478,7 +478,7 @@ ${HEADER_JS}
       title: topicTitle,
       description: topicDesc,
       h1: topicH1,
-      lede: TOPIC_LEDE[t.slug] ? TOPIC_LEDE[t.slug](n) : `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])} ` : ''}${n} free ${esc(low)} icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
+      lede: TOPIC_LEDE[t.slug] ? TOPIC_LEDE[t.slug](n) : `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])}${t.slug === 'accessibility-icons' ? ' Read the <a href="../../guides/accessible-icons/">accessible icons guide</a> for hiding decorative icons, labeling icon-only buttons and checking contrast.' : ''} ` : ''}${n} free ${esc(low)} icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
       crumbs: [['Topics', 'topics/'], [t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, path]],
       image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
@@ -730,7 +730,7 @@ SOFTWARE.</code></pre>`,
     jsonld: [{ '@type': 'CollectionPage', name: 'Icon Monks guides', url: `${SITE}guides/`, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
       mainEntity: { '@type': 'ItemList', itemListElement: GUIDES.map((g, k) => ({ '@type': 'ListItem', position: k + 1, url: SITE + g.path, name: g.h1 })) } }],
     body: (up) => `
-  <div class="cards">${GUIDES.map((g) => `<a class="card" href="${up}${g.path}"><h2 class="card-h">${esc(g.h1)}</h2><p>${esc(g.description)}</p></a>`).join('')}</div>`,
+  <div class="cards">${GUIDES.map((g) => `<a class="card" href="${up}${g.path}"><h2 class="card-h">${esc(g.h1)}</h2><p>${esc(g.cardDescription || g.description)}</p></a>`).join('')}</div>`,
   }));
 
   // Comparison pages: Icon Monks next to other well-known icon libraries, with figures from their npm packages.
@@ -1421,7 +1421,7 @@ const PLATFORMS = [
       ['Tree shaking and bundle size', '<p>The package is ESM and marked <code>sideEffects: false</code>. Each icon is its own ES module, so bundlers include only the icons you import. The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside. 20 icons cost roughly 27 KB gzipped no matter how many icons the library holds.</p>'],
       ['Use with Next.js', '<p>From version 0.4.3 the icons work as React Server Components in the App Router. You can import them in a Server Component with no <code>\'use client\'</code> directive. They render to plain SVG in the server HTML. See the <a href="../guides/nextjs-icons/">Next.js guide</a> for App Router setup.</p>'],
       ['Style icons with Tailwind CSS', '<p>Pass <code>className</code> and leave out the <code>color</code> prop so the text color class applies. See <a href="../guides/tailwind-css-icons/">Tailwind CSS icons</a> for more patterns.</p>' + code(`import { Gear } from '@icon-monks/react';\n\n<Gear className="size-6 text-slate-700" />`)],
-      ['Accessibility', '<p>Every prop passes through to the <code>&lt;svg&gt;</code>, so you control what screen readers hear. Hide decorative icons with <code>aria-hidden</code>, label icon-only buttons on the button, and give a meaningful standalone icon <code>role="img"</code> and an <code>aria-label</code>.</p>' + code(`<House aria-hidden="true" /> Home\n<button aria-label="Delete"><Trash aria-hidden="true" /></button>\n<Warning role="img" aria-label="Warning" color="orange" />`)],
+      ['Accessibility', '<p>Every prop passes through to the <code>&lt;svg&gt;</code>, so you control what screen readers hear. Hide decorative icons with <code>aria-hidden</code>, label icon-only buttons on the button, and give a meaningful standalone icon <code>role="img"</code> and an <code>aria-label</code>.</p>' + code(`<House aria-hidden="true" /> Home\n<button aria-label="Delete"><Trash aria-hidden="true" /></button>\n<Warning role="img" aria-label="Warning" color="orange" />`) + '<p>See the <a href="../guides/accessible-icons/">accessible icons guide</a> for hiding decorative icons, labeling icon-only buttons and checking contrast, focus and target size.</p>'],
       ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return React import code for a named icon and weight. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
     afterPopular: (up) => `<p>See also <a href="${up}vue-icons/">Vue icons</a> and <a href="${up}svg-icons/">SVG icons</a>.</p>`,
@@ -1444,7 +1444,7 @@ const PLATFORMS = [
       ['Install', code('npm install @icon-monks/vue')],
       ['Use an icon with script setup', code(`<script setup>\nimport { House, Heart } from '@icon-monks/vue';\n</script>\n\n<template>\n  <House />\n  <Heart :size="32" color="crimson" weight="fill" />\n</template>`)],
       ['Choose a weight', '<p>Set the <code>weight</code> prop to <code>light</code>, <code>regular</code>, <code>bold</code>, <code>fill</code> or <code>duotone</code>. The default is <code>regular</code>.</p>' + code(`<script setup>\nimport { Bell } from '@icon-monks/vue';\n</script>\n\n<template>\n  <Bell weight="light" />\n  <Bell weight="regular" />\n  <Bell weight="bold" />\n  <Bell weight="fill" />\n  <Bell weight="duotone" />\n</template>`)],
-      ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p><code>class</code> and <code>aria-label</code> fall through to the <code>&lt;svg&gt;</code>.</p>'],
+      ['Props', '<table><tr><th>Prop</th><th>Values</th></tr><tr><td><code>size</code></td><td>Number or CSS length, default <code>1em</code></td></tr><tr><td><code>color</code></td><td>Any CSS color, default <code>currentColor</code></td></tr><tr><td><code>weight</code></td><td><code>light</code> <code>regular</code> <code>bold</code> <code>fill</code> <code>duotone</code></td></tr><tr><td><code>mirrored</code></td><td>Flips the icon for right-to-left layouts</td></tr></table><p><code>class</code> and <code>aria-label</code> fall through to the <code>&lt;svg&gt;</code>.</p><p>See the <a href="../guides/accessible-icons/">accessible icons guide</a> for when to hide an icon and when to label the control.</p>'],
       ['Set defaults', code(`<script setup>\nimport { provide } from 'vue';\nimport { IconContextKey } from '@icon-monks/vue';\n\nprovide(IconContextKey, { size: 24, weight: 'bold' });\n</script>`)],
       ['TypeScript', '<p>The package ships TypeScript declarations for every component and prop.</p>' + code(`<script setup lang="ts">\nimport { House, type IconWeight } from '@icon-monks/vue';\n\nconst weight: IconWeight = 'bold';\n</script>\n\n<template>\n  <House :weight="weight" />\n</template>`)],
       ['Use with Nuxt', '<p>Import icons in any component. They render on the server and hydrate with no extra setup. To register a few icons globally, add a plugin:</p>' + code(`// plugins/icons.ts\nimport { House, Gear } from '@icon-monks/vue';\n\nexport default defineNuxtPlugin((app) => {\n  app.vueApp.component('IconHouse', House);\n  app.vueApp.component('IconGear', Gear);\n});`)],
@@ -1467,7 +1467,7 @@ const PLATFORMS = [
     sections: [
       ['Install', '<p>From a CDN, with no build step:</p>' + code(`<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@${VERSION}"></script>`) + '<p>Or from npm:</p>' + code(`npm install @icon-monks/web\n\n// once, anywhere in your app\nimport '@icon-monks/web';`)],
       ['Use an icon', code(`<icon-monks name="house"></icon-monks>\n<icon-monks name="heart" weight="fill" size="32" color="crimson" label="Favorite"></icon-monks>`)],
-      ['Attributes', '<p><code>name</code>, <code>weight</code>, <code>size</code>, <code>color</code>, <code>mirrored</code> and <code>label</code>. Icons are hidden from screen readers unless you set <code>label</code>, which becomes the accessible name.</p>'],
+      ['Attributes', '<p><code>name</code>, <code>weight</code>, <code>size</code>, <code>color</code>, <code>mirrored</code> and <code>label</code>. Icons are hidden from screen readers unless you set <code>label</code>, which becomes the accessible name.</p><p>See the <a href="../guides/accessible-icons/">accessible icons guide</a> for hiding decorative icons and labeling controls.</p>'],
     ],
     compareLink: true,
     faq: [['Does it work in Angular?', 'Yes. Add CUSTOM_ELEMENTS_SCHEMA to the module or standalone component that uses it, then use the element in templates.'],
@@ -1500,7 +1500,7 @@ const PLATFORMS = [
       ['Inline SVG, img or sprite?', '<table><tr><th>Method</th><th>Best for</th><th>Color with CSS</th></tr><tr><td>Inline <code>&lt;svg&gt;</code></td><td>Interactive UI, hover states, theming</td><td>Yes, through <code>currentColor</code></td></tr><tr><td><code>&lt;img src&gt;</code></td><td>Static content, emails, CMS pages</td><td>No; download a recolored file</td></tr><tr><td>Sprite with <code>&lt;use&gt;</code></td><td>Many icons on one page, cached once</td><td>Yes</td></tr></table>'],
       ['SVG or PNG for icons?', '<p>SVG stays sharp at any size, so it is the right format for interfaces. PNG and WebP exports go up to 1024 px for slides and documents when a tool cannot show SVG.</p>'],
       ['Change SVG icon color with currentColor', '<p>Icon Monks SVGs use <code>currentColor</code>, so an inline icon follows the CSS <code>color</code> of its parent. Set color on the button, link or text around the icon. For image tags, pick a color in the icon browser and download a recolored file.</p>'],
-      ['Accessibility', '<p>Decorative icons should be hidden from screen readers with <code>aria-hidden="true"</code>. For an icon that carries meaning on its own, add <code>role="img"</code> and an <code>aria-label</code>, or an <code>alt</code> text on an <code>&lt;img&gt;</code>.</p>' + code(`<svg aria-hidden="true" ...></svg>\n<svg role="img" aria-label="Warning" ...></svg>\n<img src="/svg/regular/warning.svg" alt="Warning">`)],
+      ['Accessibility', '<p>Decorative icons should be hidden from screen readers with <code>aria-hidden="true"</code>. For an icon that carries meaning on its own, add <code>role="img"</code> and an <code>aria-label</code>, or an <code>alt</code> text on an <code>&lt;img&gt;</code>.</p>' + code(`<svg aria-hidden="true" ...></svg>\n<svg role="img" aria-label="Warning" ...></svg>\n<img src="/svg/regular/warning.svg" alt="Warning">`) + '<p>See the <a href="../guides/accessible-icons/">accessible icons guide</a> for inline SVG, img alt text, contrast, focus and target size.</p>'],
       ['File size', '<p>A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.</p>'],
       ['Five weights in SVG', '<p>Every SVG icon is drawn in five weights: <code>light</code>, <code>regular</code>, <code>bold</code>, <code>fill</code> and <code>duotone</code>. Pick one weight for a product and stay with it. See <a href="../guides/choose-icon-weight/">choosing a weight</a>.</p>'],
       ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return SVG for a named icon, weight, size and color. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
@@ -2020,27 +2020,63 @@ const GUIDES = [
       ['Can I use the icon font in Next.js instead?', 'Yes. Import @icon-monks/font once in your root layout, then give any i or span element the classes im im-house. It is one color only, so use the React package if you need duotone.'],
     ] },
   { path: 'guides/accessible-icons/', short: 'Accessible icons', published: '2026-10-29', icons: ['accessibility', 'ear', 'eye', 'hand-pointing'],
-    title: 'How to Make Icons Accessible (aria-label, aria-hidden)',
-    description: 'When to hide icons with aria-hidden, when to label them with aria-label, and the contrast and size rules to follow, with code for web, iOS and Android.',
+    title: 'Accessible Icons: aria-hidden and aria-label | Icon Monks',
+    description: 'Make icons accessible: hide decorative icons with aria-hidden, label icon-only buttons with aria-label, and check contrast, focus and target size. With code.',
+    cardDescription: 'When to hide icons with aria-hidden, when to label them with aria-label, and the contrast and size rules to follow, with code for web, iOS and Android.',
     h1: 'How to make icons accessible',
-    lede: 'Decide what each icon is for. An icon next to a visible text label is decorative, so hide it from screen readers with aria-hidden="true". An icon that stands alone, like a close or search button, carries meaning, so give it a text label with aria-label. Then make sure it has enough contrast and a big enough tap target.',
-    sections: () => [
-      ['Decorative or meaningful?', '<table><tr><th>Situation</th><th>What to do</th><th>React example</th></tr>'
-        + '<tr><td>Icon next to text ("Settings")</td><td>Hide it</td><td><code>&lt;Gear aria-hidden="true" /&gt;</code></td></tr>'
-        + '<tr><td>Icon-only button</td><td>Label the button</td><td><code>&lt;button aria-label="Close"&gt;&lt;X aria-hidden="true" /&gt;&lt;/button&gt;</code></td></tr>'
-        + '<tr><td>Icon that conveys status on its own</td><td>Label the icon</td><td><code>&lt;Warning role="img" aria-label="Error" /&gt;</code></td></tr>'
-        + '<tr><td>Purely visual flourish</td><td>Hide it</td><td><code>aria-hidden="true"</code></td></tr></table>'],
-      ['React, Vue and inline SVG', code(`// React or Vue: any SVG attribute passes through\n<button aria-label="Search">\n  <MagnifyingGlass aria-hidden="true" />\n</button>\n\n<!-- inline SVG with its own name -->\n<svg role="img" aria-label="Verified" viewBox="0 0 256 256">…</svg>`)
-        + '<p>Icon Monks components do not hide themselves by default, so add <code>aria-hidden="true"</code> to decorative icons. The <code>toSvg()</code> helper in <code>@icon-monks/core</code> also takes a <code>title</code> option that adds a <code>&lt;title&gt;</code> element.</p>'],
-      ['Web component and icon font', code(`<!-- hidden from screen readers unless you add a label -->\n<icon-monks name="heart"></icon-monks>\n<icon-monks name="heart" label="Favorite"></icon-monks>\n\n<!-- icon font: hide the glyph, label the control -->\n<button aria-label="Delete"><i class="im im-trash" aria-hidden="true"></i></button>`)
+    lede: 'Make icons accessible by deciding what each icon does. Hide a decorative icon next to text with <code>aria-hidden="true"</code>. Put <code>aria-label</code> on an icon-only button, and hide the icon inside it. Give a standalone icon that carries meaning <code>role="img"</code> and an <code>aria-label</code>. Then check contrast, keyboard focus and target size. Icon Monks React and Vue components render a plain <code>svg</code> with no ARIA attributes, so you add these attributes yourself.',
+    sections: (up) => [
+      ['Decorative or meaningful?', '<table><tr><th>Situation</th><th>What to do</th></tr>'
+        + '<tr><td>Icon next to text, such as "Settings"</td><td>Hide it with <code>aria-hidden="true"</code></td></tr>'
+        + '<tr><td>Icon-only button or link</td><td>Label the button or link with <code>aria-label</code>, hide the icon</td></tr>'
+        + '<tr><td>Icon that shows status on its own</td><td><code>role="img"</code> and <code>aria-label</code> on the icon</td></tr>'
+        + '<tr><td>Icon loaded with <code>img</code> next to text</td><td><code>alt=""</code></td></tr>'
+        + '<tr><td>Icon loaded with <code>img</code> that carries meaning</td><td><code>alt</code> text that describes the meaning</td></tr>'
+        + '<tr><td>Purely visual flourish</td><td>Hide it</td></tr></table>'],
+      ['Icon-only buttons and links', '<p>Label the control, then hide the icon inside it. Put <code>aria-label</code> on the button or link, or put a visually hidden text span inside it. Hide the icon with <code>aria-hidden="true"</code> so the name is announced once. Use a real <code>&lt;button&gt;</code> element so keyboard users can reach it with Tab and activate it with Enter or Space.</p>'
+        + code(`<button aria-label="Close">\n  <svg aria-hidden="true" viewBox="0 0 256 256">…</svg>\n</button>`)
+        + code(`<button>\n  <svg aria-hidden="true" viewBox="0 0 256 256">…</svg>\n  <span class="sr-only">Close</span>\n</button>`)],
+      ['Inline SVG and img', `<p>Inline SVG can take ARIA attributes on the <code>&lt;svg&gt;</code> itself. Hide a decorative inline icon with <code>aria-hidden="true"</code>. Give a standalone inline icon that carries meaning <code>role="img"</code> and an <code>aria-label</code>. An icon loaded with <code>&lt;img&gt;</code> uses <code>alt</code> instead. A decorative <code>img</code> gets <code>alt=""</code>. An <code>img</code> that carries meaning gets <code>alt</code> text that describes the meaning.</p>`
+        + `<p>Raw Icon Monks SVG files have no <code>&lt;title&gt;</code> element and no ARIA attributes. Download them from the <a href="${up}svg-icons/">SVG icons</a> page, then add the attributes your use needs.</p>`
+        + code(`<svg role="img" aria-label="Verified" viewBox="0 0 256 256">…</svg>`)
+        + code(`<img src="/svg/regular/heart.svg" alt="">`)
+        + code(`<img src="/svg/regular/warning.svg" alt="Warning">`)
+        + '<p>The <code>toSvg()</code> helper in <code>@icon-monks/core</code> takes a <code>title</code> option that adds a <code>&lt;title&gt;</code> element. When the icon sits inside a button or link, prefer <code>aria-label</code> on the control.</p>'],
+      ['React', `<p>See <a href="${up}react-icons/">React icons</a> for install and props. React components render a plain <code>svg</code> by default, so add <code>aria-hidden="true"</code> yourself for decorative icons.</p>`
+        + code(`import { Gear, X, Warning } from '@icon-monks/react';\n\n// decorative icon next to text\n<button><Gear aria-hidden="true" /> Settings</button>\n\n// icon-only button\n<button aria-label="Close"><X aria-hidden="true" /></button>\n\n// standalone icon that carries meaning\n<Warning role="img" aria-label="Error" />`)],
+      ['Vue', `<p>See <a href="${up}vue-icons/">Vue icons</a> for install and props. In Vue, <code>aria-hidden</code>, <code>aria-label</code> and <code>role</code> fall through to the <code>svg</code>.</p>`
+        + code(`<script setup>\nimport { Gear, X, Warning } from '@icon-monks/vue';\n</script>\n\n<template>\n  <button><Gear aria-hidden="true" /> Settings</button>\n  <button aria-label="Close"><X aria-hidden="true" /></button>\n  <Warning role="img" aria-label="Error" />\n</template>`)],
+      ['Tailwind CSS', `<p>See <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a> for size and color classes. Tailwind classes change size and color only. Accessibility attributes stay the same.</p>`
+        + code(`<button aria-label="Search" className="inline-flex size-10 items-center justify-center">\n  <MagnifyingGlass aria-hidden="true" className="size-6" />\n</button>`)],
+      ['Web component and icon font', `<p>See <a href="${up}web-components/">web components</a> and the <a href="${up}icon-font/">icon font</a>.</p>`
+        + code(`<!-- hidden from screen readers unless you add a label -->\n<icon-monks name="heart"></icon-monks>\n<icon-monks name="heart" label="Favorite"></icon-monks>\n\n<!-- icon font: hide the glyph, label the control -->\n<button aria-label="Delete"><i class="im im-trash" aria-hidden="true"></i></button>`)
         + '<p>The <code>&lt;icon-monks&gt;</code> element sets <code>aria-hidden</code> for you and switches to <code>role="img"</code> with an <code>aria-label</code> when you pass <code>label</code>. Icon font glyphs are private-use characters that screen readers may read as noise, so always hide them.</p>'],
-      ['Flutter, SwiftUI and Jetpack Compose', code(`// Flutter\nIcon(IconMonks.heart, semanticLabel: 'Favorite')\n\n// SwiftUI\nIconMonkImage(.heart).accessibilityLabel("Favorite")\n\n// Jetpack Compose (null for decorative icons)\nIcon(IconMonks.Regular.Heart, contentDescription = "Favorite")`)],
-      ['Contrast and size', '<p>WCAG 2.2 asks for a 3:1 contrast ratio between an icon that carries meaning and its background, and a target of at least 24 by 24 CSS pixels for anything you click or tap. Use the bold weight at 16 px and below so strokes stay visible, and never rely on color alone: pair a red icon with a shape change, such as <a href="../../icon/warning/">warning</a> instead of a plain circle.</p>'],
+      ['Flutter, SwiftUI and Jetpack Compose', `<p>See <a href="${up}flutter-icons/">Flutter icons</a>, <a href="${up}swiftui-icons/">SwiftUI icons</a> and <a href="${up}jetpack-compose-icons/">Jetpack Compose icons</a>.</p>`
+        + code(`// Flutter\nIcon(IconMonks.heart, semanticLabel: 'Favorite')\n\n// SwiftUI\nIconMonkImage(.heart).accessibilityLabel("Favorite")\n\n// Jetpack Compose (null for decorative icons)\nIcon(IconMonks.Regular.Heart, contentDescription = "Favorite")`)],
+      ['Contrast, focus and target size', `<ul>`
+        + '<li>WCAG 2.2 1.4.11 Non-text Contrast asks for 3:1 contrast against the background for meaningful icons.</li>'
+        + '<li>WCAG 2.2 2.4.7 Focus Visible asks for a visible focus indicator on icon-only buttons when they receive keyboard focus.</li>'
+        + '<li>WCAG 2.2 2.5.8 Target Size (Minimum) asks for a pointer target of at least 24 by 24 CSS pixels, unless an exception such as spacing applies.</li>'
+        + `<li>WCAG 1.4.1 Use of Color asks you to pair color with a shape change, such as the <a href="${up}icon/warning/">warning</a> icon.</li>`
+        + '</ul>'
+        + `<p>As a design suggestion, separate from WCAG, the bold weight can help at small sizes. See <a href="${up}guides/choose-icon-weight/">how to choose an icon weight</a>.</p>`],
+      ['Testing checklist', '<ol class="steps">'
+        + '<li>Tab to each icon-only button and link, then activate it with Enter or Space.</li>'
+        + '<li>Listen with a screen reader. Decorative icons stay silent, and each icon-only control is announced once.</li>'
+        + '<li>Confirm that no control is announced as a bare "button" or "graphic".</li>'
+        + '<li>Check that meaningful icons meet 3:1 contrast against the background.</li>'
+        + '<li>Check that pointer targets are at least 24 by 24 CSS pixels, or that spacing meets the exception.</li>'
+        + '<li>Confirm that status is clear without relying on color alone.</li>'
+        + '</ol>'],
+      ['Related pages', `<ul class="cats"><li><a href="${up}react-icons/">React icons</a></li><li><a href="${up}vue-icons/">Vue icons</a></li><li><a href="${up}svg-icons/">SVG icons</a></li><li><a href="${up}web-components/">Web components</a></li><li><a href="${up}icon-font/">Icon font</a></li><li><a href="${up}topics/accessibility-icons/">Accessibility icons</a></li></ul>`],
     ],
     faq: [
-      ['Should icons have alt text?', 'Only when they carry meaning on their own. A decorative icon next to text should be hidden with aria-hidden="true", because repeating the label makes screen readers say it twice.'],
-      ['Is aria-label or a title element better for SVG icons?', 'Use aria-label on the button or link around the icon. It is read consistently by all major screen readers, while support for the SVG title element varies.'],
-      ['Do icon fonts hurt accessibility?', 'Not if you hide the glyph with aria-hidden="true" and give the control a text label. Problems come from unlabelled icon-only buttons, which affect SVG icons just as much.'],
+      ['Should icons have alt text?', 'Only when they carry meaning on their own. A decorative icon next to text should be hidden with aria-hidden="true", because repeating the label makes screen readers say it twice. An icon loaded with an img tag uses alt, and a decorative img gets alt="".'],
+      ['Is aria-label or a title element better for SVG icons?', 'For an icon inside a button or link, put aria-label on the button or link. For a standalone SVG that carries meaning, role="img" with aria-label gives the icon its accessible name.'],
+      ['Do icon fonts hurt accessibility?', 'Not if you hide the glyph with aria-hidden="true" and give the control a text label. Problems come from unlabeled icon-only buttons, which affect SVG icons just as much.'],
+      ['Do Icon Monks React and Vue icons hide themselves from screen readers?', 'No. They render a plain svg with no ARIA attributes. Add aria-hidden="true" to decorative icons, and add role="img" with aria-label to a standalone icon that carries meaning.'],
+      ['How do I label an icon-only button?', 'Add aria-label to the button, for example aria-label="Close", and add aria-hidden="true" to the icon inside it. A visually hidden text span inside the button also works.'],
+      ['Does the icon-monks web component need aria-hidden?', 'No. The element sets aria-hidden="true" by default. Add a label attribute when the icon carries meaning on its own, and the element switches to role="img" with that aria-label.'],
     ] },
   { path: 'guides/tailwind-css-icons/', short: 'Tailwind CSS', published: '2026-10-29', icons: ['tailwind-css-logo', 'palette', 'arrows-out', 'code'],
     title: 'How to Use Icons with Tailwind CSS | Icon Monks',

@@ -118,6 +118,8 @@ Every prop passes through to the `<svg>`, so you control what screen readers hea
 <Warning role="img" aria-label="Warning" color="orange" />
 ```
 
+See the [accessible icons guide](https://www.iconmonks.co/guides/accessible-icons/) for hiding decorative icons, labeling icon-only buttons and checking contrast, focus and target size.
+
 ## Use icons from an AI coding tool
 
 The [Icon Monks MCP server](https://www.iconmonks.co/guides/icon-mcp-server/) can search the library and return React import code for a named icon and weight. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.
