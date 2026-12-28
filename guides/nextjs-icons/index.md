@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/guides/nextjs-icons/
 
 # How to use icons in Next.js
 
-Install @icon-monks/react and import icons by name. From version 0.4.3 the icons work as React Server Components, so you can use them in App Router pages and layouts. They render to plain SVG in the server HTML with no client JavaScript, and only the icons you import are bundled.
+Install `@icon-monks/react` and import icons by name. From version 0.4.3 the icons work as React Server Components, so you can use them in App Router pages and layouts. They render to plain SVG in the server HTML with no client JavaScript, and only the icons you import are bundled.
 
 ## Steps
 
@@ -35,7 +35,7 @@ export default function Page() {
 }
 ```
 
-From version 0.4.3 the icons need no `'use client'`: a Server Component renders them straight to SVG in the first HTML and sends no JavaScript for them. On version 0.4.2 and earlier, import them from a file that starts with `'use client'` instead.
+From version 0.4.3 the icons need no `'use client'`. A Server Component renders them straight to SVG in the first HTML and sends no JavaScript for them. On version 0.4.2 and earlier, import them from a file that starts with `'use client'` instead.
 
 ## Set defaults with IconContext
 
@@ -51,15 +51,15 @@ export function IconDefaults({ children }) {
 // app/layout.tsx: wrap {children} in <IconDefaults>
 ```
 
-A context provider has to live in a client component, so put it in its own small file. Server Components cannot read context, so the defaults apply to icons rendered inside client components; pass props to icons in Server Components.
+A context provider has to live in a client component, so put it in its own small file. Server Components cannot read context, so the defaults apply to icons rendered inside client components. Pass props to icons in Server Components. For the full list of props and `IconContext.Provider` defaults, see [React icons](https://www.iconmonks.co/react-icons/).
 
 ## Keep the bundle small
 
-Each icon is its own ES module and the package declares `sideEffects: false`, so Next.js only bundles the icons you import. Icons used only in Server Components add nothing to the browser bundle; in client components each costs about 1 KB. Deep imports such as `@icon-monks/react/icons/House` work too.
+Each icon is its own ES module and the package declares `sideEffects: false`, so Next.js only bundles the icons you import. Icons used only in Server Components add nothing to the browser bundle. In client components each costs about 1 KB. Deep imports such as `@icon-monks/react/icons/House` work too.
 
 ## Pages Router, static export and Vercel
 
-Nothing changes in the Pages Router: import and render icons as usual. Static export (`output: 'export'`) and deploys to Vercel or any Node host work the same way, because the icons render to plain SVG.
+Nothing changes in the Pages Router. Import and render icons as usual. Static export (`output: 'export'`) and deploys to Vercel or any Node host work the same way, because the icons render to plain SVG.
 
 ## Frequently asked questions
 

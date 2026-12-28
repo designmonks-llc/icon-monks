@@ -1,6 +1,6 @@
 ---
-title: "Vue Icons: 70,000+ Free Vue 3 Icon Components | Icon Monks"
-description: "70,000+ free Vue 3 icon components in five weights, with size, color and weight props and app-wide defaults through provide/inject. Tree-shakeable and MIT licensed."
+title: "Vue Icons: Free Vue 3 and Nuxt Icon Components | Icon Monks"
+description: "Free Vue 3 icon components in five weights, with size, color and weight props and defaults via provide/inject. Tree-shakeable, works with Nuxt. MIT licensed."
 url: https://www.iconmonks.co/vue-icons/
 ---
 
@@ -9,7 +9,7 @@ url: https://www.iconmonks.co/vue-icons/
 
 # Vue icons
 
-70,000+ free icon components for Vue 3 and Nuxt, each in five weights, tree-shakeable and fully typed.
+`@icon-monks/vue` is a free, MIT licensed icon package for Vue 3 and Nuxt with 6,054 icon components, each in five weights: light, regular, bold, fill and duotone. Install it with `npm install @icon-monks/vue` and import icons by name in a `script setup` block. It is typed for TypeScript and tree-shakeable.
 
 | Package | @icon-monks/vue                                                  |
 | ------- | ---------------------------------------------------------------- |
@@ -25,7 +25,7 @@ url: https://www.iconmonks.co/vue-icons/
 npm install @icon-monks/vue
 ```
 
-## Use an icon
+## Use an icon with script setup
 
 ```
 <script setup>
@@ -38,15 +38,22 @@ import { House, Heart } from '@icon-monks/vue';
 </template>
 ```
 
-## Set defaults
+## Choose a weight
+
+Set the `weight` prop to `light`, `regular`, `bold`, `fill` or `duotone`. The default is `regular`.
 
 ```
 <script setup>
-import { provide } from 'vue';
-import { IconContextKey } from '@icon-monks/vue';
-
-provide(IconContextKey, { size: 24, weight: 'bold' });
+import { Bell } from '@icon-monks/vue';
 </script>
+
+<template>
+  <Bell weight="light" />
+  <Bell weight="regular" />
+  <Bell weight="bold" />
+  <Bell weight="fill" />
+  <Bell weight="duotone" />
+</template>
 ```
 
 ## Props
@@ -58,11 +65,38 @@ provide(IconContextKey, { size: 24, weight: 'bold' });
 | weight   | light regular bold fill duotone          |
 | mirrored | Flips the icon for right-to-left layouts |
 
-Other attributes, such as `class` and `aria-label`, fall through to the `<svg>`.
+`class` and `aria-label` fall through to the `<svg>`.
+
+## Set defaults
+
+```
+<script setup>
+import { provide } from 'vue';
+import { IconContextKey } from '@icon-monks/vue';
+
+provide(IconContextKey, { size: 24, weight: 'bold' });
+</script>
+```
+
+## TypeScript
+
+The package ships TypeScript declarations for every component and prop.
+
+```
+<script setup lang="ts">
+import { House, type IconWeight } from '@icon-monks/vue';
+
+const weight: IconWeight = 'bold';
+</script>
+
+<template>
+  <House :weight="weight" />
+</template>
+```
 
 ## Use with Nuxt
 
-Import icons in any component; they render on the server and hydrate with no extra setup. To register a few icons globally, add a plugin:
+Import icons in any component. They render on the server and hydrate with no extra setup. To register a few icons globally, add a plugin:
 
 ```
 // plugins/icons.ts
@@ -74,9 +108,23 @@ export default defineNuxtPlugin((app) => {
 });
 ```
 
-## Bundle size
+## Tree shaking and bundle size
 
-The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside. The package is marked `sideEffects: false`, so Vite and webpack drop every icon you don't import.
+The package is ESM and marked `sideEffects: false`. Each icon is its own ES module, so Vite and webpack drop every icon you do not import. The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 1.3 KB gzipped with all five weights inside.
+
+## Style icons with Tailwind CSS
+
+Add a `class` and the class falls through to the svg. See [Tailwind CSS icons](https://www.iconmonks.co/guides/tailwind-css-icons/) for more patterns.
+
+```
+<script setup>
+import { Gear } from '@icon-monks/vue';
+</script>
+
+<template>
+  <Gear class="size-6 text-slate-700" />
+</template>
+```
 
 ## Popular icons
 
@@ -99,7 +147,9 @@ The shared runtime is about 0.6 KB gzipped, and each icon you import adds about 
 * [lock](https://www.iconmonks.co/icon/lock/)
 * [camera](https://www.iconmonks.co/icon/camera/)
 
-[Browse all 70,000+ icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
+[Browse all 6,054 icons](https://www.iconmonks.co/) · [Browse by category](https://www.iconmonks.co/categories/)
+
+See also [React icons](https://www.iconmonks.co/react-icons/), [Next.js icons](https://www.iconmonks.co/guides/nextjs-icons/) and [SVG icons](https://www.iconmonks.co/svg-icons/).
 
 ## Frequently asked questions
 
@@ -118,6 +168,14 @@ Yes. Each icon is a separate module, so only the icons you import end up in your
 ### How do I switch from another icon library?
 
 Install @icon-monks/vue and change imports one component at a time. Both sets can run side by side while you migrate. The size and color props work in the usual way. See [Compare icon libraries](https://www.iconmonks.co/compare/) for dated figures.
+
+### How do I change the weight of a Vue icon?
+
+Set the weight prop to light, regular, bold, fill or duotone. The default is regular.
+
+### Can I style Vue icons with Tailwind CSS?
+
+Yes. Add a class, for example class="size-6 text-slate-700". The class falls through to the svg.
 
 To see how Icon Monks sits next to other sets, open [Compare icon libraries](https://www.iconmonks.co/compare/).
 

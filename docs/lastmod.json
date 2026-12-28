@@ -53,7 +53,7 @@
 "guides/choose-icon-library/":["40113529d174","2026-12-28"],
 "guides/choose-icon-weight/":["e7a81dbe70ef","2026-12-23"],
 "guides/icon-mcp-server/":["a74886f620be","2026-12-23"],
-"guides/nextjs-icons/":["99dda1c818d8","2026-12-23"],
+"guides/nextjs-icons/":["254c89381fdc","2026-12-28"],
 "guides/svg-vs-icon-font/":["5acf2a5d6ff5","2026-12-23"],
 "guides/tailwind-css-icons/":["60e66ea6d96d","2026-12-23"],
 "guides/use-icons-in-figma/":["5c66c5c078e4","2026-12-23"],
@@ -6114,7 +6114,7 @@
 "icon/zoom-reset/":["4bea410725c5","2026-12-23"],
 "jetpack-compose-icons/":["267b5e64560e","2026-12-28"],
 "license/":["aeffd084c467","2026-12-28"],
-"react-icons/":["3ecc4951b6fa","2026-12-28"],
+"react-icons/":["2cc6de7403a5","2026-12-28"],
 "showcase/":["234b6c8332bb","2026-12-23"],
 "svg-icons/":["7e8db9206052","2026-12-28"],
 "swiftui-icons/":["a1e73e9e3c55","2026-12-28"],
@@ -6383,6 +6383,6 @@
 "topics/wireless-icons/":["fff1b0c7a689","2026-12-23"],
 "topics/writing-icons/":["1b41887532bc","2026-12-23"],
 "topics/zodiac-icons/":["1a2375608691","2026-12-23"],
-"vue-icons/":["67d76e2b2e24","2026-12-28"],
+"vue-icons/":["83701db4ee7e","2026-12-28"],
 "web-components/":["4c32e9c1f715","2026-12-28"]
 }
