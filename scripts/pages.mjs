@@ -325,6 +325,7 @@ ${HEADER_JS}
       third,
       ...(brandName ? [[`Can I use the ${brandName} logo icon in my app?`, `Yes. The drawing is MIT licensed, so you can use the ${brandName} logo icon in personal, client and commercial projects. The ${brandName} name and logo remain trademarks of their owner.`]] : []),
       ...(uni ? [[`Is there a Unicode symbol for the ${t} icon?`, `Yes. The closest Unicode character is ${uni.ch} (${uni.cp}), written ${uni.ent} in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.`]] : []),
+      ...(ICON_FAQ[i.name] || []),
     ];
     const path = `icon/${i.name}/`;
     // Topic pages this icon appears on, smallest (most specific) first, so link equity reaches the topic hubs.
@@ -333,6 +334,10 @@ ${HEADER_JS}
     // the page is honest that this is a single-color drawing, not the official full-color mark.
     const logo = brandName !== null;
     const brand = brandName;
+    const iconTitle = logo ? logoPageTitle(brand) : `${T} Icon: Free SVG & PNG in 5 Weights | Icon Monks`;
+    const iconDesc = logo
+      ? logoPageDescription(brand)
+      : `Free ${t} icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
     const cardImage = card(`icon/${i.name}`, `${T} icon`, '', [i.name], 'square');
     const imageLd = [
       { '@type': 'ImageObject', name: `${T} icon`, contentUrl: SITE + cardImage, encodingFormat: 'image/png', width: 400, height: 400, thumbnailUrl: SITE + cardImage, dateModified: released,
@@ -342,17 +347,15 @@ ${HEADER_JS}
     ];
     write(path, page({
       path, depth: 2,
-      title: logo ? logoPageTitle(brand) : `${T} Icon: Free SVG & PNG in 5 Weights | Icon Monks`,
-      description: logo
-        ? logoPageDescription(brand)
-        : `Free ${t} icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
+      title: iconTitle,
+      description: iconDesc,
       h1: logo ? `${esc(brand)} logo icon` : `${esc(T)} icon`,
-      lede: logo
+      lede: ICON_LEDE[i.name] ? ICON_LEDE[i.name] : logo
         ? `The ${esc(brand)} logo icon is a free single-color icon of the ${esc(brand)} mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ${esc(brand)} name and logo remain trademarks of their owner.`
         : `The ${esc(t)} icon is a free ${esc(i.category.toLowerCase())} icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.`,
       crumbs: [[`${i.category} icons`, `categories/${slug(i.category)}/`], [T, path]],
       image: cardImage, square: true,
-      jsonld: [...imageLd, faq(qa)],
+      jsonld: [...imageLd, faq(qa), ...(i.name === 'flowchart' ? [{ '@type': 'WebPage', name: `${T} icon`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released, description: iconDesc }] : [])],
       body: (up) => `
   <figure class="hero-icon">
     <img src="${up}${svgFile(i.name, 'regular')}" alt="${esc(logo ? `${brand} logo` : `${T} icon`)} SVG, regular weight" width="192" height="192" fetchpriority="high">
@@ -391,7 +394,8 @@ ${HEADER_JS}
   <ul class="tiles">${related.map((r) => tile(r, up)).join('')}</ul>
   <p><a href="${up}categories/${slug(i.category)}/">See all ${inCat[i.category].length} ${esc(i.category.toLowerCase())} icons</a></p>
   ${similar.length ? `<h2>Similar icons in other categories</h2>
-  <ul class="tiles">${similar.map((r) => tile(r, up)).join('')}</ul>` : ''}
+  <ul class="tiles">${similar.map((r) => tile(r, up)).join('')}</ul>` : ''}${ICON_AFTER[i.name] ? `
+  ${ICON_AFTER[i.name](up)}` : ''}
   <h2>Questions about the ${esc(t)} icon</h2>
   <div class="faq">${qa.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>`,
     }));
@@ -438,8 +442,12 @@ ${HEADER_JS}
     // Where these icons come from, biggest set first.
     const from = Object.entries(t.members.reduce((o, i) => ((o[i.category] = (o[i.category] || 0) + 1), o), {})).sort((a, b) => b[1] - a[1]);
     // Related topics: the ones sharing the most icons with this one.
-    const near = topics.filter((o) => o !== t).map((o) => [o, t.members.filter((m) => o.set.has(m)).length]).filter(([, k]) => k > 0)
+    let near = topics.filter((o) => o !== t).map((o) => [o, t.members.filter((m) => o.set.has(m)).length]).filter(([, k]) => k > 0)
       .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name)).slice(0, 12).map(([o]) => o);
+    if (t.slug === 'database-icons') {
+      const table = topics.find((o) => o.slug === 'table-icons');
+      if (table && !near.includes(table)) near = [...near, table];
+    }
     const top = t.members.slice(0, 3).map((i) => title(i.name).toLowerCase());
     const extraFaq = TOPIC_FAQ[t.slug];
     const defaultFaq = [
@@ -448,9 +456,12 @@ ${HEADER_JS}
       [`How do I use ${low} icons in React or Flutter?`, `Install the package for your platform and import the icon by name, for example ${pascal(t.members[0].name)} from @icon-monks/react or IconMonks.${camel(t.members[0].name)} in Flutter. Each icon page has copy-ready code for every platform.`],
     ];
     // open-source-icons supplies a full FAQ so the visible list and FAQPage stay in the approved order.
+    // database-icons keeps the three default questions first, then the three added questions.
     const qa = t.slug === 'open-source-icons' && extraFaq
       ? (typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)
-      : [...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq || []), ...defaultFaq];
+      : t.slug === 'database-icons' && extraFaq
+        ? [...defaultFaq, ...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)]
+        : [...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq || []), ...defaultFaq];
     const topicTitle = TOPIC_TITLE[t.slug] ? TOPIC_TITLE[t.slug](n) : t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`;
     const topicDesc = TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in five weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
     const topicH1 = t.slug === 'open-source-icons' ? 'Open source icons' : `${esc(t.name)} icons`;
@@ -471,7 +482,7 @@ ${HEADER_JS}
       crumbs: [['Topics', 'topics/'], [t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, path]],
       image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
-        ...(t.slug === 'open-source-icons' ? { description: topicDesc } : {}),
+        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' ? { description: topicDesc } : {}),
         mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
       body: (up) => {
         const related = `${near.length ? `<h2>Related topics</h2>
@@ -495,7 +506,7 @@ ${HEADER_JS}
   <p>If you are comparing sets for a product, read <a href="${up}guides/choose-icon-library/">choosing an open source icon library</a>.</p>
   ${related}` : `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
-  <ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>${TOPIC_AFTER[t.slug] ? `
+  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
   ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
   <h2>At a glance</h2>
   ${glance}
@@ -1042,6 +1053,21 @@ const ICON_NOTES = {
   'chatgpt-logo': 'The ChatGPT logo icon stands for ChatGPT, the AI assistant from OpenAI. Use it in model pickers, integration lists and AI feature labels next to the other AI brand marks.',
   'bitbucket-logo': 'The Bitbucket logo icon stands for Bitbucket, the Git repository hosting service from Atlassian. Use it in CI dashboards, repo pickers and developer integration lists next to other source control marks.',
 };
+const ICON_LEDE = {
+  flowchart: 'The flowchart icon is a free flow chart symbol from Icon Monks, drawn as connected boxes in a process diagram. It comes in five weights: light, regular, bold, fill and duotone, plus a flowchart-slash variant. Download it as SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. It is MIT licensed.',
+};
+const ICON_FAQ = {
+  flowchart: [
+    ['What is a flowchart icon used for?', 'It stands for a flow chart, process or workflow. Use it in workflow builders, automation tools, diagram tools and process documentation.'],
+    ['Are there other diagram icons?', 'Yes. Related icons include mind-map, graph, tree-structure, binary-tree, pipeline and flow-arrow.'],
+  ],
+};
+const ICON_AFTER = {
+  flowchart: (up) => `<h2>Flow chart and diagram icons that pair with it</h2>
+  <p>These diagram icons sit next to the flowchart icon in workflow builders, diagram tools and process documentation. Use the same weight for all of them so the set reads as one drawing.</p>
+  <ul class="cats"><li><a href="${up}icon/flowchart-slash/">flowchart-slash</a></li><li><a href="${up}icon/flow-arrow/">flow-arrow</a></li><li><a href="${up}icon/line-elbow/">line-elbow</a></li><li><a href="${up}icon/mind-map/">mind-map</a></li><li><a href="${up}icon/graph/">graph</a></li><li><a href="${up}icon/pipeline/">pipeline</a></li><li><a href="${up}icon/tree-structure/">tree-structure</a></li><li><a href="${up}icon/binary-tree/">binary-tree</a></li></ul>
+  <p>Related topics include <a href="${up}topics/graph-icons/">graph icons</a>, <a href="${up}topics/tree-icons/">tree icons</a>, <a href="${up}topics/git-icons/">git icons</a>, <a href="${up}topics/network-icons/">network icons</a> and <a href="${up}topics/database-icons/">database icons</a>.</p>`,
+};
 // Hand-written openings for the topic pages with the most search impressions, keyed by slug.
 const TOPIC_NOTES = {
   'database-icons': 'Database icons cover the data layer of a product: databases, tables, storage, backups, queries and sync. Use them in admin panels, infrastructure dashboards, data source pickers and settings screens, and pair them with the server, cloud and file icons so the whole stack reads as one set.',
@@ -1174,6 +1200,11 @@ const TOPIC_FAQ = {
     ['Can I download the open source icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
     ['How do I use open source icons in React or Flutter?', 'Install the package for your platform and import the icon by name, for example Copyleft from @icon-monks/react or IconMonks.copyleft in Flutter. Each icon page has copy-ready code for every platform.'],
   ],
+  'database-icons': [
+    ['Which database icon should I use in a diagram?', 'Use database for a data store, cloud-database for a cloud database and database-network for a distributed database. Use relation-one-to-one, relation-one-to-many and relation-many-to-many for ER diagram relationships.'],
+    ['Is there a SQL icon?', 'Yes. file-sql is a SQL file icon, and database-code and database-script stand for database queries and SQL scripts.'],
+    ['Can I use database icons in Next.js?', 'Yes. Import them from @icon-monks/react. The icons work as React Server Components, so they render to SVG in the server HTML.'],
+  ],
   'social-media-icons': (n, members) => [
     ['Which social media platforms are included?', `This page lists ${n} social and messaging icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord, Reddit, Threads, Telegram, Messenger and Snapchat. The grid on this page shows every icon in the set.`],
     ['Are LinkedIn, YouTube and WhatsApp icons available?', members.some((i) => i.name === 'linkedin-logo') && members.some((i) => i.name === 'youtube-logo') && members.some((i) => i.name === 'whatsapp-logo')
@@ -1213,24 +1244,67 @@ const TOPIC_EXPAND = {
   },
 };
 const TOPIC_TITLE = {
+  'database-icons': () => 'Free Database Icons for Diagrams and Apps | Icon Monks',
   'medical-icons': (n) => `${n} Free Medical Icons in 5 Weights, SVG & PNG | Icon Monks`,
   'social-media-icons': (n) => `Social Media Icons: ${n} Free SVG Brand Icons | Icon Monks`,
   'glass-icons': (n) => `Glass Icons: ${n} Free SVG Icons & Glassmorphism | Icon Monks`,
   'open-source-icons': () => 'Open Source Icons and Open Source Project Logos | Icon Monks',
 };
 const TOPIC_DESC = {
+  'database-icons': () => '56 free database icons in five weights for database diagrams, ER diagrams and admin panels. Download SVG or PNG, or use them in React, Next.js and Flutter.',
   'medical-icons': (n) => `${n} free medical icons in five weights, from nurse and doctor to stethoscope and first aid kit. Download SVG or PNG, or use them in React, Vue and Flutter.`,
   'social-media-icons': (n) => `${n} free social media icons in five weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter.`,
   'glass-icons': (n) => `${n} free glass icons in five weights, from drinking glasses and wine to magnifying glasses. Download SVG or PNG, or make glassmorphism icons with the CSS recipe.`,
   'open-source-icons': () => 'Open source icons from Icon Monks, MIT licensed and free for commercial use: 6,054 icons in five weights, plus 22 logos of open source projects.',
 };
 const TOPIC_LEDE = {
+  'database-icons': () => 'Icon Monks has 56 free database icons, each drawn in five weights: light, regular, bold, fill and duotone. The set includes the database symbol, database actions such as backup, sync, import and export, SQL file and query icons, three ER diagram relation icons, and logos of database products. Download any icon as SVG or PNG, or use it in React, Next.js, Vue, Flutter, SwiftUI and Jetpack Compose. All icons are MIT licensed.',
   'medical-icons': (n) => `Icon Monks has ${n} free medical icons for health apps, clinic sites, patient portals and telehealth screens. Every icon comes in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed for personal and commercial use.`,
   'social-media-icons': (n) => `Icon Monks has ${n} free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.`,
   'glass-icons': (n) => `Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile. This page lists ${n} free glass icons, each in five weights, with a CSS recipe that turns any of them into a glassmorphism icon.`,
   'open-source-icons': () => 'Icon Monks is a free, open source icon library released under the MIT license. It has 6,054 icons, each drawn in five weights: light, regular, bold, fill and duotone. You can use the icons in personal, client and commercial work with no credit in your interface. This page also collects 22 icons for open source projects, mostly their logos.',
 };
+const DATABASE_GROUPS = [
+  { title: 'Database symbol and actions', names: ['database', 'database-plus', 'database-minus', 'database-x', 'database-check', 'database-slash', 'database-lock', 'database-gear', 'database-clock', 'database-warning', 'database-leak', 'database-power', 'database-heart', 'database-star', 'database-smile', 'database-user', 'database-currency-dollar', 'database-lightning', 'database-pencil', 'database-magnifying-glass', 'database-bitcoin'] },
+  { title: 'Backup, sync, import and export', names: ['database-backup', 'database-restore', 'database-sync', 'database-import', 'database-export', 'database-share', 'database-arrows', 'database-arrows-out', 'database-arrow-up', 'database-arrow-down'] },
+  { title: 'SQL, queries and files', names: ['file-sql', 'database-code', 'database-script', 'file-database'] },
+  { title: 'ER diagram relations', names: ['relation-one-to-one', 'relation-one-to-many', 'relation-many-to-many'] },
+  { title: 'Cloud and network databases', names: ['cloud-database', 'database-network'] },
+  { title: 'Database product logos', names: ['neon-logo', 'mysql-logo', 'redis-logo', 'turso-logo', 'notion-logo', 'prisma-logo', 'mongodb-logo', 'upstash-logo', 'airtable-logo', 'firebase-logo', 'supabase-logo', 'couchbase-logo', 'postgresql-logo', 'planetscale-logo', 'elasticsearch-logo', 'microsoft-access-logo'], note: 'Brand logos stay trademarks of their owners.' },
+];
+const databaseIconGroups = (members, up, tile) => {
+  const byMember = Object.fromEntries(members.map((i) => [i.name, i]));
+  return `<h2>Icons in this set</h2>
+  ${DATABASE_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
+  <ul class="tiles">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => tile(i, up)).join('')}</ul>${g.note ? `
+  <p>${esc(g.note)}</p>` : ''}`).join('\n  ')}`;
+};
 const TOPIC_AFTER = {
+  'database-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
+    return `<h2>Database icons in diagrams and architecture</h2>
+  <p>Database icons mark stores, relations and data movement in diagrams. Keep one weight across the drawing so the symbols read as one set. This page lists ${n} database icons.</p>
+  <h3>Database diagrams and ER diagrams</h3>
+  <p>Use the ${icon('database', 'database icon')} as the data store in a database diagram or ER diagram. Pair it with ${icon('relation-one-to-one')} for a one to one relationship, ${icon('relation-one-to-many')} for a one to many relationship, and ${icon('relation-many-to-many')} for a many to many relationship.</p>
+  <h3>Architecture and infrastructure diagrams</h3>
+  <p>Architecture diagrams place a data store next to compute and storage. Use ${icon('database')} for a local or self-hosted store, ${icon('cloud-database')} for a hosted cloud database, and ${icon('database-network')} for a distributed database. Pair those marks with <a href="${up}topics/server-icons/">server icons</a>, <a href="${up}topics/storage-icons/">storage icons</a> and <a href="${up}topics/cloud-icons/">cloud icons</a>.</p>
+  <h3>Process flows</h3>
+  <p>When a process moves data between steps, place the <a href="${up}icon/flowchart/">flowchart icon</a> next to the database icons. The flowchart mark stands for the flow chart, and the database marks stand for the stores the process reads and writes.</p>
+  <h2>Database icons in admin panels and dashboards</h2>
+  <p>Admin panels and dashboards use database icons to label data sources, status badges, backup and sync controls, SQL query tabs and table views. Use ${icon('database')} on a data source row. Use ${icon('database-check')}, ${icon('database-warning')} and ${icon('database-slash')} as status badges. Use ${icon('database-backup')} and ${icon('database-sync')} on maintenance controls. Use ${icon('file-sql')} and ${icon('database-code')} on SQL query tabs. Pair table views with <a href="${up}topics/table-icons/">table icons</a>.</p>
+  <h2>Use database icons in code</h2>
+  <p>The snippets below use the database icon and a few related marks. Swap in any other name from the groups above. Setup steps are on the <a href="${up}react-icons/">React icons</a>, <a href="${up}guides/nextjs-icons/">Next.js icons</a> and <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a> pages.</p>
+  <h3>HTML and SVG</h3>
+  ${code(`<img src="https://www.iconmonks.co/svg/regular/database.svg" alt="Database" width="24" height="24">`)}
+  <h3>React</h3>
+  ${code(`import { Database, RelationOneToMany } from '@icon-monks/react';\n\n<Database size={24} />\n<RelationOneToMany size={24} weight="bold" />`)}
+  <h3>Tailwind CSS</h3>
+  ${code(`<Database className="size-6 text-slate-700" weight="fill" />`)}
+  <h3>Next.js</h3>
+  <p>This App Router example is a Server Component. The icons render to SVG in the server HTML.</p>
+  ${code(`import { Database, DatabaseBackup } from '@icon-monks/react';\n\nexport default function DataSources() {\n  return (\n    <ul>\n      <li><Database size={20} /> Primary database</li>\n      <li><DatabaseBackup size={20} /> Backups</li>\n    </ul>\n  );\n}`)}`;
+  },
   'medical-icons': (n, members, up) => {
     const has = (name) => members.some((i) => i.name === name);
     const names = (xs) => xs.filter(has).map((name) => `<a href="${up}icon/${name}/">${name}</a>`).join(', ');

@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/flowchart/
 
 # Flowchart icon
 
-The flowchart icon is a free charts icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
+The flowchart icon is a free flow chart symbol from Icon Monks, drawn as connected boxes in a process diagram. It comes in five weights: light, regular, bold, fill and duotone, plus a flowchart-slash variant. Download it as SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. It is MIT licensed.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/flowchart.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=flowchart) 
 
@@ -152,6 +152,21 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [zapier-logo](https://www.iconmonks.co/icon/zapier-logo/)
 * [graph](https://www.iconmonks.co/icon/graph/)
 
+## Flow chart and diagram icons that pair with it
+
+These diagram icons sit next to the flowchart icon in workflow builders, diagram tools and process documentation. Use the same weight for all of them so the set reads as one drawing.
+
+* [flowchart-slash](https://www.iconmonks.co/icon/flowchart-slash/)
+* [flow-arrow](https://www.iconmonks.co/icon/flow-arrow/)
+* [line-elbow](https://www.iconmonks.co/icon/line-elbow/)
+* [mind-map](https://www.iconmonks.co/icon/mind-map/)
+* [graph](https://www.iconmonks.co/icon/graph/)
+* [pipeline](https://www.iconmonks.co/icon/pipeline/)
+* [tree-structure](https://www.iconmonks.co/icon/tree-structure/)
+* [binary-tree](https://www.iconmonks.co/icon/binary-tree/)
+
+Related topics include [graph icons](https://www.iconmonks.co/topics/graph-icons/), [tree icons](https://www.iconmonks.co/topics/tree-icons/), [git icons](https://www.iconmonks.co/topics/git-icons/), [network icons](https://www.iconmonks.co/topics/network-icons/) and [database icons](https://www.iconmonks.co/topics/database-icons/).
+
 ## Questions about the flowchart icon
 
 ### Is the flowchart icon free for commercial use?
@@ -165,5 +180,13 @@ The icon draws in currentColor, so it takes the text color around it. In React, 
 ### Are there variants of the flowchart icon?
 
 Yes. The flowchart icon has 1 variant, including flowchart slash. Each one keeps the same base shape and comes in all five weights.
+
+### What is a flowchart icon used for?
+
+It stands for a flow chart, process or workflow. Use it in workflow builders, automation tools, diagram tools and process documentation.
+
+### Are there other diagram icons?
+
+Yes. Related icons include mind-map, graph, tree-structure, binary-tree, pipeline and flow-arrow.
 
 Last updated 23 December 2026 with version 0.5.0\. [Release notes](https://github.com/designmonks-llc/icon-monks/releases)
