@@ -67,6 +67,8 @@ import { Bell } from '@icon-monks/vue';
 
 `class` and `aria-label` fall through to the `<svg>`.
 
+See the [accessible icons guide](https://www.iconmonks.co/guides/accessible-icons/) for when to hide an icon and when to label the control.
+
 ## Set defaults
 
 ```

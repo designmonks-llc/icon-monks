@@ -47,6 +47,8 @@ import '@icon-monks/web';
 
 `name`, `weight`, `size`, `color`, `mirrored` and `label`. Icons are hidden from screen readers unless you set `label`, which becomes the accessible name.
 
+See the [accessible icons guide](https://www.iconmonks.co/guides/accessible-icons/) for hiding decorative icons and labeling controls.
+
 ## Popular icons
 
 * [house](https://www.iconmonks.co/icon/house/)

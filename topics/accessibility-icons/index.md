@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/topics/accessibility-icons/
 
 # Accessibility icons
 
-Accessibility icons cover the universal access figure, wheelchairs, hearing, vision, captions and reduce motion. Use the accessibility figure for the accessibility menu or settings entry, and give every icon-only button an aria-label so screen readers announce what it does. 12 free accessibility icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the people (4) and health (4) sets, starting with accessibility, blind and braille.
+Accessibility icons cover the universal access figure, wheelchairs, hearing, vision, captions and reduce motion. Use the accessibility figure for the accessibility menu or settings entry, and give every icon-only button an aria-label so screen readers announce what it does. Read the [accessible icons guide](https://www.iconmonks.co/guides/accessible-icons/) for hiding decorative icons, labeling icon-only buttons and checking contrast. 12 free accessibility icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. Most come from the people (4) and health (4) sets, starting with accessibility, blind and braille.
 
 [Open in the icon browser](https://www.iconmonks.co/?q=accessibility) Switch weights, change color and download PNG, WebP or PDF.
 

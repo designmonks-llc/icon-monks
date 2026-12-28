@@ -74,6 +74,8 @@ Decorative icons should be hidden from screen readers with `aria-hidden="true"`.
 <img src="/svg/regular/warning.svg" alt="Warning">
 ```
 
+See the [accessible icons guide](https://www.iconmonks.co/guides/accessible-icons/) for inline SVG, img alt text, contrast, focus and target size.
+
 ## File size
 
 A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.
