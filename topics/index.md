@@ -19,7 +19,7 @@ url: https://www.iconmonks.co/topics/
 * [layout icons](https://www.iconmonks.co/topics/layout-icons/) 92
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 * [power icons](https://www.iconmonks.co/topics/power-icons/) 64
 * [math icons](https://www.iconmonks.co/topics/math-icons/) 60
@@ -43,7 +43,7 @@ url: https://www.iconmonks.co/topics/
 * [3d icons](https://www.iconmonks.co/topics/3d-icons/) 34
 * [accessibility icons](https://www.iconmonks.co/topics/accessibility-icons/) 12
 * [adobe logo icons](https://www.iconmonks.co/topics/adobe-logo-icons/) 10
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [align icons](https://www.iconmonks.co/topics/align-icons/) 56
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38

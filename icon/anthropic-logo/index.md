@@ -123,7 +123,7 @@ This is a single-color Anthropic icon for interfaces. For the official full-colo
 
 ## Collections with the anthropic logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

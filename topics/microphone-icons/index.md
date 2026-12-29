@@ -44,6 +44,7 @@ url: https://www.iconmonks.co/topics/microphone-icons/
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [mute icons](https://www.iconmonks.co/topics/mute-icons/) 13
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91

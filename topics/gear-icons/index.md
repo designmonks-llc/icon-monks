@@ -111,7 +111,7 @@ Gear icons are the standard symbol for settings and configuration, with variants
 * [pin icons](https://www.iconmonks.co/topics/pin-icons/) 74
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
 * [user icons](https://www.iconmonks.co/topics/user-icons/) 68
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 

@@ -52,6 +52,7 @@ url: https://www.iconmonks.co/topics/computer-icons/
 * [monitor icons](https://www.iconmonks.co/topics/monitor-icons/) 35
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
@@ -60,7 +61,6 @@ url: https://www.iconmonks.co/topics/computer-icons/
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51
 * [gear icons](https://www.iconmonks.co/topics/gear-icons/) 75
 * [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
-* [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 
 ## Categories with computer icons
 

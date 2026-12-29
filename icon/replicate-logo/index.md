@@ -124,7 +124,7 @@ This is a single-color Replicate icon for interfaces. For the official full-colo
 ## Collections with the replicate logo icon
 
 * [api icons](https://www.iconmonks.co/topics/api-icons/) 12
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

@@ -77,6 +77,7 @@ url: https://www.iconmonks.co/topics/photo-icons/
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65
 * [image icons](https://www.iconmonks.co/topics/image-icons/) 51
 * [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [gallery icons](https://www.iconmonks.co/topics/gallery-icons/) 12
@@ -84,7 +85,6 @@ url: https://www.iconmonks.co/topics/photo-icons/
 * [question icons](https://www.iconmonks.co/topics/question-icons/) 49
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
 * [badge icons](https://www.iconmonks.co/topics/badge-icons/) 59
 
 ## Categories with photo icons

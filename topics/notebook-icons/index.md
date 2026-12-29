@@ -48,7 +48,7 @@ url: https://www.iconmonks.co/topics/notebook-icons/
 
 * [notes icons](https://www.iconmonks.co/topics/notes-icons/) 20
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [bookmark icons](https://www.iconmonks.co/topics/bookmark-icons/) 17
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111

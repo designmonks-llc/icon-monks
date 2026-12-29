@@ -63,7 +63,7 @@ url: https://www.iconmonks.co/topics/3d-icons/
 
 * [cube icons](https://www.iconmonks.co/topics/cube-icons/) 20
 * [geometry icons](https://www.iconmonks.co/topics/geometry-icons/) 31
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [animation icons](https://www.iconmonks.co/topics/animation-icons/) 22
 * [badge icons](https://www.iconmonks.co/topics/badge-icons/) 59

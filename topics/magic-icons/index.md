@@ -41,6 +41,8 @@ url: https://www.iconmonks.co/topics/magic-icons/
 * [magic-wand-slash](https://www.iconmonks.co/icon/magic-wand-slash/)
 * [file-text-sparkle](https://www.iconmonks.co/icon/file-text-sparkle/)
 
+Magic wand and sparkle icons often mark generated content. See [AI icons](https://www.iconmonks.co/topics/ai-icons/) for agents, chat assistants, brains and chips.
+
 ## At a glance
 
 | Icons in this set | 26 magic icons, from 6,054 in Icon Monks                                                      |
@@ -53,7 +55,7 @@ url: https://www.iconmonks.co/topics/magic-icons/
 
 ## Related topics
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
 * [document icons](https://www.iconmonks.co/topics/document-icons/) 91
 * [3d icons](https://www.iconmonks.co/topics/3d-icons/) 34

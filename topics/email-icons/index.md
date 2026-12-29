@@ -49,7 +49,7 @@ url: https://www.iconmonks.co/topics/email-icons/
 
 * [envelope icons](https://www.iconmonks.co/topics/envelope-icons/) 44
 * [mail icons](https://www.iconmonks.co/topics/mail-icons/) 32
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111

@@ -50,7 +50,7 @@ Bookmark controls often sit in browser toolbars. See [browser icons](https://www
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [star icons](https://www.iconmonks.co/topics/star-icons/) 59
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [book icons](https://www.iconmonks.co/topics/book-icons/) 29
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
 * [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27

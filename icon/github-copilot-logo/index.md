@@ -124,7 +124,7 @@ This is a single-color GitHub Copilot icon for interfaces. For the official full
 
 ## Collections with the github copilot logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

@@ -124,7 +124,7 @@ This is a single-color Perplexity AI icon for interfaces. For the official full-
 ## Collections with the perplexity ai logo icon
 
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

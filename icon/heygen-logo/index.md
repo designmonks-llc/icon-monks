@@ -125,7 +125,7 @@ This is a single-color HeyGen icon for interfaces. For the official full-color l
 
 ## Collections with the heygen logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

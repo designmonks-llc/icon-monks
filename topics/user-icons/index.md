@@ -105,8 +105,8 @@ url: https://www.iconmonks.co/topics/user-icons/
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
 * [money icons](https://www.iconmonks.co/topics/money-icons/) 152
 * [shield icons](https://www.iconmonks.co/topics/shield-icons/) 52
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
-* [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 
 ## Categories with user icons
 

@@ -100,7 +100,7 @@ url: https://www.iconmonks.co/topics/camera-icons/
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [film icons](https://www.iconmonks.co/topics/film-icons/) 13
 * [3d icons](https://www.iconmonks.co/topics/3d-icons/) 34
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35

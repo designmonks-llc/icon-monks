@@ -123,7 +123,7 @@ This is a single-color Qwen icon for interfaces. For the official full-color log
 
 ## Collections with the qwen logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

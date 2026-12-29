@@ -106,6 +106,8 @@ url: https://www.iconmonks.co/topics/chat-icons/
 * [chat-circle-currency-dollar](https://www.iconmonks.co/icon/chat-circle-currency-dollar/)
 * [chat-circle-magnifying-glass](https://www.iconmonks.co/icon/chat-circle-magnifying-glass/)
 
+For AI chat assistants and agents, see [AI icons](https://www.iconmonks.co/topics/ai-icons/), which includes chat-sparkle, chatbot and ai-agent.
+
 ## At a glance
 
 | Icons in this set | 91 chat icons, from 6,054 in Icon Monks                                                                       |
@@ -119,6 +121,7 @@ url: https://www.iconmonks.co/topics/chat-icons/
 ## Related topics
 
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [send icons](https://www.iconmonks.co/topics/send-icons/) 62
 * [help icons](https://www.iconmonks.co/topics/help-icons/) 42
@@ -129,7 +132,6 @@ url: https://www.iconmonks.co/topics/chat-icons/
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
 * [configure icons](https://www.iconmonks.co/topics/configure-icons/) 41
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51
-* [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 
 ## Categories with chat icons
 

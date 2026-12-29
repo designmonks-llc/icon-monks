@@ -48,7 +48,7 @@ url: https://www.iconmonks.co/topics/cube-icons/
 ## Related topics
 
 * [3d icons](https://www.iconmonks.co/topics/3d-icons/) 34
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [cursor icons](https://www.iconmonks.co/topics/cursor-icons/) 30
 * [focus icons](https://www.iconmonks.co/topics/focus-icons/) 16
 * [game icons](https://www.iconmonks.co/topics/game-icons/) 42

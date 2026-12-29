@@ -57,7 +57,7 @@ url: https://www.iconmonks.co/topics/gaming-icons/
 * [game icons](https://www.iconmonks.co/topics/game-icons/) 42
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
 * [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91

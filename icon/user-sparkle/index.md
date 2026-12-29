@@ -108,6 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
 * [user icons](https://www.iconmonks.co/topics/user-icons/) 68
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

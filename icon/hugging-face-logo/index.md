@@ -124,7 +124,7 @@ This is a single-color Hugging Face icon for interfaces. For the official full-c
 ## Collections with the hugging face logo icon
 
 * [face icons](https://www.iconmonks.co/topics/face-icons/) 35
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

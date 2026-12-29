@@ -124,7 +124,7 @@ This is a single-color DeepMind icon for interfaces. For the official full-color
 ## Collections with the deepmind logo icon
 
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

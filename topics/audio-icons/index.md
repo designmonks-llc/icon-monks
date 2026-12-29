@@ -76,7 +76,7 @@ url: https://www.iconmonks.co/topics/audio-icons/
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
 * [microphone icons](https://www.iconmonks.co/topics/microphone-icons/) 14
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [badge icons](https://www.iconmonks.co/topics/badge-icons/) 59
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
 * [computer icons](https://www.iconmonks.co/topics/computer-icons/) 22

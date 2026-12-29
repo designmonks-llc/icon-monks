@@ -65,7 +65,7 @@ url: https://www.iconmonks.co/topics/house-icons/
 
 * [signal icons](https://www.iconmonks.co/topics/signal-icons/) 34
 * [wifi icons](https://www.iconmonks.co/topics/wifi-icons/) 24
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [building icons](https://www.iconmonks.co/topics/building-icons/) 23

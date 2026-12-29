@@ -75,7 +75,7 @@ url: https://www.iconmonks.co/topics/envelope-icons/
 * [email icons](https://www.iconmonks.co/topics/email-icons/) 20
 * [send icons](https://www.iconmonks.co/topics/send-icons/) 62
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [bookmark icons](https://www.iconmonks.co/topics/bookmark-icons/) 17
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82

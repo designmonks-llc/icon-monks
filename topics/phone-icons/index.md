@@ -101,7 +101,7 @@ url: https://www.iconmonks.co/topics/phone-icons/
 * [notification icons](https://www.iconmonks.co/topics/notification-icons/) 26
 * [power icons](https://www.iconmonks.co/topics/power-icons/) 64
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [battery icons](https://www.iconmonks.co/topics/battery-icons/) 19
 

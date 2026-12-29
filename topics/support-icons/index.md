@@ -42,7 +42,7 @@ url: https://www.iconmonks.co/topics/support-icons/
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 * [help icons](https://www.iconmonks.co/topics/help-icons/) 42
 * [question icons](https://www.iconmonks.co/topics/question-icons/) 49
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
 * [gym icons](https://www.iconmonks.co/topics/gym-icons/) 13
 * [hand icons](https://www.iconmonks.co/topics/hand-icons/) 50

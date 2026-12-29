@@ -112,7 +112,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [bookmark icons](https://www.iconmonks.co/topics/bookmark-icons/) 17
 * [magic icons](https://www.iconmonks.co/topics/magic-icons/) 26
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

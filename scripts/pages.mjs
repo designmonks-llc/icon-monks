@@ -20,6 +20,11 @@ const navKey = (path) => path.startsWith('icon/') ? 'icons' : path.startsWith('c
   : path.startsWith('guides') || path.startsWith('compare') ? 'guides' : path.startsWith('about') ? 'about' : '';
 const slug = (c) => c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const title = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join(' ');
+// Display names for icon pages that title() would otherwise misspell. Scoped to the named slug.
+const ICON_DISPLAY = { 'ai-agent': 'AI Agent' };
+const ICON_DISPLAY_LOWER = { 'ai-agent': 'AI agent' };
+const iconDisplay = (n) => ICON_DISPLAY[n] || title(n);
+const iconDisplayLower = (n) => ICON_DISPLAY_LOWER[n] || iconDisplay(n).toLowerCase();
 // Official brand styling for logo pages. Slug title-casing turns HeyGen into Heygen and MCP into Mcp.
 const BRAND_DISPLAY = {
   'adobe-indesign-logo': 'Adobe InDesign', 'adobe-xd-logo': 'Adobe XD', 'adguard-logo': 'AdGuard', 'alpinejs-logo': 'Alpine.js',
@@ -193,7 +198,7 @@ ${HEADER_JS}
 
   // A category's preview row: popular-looking icons (short names, no slashed variants) instead of the alphabetical first five.
   const preview = (list) => list.filter((i) => !i.name.endsWith('-slash')).sort((a, b) => a.name.length - b.name.length || a.name.localeCompare(b.name)).slice(0, 5);
-  const tile = (i, up) => `<li><a href="${up}icon/${i.name}/"><img src="${up}${svgFile(i.name, 'regular')}" alt="${esc(title(i.name))} icon" width="32" height="32" loading="lazy"><span>${i.name}</span></a></li>`;
+  const tile = (i, up) => `<li><a href="${up}icon/${i.name}/"><img src="${up}${svgFile(i.name, 'regular')}" alt="${esc(iconDisplay(i.name))} icon" width="32" height="32" loading="lazy"><span>${i.name}</span></a></li>`;
 
   // Code samples per platform, matching the snippets in the icon browser.
   const SNIP = {
@@ -267,8 +272,8 @@ ${HEADER_JS}
   const modifier = (mod, base) => (MODIFIERS[mod] || `a ${mod.replace(/-/g, ' ')} variant of the ${base} icon`).replace(/\{b\}/g, base);
   for (const i of icons) {
     const brandName = i.category === 'Brands' && i.name.endsWith('-logo') ? brandDisplay(i.name) : null;
-    const T = brandName ? `${brandName} Logo` : title(i.name);
-    const t = T.toLowerCase();
+    const T = brandName ? `${brandName} Logo` : iconDisplay(i.name);
+    const t = brandName ? T.toLowerCase() : iconDisplayLower(i.name);
     const tags = i.tags.filter((g) => g !== i.name);
     // Related: same category, ranked by shared name parts and tags, so house-* variants and homes come first.
     const parts = i.name.split('-');
@@ -334,10 +339,14 @@ ${HEADER_JS}
     // the page is honest that this is a single-color drawing, not the official full-color mark.
     const logo = brandName !== null;
     const brand = brandName;
-    const iconTitle = logo ? logoPageTitle(brand) : `${T} Icon: Free SVG & PNG in 5 Weights | Icon Monks`;
-    const iconDesc = logo
-      ? logoPageDescription(brand)
-      : `Free ${t} icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
+    const iconTitle = i.name === 'ai-agent'
+      ? 'AI Agent Icon: Free Robot SVG & PNG Download | Icon Monks'
+      : logo ? logoPageTitle(brand) : `${T} Icon: Free SVG & PNG in 5 Weights | Icon Monks`;
+    const iconDesc = i.name === 'ai-agent'
+      ? 'Free AI agent icon, a robot head with a sparkle, in five weights. Download SVG or PNG with a transparent background, or use it in React and Next.js.'
+      : logo
+        ? logoPageDescription(brand)
+        : `Free ${t} icon in light, regular, bold, fill and duotone. Download SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
     const cardImage = card(`icon/${i.name}`, `${T} icon`, '', [i.name], 'square');
     const imageLd = [
       { '@type': 'ImageObject', name: `${T} icon`, contentUrl: SITE + cardImage, encodingFormat: 'image/png', width: 400, height: 400, thumbnailUrl: SITE + cardImage, dateModified: released,
@@ -465,7 +474,7 @@ ${HEADER_JS}
     ];
     // open-source-icons supplies a full FAQ so the visible list and FAQPage stay in the approved order.
     // database-icons keeps the three default questions first, then the three added questions.
-    const qa = (t.slug === 'open-source-icons' || t.slug === 'browser-icons') && extraFaq
+    const qa = (t.slug === 'open-source-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons') && extraFaq
       ? (typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)
       : t.slug === 'database-icons' && extraFaq
         ? [...defaultFaq, ...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)]
@@ -490,8 +499,8 @@ ${HEADER_JS}
       crumbs: [['Topics', 'topics/'], [t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, path]],
       image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
-        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' || t.slug === 'browser-icons' ? { description: topicDesc } : {}),
-        mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
+        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons' ? { description: topicDesc } : {}),
+        mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${t.slug === 'ai-icons' ? iconDisplay(i.name) : title(i.name)} icon` })) } }],
       body: (up) => {
         const related = `${near.length ? `<h2>Related topics</h2>
   <ul class="cats">${near.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
@@ -514,7 +523,7 @@ ${HEADER_JS}
   <p>If you are comparing sets for a product, read <a href="${up}guides/choose-icon-library/">choosing an open source icon library</a>.</p>
   ${related}` : `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
-  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : t.slug === 'browser-icons' ? browserIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
+  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : t.slug === 'browser-icons' ? browserIconGroups(t.members, up, tile) : t.slug === 'ai-icons' ? aiIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
   ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
   <h2>At a glance</h2>
   ${glance}
@@ -1023,6 +1032,7 @@ const CATEGORY_BLURBS = {
 // Hand-written openings for icon pages that Search Console shows on page one or two without clicks: a sentence or
 // two on what the icon is for, in the words people search with, ahead of the generated description.
 const ICON_NOTES = {
+  'ai-agent': 'The AI agent icon shows a robot head with two eyes, a slot mouth, a short antenna and a four-point sparkle. Use it for AI agents, agentic workflows, autonomous assistants and agent settings in apps, dashboards and docs.',
   flowchart: 'The flowchart icon shows connected boxes in a process diagram. Use it for workflow builders, automation and process-mapping features, diagram tools and any screen that needs a flow chart symbol next to charts, tables and reports.',
   'copy-slash': 'The copy slash icon is the copy icon with a slash through it, for copying that is turned off: a protected document, a read-only field or a block on duplicating an item. Pair it with the copy icon so the enabled and disabled states match.',
   passkey: 'The passkey icon stands for passwordless sign-in with a passkey, the FIDO and WebAuthn credential kept on a device or in a password manager. Use it on sign-in buttons, security settings and account recovery screens next to the fingerprint, key and lock icons.',
@@ -1063,15 +1073,25 @@ const ICON_NOTES = {
   'bitbucket-logo': 'The Bitbucket logo icon stands for Bitbucket, the Git repository hosting service from Atlassian. Use it in CI dashboards, repo pickers and developer integration lists next to other source control marks.',
 };
 const ICON_LEDE = {
+  'ai-agent': 'The AI agent icon is a free robot head with a sparkle from Icon Monks, used for AI agents, agentic AI and autonomous assistants. It comes in five weights: light, regular, bold, fill and duotone. Download it as SVG or PNG with a transparent background, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. It is MIT licensed.',
   flowchart: 'The flowchart icon is a free flow chart symbol from Icon Monks, drawn as connected boxes in a process diagram. It comes in five weights: light, regular, bold, fill and duotone, plus a flowchart-slash variant. Download it as SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. It is MIT licensed.',
 };
 const ICON_FAQ = {
+  'ai-agent': [
+    ['What is an AI agent icon used for?', 'It marks an AI agent, an agentic AI feature or an autonomous assistant. Use it in agent builders, chat assistants, automation dashboards, agent settings and docs that explain what an agent does.'],
+    ['Can I download the AI agent icon as a transparent PNG?', 'Yes. Download the SVG, which has a transparent background, or open the icon in the icon browser to export a PNG, WebP or PDF and choose the background there.'],
+    ['Are there other AI agent icons?', 'Yes. Related icons include robot, robot-face, chatbot, chat-sparkle, sparkle and badge-ai. The AI icons page groups them with brains, chips and AI product logos.'],
+  ],
   flowchart: [
     ['What is a flowchart icon used for?', 'It stands for a flow chart, process or workflow. Use it in workflow builders, automation tools, diagram tools and process documentation.'],
     ['Are there other diagram icons?', 'Yes. Related icons include mind-map, graph, tree-structure, binary-tree, pipeline and flow-arrow.'],
   ],
 };
 const ICON_AFTER = {
+  'ai-agent': (up) => `<h2>AI agent and bot icons that pair with it</h2>
+  <p>These icons sit next to the AI agent icon in agent builders, chat assistants and automation screens. Use the same weight for all of them so the set reads as one drawing.</p>
+  <ul class="cats"><li><a href="${up}icon/robot/">robot</a></li><li><a href="${up}icon/robot-face/">robot-face</a></li><li><a href="${up}icon/chatbot/">chatbot</a></li><li><a href="${up}icon/chat-sparkle/">chat-sparkle</a></li><li><a href="${up}icon/sparkle/">sparkle</a></li><li><a href="${up}icon/badge-ai/">badge-ai</a></li><li><a href="${up}icon/ai-gateway/">ai-gateway</a></li><li><a href="${up}icon/brain-sparkle/">brain-sparkle</a></li><li><a href="${up}icon/user-headset/">user-headset</a></li></ul>
+  <p>See all <a href="${up}topics/ai-icons/">AI icons</a> for agents, chat assistants, sparkles, brains, chips and AI product logos. Related sets include <a href="${up}topics/sparkle-icons/">sparkle icons</a> and <a href="${up}topics/chat-icons/">chat icons</a>.</p>`,
   flowchart: (up) => `<h2>Flow chart and diagram icons that pair with it</h2>
   <p>These diagram icons sit next to the flowchart icon in workflow builders, diagram tools and process documentation. Use the same weight for all of them so the set reads as one drawing.</p>
   <ul class="cats"><li><a href="${up}icon/flowchart-slash/">flowchart-slash</a></li><li><a href="${up}icon/flow-arrow/">flow-arrow</a></li><li><a href="${up}icon/line-elbow/">line-elbow</a></li><li><a href="${up}icon/mind-map/">mind-map</a></li><li><a href="${up}icon/graph/">graph</a></li><li><a href="${up}icon/pipeline/">pipeline</a></li><li><a href="${up}icon/tree-structure/">tree-structure</a></li><li><a href="${up}icon/binary-tree/">binary-tree</a></li></ul>
@@ -1195,7 +1215,15 @@ const TOPIC_FAQ = {
       ['Does this page include magnifying glass icons?', `Yes. ${mag} of the ${n} icons on this page are magnifying glass icons for search. They stay on this page because their names include glass. The search icons topic groups search marks on their own.`],
     ];
   },
-  'ai-icons': [['Which icon should I use for an AI agent?', 'Use the AI agent icon for autonomous or agentic features, the sparkle for generated content and the chat icons for assistants. All are free as SVG and as React, Vue and Flutter components.']],
+  'ai-icons': [
+    ['Which icon should I use for AI?', 'Use the sparkle for AI-generated actions, the AI agent icon for autonomous or agentic features, and chatbot or chat-sparkle for chat assistants. Brains, chips and neural networks suit model and machine learning pages.'],
+    ['Which icon should I use for an AI agent?', 'Use the AI agent icon, a robot head with a sparkle. Pair it with robot, robot-face or chatbot when a screen shows several bots or agents.'],
+    ['What does an AI icon look like?', 'Common AI symbols are a sparkle, a robot head, a chat bubble, a brain and a chip. This set includes all of them, plus 36 AI product logos.'],
+    ['What is the difference between an AI icon and an AI logo?', 'An AI icon is a general symbol for an AI feature, such as a sparkle or a robot. An AI logo identifies one AI product or company. Use icons for features and logos for integration lists and model pickers.'],
+    ['Are these AI icons free?', 'Yes. All 83 AI icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface. Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.'],
+    ['Can I download the AI icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
+    ['How do I use AI icons in React, Tailwind CSS or Next.js?', 'Install @icon-monks/react and import the icon by name, for example AiAgent or Sparkle. Size and color React icons with Tailwind CSS classes such as size-5 and text-violet-700. In Next.js, the icons work in Server Components from version 0.4.3.'],
+  ],
   'accessibility-icons': [['What is the accessibility icon?', 'It is the figure with outstretched arms in a circle, used for accessibility settings and menus. The wheelchair icon marks physical access, and both are free here as SVG in five weights.']],
   'medical-icons': (n) => [
     ['How many medical icons does Icon Monks have?', `This page lists ${n} medical icons, including nurse, clinic, doctor, patient, hospital, ambulance, pharmacy, pill, stethoscope, syringe and first aid kit. Each one is free in five weights.`],
@@ -1260,6 +1288,15 @@ const TOPIC_EXPAND = {
       'wine', 'gin-glass', 'pint-glass', 'juice', 'champagne', 'cheers', 'martini', 'goblet', 'brandy',
       'beaker', 'glass-broken', 'glass-fragile', 'window'],
   },
+  'ai-icons': {
+    names: ['brain', 'brain-sparkle', 'cpu', 'cpu-sparkle', 'chat-sparkle', 'chat', 'chats', 'pencil-sparkle', 'text-sparkle', 'code-sparkle', 'image-sparkle', 'microphone-sparkle', 'magnifying-glass-sparkle', 'user-sparkle', 'users-sparkle', 'shield-sparkle'],
+    order: ['ai-agent', 'robot', 'robot-face', 'chatbot', 'badge-ai',
+      'chat-sparkle', 'chat', 'chats',
+      'sparkle', 'magic-wand', 'image-cutout', 'pencil-sparkle', 'text-sparkle', 'code-sparkle', 'image-sparkle', 'microphone-sparkle', 'magnifying-glass-sparkle', 'user-sparkle', 'users-sparkle', 'shield-sparkle', 'eye-sparkle', 'cube-sparkle', 'file-sparkle', 'flag-sparkle', 'gear-sparkle', 'heart-sparkle', 'house-sparkle', 'phone-sparkle', 'table-sparkle', 'camera-sparkle', 'folder-sparkle', 'funnel-sparkle', 'smiley-sparkle', 'battery-sparkle', 'sliders-sparkle', 'bookmark-sparkle', 'envelope-sparkle', 'file-text-sparkle',
+      'brain', 'brain-sparkle', 'head-circuit', 'neural-network', 'cpu', 'cpu-sparkle', 'ai-gateway',
+      'v0-logo', 'mcp-logo', 'poe-logo', 'grok-logo', 'luma-logo', 'qwen-logo', 'suno-logo', 'otter-logo', 'claude-logo', 'heygen-logo', 'nvidia-logo', 'ollama-logo', 'chatgpt-logo', 'comfyui-logo', 'kimi-ai-logo', 'mistral-logo', 'pytorch-logo', 'tabnine-logo', 'deepmind-logo', 'deepseek-logo', 'windsurf-logo', 'anthropic-logo', 'fireflies-logo', 'replicate-logo', 'synthesia-logo', 'elevenlabs-logo', 'llamaindex-logo', 'midjourney-logo', 'notebooklm-logo', 'tensorflow-logo', 'hugging-face-logo', 'google-gemini-logo', 'perplexity-ai-logo', 'github-copilot-logo', 'google-assistant-logo', 'cursor-logo',
+      'adobe-illustrator-logo', 'file-ai'],
+  },
   'browser-icons': {
     names: ['browsers', 'tab', 'tabs', 'tab-x', 'bookmark', 'bookmark-plus', 'bookmarks', 'link', 'link-copy', 'puzzle-piece', 'incognito', 'incognito-slash'],
     order: ['browser', 'browsers', 'browser-tabs', 'tab', 'tabs', 'tab-x', 'browser-plus', 'browser-x', 'browser-minus', 'browser-maximize',
@@ -1276,6 +1313,7 @@ const TOPIC_TITLE = {
   'glass-icons': (n) => `Glass Icons: ${n} Free SVG Icons & Glassmorphism | Icon Monks`,
   'open-source-icons': () => 'Open Source Icons and Open Source Project Logos | Icon Monks',
   'browser-icons': () => 'Browser Icons: 40 Free Web Browser SVG & PNG | Icon Monks',
+  'ai-icons': () => '83 Free AI Icons: SVG & PNG for Agents and Apps | Icon Monks',
 };
 const TOPIC_DESC = {
   'database-icons': () => '56 free database icons in five weights for database diagrams, ER diagrams and admin panels. Download SVG or PNG, or use them in React, Next.js and Flutter.',
@@ -1284,6 +1322,7 @@ const TOPIC_DESC = {
   'glass-icons': (n) => `${n} free glass icons in five weights, from drinking glasses and wine to magnifying glasses. Download SVG or PNG, or make glassmorphism icons with the CSS recipe.`,
   'open-source-icons': () => 'Open source icons from Icon Monks, MIT licensed and free for commercial use: 6,054 icons in five weights, plus 22 logos of open source projects.',
   'browser-icons': () => '40 free browser icons in five weights: browser windows, tabs, bookmarks, private browsing and browser logos. Download SVG or PNG, or use them in React.',
+  'ai-icons': () => '83 free AI icons in five weights: AI agents, robots, chatbots, sparkles, brains, chips and AI product logos. Download SVG or PNG, or use them in React.',
 };
 const TOPIC_LEDE = {
   'database-icons': () => 'Icon Monks has 56 free database icons, each drawn in five weights: light, regular, bold, fill and duotone. The set includes the database symbol, database actions such as backup, sync, import and export, SQL file and query icons, three ER diagram relation icons, and logos of database products. Download any icon as SVG or PNG, or use it in React, Next.js, Vue, Flutter, SwiftUI and Jetpack Compose. All icons are MIT licensed.',
@@ -1292,6 +1331,7 @@ const TOPIC_LEDE = {
   'glass-icons': (n) => `Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile. This page lists ${n} free glass icons, each in five weights, with a CSS recipe that turns any of them into a glassmorphism icon.`,
   'open-source-icons': () => 'Icon Monks is a free, open source icon library released under the MIT license. It has 6,054 icons, each drawn in five weights: light, regular, bold, fill and duotone. You can use the icons in personal, client and commercial work with no credit in your interface. This page also collects 22 icons for open source projects, mostly their logos.',
   'browser-icons': () => 'Icon Monks has 40 free browser icons: browser windows, tabs, bookmarks, browser extensions, private browsing and nine browser logos. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the <a href="../../">70,000+ free, open source icons in Icon Monks</a>, and they are MIT licensed.',
+  'ai-icons': () => 'Icon Monks has 83 free AI icons for artificial intelligence features: AI agents, robots, chatbots, chat assistants, sparkles for generated content, brains, chips, neural networks and 36 AI product logos. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React, Tailwind CSS and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
 };
 const DATABASE_GROUPS = [
   { title: 'Database symbol and actions', names: ['database', 'database-plus', 'database-minus', 'database-x', 'database-check', 'database-slash', 'database-lock', 'database-gear', 'database-clock', 'database-warning', 'database-leak', 'database-power', 'database-heart', 'database-star', 'database-smile', 'database-user', 'database-currency-dollar', 'database-lightning', 'database-pencil', 'database-magnifying-glass', 'database-bitcoin'] },
@@ -1327,7 +1367,92 @@ const browserIconGroups = (members, up, tile) => {
   <ul class="tiles${g.logos ? ' named' : ''}">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => g.logos ? logoTile(i) : tile(i, up)).join('')}</ul>${g.logos ? `
   <p>These are single-color icons for interfaces. Brand logos stay trademarks of their owners. For official full-color logos, use each brand's own assets.</p>` : ''}`).join('\n  ')}`;
 };
+const AI_GROUPS = [
+  { title: 'AI agents, robots and bots', names: ['ai-agent', 'robot', 'robot-face', 'chatbot', 'badge-ai'] },
+  { title: 'Chat and assistants', names: ['chat-sparkle', 'chat', 'chats'] },
+  { title: 'Sparkles and generated content', names: ['sparkle', 'magic-wand', 'image-cutout', 'pencil-sparkle', 'text-sparkle', 'code-sparkle', 'image-sparkle', 'microphone-sparkle', 'magnifying-glass-sparkle', 'user-sparkle', 'users-sparkle', 'shield-sparkle', 'eye-sparkle', 'cube-sparkle', 'file-sparkle', 'flag-sparkle', 'gear-sparkle', 'heart-sparkle', 'house-sparkle', 'phone-sparkle', 'table-sparkle', 'camera-sparkle', 'folder-sparkle', 'funnel-sparkle', 'smiley-sparkle', 'battery-sparkle', 'sliders-sparkle', 'bookmark-sparkle', 'envelope-sparkle', 'file-text-sparkle'], note: 'sparkle' },
+  { title: 'Brains, chips, models and gateways', names: ['brain', 'brain-sparkle', 'head-circuit', 'neural-network', 'cpu', 'cpu-sparkle', 'ai-gateway'] },
+  { title: 'AI product and model logos', names: ['v0-logo', 'mcp-logo', 'poe-logo', 'grok-logo', 'luma-logo', 'qwen-logo', 'suno-logo', 'otter-logo', 'claude-logo', 'heygen-logo', 'nvidia-logo', 'ollama-logo', 'chatgpt-logo', 'comfyui-logo', 'kimi-ai-logo', 'mistral-logo', 'pytorch-logo', 'tabnine-logo', 'deepmind-logo', 'deepseek-logo', 'windsurf-logo', 'anthropic-logo', 'fireflies-logo', 'replicate-logo', 'synthesia-logo', 'elevenlabs-logo', 'llamaindex-logo', 'midjourney-logo', 'notebooklm-logo', 'tensorflow-logo', 'hugging-face-logo', 'google-gemini-logo', 'perplexity-ai-logo', 'github-copilot-logo', 'google-assistant-logo', 'cursor-logo'], logos: true },
+  { title: 'Adobe Illustrator marks tagged AI', names: ['adobe-illustrator-logo', 'file-ai'], adobe: true },
+];
+const aiIconGroups = (members, up, tile) => {
+  const byMember = Object.fromEntries(members.map((i) => [i.name, i]));
+  const logoTile = (i) => {
+    const label = i.name.endsWith('-logo') ? brandDisplay(i.name) : iconDisplay(i.name);
+    return `<li><a href="${up}icon/${i.name}/"><img src="${up}${svgFile(i.name, 'regular')}" alt="${esc(label)} icon" width="32" height="32" loading="lazy"><span>${esc(label)}</span></a></li>`;
+  };
+  return `<h2>Icons in this set</h2>
+  ${AI_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
+  <ul class="tiles${g.logos || g.adobe ? ' named' : ''}">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => g.logos || g.adobe ? logoTile(i) : tile(i, up)).join('')}</ul>${g.note === 'sparkle' ? `
+  <p>More sparkle icons for smart and generated actions are on the <a href="${up}topics/sparkle-icons/">sparkle icons</a> page.</p>` : ''}${g.logos ? `
+  <p>These are single-color icons for interfaces. Brand logos stay trademarks of their owners. For official full-color logos, use each brand's own assets.</p>` : ''}${g.adobe ? `
+  <p>These two icons carry the AI tag because AI is the Adobe Illustrator file type. Use them for design file lists, and use the icons above for artificial intelligence features.</p>` : ''}`).join('\n  ')}`;
+};
 const TOPIC_AFTER = {
+  'sparkle-icons': (n, members, up) => `<p>For AI agents, robots, chatbots and AI product logos, see the full <a href="${up}topics/ai-icons/">AI icons</a> set.</p>`,
+  'magic-icons': (n, members, up) => `<p>Magic wand and sparkle icons often mark generated content. See <a href="${up}topics/ai-icons/">AI icons</a> for agents, chat assistants, brains and chips.</p>`,
+  'chat-icons': (n, members, up) => `<p>For AI chat assistants and agents, see <a href="${up}topics/ai-icons/">AI icons</a>, which includes chat-sparkle, chatbot and ai-agent.</p>`,
+  'api-icons': (n, members, up) => `<p>Apps that call AI models can use <a href="${up}topics/ai-icons/">AI icons</a> for agents, model pickers and integration lists.</p>`,
+  'ai-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
+    return `<h2>Which AI icon to use in your interface</h2>
+  <table class="wide"><thead><tr><th>UI pattern</th><th>Use</th><th>Why</th></tr></thead><tbody>
+    <tr><td>AI-generated action, such as generate, rewrite or enhance</td><td>${icon('sparkle')} or ${icon('magic-wand')}</td><td>The sparkle is the most common mark for generated content. Use one sparkle style across the product.</td></tr>
+    <tr><td>Autonomous or agentic feature</td><td>${icon('ai-agent')}</td><td>A robot head with a sparkle reads as an AI agent that acts on its own.</td></tr>
+    <tr><td>Chat assistant or support bot</td><td>${icon('chatbot')} or ${icon('chat-sparkle')}</td><td>A chat bubble shows a conversation, which suits chat panels and support widgets.</td></tr>
+    <tr><td>Robot or automation</td><td>${icon('robot')} or ${icon('robot-face')}</td><td>A full robot or robot face suits automation and bot settings.</td></tr>
+    <tr><td>AI model, machine learning or research</td><td>${icon('brain-sparkle')}, ${icon('neural-network')} or ${icon('head-circuit')}</td><td>Brain and network symbols suit model pickers, training and research pages.</td></tr>
+    <tr><td>AI hardware or on-device AI</td><td>${icon('cpu-sparkle')}</td><td>A chip with a sparkle suits device and performance pages.</td></tr>
+    <tr><td>AI writing, code, image, voice or search</td><td>${icon('text-sparkle')}, ${icon('code-sparkle')}, ${icon('image-sparkle')}, ${icon('microphone-sparkle')} or ${icon('magnifying-glass-sparkle')}</td><td>The base shape names the task, and the sparkle marks it as AI.</td></tr>
+    <tr><td>Model or tool integrations</td><td>The matching AI product logo</td><td>A logo identifies one product in integration lists and model pickers.</td></tr>
+  </tbody></table>
+  <p>Keep one AI symbol consistent across a product. If the sparkle marks generated content, use ai-agent for agents and keep the sparkle for generation, so people learn what each mark means.</p>
+  <h2>Download AI icons as SVG or PNG</h2>
+  <p>Open any icon to download it as SVG in five weights. To pick a size and color and export PNG, WebP or PDF, open it in the <a href="${up}?q=ai">icon browser</a>. SVG files keep a transparent background, and PNG exports from the icon browser can keep it too.</p>
+  <h2>Use AI icons in HTML, React, Tailwind CSS and Next.js</h2>
+  <p>Install with <code>npm install @icon-monks/react</code>.</p>
+  <h3>HTML</h3>
+  ${code(`<img src="https://www.iconmonks.co/svg/regular/ai-agent.svg" alt="" width="24" height="24">`)}
+  <h3>Inline SVG</h3>
+  ${code(`<button type="button">
+  <!-- paste the full contents of svg/regular/sparkle.svg here, and add width="24" height="24" and aria-hidden="true" to its svg tag -->
+  Generate with AI
+</button>`)}
+  <h3>React</h3>
+  ${code(`import { AiAgent, Sparkle, Chatbot } from '@icon-monks/react';
+
+export default function AiToolbar() {
+  return (
+    <div>
+      <button type="button"><Sparkle size={20} aria-hidden="true" /> Generate</button>
+      <button type="button" aria-label="AI agent"><AiAgent size={24} weight="bold" /></button>
+      <button type="button"><Chatbot size={20} aria-hidden="true" /> Ask assistant</button>
+    </div>
+  );
+}`)}
+  <h3>Tailwind CSS</h3>
+  <p>Import <code>Sparkle</code> from <code>@icon-monks/react</code>.</p>
+  ${code(`<button type="button" className="inline-flex items-center gap-2 text-violet-700 dark:text-violet-300">
+  <Sparkle className="size-5 shrink-0" weight="fill" aria-hidden="true" />
+  Rewrite with AI
+</button>`)}
+  <h3>Next.js App Router, Server Component</h3>
+  ${code(`// app/agents/page.jsx (a Server Component)
+import { AiAgent, ChatSparkle, BrainSparkle } from '@icon-monks/react';
+
+export default function Agents() {
+  return (
+    <ul>
+      <li><AiAgent size={20} aria-hidden="true" /> Research agent</li>
+      <li><ChatSparkle size={20} aria-hidden="true" /> Support assistant</li>
+      <li><BrainSparkle size={20} aria-hidden="true" /> Model settings</li>
+    </ul>
+  );
+}`)}
+  <p>React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>. See <a href="${up}guides/nextjs-icons/">Next.js icons</a>, <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a>, <a href="${up}react-icons/">React icons</a> and the <a href="${up}guides/accessible-icons/">accessible icons guide</a>. You can also search icons from an AI coding tool with the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a>.</p>
+  <p>Nearby sets include <a href="${up}topics/sparkle-icons/">sparkle icons</a>, <a href="${up}topics/magic-icons/">magic icons</a> and <a href="${up}topics/chat-icons/">chat icons</a>. Open the <a href="${up}icon/ai-agent/">AI agent icon</a>, <a href="${up}icon/sparkle/">sparkle</a>, <a href="${up}icon/chatbot/">chatbot</a> and <a href="${up}icon/robot/">robot</a> pages for SVG and PNG downloads.</p>`;
+  },
   'google-icons': (n, members, up) => `<p>For compatibility tables, see the rest of the <a href="${up}topics/browser-icons/">browser icons</a>, with browser windows and nine browser logos.</p>`,
   'bookmark-icons': (n, members, up) => `<p>Bookmark controls often sit in browser toolbars. See <a href="${up}topics/browser-icons/">browser icons</a> for tabs, windows and address controls.</p>`,
   'link-icons': (n, members, up) => `<p>For web addresses inside a browser toolbar, pair these with <a href="${up}topics/browser-icons/">browser icons</a>.</p>`,
@@ -2414,6 +2539,7 @@ const GUIDES = [
         'prompts'],
       ['Why use it instead of asking the model', `<p>Language models often invent icon names or mix names from different libraries. The server answers from the real icon list in the installed package, so every name it returns exists and every snippet matches the package API. It runs locally over standard input and output and does not send your code anywhere. You can still browse and preview the same 6,054 icons on this site in five weights. If you are choosing a library for a product, the <a href="${up}guides/choose-icon-library/">icon library checklist</a> covers license, weights and packages.</p>`],
       ['Limits', `<p>Duotone is not available in the icon font or the Flutter package, so the server says so and suggests SVG or a component package. The server needs Node.js and runs on your machine as a local process. Read the <a href="${up}license/">MIT license</a> for reuse terms.</p>`],
+      ['Related pages', `<p>Browse <a href="${up}topics/ai-icons/">AI icons</a> for agents, sparkles and AI product logos.</p>`],
     ];
     },
     faq: [

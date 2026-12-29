@@ -126,7 +126,7 @@ This is a single-color Cursor icon for interfaces. For the official full-color l
 
 * [cube icons](https://www.iconmonks.co/topics/cube-icons/) 20
 * [cursor icons](https://www.iconmonks.co/topics/cursor-icons/) 30
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

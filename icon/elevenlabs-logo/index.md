@@ -125,7 +125,7 @@ This is a single-color ElevenLabs icon for interfaces. For the official full-col
 ## Collections with the elevenlabs logo icon
 
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

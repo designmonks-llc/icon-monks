@@ -94,7 +94,7 @@ Star icons cover favorites, ratings, bookmarks and highlights. Use the outline f
 * [event icons](https://www.iconmonks.co/topics/event-icons/) 14
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65

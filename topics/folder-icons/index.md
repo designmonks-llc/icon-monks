@@ -77,7 +77,7 @@ url: https://www.iconmonks.co/topics/folder-icons/
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
 * [protected icons](https://www.iconmonks.co/topics/protected-icons/) 13
 * [send icons](https://www.iconmonks.co/topics/send-icons/) 62
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42

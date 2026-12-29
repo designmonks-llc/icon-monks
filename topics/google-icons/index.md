@@ -81,7 +81,7 @@ For compatibility tables, see the rest of the [browser icons](https://www.iconmo
 ## Related topics
 
 * [productivity icons](https://www.iconmonks.co/topics/productivity-icons/) 15
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [mobile icons](https://www.iconmonks.co/topics/mobile-icons/) 52
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [backup icons](https://www.iconmonks.co/topics/backup-icons/) 14

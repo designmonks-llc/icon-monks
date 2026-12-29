@@ -126,7 +126,7 @@ This is a single-color Google Assistant icon for interfaces. For the official fu
 ## Collections with the google assistant logo icon
 
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

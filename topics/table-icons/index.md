@@ -93,7 +93,7 @@ url: https://www.iconmonks.co/topics/table-icons/
 * [grid icons](https://www.iconmonks.co/topics/grid-icons/) 35
 * [data icons](https://www.iconmonks.co/topics/data-icons/) 25
 * [merge icons](https://www.iconmonks.co/topics/merge-icons/) 16
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [configure icons](https://www.iconmonks.co/topics/configure-icons/) 41
 * [document icons](https://www.iconmonks.co/topics/document-icons/) 91
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51

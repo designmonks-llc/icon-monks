@@ -119,7 +119,7 @@ url: https://www.iconmonks.co/topics/document-icons/
 ## Related topics
 
 * [report icons](https://www.iconmonks.co/topics/report-icons/) 19
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 * [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53

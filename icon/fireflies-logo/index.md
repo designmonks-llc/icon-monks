@@ -123,7 +123,7 @@ This is a single-color Fireflies.ai icon for interfaces. For the official full-c
 
 ## Collections with the fireflies.ai logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

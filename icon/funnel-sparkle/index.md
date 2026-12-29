@@ -110,7 +110,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [magic icons](https://www.iconmonks.co/topics/magic-icons/) 26
 * [funnel icons](https://www.iconmonks.co/topics/funnel-icons/) 27
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

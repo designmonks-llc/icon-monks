@@ -27,6 +27,8 @@ url: https://www.iconmonks.co/topics/api-icons/
 * [api-slash](https://www.iconmonks.co/icon/api-slash/)
 * [api-gateway](https://www.iconmonks.co/icon/api-gateway/)
 
+Apps that call AI models can use [AI icons](https://www.iconmonks.co/topics/ai-icons/) for agents, model pickers and integration lists.
+
 ## At a glance
 
 | Icons in this set | 12 api icons, from 6,054 in Icon Monks                                                                        |
@@ -39,7 +41,7 @@ url: https://www.iconmonks.co/topics/api-icons/
 
 ## Related topics
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [lightning icons](https://www.iconmonks.co/topics/lightning-icons/) 51
 
 ## Categories with api icons
