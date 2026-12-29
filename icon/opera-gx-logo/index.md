@@ -125,7 +125,7 @@ This is a single-color Opera GX icon for interfaces. For the official full-color
 ## Collections with the opera gx logo icon
 
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Tags
 

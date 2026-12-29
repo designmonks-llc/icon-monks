@@ -32,6 +32,8 @@ url: https://www.iconmonks.co/topics/bookmark-icons/
 * [envelope-bookmark](https://www.iconmonks.co/icon/envelope-bookmark/)
 * [notebook-bookmark](https://www.iconmonks.co/icon/notebook-bookmark/)
 
+Bookmark controls often sit in browser toolbars. See [browser icons](https://www.iconmonks.co/topics/browser-icons/) for tabs, windows and address controls.
+
 ## At a glance
 
 | Icons in this set | 17 bookmark icons, from 6,054 in Icon Monks                                                                   |
@@ -46,6 +48,7 @@ url: https://www.iconmonks.co/topics/bookmark-icons/
 
 * [save icons](https://www.iconmonks.co/topics/save-icons/) 14
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [star icons](https://www.iconmonks.co/topics/star-icons/) 59
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
 * [book icons](https://www.iconmonks.co/topics/book-icons/) 29
@@ -55,7 +58,6 @@ url: https://www.iconmonks.co/topics/bookmark-icons/
 * [envelope icons](https://www.iconmonks.co/topics/envelope-icons/) 44
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 * [help icons](https://www.iconmonks.co/topics/help-icons/) 42
-* [magic icons](https://www.iconmonks.co/topics/magic-icons/) 26
 
 ## Categories with bookmark icons
 

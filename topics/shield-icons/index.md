@@ -88,7 +88,7 @@ url: https://www.iconmonks.co/topics/shield-icons/
 * [user icons](https://www.iconmonks.co/topics/user-icons/) 68
 * [backup icons](https://www.iconmonks.co/topics/backup-icons/) 14
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [card icons](https://www.iconmonks.co/topics/card-icons/) 33
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 

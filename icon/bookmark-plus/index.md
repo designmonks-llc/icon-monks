@@ -108,6 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [save icons](https://www.iconmonks.co/topics/save-icons/) 14
 * [bookmark icons](https://www.iconmonks.co/topics/bookmark-icons/) 17
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Tags
 

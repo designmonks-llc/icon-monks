@@ -669,6 +669,8 @@ url: https://www.iconmonks.co/categories/brands/
 
 For website footers, share menus and link pages, see the [social media icons](https://www.iconmonks.co/topics/social-media-icons/) topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.
 
+For compatibility tables, the [browser icons](https://www.iconmonks.co/topics/browser-icons/) collection lists nine browser logos together.
+
 ## Other categories
 
 * [Charts icons 64](https://www.iconmonks.co/categories/charts/)

@@ -123,7 +123,7 @@ This is a single-color Opera icon for interfaces. For the official full-color lo
 
 ## Collections with the opera logo icon
 
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Tags
 

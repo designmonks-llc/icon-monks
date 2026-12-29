@@ -100,7 +100,7 @@ url: https://www.iconmonks.co/topics/send-icons/
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Categories with send icons
 

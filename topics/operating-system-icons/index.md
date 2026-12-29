@@ -27,6 +27,8 @@ url: https://www.iconmonks.co/topics/operating-system-icons/
 * [windows-classic-logo](https://www.iconmonks.co/icon/windows-classic-logo/)
 * [arch-linux-logo](https://www.iconmonks.co/icon/arch-linux-logo/)
 
+Compatibility and download pages can also use [browser icons](https://www.iconmonks.co/topics/browser-icons/) to show supported browsers.
+
 ## At a glance
 
 | Icons in this set | 12 operating system icons, from 6,054 in Icon Monks                                                           |

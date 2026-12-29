@@ -110,7 +110,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [web icons](https://www.iconmonks.co/topics/web-icons/) 17
 * [window icons](https://www.iconmonks.co/topics/window-icons/) 20
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57
 * [send icons](https://www.iconmonks.co/topics/send-icons/) 62
 

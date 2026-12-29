@@ -61,7 +61,7 @@ url: https://www.iconmonks.co/topics/microsoft-icons/
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 * [operating system icons](https://www.iconmonks.co/topics/operating-system-icons/) 12
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82

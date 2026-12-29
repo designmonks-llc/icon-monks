@@ -425,8 +425,10 @@ ${HEADER_JS}
       body: (up) => `
   <p class="actions"><a class="btn primary" href="${up}?category=${encodeURIComponent(c)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download in bulk-friendly formats.</span></p>
   <ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>${c === 'Health' ? `
-  <p>For clinic, hospital and pharmacy screens, see the <a href="${up}topics/medical-icons/">medical icons</a> topic. It groups the health icons people look for when they search for medical icons, each in five weights.</p>` : ''}${c === 'Brands' ? `
-  <p>For website footers, share menus and link pages, see the <a href="${up}topics/social-media-icons/">social media icons</a> topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.</p>` : ''}
+  <p>For clinic, hospital and pharmacy screens, see the <a href="${up}topics/medical-icons/">medical icons</a> topic. It groups the health icons people look for when they search for medical icons, each in five weights.</p>` : ''}${c === 'Interface' ? `
+  <p>For tabs, windows and browser toolbars, browse <a href="${up}topics/browser-icons/">browser icons</a>.</p>` : ''}${c === 'Brands' ? `
+  <p>For website footers, share menus and link pages, see the <a href="${up}topics/social-media-icons/">social media icons</a> topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.</p>
+  <p>For compatibility tables, the <a href="${up}topics/browser-icons/">browser icons</a> collection lists nine browser logos together.</p>` : ''}
   <h2>Other categories</h2>
   <ul class="cats">${cats.filter((o) => o !== c).map((o) => `<li><a href="${up}categories/${slug(o)}/">${esc(o)} icons <span>${inCat[o].length}</span></a></li>`).join('')}</ul>
   <h2>Frequently asked questions</h2>
@@ -448,6 +450,12 @@ ${HEADER_JS}
       const table = topics.find((o) => o.slug === 'table-icons');
       if (table && !near.includes(table)) near = [...near, table];
     }
+    if (t.slug === 'browser-icons') {
+      for (const slug of ['bookmark-icons', 'link-icons', 'web-icons', 'window-icons', 'privacy-icons']) {
+        const extra = topics.find((o) => o.slug === slug);
+        if (extra && !near.includes(extra)) near = [...near, extra];
+      }
+    }
     const top = t.members.slice(0, 3).map((i) => title(i.name).toLowerCase());
     const extraFaq = TOPIC_FAQ[t.slug];
     const defaultFaq = [
@@ -457,7 +465,7 @@ ${HEADER_JS}
     ];
     // open-source-icons supplies a full FAQ so the visible list and FAQPage stay in the approved order.
     // database-icons keeps the three default questions first, then the three added questions.
-    const qa = t.slug === 'open-source-icons' && extraFaq
+    const qa = (t.slug === 'open-source-icons' || t.slug === 'browser-icons') && extraFaq
       ? (typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)
       : t.slug === 'database-icons' && extraFaq
         ? [...defaultFaq, ...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)]
@@ -466,10 +474,10 @@ ${HEADER_JS}
     const topicDesc = TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in five weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
     const topicH1 = t.slug === 'open-source-icons' ? 'Open source icons' : `${esc(t.name)} icons`;
     const glance = factTable([
-      ['Icons in this set', `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
+      ['Icons in this set', t.slug === 'browser-icons' ? `${n} browser icons, from ${count} in Icon Monks` : `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
       ['Weights', 'Light, regular, bold, fill and duotone'],
       ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
-      ['License', `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
+      ['License', t.slug === 'browser-icons' ? 'MIT: free for personal and commercial use, no attribution needed. Brand logos stay trademarks of their owners.' : `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
       ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { ${pascal(t.members[0].name)} } from '@icon-monks/react'</code>`],
       ['Version', `${VERSION}, released ${released}`],
     ]);
@@ -482,7 +490,7 @@ ${HEADER_JS}
       crumbs: [['Topics', 'topics/'], [t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, path]],
       image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
-        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' ? { description: topicDesc } : {}),
+        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' || t.slug === 'browser-icons' ? { description: topicDesc } : {}),
         mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
       body: (up) => {
         const related = `${near.length ? `<h2>Related topics</h2>
@@ -506,7 +514,7 @@ ${HEADER_JS}
   <p>If you are comparing sets for a product, read <a href="${up}guides/choose-icon-library/">choosing an open source icon library</a>.</p>
   ${related}` : `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
-  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
+  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : t.slug === 'browser-icons' ? browserIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
   ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
   <h2>At a glance</h2>
   ${glance}
@@ -1206,6 +1214,15 @@ const TOPIC_FAQ = {
     ['Is there a SQL icon?', 'Yes. file-sql is a SQL file icon, and database-code and database-script stand for database queries and SQL scripts.'],
     ['Can I use database icons in Next.js?', 'Yes. Import them from @icon-monks/react. The icons work as React Server Components, so they render to SVG in the server HTML.'],
   ],
+  'browser-icons': [
+    ['What does a browser icon look like?', 'A generic browser icon usually shows a browser window with a top bar and a few window controls. Use the browser icon for any web browser, browser-tabs for several tabs, or a named browser logo when the interface needs to identify one specific browser.'],
+    ['What is the difference between a browser icon and a favicon?', 'A browser icon shows a browser window or identifies a browser app. A favicon is the small icon that identifies a website in a browser tab or bookmark list. This set includes favicon as an interface icon for labeling favicon settings.'],
+    ['Are these browser icons free?', 'Yes. All 40 browser icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface. Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.'],
+    ['Can I download the browser icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
+    ['Which browser logos are included?', 'The set includes nine browser logos: Google Chrome, Safari, Firefox, Microsoft Edge, Brave, Opera, Opera GX, Arc and Tor Browser. Each logo is a single-color icon and links to its own page.'],
+    ['Is there an icon for tabs, bookmarks or private browsing?', 'Yes. Use browser-plus or tab for a new or single tab, tab-x to close a tab, bookmark-plus to save a page, puzzle-piece for extensions and incognito for private browsing.'],
+    ['Can I use browser icons in React, Next.js or Flutter?', 'Yes. Install the package for your platform and import the icon by name, for example Browser from @icon-monks/react or IconMonks.browser in Flutter. The React icons also work in Next.js App Router Server Components.'],
+  ],
   'social-media-icons': (n, members) => [
     ['Which social media platforms are included?', `This page lists ${n} social and messaging icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord, Reddit, Threads, Telegram, Messenger and Snapchat. The grid on this page shows every icon in the set.`],
     ['Are LinkedIn, YouTube and WhatsApp icons available?', members.some((i) => i.name === 'linkedin-logo') && members.some((i) => i.name === 'youtube-logo') && members.some((i) => i.name === 'whatsapp-logo')
@@ -1243,6 +1260,14 @@ const TOPIC_EXPAND = {
       'wine', 'gin-glass', 'pint-glass', 'juice', 'champagne', 'cheers', 'martini', 'goblet', 'brandy',
       'beaker', 'glass-broken', 'glass-fragile', 'window'],
   },
+  'browser-icons': {
+    names: ['browsers', 'tab', 'tabs', 'tab-x', 'bookmark', 'bookmark-plus', 'bookmarks', 'link', 'link-copy', 'puzzle-piece', 'incognito', 'incognito-slash'],
+    order: ['browser', 'browsers', 'browser-tabs', 'tab', 'tabs', 'tab-x', 'browser-plus', 'browser-x', 'browser-minus', 'browser-maximize',
+      'browser-refresh', 'browser-share', 'browser-arrow-up', 'browser-arrow-down', 'browser-magnifying-glass', 'browser-sparkle',
+      'bookmark', 'bookmark-plus', 'bookmarks', 'link', 'link-copy', 'puzzle-piece', 'favicon',
+      'browser-check', 'browser-lock', 'browser-shield', 'browser-warning', 'browser-prohibit', 'browser-slash', 'incognito', 'incognito-slash',
+      'google-chrome-logo', 'safari-logo', 'firefox-logo', 'microsoft-edge-logo', 'brave-logo', 'opera-logo', 'opera-gx-logo', 'arc-browser-logo', 'tor-logo'],
+  },
 };
 const TOPIC_TITLE = {
   'database-icons': () => 'Free Database Icons for Diagrams and Apps | Icon Monks',
@@ -1250,6 +1275,7 @@ const TOPIC_TITLE = {
   'social-media-icons': (n) => `Social Media Icons: ${n} Free SVG Brand Icons | Icon Monks`,
   'glass-icons': (n) => `Glass Icons: ${n} Free SVG Icons & Glassmorphism | Icon Monks`,
   'open-source-icons': () => 'Open Source Icons and Open Source Project Logos | Icon Monks',
+  'browser-icons': () => 'Browser Icons: 40 Free Web Browser SVG & PNG | Icon Monks',
 };
 const TOPIC_DESC = {
   'database-icons': () => '56 free database icons in five weights for database diagrams, ER diagrams and admin panels. Download SVG or PNG, or use them in React, Next.js and Flutter.',
@@ -1257,6 +1283,7 @@ const TOPIC_DESC = {
   'social-media-icons': (n) => `${n} free social media icons in five weights, with Facebook, Instagram, LinkedIn, YouTube, TikTok, X and WhatsApp. Download SVG or PNG, or use React and Flutter.`,
   'glass-icons': (n) => `${n} free glass icons in five weights, from drinking glasses and wine to magnifying glasses. Download SVG or PNG, or make glassmorphism icons with the CSS recipe.`,
   'open-source-icons': () => 'Open source icons from Icon Monks, MIT licensed and free for commercial use: 6,054 icons in five weights, plus 22 logos of open source projects.',
+  'browser-icons': () => '40 free browser icons in five weights: browser windows, tabs, bookmarks, private browsing and browser logos. Download SVG or PNG, or use them in React.',
 };
 const TOPIC_LEDE = {
   'database-icons': () => 'Icon Monks has 56 free database icons, each drawn in five weights: light, regular, bold, fill and duotone. The set includes the database symbol, database actions such as backup, sync, import and export, SQL file and query icons, three ER diagram relation icons, and logos of database products. Download any icon as SVG or PNG, or use it in React, Next.js, Vue, Flutter, SwiftUI and Jetpack Compose. All icons are MIT licensed.',
@@ -1264,6 +1291,7 @@ const TOPIC_LEDE = {
   'social-media-icons': (n) => `Icon Monks has ${n} free social media icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord and Reddit. Every icon is a single-color mark in five weights, as SVG, PNG, React, Vue, Flutter, SwiftUI and Jetpack Compose, and is MIT licensed. Brand names and logos remain trademarks of their owners.`,
   'glass-icons': (n) => `Glass icons can mean two things. Glassware icons show drinking glasses, wine glasses and cocktail glasses for menus and drink apps. Glassmorphism icons are icons placed on a frosted, translucent tile. This page lists ${n} free glass icons, each in five weights, with a CSS recipe that turns any of them into a glassmorphism icon.`,
   'open-source-icons': () => 'Icon Monks is a free, open source icon library released under the MIT license. It has 6,054 icons, each drawn in five weights: light, regular, bold, fill and duotone. You can use the icons in personal, client and commercial work with no credit in your interface. This page also collects 22 icons for open source projects, mostly their logos.',
+  'browser-icons': () => 'Icon Monks has 40 free browser icons: browser windows, tabs, bookmarks, browser extensions, private browsing and nine browser logos. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the <a href="../../">70,000+ free, open source icons in Icon Monks</a>, and they are MIT licensed.',
 };
 const DATABASE_GROUPS = [
   { title: 'Database symbol and actions', names: ['database', 'database-plus', 'database-minus', 'database-x', 'database-check', 'database-slash', 'database-lock', 'database-gear', 'database-clock', 'database-warning', 'database-leak', 'database-power', 'database-heart', 'database-star', 'database-smile', 'database-user', 'database-currency-dollar', 'database-lightning', 'database-pencil', 'database-magnifying-glass', 'database-bitcoin'] },
@@ -1280,7 +1308,96 @@ const databaseIconGroups = (members, up, tile) => {
   <ul class="tiles">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => tile(i, up)).join('')}</ul>${g.note ? `
   <p>${esc(g.note)}</p>` : ''}`).join('\n  ')}`;
 };
+const BROWSER_LOGO_LABELS = {
+  'google-chrome-logo': 'Google Chrome', 'safari-logo': 'Safari', 'firefox-logo': 'Firefox', 'microsoft-edge-logo': 'Microsoft Edge',
+  'brave-logo': 'Brave', 'opera-logo': 'Opera', 'opera-gx-logo': 'Opera GX', 'arc-browser-logo': 'Arc', 'tor-logo': 'Tor Browser',
+};
+const BROWSER_GROUPS = [
+  { title: 'Browser windows and tabs', names: ['browser', 'browsers', 'browser-tabs', 'tab', 'tabs', 'tab-x', 'browser-plus', 'browser-x', 'browser-minus', 'browser-maximize'] },
+  { title: 'Browser actions', names: ['browser-refresh', 'browser-share', 'browser-arrow-up', 'browser-arrow-down', 'browser-magnifying-glass', 'browser-sparkle'] },
+  { title: 'Bookmarks, links and extensions', names: ['bookmark', 'bookmark-plus', 'bookmarks', 'link', 'link-copy', 'puzzle-piece', 'favicon'] },
+  { title: 'Status, security and private browsing', names: ['browser-check', 'browser-lock', 'browser-shield', 'browser-warning', 'browser-prohibit', 'browser-slash', 'incognito', 'incognito-slash'] },
+  { title: 'Browser logos with names', names: ['google-chrome-logo', 'safari-logo', 'firefox-logo', 'microsoft-edge-logo', 'brave-logo', 'opera-logo', 'opera-gx-logo', 'arc-browser-logo', 'tor-logo'], logos: true },
+];
+const browserIconGroups = (members, up, tile) => {
+  const byMember = Object.fromEntries(members.map((i) => [i.name, i]));
+  const logoTile = (i) => `<li><a href="${up}icon/${i.name}/"><img src="${up}${svgFile(i.name, 'regular')}" alt="${esc(BROWSER_LOGO_LABELS[i.name] || title(i.name))} icon" width="32" height="32" loading="lazy"><span>${esc(BROWSER_LOGO_LABELS[i.name] || i.name)}</span></a></li>`;
+  return `<h2>Icons in this set</h2>
+  ${BROWSER_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
+  <ul class="tiles${g.logos ? ' named' : ''}">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => g.logos ? logoTile(i) : tile(i, up)).join('')}</ul>${g.logos ? `
+  <p>These are single-color icons for interfaces. Brand logos stay trademarks of their owners. For official full-color logos, use each brand's own assets.</p>` : ''}`).join('\n  ')}`;
+};
 const TOPIC_AFTER = {
+  'google-icons': (n, members, up) => `<p>For compatibility tables, see the rest of the <a href="${up}topics/browser-icons/">browser icons</a>, with browser windows and nine browser logos.</p>`,
+  'bookmark-icons': (n, members, up) => `<p>Bookmark controls often sit in browser toolbars. See <a href="${up}topics/browser-icons/">browser icons</a> for tabs, windows and address controls.</p>`,
+  'link-icons': (n, members, up) => `<p>For web addresses inside a browser toolbar, pair these with <a href="${up}topics/browser-icons/">browser icons</a>.</p>`,
+  'globe-icons': (n, members, up) => `<p>When a control opens a web browser, use one of the <a href="${up}topics/browser-icons/">browser window icons</a>.</p>`,
+  'operating-system-icons': (n, members, up) => `<p>Compatibility and download pages can also use <a href="${up}topics/browser-icons/">browser icons</a> to show supported browsers.</p>`,
+  'browser-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
+    return `<h2>Which browser icon should you use?</h2>
+  <p>Use the table below.</p>
+  <table class="wide"><thead><tr><th>Need</th><th>Use</th><th>Example</th></tr></thead><tbody>
+    <tr><td>A browser in general, or a browser window in a mockup</td><td>Browser-window UI icon</td><td>${icon('browser', 'Browser')}, ${icon('browser-tabs', 'Tabs')}</td></tr>
+    <tr><td>The internet or language settings</td><td>Globe icon</td><td><a href="${up}icon/globe/">Globe</a></td></tr>
+    <tr><td>A specific browser app in a compatibility table or download page</td><td>Browser logo with its name</td><td>${icon('google-chrome-logo', 'Google Chrome logo')}, ${icon('safari-logo', 'Safari logo')}, ${icon('firefox-logo', 'Firefox logo')}</td></tr>
+    <tr><td>The small icon that identifies a website in its tab</td><td>The website's own favicon</td><td>${icon('favicon', 'Favicon icon')}, for labeling a favicon setting</td></tr>
+  </tbody></table>
+  <p>A favicon belongs to a website and appears in the browser tab, bookmarks and sometimes search results. To add one to a website, put a link element in the page head, for example <code>&lt;link rel="icon" href="/favicon.svg" type="image/svg+xml"&gt;</code>.</p>
+  <p>Nearby sets include <a href="${up}topics/web-icons/">web icons</a> and <a href="${up}topics/window-icons/">window icons</a>.</p>
+  <h2>Browser icons in apps and websites</h2>
+  <h3>In-app browsers and tabs</h3>
+  <p>Use ${icon('browser-plus')} for a new tab, ${icon('tab-x')} or ${icon('browser-x')} to close a tab or window, ${icon('browser-refresh')} to reload, and ${icon('link-copy')} to copy the address. Pair every icon-only control with an accessible label and read the <a href="${up}guides/accessible-icons/">accessible icons guide</a>.</p>
+  <h3>Bookmarks, extensions and privacy</h3>
+  <p>Use ${icon('bookmark-plus')}, ${icon('puzzle-piece')} and ${icon('incognito')} for saved pages, extensions and private browsing. See <a href="${up}topics/bookmark-icons/">bookmark icons</a> and <a href="${up}topics/privacy-icons/">privacy icons</a> for the nearby sets.</p>
+  <h3>Compatibility tables and download pages</h3>
+  <p>Show the nine browser logos with their names: ${icon('google-chrome-logo', 'Google Chrome')}, ${icon('safari-logo', 'Safari')}, ${icon('firefox-logo', 'Firefox')}, ${icon('microsoft-edge-logo', 'Microsoft Edge')}, ${icon('brave-logo', 'Brave')}, ${icon('opera-logo', 'Opera')}, ${icon('opera-gx-logo', 'Opera GX')}, ${icon('arc-browser-logo', 'Arc')} and ${icon('tor-logo', 'Tor Browser')}. Use ${icon('browser-check')}, ${icon('browser-warning')} and ${icon('browser-prohibit')} for supported, warning and blocked states, with a visible text label beside each.</p>
+  <h2>Download browser icons as SVG or PNG</h2>
+  <p>Open any icon page to download SVG in Light, Regular, Bold, Fill or Duotone. Open the icon in the icon browser to choose a size and color and export PNG, WebP or PDF. Use SVG for websites and apps that scale the icon. Use PNG for slides, documents and other places that need an image file. See the <a href="${up}guides/use-icons-in-figma/">Figma guide</a> and the guide to <a href="${up}guides/change-icon-color-and-size/">change icon color and size</a>.</p>
+  <h2>Use browser icons in code</h2>
+  <p>The snippets below use the browser icon and a few related marks. Swap in any other name from the groups above. Install with <code>npm install @icon-monks/react</code>. Setup steps are on the <a href="${up}react-icons/">React icons</a>, <a href="${up}guides/nextjs-icons/">Next.js icons</a> and <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a> pages.</p>
+  <h3>HTML</h3>
+  ${code(`<img src="https://www.iconmonks.co/svg/regular/browser.svg" alt="Browser" width="24" height="24">`)}
+  <h3>Inline SVG</h3>
+  ${code(`<button type="button">
+  <svg width="24" height="24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M34 63V193A22 22 0 0 0 56 215H200A22 22 0 0 0 222 193V63A22 22 0 0 0 200 41H56A22 22 0 0 0 34 63ZM46 63A10 10 0 0 1 56 53H200A10 10 0 0 1 210 63V100H46V63ZM69 83.25C72.45 83.25 75.25 80.45 75.25 77C75.25 73.55 72.45 70.75 69 70.75C65.55 70.75 62.75 73.55 62.75 77C62.75 80.45 65.55 83.25 69 83.25ZM101.76 72.76A6 6 0 0 0 106 83H187A6 6 0 0 0 189.3 71.46A6 6 0 0 0 187 71H106A6 6 0 0 0 101.76 72.76ZM210 193A10 10 0 0 1 200 203H56A10 10 0 0 1 46 193V112H210V193Z"/></svg>
+  Web browser
+</button>`)}
+  <p>Tailwind CSS in plain HTML is also possible by adding <code>class="size-6"</code> to the inline SVG above.</p>
+  <h3>React</h3>
+  ${code(`import { Browser, BrowserTabs, GoogleChromeLogo } from '@icon-monks/react';
+
+export default function BrowserToolbar() {
+  return (
+    <div>
+      <Browser size={24} aria-label="Browser" />
+      <BrowserTabs size={24} weight="bold" aria-label="Tabs" />
+      <span><GoogleChromeLogo size={20} aria-hidden="true" /> Google Chrome</span>
+    </div>
+  );
+}`)}
+  <h3>Tailwind CSS</h3>
+  <p>Import <code>Browser</code> from <code>@icon-monks/react</code>.</p>
+  ${code(`<button type="button" className="inline-flex items-center gap-2 text-slate-700 dark:text-slate-200">
+  <Browser className="size-6 shrink-0" weight="fill" aria-hidden="true" />
+  Web browser
+</button>`)}
+  <h3>Next.js</h3>
+  <p>This App Router example is a Server Component. It is a sample list of supported browsers. React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>.</p>
+  ${code(`// app/supported-browsers/page.jsx (a Server Component)
+import { BrowserCheck, GoogleChromeLogo, SafariLogo, FirefoxLogo } from '@icon-monks/react';
+
+export default function SupportedBrowsers() {
+  return (
+    <ul>
+      <li><GoogleChromeLogo size={20} aria-hidden="true" /> Google Chrome <BrowserCheck size={20} aria-hidden="true" /> Supported</li>
+      <li><SafariLogo size={20} aria-hidden="true" /> Safari <BrowserCheck size={20} aria-hidden="true" /> Supported</li>
+      <li><FirefoxLogo size={20} aria-hidden="true" /> Firefox <BrowserCheck size={20} aria-hidden="true" /> Supported</li>
+    </ul>
+  );
+}`)}`;
+  },
   'database-icons': (n, members, up) => {
     const has = (name) => members.some((i) => i.name === name);
     const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
@@ -2163,7 +2280,8 @@ const GUIDES = [
     lede: 'Icon Monks icons draw in currentColor and accept a className, so Tailwind utilities style them like text. Use size-* or w-* h-* for size and text-* for color, and every Tailwind state, including hover:, group-hover: and dark:, just works.',
     sections: () => [
       ['React and Vue', code(`// React\n<Heart className="size-6 text-rose-600 hover:text-rose-700 dark:text-rose-400" weight="fill" />\n\n<!-- Vue -->\n<Heart class="size-6 text-rose-600" weight="fill" />`)
-        + '<p>Class sizes win over the default <code>1em</code> size, because CSS outranks the SVG width and height attributes. Leave out the <code>color</code> prop so the <code>text-*</code> class decides the color.</p>'],
+        + '<p>Class sizes win over the default <code>1em</code> size, because CSS outranks the SVG width and height attributes. Leave out the <code>color</code> prop so the <code>text-*</code> class decides the color.</p>'
+        + '<p>See <a href="../../topics/browser-icons/">browser icons</a> for window, tab and logo icons you can style this way.</p>'],
       ['Plain HTML and the web component', code(`<!-- web component: size and color follow the element's font size and text color -->\n<icon-monks name="heart" class="text-2xl text-rose-600"></icon-monks>\n\n<!-- icon font -->\n<i class="im im-heart text-2xl text-rose-600"></i>`)
         + '<p>Without a <code>size</code> attribute the web component is <code>1em</code> tall, so <code>text-xl</code>, <code>text-2xl</code> and so on set its size, just like the <a href="../../icon-font/">icon font</a>.</p>'],
       ['Icons inside buttons', code(`<button class="group inline-flex items-center gap-2 rounded-lg px-4 py-2 text-slate-700 hover:bg-slate-100">\n  <Gear aria-hidden="true" className="size-5 text-slate-500 group-hover:text-slate-900" />\n  Settings\n</button>`)

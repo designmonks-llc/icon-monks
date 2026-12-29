@@ -44,7 +44,7 @@ url: https://www.iconmonks.co/topics/privacy-icons/
 
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
 * [user icons](https://www.iconmonks.co/topics/user-icons/) 68
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [shield icons](https://www.iconmonks.co/topics/shield-icons/) 52
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [eye icons](https://www.iconmonks.co/topics/eye-icons/) 34

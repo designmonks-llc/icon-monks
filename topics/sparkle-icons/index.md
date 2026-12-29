@@ -97,7 +97,7 @@ url: https://www.iconmonks.co/topics/sparkle-icons/
 * [battery icons](https://www.iconmonks.co/topics/battery-icons/) 19
 * [book icons](https://www.iconmonks.co/topics/book-icons/) 29
 * [bookmark icons](https://www.iconmonks.co/topics/bookmark-icons/) 17
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 
 ## Categories with sparkle icons

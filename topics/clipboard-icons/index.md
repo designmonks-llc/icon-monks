@@ -56,12 +56,12 @@ url: https://www.iconmonks.co/topics/clipboard-icons/
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35
 * [clock icons](https://www.iconmonks.co/topics/clock-icons/) 70
 * [data icons](https://www.iconmonks.co/topics/data-icons/) 25
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
-* [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
 
 ## Categories with clipboard icons
 

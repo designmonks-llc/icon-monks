@@ -504,6 +504,8 @@ url: https://www.iconmonks.co/categories/interface/
 * [zoom-pan](https://www.iconmonks.co/icon/zoom-pan/)
 * [zoom-reset](https://www.iconmonks.co/icon/zoom-reset/)
 
+For tabs, windows and browser toolbars, browse [browser icons](https://www.iconmonks.co/topics/browser-icons/).
+
 ## Other categories
 
 * [Charts icons 64](https://www.iconmonks.co/categories/charts/)

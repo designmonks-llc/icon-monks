@@ -125,7 +125,7 @@ This is a single-color Safari icon for interfaces. For the official full-color l
 
 * [web icons](https://www.iconmonks.co/topics/web-icons/) 17
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Tags
 
