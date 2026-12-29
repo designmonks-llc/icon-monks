@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the browser warning icon
 
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [warning icons](https://www.iconmonks.co/topics/warning-icons/) 72
 
 ## Tags

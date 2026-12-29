@@ -44,7 +44,7 @@ url: https://www.iconmonks.co/topics/web-icons/
 
 ## Related topics
 
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [window icons](https://www.iconmonks.co/topics/window-icons/) 20
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 * [globe icons](https://www.iconmonks.co/topics/globe-icons/) 34

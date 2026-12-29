@@ -124,7 +124,7 @@ This is a single-color Brave icon for interfaces. For the official full-color lo
 ## Collections with the brave logo icon
 
 * [privacy icons](https://www.iconmonks.co/topics/privacy-icons/) 15
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Tags
 

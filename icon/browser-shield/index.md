@@ -107,7 +107,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the browser shield icon
 
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [shield icons](https://www.iconmonks.co/topics/shield-icons/) 52
 
 ## Tags

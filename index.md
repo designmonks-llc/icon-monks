@@ -50,6 +50,7 @@ Search and download every icon in the icon browser at `https://www.iconmonks.co/
 - [Categories](https://www.iconmonks.co/categories/)
 - [Topics](https://www.iconmonks.co/topics/): 264 themed sets such as money, code, document, layout, music
 - [Open source icons](https://www.iconmonks.co/topics/open-source-icons/): Icon Monks is open source under the MIT license.
+- [Browser icons](https://www.iconmonks.co/topics/browser-icons/): 40 free browser icons in five weights: browser windows, tabs, bookmarks, private browsing and browser logos. Download SVG or PNG, or use them in React.
 - [License](https://www.iconmonks.co/license/)
 - [About Icon Monks](https://www.iconmonks.co/about/)
 - [Full icon list](https://www.iconmonks.co/llms-full.txt): every icon name with its category and tags

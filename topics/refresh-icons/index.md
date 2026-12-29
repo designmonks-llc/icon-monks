@@ -46,7 +46,7 @@ url: https://www.iconmonks.co/topics/refresh-icons/
 * [sync icons](https://www.iconmonks.co/topics/sync-icons/) 25
 * [backup icons](https://www.iconmonks.co/topics/backup-icons/) 14
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
 * [database icons](https://www.iconmonks.co/topics/database-icons/) 56

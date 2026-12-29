@@ -47,7 +47,7 @@ url: https://www.iconmonks.co/topics/window-icons/
 
 ## Related topics
 
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [layout icons](https://www.iconmonks.co/topics/layout-icons/) 92
 * [web icons](https://www.iconmonks.co/topics/web-icons/) 17
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24

@@ -88,6 +88,7 @@ url: https://www.iconmonks.co/topics/share-icons/
 * [forward icons](https://www.iconmonks.co/topics/forward-icons/) 27
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 * [monitor icons](https://www.iconmonks.co/topics/monitor-icons/) 35
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [image icons](https://www.iconmonks.co/topics/image-icons/) 51
 * [link icons](https://www.iconmonks.co/topics/link-icons/) 14
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41
@@ -95,7 +96,6 @@ url: https://www.iconmonks.co/topics/share-icons/
 * [screen icons](https://www.iconmonks.co/topics/screen-icons/) 14
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
 * [transfer icons](https://www.iconmonks.co/topics/transfer-icons/) 23
-* [upload icons](https://www.iconmonks.co/topics/upload-icons/) 54
 
 ## Categories with share icons
 

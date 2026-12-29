@@ -123,8 +123,8 @@ This is a single-color Microsoft Edge icon for interfaces. For the official full
 
 ## Collections with the microsoft edge logo icon
 
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Tags
 

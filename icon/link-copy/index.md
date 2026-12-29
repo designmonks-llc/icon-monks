@@ -110,6 +110,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [link icons](https://www.iconmonks.co/topics/link-icons/) 14
 * [clipboard icons](https://www.iconmonks.co/topics/clipboard-icons/) 23
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57
 
 ## Tags

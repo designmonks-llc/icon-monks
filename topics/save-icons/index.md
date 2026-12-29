@@ -43,6 +43,7 @@ url: https://www.iconmonks.co/topics/save-icons/
 
 * [bookmark icons](https://www.iconmonks.co/topics/bookmark-icons/) 17
 * [storage icons](https://www.iconmonks.co/topics/storage-icons/) 47
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51
 * [store icons](https://www.iconmonks.co/topics/store-icons/) 17
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
@@ -52,7 +53,6 @@ url: https://www.iconmonks.co/topics/save-icons/
 * [document icons](https://www.iconmonks.co/topics/document-icons/) 91
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [help icons](https://www.iconmonks.co/topics/help-icons/) 42
-* [magic icons](https://www.iconmonks.co/topics/magic-icons/) 26
 
 ## Categories with save icons
 

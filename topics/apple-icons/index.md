@@ -67,7 +67,7 @@ Use these icons in an iOS or macOS app with [SwiftUI icons](https://www.iconmonk
 * [wallet icons](https://www.iconmonks.co/topics/wallet-icons/) 13
 * [backup icons](https://www.iconmonks.co/topics/backup-icons/) 14
 * [bird icons](https://www.iconmonks.co/topics/bird-icons/) 13
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24

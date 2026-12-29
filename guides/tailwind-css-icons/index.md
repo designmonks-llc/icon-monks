@@ -24,6 +24,8 @@ Icon Monks icons draw in currentColor and accept a className, so Tailwind utilit
 
 Class sizes win over the default `1em` size, because CSS outranks the SVG width and height attributes. Leave out the `color` prop so the `text-*` class decides the color.
 
+See [browser icons](https://www.iconmonks.co/topics/browser-icons/) for window, tab and logo icons you can style this way.
+
 ## Plain HTML and the web component
 
 ```

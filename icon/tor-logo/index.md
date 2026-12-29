@@ -124,7 +124,7 @@ This is a single-color Tor icon for interfaces. For the official full-color logo
 ## Collections with the tor logo icon
 
 * [privacy icons](https://www.iconmonks.co/topics/privacy-icons/) 15
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Tags
 

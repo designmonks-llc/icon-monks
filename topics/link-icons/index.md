@@ -29,6 +29,8 @@ url: https://www.iconmonks.co/topics/link-icons/
 * [link-arrow-left](https://www.iconmonks.co/icon/link-arrow-left/)
 * [link-arrow-right](https://www.iconmonks.co/icon/link-arrow-right/)
 
+For web addresses inside a browser toolbar, pair these with [browser icons](https://www.iconmonks.co/topics/browser-icons/).
+
 ## At a glance
 
 | Icons in this set | 14 link icons, from 6,054 in Icon Monks                                                                       |
@@ -41,6 +43,7 @@ url: https://www.iconmonks.co/topics/link-icons/
 
 ## Related topics
 
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57
 * [clipboard icons](https://www.iconmonks.co/topics/clipboard-icons/) 23

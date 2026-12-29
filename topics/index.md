@@ -67,7 +67,7 @@ url: https://www.iconmonks.co/topics/
 * [bottle icons](https://www.iconmonks.co/topics/bottle-icons/) 17
 * [brackets icons](https://www.iconmonks.co/topics/brackets-icons/) 24
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [building icons](https://www.iconmonks.co/topics/building-icons/) 23
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65

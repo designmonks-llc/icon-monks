@@ -123,7 +123,7 @@ This is a single-color Google Chrome icon for interfaces. For the official full-
 
 ## Collections with the google chrome logo icon
 
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 
 ## Tags

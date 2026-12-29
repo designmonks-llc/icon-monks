@@ -109,7 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the browser sparkle icon
 
 * [web icons](https://www.iconmonks.co/topics/web-icons/) 17
-* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 28
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
 
 ## Tags

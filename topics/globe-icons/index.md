@@ -49,6 +49,8 @@ url: https://www.iconmonks.co/topics/globe-icons/
 * [globe-magnifying-glass](https://www.iconmonks.co/icon/globe-magnifying-glass/)
 * [soil-thermometer-globe](https://www.iconmonks.co/icon/soil-thermometer-globe/)
 
+When a control opens a web browser, use one of the [browser window icons](https://www.iconmonks.co/topics/browser-icons/).
+
 ## At a glance
 
 | Icons in this set | 34 globe icons, from 6,054 in Icon Monks                                                                      |

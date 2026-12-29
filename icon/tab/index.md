@@ -109,6 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the tab icon
 
 * [window icons](https://www.iconmonks.co/topics/window-icons/) 20
+* [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 
 ## Tags
 

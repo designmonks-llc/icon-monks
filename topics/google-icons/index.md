@@ -66,6 +66,8 @@ url: https://www.iconmonks.co/topics/google-icons/
 * [google-assistant-logo](https://www.iconmonks.co/icon/google-assistant-logo/)
 * [google-translate-logo](https://www.iconmonks.co/icon/google-translate-logo/)
 
+For compatibility tables, see the rest of the [browser icons](https://www.iconmonks.co/topics/browser-icons/), with browser windows and nine browser logos.
+
 ## At a glance
 
 | Icons in this set | 51 google icons, from 6,054 in Icon Monks                                                                     |
