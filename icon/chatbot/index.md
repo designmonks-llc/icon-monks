@@ -110,7 +110,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the chatbot icon
 
 * [support icons](https://www.iconmonks.co/topics/support-icons/) 12
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

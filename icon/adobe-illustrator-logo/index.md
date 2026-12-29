@@ -125,7 +125,7 @@ This is a single-color Adobe Illustrator icon for interfaces. For the official f
 ## Collections with the adobe illustrator logo icon
 
 * [adobe logo icons](https://www.iconmonks.co/topics/adobe-logo-icons/) 10
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

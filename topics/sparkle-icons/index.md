@@ -75,6 +75,8 @@ url: https://www.iconmonks.co/topics/sparkle-icons/
 * [magnifying-glass-sparkle](https://www.iconmonks.co/icon/magnifying-glass-sparkle/)
 * [microphone-stage-sparkle](https://www.iconmonks.co/icon/microphone-stage-sparkle/)
 
+For AI agents, robots, chatbots and AI product logos, see the full [AI icons](https://www.iconmonks.co/topics/ai-icons/) set.
+
 ## At a glance
 
 | Icons in this set | 60 sparkle icons, from 6,054 in Icon Monks                                                                    |
@@ -87,7 +89,7 @@ url: https://www.iconmonks.co/topics/sparkle-icons/
 
 ## Related topics
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [magic icons](https://www.iconmonks.co/topics/magic-icons/) 26
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65
 * [document icons](https://www.iconmonks.co/topics/document-icons/) 91

@@ -111,7 +111,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [photo icons](https://www.iconmonks.co/topics/photo-icons/) 47
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

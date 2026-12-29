@@ -40,7 +40,7 @@ url: https://www.iconmonks.co/topics/layers-icons/
 ## Related topics
 
 * [stack icons](https://www.iconmonks.co/topics/stack-icons/) 24
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [connected icons](https://www.iconmonks.co/topics/connected-icons/) 12
 * [forward icons](https://www.iconmonks.co/topics/forward-icons/) 27
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41

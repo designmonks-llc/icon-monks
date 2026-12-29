@@ -113,7 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [mail icons](https://www.iconmonks.co/topics/mail-icons/) 32
 * [envelope icons](https://www.iconmonks.co/topics/envelope-icons/) 44
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

@@ -256,8 +256,8 @@ Download SVG files from the [SVG icons](https://www.iconmonks.co/svg-icons/) pag
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 * [eye icons](https://www.iconmonks.co/topics/eye-icons/) 34
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [bag icons](https://www.iconmonks.co/topics/bag-icons/) 29
-* [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 
 ## Categories with glass icons
 

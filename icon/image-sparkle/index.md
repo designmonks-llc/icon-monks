@@ -113,6 +113,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [photo icons](https://www.iconmonks.co/topics/photo-icons/) 47
 * [image icons](https://www.iconmonks.co/topics/image-icons/) 51
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

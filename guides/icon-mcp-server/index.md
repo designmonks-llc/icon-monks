@@ -132,6 +132,10 @@ Language models often invent icon names or mix names from different libraries. T
 
 Duotone is not available in the icon font or the Flutter package, so the server says so and suggests SVG or a component package. The server needs Node.js and runs on your machine as a local process. Read the [MIT license](https://www.iconmonks.co/license/) for reuse terms.
 
+## Related pages
+
+Browse [AI icons](https://www.iconmonks.co/topics/ai-icons/) for agents, sparkles and AI product logos.
+
 ## Frequently asked questions
 
 ### Is there an MCP server for icons?

@@ -37,7 +37,7 @@ url: https://www.iconmonks.co/topics/adobe-logo-icons/
 
 ## Related topics
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
 * [film icons](https://www.iconmonks.co/topics/film-icons/) 13
 * [layout icons](https://www.iconmonks.co/topics/layout-icons/) 92

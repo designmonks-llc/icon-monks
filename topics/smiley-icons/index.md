@@ -93,7 +93,7 @@ url: https://www.iconmonks.co/topics/smiley-icons/
 
 * [face icons](https://www.iconmonks.co/topics/face-icons/) 35
 * [love icons](https://www.iconmonks.co/topics/love-icons/) 38
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [baby icons](https://www.iconmonks.co/topics/baby-icons/) 20
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35

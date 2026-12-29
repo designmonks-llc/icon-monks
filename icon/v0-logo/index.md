@@ -123,7 +123,7 @@ This is a single-color v0 icon for interfaces. For the official full-color logo,
 
 ## Collections with the v0 logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

@@ -110,7 +110,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [layers icons](https://www.iconmonks.co/topics/layers-icons/) 12
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

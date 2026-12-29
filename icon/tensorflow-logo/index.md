@@ -124,7 +124,7 @@ This is a single-color TensorFlow icon for interfaces. For the official full-col
 ## Collections with the tensorflow logo icon
 
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

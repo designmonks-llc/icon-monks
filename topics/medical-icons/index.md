@@ -202,8 +202,8 @@ See the full [health icons](https://www.iconmonks.co/categories/health/) categor
 * [scan icons](https://www.iconmonks.co/topics/scan-icons/) 27
 * [monitor icons](https://www.iconmonks.co/topics/monitor-icons/) 35
 * [thermometer icons](https://www.iconmonks.co/topics/thermometer-icons/) 13
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
-* [badge icons](https://www.iconmonks.co/topics/badge-icons/) 59
 
 ## Categories with medical icons
 

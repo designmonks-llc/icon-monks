@@ -108,6 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the cpu icon
 
 * [computer icons](https://www.iconmonks.co/topics/computer-icons/) 22
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

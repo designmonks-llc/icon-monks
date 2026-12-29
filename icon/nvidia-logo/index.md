@@ -125,7 +125,7 @@ This is a single-color NVIDIA icon for interfaces. For the official full-color l
 ## Collections with the nvidia logo icon
 
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

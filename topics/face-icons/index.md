@@ -64,7 +64,7 @@ url: https://www.iconmonks.co/topics/face-icons/
 
 * [smiley icons](https://www.iconmonks.co/topics/smiley-icons/) 64
 * [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [love icons](https://www.iconmonks.co/topics/love-icons/) 38
 * [baby icons](https://www.iconmonks.co/topics/baby-icons/) 20
 * [child icons](https://www.iconmonks.co/topics/child-icons/) 12

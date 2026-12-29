@@ -46,6 +46,7 @@ url: https://www.iconmonks.co/topics/protection-icons/
 
 * [shield icons](https://www.iconmonks.co/topics/shield-icons/) 52
 * [hand icons](https://www.iconmonks.co/topics/hand-icons/) 50
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [backup icons](https://www.iconmonks.co/topics/backup-icons/) 14
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
@@ -55,7 +56,6 @@ url: https://www.iconmonks.co/topics/protection-icons/
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
 * [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 * [network icons](https://www.iconmonks.co/topics/network-icons/) 41
-* [secure icons](https://www.iconmonks.co/topics/secure-icons/) 22
 
 ## Categories with protection icons
 

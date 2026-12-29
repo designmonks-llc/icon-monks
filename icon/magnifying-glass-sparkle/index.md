@@ -109,6 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the magnifying glass sparkle icon
 
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [glass icons](https://www.iconmonks.co/topics/glass-icons/) 87
 
 ## Tags

@@ -125,7 +125,7 @@ This is a single-color MCP icon for interfaces. For the official full-color logo
 
 ## Collections with the mcp logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

@@ -124,7 +124,7 @@ This is a single-color Poe icon for interfaces. For the official full-color logo
 
 ## Collections with the poe logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags

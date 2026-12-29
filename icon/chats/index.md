@@ -108,6 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the chats icon
 
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags

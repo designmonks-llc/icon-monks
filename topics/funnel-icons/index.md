@@ -57,7 +57,7 @@ url: https://www.iconmonks.co/topics/funnel-icons/
 * [sort icons](https://www.iconmonks.co/topics/sort-icons/) 14
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [3d icons](https://www.iconmonks.co/topics/3d-icons/) 34
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49

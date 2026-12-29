@@ -99,7 +99,7 @@ url: https://www.iconmonks.co/topics/power-icons/
 * [mobile icons](https://www.iconmonks.co/topics/mobile-icons/) 52
 * [phone icons](https://www.iconmonks.co/topics/phone-icons/) 65
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [analytics icons](https://www.iconmonks.co/topics/analytics-icons/) 38
 * [bank icons](https://www.iconmonks.co/topics/bank-icons/) 19

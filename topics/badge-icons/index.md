@@ -92,7 +92,7 @@ url: https://www.iconmonks.co/topics/badge-icons/
 * [sale icons](https://www.iconmonks.co/topics/sale-icons/) 20
 * [star icons](https://www.iconmonks.co/topics/star-icons/) 59
 * [3d icons](https://www.iconmonks.co/topics/3d-icons/) 34
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [animation icons](https://www.iconmonks.co/topics/animation-icons/) 22
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42

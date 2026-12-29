@@ -62,7 +62,7 @@ url: https://www.iconmonks.co/topics/mail-icons/
 * [envelope icons](https://www.iconmonks.co/topics/envelope-icons/) 44
 * [email icons](https://www.iconmonks.co/topics/email-icons/) 20
 * [heart icons](https://www.iconmonks.co/topics/heart-icons/) 90
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [bookmark icons](https://www.iconmonks.co/topics/bookmark-icons/) 17
 * [card icons](https://www.iconmonks.co/topics/card-icons/) 33

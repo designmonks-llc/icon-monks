@@ -124,8 +124,8 @@ This is a single-color Suno icon for interfaces. For the official full-color log
 
 ## Collections with the suno logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

@@ -123,7 +123,7 @@ This is a single-color LlamaIndex icon for interfaces. For the official full-col
 ## Collections with the llamaindex logo icon
 
 * [framework icons](https://www.iconmonks.co/topics/framework-icons/) 16
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

@@ -123,7 +123,7 @@ This is a single-color Midjourney icon for interfaces. For the official full-col
 
 ## Collections with the midjourney logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

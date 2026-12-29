@@ -111,6 +111,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [protection icons](https://www.iconmonks.co/topics/protection-icons/) 17
 * [shield icons](https://www.iconmonks.co/topics/shield-icons/) 52
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

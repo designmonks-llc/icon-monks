@@ -52,7 +52,7 @@ url: https://www.iconmonks.co/topics/notes-icons/
 * [productivity icons](https://www.iconmonks.co/topics/productivity-icons/) 15
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 * [writing icons](https://www.iconmonks.co/topics/writing-icons/) 14
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [clipboard icons](https://www.iconmonks.co/topics/clipboard-icons/) 23

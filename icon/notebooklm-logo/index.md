@@ -127,7 +127,7 @@ This is a single-color NotebookLM icon for interfaces. For the official full-col
 * [notebook icons](https://www.iconmonks.co/topics/notebook-icons/) 19
 * [notes icons](https://www.iconmonks.co/topics/notes-icons/) 20
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

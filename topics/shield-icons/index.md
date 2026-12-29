@@ -86,11 +86,11 @@ url: https://www.iconmonks.co/topics/shield-icons/
 * [pin icons](https://www.iconmonks.co/topics/pin-icons/) 74
 * [privacy icons](https://www.iconmonks.co/topics/privacy-icons/) 15
 * [user icons](https://www.iconmonks.co/topics/user-icons/) 68
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [backup icons](https://www.iconmonks.co/topics/backup-icons/) 14
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [card icons](https://www.iconmonks.co/topics/card-icons/) 33
-* [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Categories with shield icons
 

@@ -80,13 +80,13 @@ url: https://www.iconmonks.co/topics/image-icons/
 
 * [photo icons](https://www.iconmonks.co/topics/photo-icons/) 47
 * [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [animation icons](https://www.iconmonks.co/topics/animation-icons/) 22
 * [document icons](https://www.iconmonks.co/topics/document-icons/) 91
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [layout icons](https://www.iconmonks.co/topics/layout-icons/) 92
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [badge icons](https://www.iconmonks.co/topics/badge-icons/) 59
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49

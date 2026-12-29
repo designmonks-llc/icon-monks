@@ -54,7 +54,7 @@ url: https://www.iconmonks.co/topics/vector-icons/
 * [pen icons](https://www.iconmonks.co/topics/pen-icons/) 12
 * [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
 * [triangle icons](https://www.iconmonks.co/topics/triangle-icons/) 16
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [fitness icons](https://www.iconmonks.co/topics/fitness-icons/) 17
 * [open source icons](https://www.iconmonks.co/topics/open-source-icons/) 22
 

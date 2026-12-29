@@ -49,7 +49,7 @@ url: https://www.iconmonks.co/topics/battery-icons/
 * [power icons](https://www.iconmonks.co/topics/power-icons/) 64
 * [charging icons](https://www.iconmonks.co/topics/charging-icons/) 14
 * [energy icons](https://www.iconmonks.co/topics/energy-icons/) 12
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [bank icons](https://www.iconmonks.co/topics/bank-icons/) 19
 * [car icons](https://www.iconmonks.co/topics/car-icons/) 67
 * [circuit icons](https://www.iconmonks.co/topics/circuit-icons/) 31

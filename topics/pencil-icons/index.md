@@ -88,11 +88,11 @@ url: https://www.iconmonks.co/topics/pencil-icons/
 * [data icons](https://www.iconmonks.co/topics/data-icons/) 25
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
 * [pin icons](https://www.iconmonks.co/topics/pin-icons/) 74
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [bookmark icons](https://www.iconmonks.co/topics/bookmark-icons/) 17
 * [camera icons](https://www.iconmonks.co/topics/camera-icons/) 65
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35
-* [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Categories with pencil icons
 

@@ -61,7 +61,7 @@ url: https://www.iconmonks.co/topics/cursor-icons/
 * [move icons](https://www.iconmonks.co/topics/move-icons/) 16
 * [scroll icons](https://www.iconmonks.co/topics/scroll-icons/) 17
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35
 * [caret icons](https://www.iconmonks.co/topics/caret-icons/) 40

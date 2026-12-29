@@ -121,7 +121,7 @@ This is a single-color Ollama icon for interfaces. For the official full-color l
 
 ## Collections with the ollama logo icon
 
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
 ## Tags
 

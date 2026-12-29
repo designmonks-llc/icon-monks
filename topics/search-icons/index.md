@@ -84,7 +84,7 @@ url: https://www.iconmonks.co/topics/search-icons/
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [bag icons](https://www.iconmonks.co/topics/bag-icons/) 29
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43

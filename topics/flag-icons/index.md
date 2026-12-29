@@ -60,7 +60,7 @@ url: https://www.iconmonks.co/topics/flag-icons/
 
 * [report icons](https://www.iconmonks.co/topics/report-icons/) 19
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52
 * [bank icons](https://www.iconmonks.co/topics/bank-icons/) 19
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49

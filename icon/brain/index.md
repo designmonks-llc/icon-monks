@@ -107,6 +107,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the brain icon
 
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [medical icons](https://www.iconmonks.co/topics/medical-icons/) 86
 
 ## Tags

@@ -51,7 +51,7 @@ url: https://www.iconmonks.co/topics/sliders-icons/
 
 * [settings icons](https://www.iconmonks.co/topics/settings-icons/) 43
 * [favorite icons](https://www.iconmonks.co/topics/favorite-icons/) 71
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35
 * [check icons](https://www.iconmonks.co/topics/check-icons/) 82
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111

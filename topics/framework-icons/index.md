@@ -45,7 +45,7 @@ url: https://www.iconmonks.co/topics/framework-icons/
 
 * [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
 * [mobile icons](https://www.iconmonks.co/topics/mobile-icons/) 52
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 
 ## Categories with framework icons

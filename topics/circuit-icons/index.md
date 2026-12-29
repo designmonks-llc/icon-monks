@@ -59,7 +59,7 @@ url: https://www.iconmonks.co/topics/circuit-icons/
 ## Related topics
 
 * [electronics icons](https://www.iconmonks.co/topics/electronics-icons/) 28
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [battery icons](https://www.iconmonks.co/topics/battery-icons/) 19
 
 ## Categories with circuit icons

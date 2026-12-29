@@ -46,7 +46,7 @@ url: https://www.iconmonks.co/topics/save-icons/
 * [browser icons](https://www.iconmonks.co/topics/browser-icons/) 40
 * [download icons](https://www.iconmonks.co/topics/download-icons/) 51
 * [store icons](https://www.iconmonks.co/topics/store-icons/) 17
-* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 67
+* [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 * [bank icons](https://www.iconmonks.co/topics/bank-icons/) 19
 * [bitcoin icons](https://www.iconmonks.co/topics/bitcoin-icons/) 49
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
