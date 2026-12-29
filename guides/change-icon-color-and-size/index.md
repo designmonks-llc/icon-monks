@@ -47,7 +47,7 @@ Leave out `color` to inherit the text color. Set defaults for a whole tree with 
 <svg width="32" height="32" style="color: crimson"> … </svg>
 ```
 
-Icon fonts and inline SVGs behave like text: change `font-size` or `width` and `color` in CSS, including on `:hover`.
+Icon fonts and inline SVGs behave like text: change `font-size` or `width` and `color` in CSS, including on `:hover`. For setup and weights, see the [icon font](https://www.iconmonks.co/icon-font/) page.
 
 ## Flutter
 
