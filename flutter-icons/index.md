@@ -184,6 +184,8 @@ For the regular shorthands like `IconMonks.house`, Flutter keeps only the glyphs
 
 Duotone is not available in the Flutter package, because icon fonts are single-color. Use the [SVG files](https://www.iconmonks.co/svg-icons/) with [flutter\_svg](https://pub.dev/packages/flutter%5Fsvg). Every icon has a duotone SVG.
 
+Building a native Apple app? See [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/).
+
 ## Frequently asked questions
 
 ### Does it work on iOS, Android, web and desktop?

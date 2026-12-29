@@ -179,6 +179,8 @@ Icon(IconMonks.Bold.Heart, contentDescription = null, tint = Color.Red)
 
 For an XML `ImageView`, set `android:contentDescription` when the icon carries meaning, and leave it unset when the icon is decorative next to text.
 
+For a native Apple app with the same icons, see [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/).
+
 ## Frequently asked questions
 
 ### Will all icons be added to my APK?

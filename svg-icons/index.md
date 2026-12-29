@@ -82,7 +82,7 @@ A regular-weight SVG is about 0.4 KB gzipped (median across the set), because ea
 
 ## Five weights in SVG
 
-Every SVG icon is drawn in five weights: `light`, `regular`, `bold`, `fill` and `duotone`. Pick one weight for a product and stay with it. See [choosing a weight](https://www.iconmonks.co/guides/choose-icon-weight/).
+Every SVG icon is drawn in five weights: `light`, `regular`, `bold`, `fill` and `duotone`. Pick one weight for a product and stay with it. See [choosing a weight](https://www.iconmonks.co/guides/choose-icon-weight/). SwiftUI uses the same vector files through the Swift package. See [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/).
 
 ## Use icons from an AI coding tool
 

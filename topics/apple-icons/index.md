@@ -43,6 +43,10 @@ url: https://www.iconmonks.co/topics/apple-icons/
 * [apple-podcasts-logo](https://www.iconmonks.co/icon/apple-podcasts-logo/)
 * [apple-reminders-logo](https://www.iconmonks.co/icon/apple-reminders-logo/)
 
+## Use apple icons in an iOS or macOS app
+
+Use these icons in an iOS or macOS app with [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/).
+
 ## At a glance
 
 | Icons in this set | 28 apple icons, from 6,054 in Icon Monks                                                                      |
