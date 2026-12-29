@@ -28,7 +28,7 @@ A common pattern is regular for inactive items and fill for the active one, for 
 
 ## Stay consistent
 
-Pick one outline weight for a product and use it everywhere, then add fill for states and duotone for illustration. Mixing regular and bold outlines on one screen makes the interface look uneven. See how to choose a weight in [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/).
+Pick one outline weight for a product and use it everywhere, then add fill for states and duotone for illustration. Mixing regular and bold outlines on one screen makes the interface look uneven. See how to choose a weight in [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/). The [icon font](https://www.iconmonks.co/icon-font/) includes light, regular, bold and fill.
 
 ## Frequently asked questions
 
