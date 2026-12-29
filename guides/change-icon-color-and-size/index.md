@@ -67,6 +67,8 @@ IconMonkImage(.heart, weight: .fill, size: 32)   // scales with Dynamic Type
 let image = IconMonk.heart.uiImage(.bold)          // UIKit, tint with tintColor
 ```
 
+For install steps and more weights, see [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/).
+
 ## Jetpack Compose
 
 ```

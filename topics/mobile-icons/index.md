@@ -67,6 +67,10 @@ url: https://www.iconmonks.co/topics/mobile-icons/
 * [device-mobile-currency-dollar](https://www.iconmonks.co/icon/device-mobile-currency-dollar/)
 * [device-mobile-magnifying-glass](https://www.iconmonks.co/icon/device-mobile-magnifying-glass/)
 
+## Use mobile icons in a native Apple app
+
+Use these icons in a native Apple app with [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/).
+
 ## At a glance
 
 | Icons in this set | 52 mobile icons, from 6,054 in Icon Monks                                                                     |

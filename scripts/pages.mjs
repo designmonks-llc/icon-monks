@@ -129,7 +129,7 @@ export function buildPages({ root, data, SITE, REPO, count, version, released, u
   // depth = how many directories below the site root the page sits, for relative links that work on any host.
   // A short facts table near the top of a page, the plain numbers search and AI engines quote.
   const factTable = (rows) => `<table class="facts">${rows.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</table>`;
-  const page = ({ path, depth, title: t, description, h1, lede, crumbs, body, jsonld = [], image, square = false, type = 'website' }) => {
+  const page = ({ path, depth, title: t, description, h1, lede, crumbs, body, jsonld = [], image, square = false, type = 'website', updated = released }) => {
     const up = '../'.repeat(depth);
     const url = SITE + path;
     const trail = [['Icon Monks', ''], ...crumbs];
@@ -176,7 +176,7 @@ ${header({ byName, up, REPO, current: navKey(path) })}
   <h1>${h1}</h1>
   ${lede ? `<p class="lede">${lede}</p>` : ''}
   ${body(up)}
-  ${path === '404.html' ? '' : `<p class="updated">Last updated <time datetime="${released}">${longDate(released)}</time> with version ${version}. <a href="${REPO}/releases">Release notes</a></p>`}
+  ${path === '404.html' ? '' : `<p class="updated">Last updated <time datetime="${updated}">${longDate(updated)}</time> with version ${version}. <a href="${REPO}/releases">Release notes</a></p>`}
 </main>
 <footer><div class="wrap foot">
   <div><h2>Icon Monks</h2><p>${count} free, open source icons in five weights by ${STUDIO_LINK}, released under the MIT license.</p></div>
@@ -554,7 +554,8 @@ ${HEADER_JS}
       h1: p.h1, lede: p.lede(count),
       crumbs: [[p.short, p.path]],
       image: card(p.path.replace(/\/$/, ''), p.h1, p.blurb, ['code', 'house', 'heart', 'gear']),
-      jsonld: [{ '@type': 'TechArticle', headline: p.h1, description: p.description(count), url: SITE + p.path, author: ORG, publisher: ORG, dateModified: released, image: `${SITE}og/${p.path.replace(/\/$/, '')}.png`,
+      updated: p.updated,
+      jsonld: [{ '@type': 'TechArticle', headline: p.h1, description: p.description(count), url: SITE + p.path, author: ORG, publisher: ORG, dateModified: p.updated || released, image: `${SITE}og/${p.path.replace(/\/$/, '')}.png`,
         about: { '@type': 'SoftwareSourceCode', name: p.pkg, codeRepository: REPO, license: 'https://opensource.org/licenses/MIT', programmingLanguage: p.lang, version } },
       faq(p.faq)],
       body: (up) => {
@@ -575,7 +576,7 @@ ${HEADER_JS}
   <p class="actions"><a class="btn primary" href="${up}">Browse all ${p.browseCount || count} icons</a><a class="btn" href="${up}categories/">Browse by category</a></p>`}
   ${p.afterPopular ? `${typeof p.afterPopular === 'function' ? p.afterPopular(up) : p.afterPopular}\n  ` : ''}<h2>Frequently asked questions</h2>
   <div class="faq">${p.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('')}</div>
-  ${p.compareLink ? `<p>To see how Icon Monks sits next to other sets, open <a href="${up}compare/">Compare icon libraries</a>.</p>` : ''}
+  ${p.related ? `${typeof p.related === 'function' ? p.related(up) : p.related}\n  ` : ''}${p.compareLink ? `<p>To see how Icon Monks sits next to other sets, open <a href="${up}compare/">Compare icon libraries</a>.</p>` : ''}
   <h2>Other platforms</h2>
   <ul class="cats">${PLATFORMS.filter((o) => o !== p).map((o) => `<li><a href="${up}${o.path}">${o.short}</a></li>`).join('')}</ul>`;
       },
@@ -1362,6 +1363,10 @@ const TOPIC_AFTER = {
   <h2>Magnifying glass icons for search</h2>
   <p>${mag} of the ${n} icons on this page are magnifying glass icons for search, find and inspect actions. They stay here because their names include glass. For a search-focused set, open <a href="${up}topics/search-icons/">search icons</a>.</p>`;
   },
+  'mobile-icons': (n, members, up) => `<h2>Use mobile icons in a native Apple app</h2>
+  <p>Use these icons in a native Apple app with <a href="${up}swiftui-icons/">SwiftUI icons</a>.</p>`,
+  'apple-icons': (n, members, up) => `<h2>Use apple icons in an iOS or macOS app</h2>
+  <p>Use these icons in an iOS or macOS app with <a href="${up}swiftui-icons/">SwiftUI icons</a>.</p>`,
   'social-media-icons': (n, members, up) => {
     const labels = members.slice(0, 12).map((i) => brandDisplay(i.name));
     return `<h2>Where to use social media icons</h2>
@@ -1502,7 +1507,7 @@ const PLATFORMS = [
       ['Change SVG icon color with currentColor', '<p>Icon Monks SVGs use <code>currentColor</code>, so an inline icon follows the CSS <code>color</code> of its parent. Set color on the button, link or text around the icon. For image tags, pick a color in the icon browser and download a recolored file.</p>'],
       ['Accessibility', '<p>Decorative icons should be hidden from screen readers with <code>aria-hidden="true"</code>. For an icon that carries meaning on its own, add <code>role="img"</code> and an <code>aria-label</code>, or an <code>alt</code> text on an <code>&lt;img&gt;</code>.</p>' + code(`<svg aria-hidden="true" ...></svg>\n<svg role="img" aria-label="Warning" ...></svg>\n<img src="/svg/regular/warning.svg" alt="Warning">`) + '<p>See the <a href="../guides/accessible-icons/">accessible icons guide</a> for inline SVG, img alt text, contrast, focus and target size.</p>'],
       ['File size', '<p>A regular-weight SVG is about 0.4 KB gzipped (median across the set), because each icon is one flat path with no strokes, groups or metadata.</p>'],
-      ['Five weights in SVG', '<p>Every SVG icon is drawn in five weights: <code>light</code>, <code>regular</code>, <code>bold</code>, <code>fill</code> and <code>duotone</code>. Pick one weight for a product and stay with it. See <a href="../guides/choose-icon-weight/">choosing a weight</a>.</p>'],
+      ['Five weights in SVG', '<p>Every SVG icon is drawn in five weights: <code>light</code>, <code>regular</code>, <code>bold</code>, <code>fill</code> and <code>duotone</code>. Pick one weight for a product and stay with it. See <a href="../guides/choose-icon-weight/">choosing a weight</a>. SwiftUI uses the same vector files through the Swift package. See <a href="../swiftui-icons/">SwiftUI icons</a>.</p>'],
       ['Use icons from an AI coding tool', '<p>The <a href="../guides/icon-mcp-server/">Icon Monks MCP server</a> can search the library and return SVG for a named icon, weight, size and color. Add it to Claude, Cursor or VS Code, then ask for the icon in plain words.</p>'],
     ],
     afterPopular: (up) => `<h2>Open source and license</h2><p>Icon Monks is open source under the MIT license. See the <a href="${up}topics/open-source-icons/">open source icons</a> page for the license, source and project logos. The full terms are on the <a href="${up}license/">MIT license</a> page.</p><p>If you are still choosing a set, read <a href="${up}guides/choose-icon-library/">how to choose an icon library</a>.</p>`,
@@ -1526,6 +1531,7 @@ const PLATFORMS = [
     extraFacts: [['Requirements', 'Dart SDK 3.0.0 or later, before 4.0.0. Flutter 3.10.0 or later.']],
     preamble: `<p>Add the <a href="https://pub.dev/packages/icon_monks">icon_monks</a> package with <code>flutter pub add icon_monks</code>, then add the import line for <code>package:icon_monks/icon_monks.dart</code>. Use any icon with the standard <code>Icon</code> widget, for example <code>Icon(IconMonks.house)</code>. The package needs Flutter 3.10.0 or later and has no dependencies beyond Flutter itself.</p>`,
     hidePopular: true,
+    afterPopular: (up) => `<p>Building a native Apple app? See <a href="${up}swiftui-icons/">SwiftUI icons</a>.</p>`,
     sections: (up) => {
       const flutterWeights = ['light', 'regular', 'bold', 'fill'];
       const weightRows = [
@@ -1597,18 +1603,89 @@ const PLATFORMS = [
     ] },
   { path: 'swiftui-icons/', short: 'SwiftUI icons', pkg: 'IconMonks', lang: 'Swift', install: `.package(url: "https://github.com/designmonks-llc/icon-monks", from: "${VERSION}")`, card: 'Swift Package Manager',
     blurb: 'A Swift package with vector assets for SwiftUI and UIKit.',
-    title: (n) => `SwiftUI Icons: ${n} Free Icons for iOS and macOS | Icon Monks`,
-    description: (n) => `${n} free icons for SwiftUI and UIKit as a Swift package. Vector assets in five weights with template rendering for iOS, macOS, tvOS and watchOS.`,
-    h1: 'SwiftUI and iOS icons', lede: (n) => `${n} free vector icons for SwiftUI and UIKit on iOS, macOS, tvOS and watchOS, in all five weights including duotone.`,
-    sections: [
-      ['Install', '<p>In Xcode choose File &gt; Add Package Dependencies and enter the repository URL, or add it to <code>Package.swift</code>:</p>' + code(`.package(url: "https://github.com/designmonks-llc/icon-monks", from: "${VERSION}")`)],
-      ['Use an icon', code(`import IconMonks\n\nImage(iconMonks: .house)\n    .resizable()\n    .frame(width: 24, height: 24)\n    .foregroundStyle(.purple)   // iOS 15+; .foregroundColor on iOS 14\n\nImage(iconMonks: .heart, weight: .fill)\nlet tabIcon = IconMonk.gear.uiImage(.bold)   // UIKit`)],
-      ['How it works', '<p>Icons ship as vector assets with preserved vector data and template rendering, so they stay sharp at any size and take the tint color, just like SF Symbols.</p>'],
-    ],
+    llmsDescription: 'Free SwiftUI icons for iOS and macOS: 6,054 designs in five weights. Install with Swift Package Manager, then set size, color, Dynamic Type and labels.',
+    title: () => 'SwiftUI Icons: Free Icons for iOS and macOS | Icon Monks',
+    description: () => 'Free SwiftUI icons for iOS and macOS: 6,054 designs in five weights. Install with Swift Package Manager, then set size, color, Dynamic Type and labels.',
+    h1: 'SwiftUI and iOS icons',
+    lede: () => 'Icon Monks is a free, MIT licensed icon library for SwiftUI, with 6,054 designs in five weights: light, regular, bold, fill and duotone. Install the Swift package from GitHub, add <code>import IconMonks</code>, and show an icon with <code>IconMonkImage(.house)</code>. The package supports iOS 14, macOS 11, tvOS 14 and watchOS 7 or later.',
+    weightsLabel: 'Light, regular (default), bold, fill and duotone',
+    extraFacts: [['Assets', '30,270 SwiftUI vector assets'], ['Platforms', 'iOS 14+, iPadOS 14+, macOS 11+, tvOS 14+, watchOS 7+']],
+    browseCount: '6,054',
+    updated: '2026-12-29',
+    sections: (up) => {
+      const nameRows = [
+        ['house', 'IconMonk.house'],
+        ['arrow-right', 'IconMonk.arrowRight'],
+        ['magnifying-glass', 'IconMonk.magnifyingGlass'],
+      ];
+      const nameTable = `<table class="wide"><thead><tr><th scope="col">Website</th><th scope="col">Swift</th></tr></thead><tbody>${nameRows.map(([site, swift]) => `<tr><th scope="row"><a href="${up}icon/${site}/"><code>${esc(site)}</code></a></th><td><code>${esc(swift)}</code></td></tr>`).join('')}</tbody></table>`;
+      return [
+        ['How do I add icons to a SwiftUI app?', `<p>Add the Icon Monks repository as a Swift package in Xcode or in <code>Package.swift</code>.</p>
+      <h3 class="sub">Install in Xcode</h3>
+      <ol class="steps"><li>Choose File &gt; Add Package Dependencies.</li><li>Enter <a href="https://github.com/designmonks-llc/icon-monks">https://github.com/designmonks-llc/icon-monks</a>.</li><li>Choose version ${VERSION} or later, add the package, and select the IconMonks library for your app target.</li></ol>
+      <h3 class="sub">Install with Package.swift</h3>
+      ${code(`dependencies: [\n    .package(url: "https://github.com/designmonks-llc/icon-monks", from: "${VERSION}")\n],`)}
+      <p>Add the product to your target's dependencies:</p>
+      ${code('.product(name: "IconMonks", package: "icon-monks")')}
+      <p>Version ${VERSION} is current.</p>`],
+        ['How do I show a SwiftUI icon?', `${code(`import SwiftUI\nimport IconMonks\n\nstruct HomeView: View {\n    var body: some View {\n        VStack {\n            IconMonkImage(.house)\n            Label {\n                Text("Home")\n            } icon: {\n                IconMonkImage(.house, size: 17)\n            }\n        }\n    }\n}`)}
+      <p><code>IconMonkImage</code> is 24 points at the default text size and scales with Dynamic Type.</p>
+      <h3 class="sub">Find the Swift name of an icon</h3>
+      <p>Website names use hyphens, and Swift uses camelCase. The name is the same in every weight.</p>
+      ${nameTable}
+      <p>Each icon page shows copy-ready SwiftUI code. <code>IconMonk.allCases</code> lists every icon. If you have a website name as text, <code>IconMonk(rawValue: "arrow-right")</code> returns an optional <code>IconMonk</code> because <code>IconMonk</code> is a String-backed enum.</p>`],
+        ['Which icon weights are available in SwiftUI?', `<p>Every design comes in five weights. Regular is the default.</p>
+      ${code('IconMonkImage(.heart, weight: .light)\nIconMonkImage(.heart)                    // regular\nIconMonkImage(.heart, weight: .bold)\nIconMonkImage(.heart, weight: .fill)\nIconMonkImage(.heart, weight: .duotone)')}
+      <p>Duotone draws its secondary path at 20% opacity. Both paths take the same foreground color. Use fill for a selected state and regular for the unselected state, as a design suggestion. See <a href="${up}guides/choose-icon-weight/">how to choose an icon weight</a>.</p>`],
+        ['How do I change the size and color of a SwiftUI icon?', `<h3 class="sub">Scale with Dynamic Type</h3>
+      ${code('IconMonkImage(.bell, weight: .bold, size: 20, relativeTo: .headline)\n    .foregroundStyle(.purple)')}
+      <h3 class="sub">Set a fixed size</h3>
+      ${code('Image(iconMonks: .house)\n    .resizable()\n    .scaledToFit()\n    .frame(width: 24, height: 24)\n    .foregroundStyle(.purple)')}
+      <p>Icons are vector assets with preserved vector data and template rendering. Use size or frame to set the dimensions of Icon Monks icons.</p>
+      <h3 class="sub">Color icons on older OS versions</h3>
+      <p><code>.foregroundStyle(_:)</code> needs iOS 15, macOS 12, tvOS 15 or watchOS 8. On iOS 14, macOS 11, tvOS 14 and watchOS 7, use <code>.foregroundColor(_:)</code>.</p>
+      ${code('IconMonkImage(.house)\n    .foregroundColor(.purple)')}
+      <p>See <a href="${up}guides/change-icon-color-and-size/">how to change icon color and size</a>.</p>`],
+        ['How do Icon Monks work with SF Symbols?', `<p>SF Symbols are Apple's built-in symbols. You can use both in the same view.</p>
+      <table class="wide"><thead><tr><th scope="col">Option</th><th scope="col">Code</th><th scope="col">Source</th></tr></thead><tbody>
+        <tr><th scope="row">Apple SF Symbols</th><td><code>Image(systemName: "house")</code></td><td>Built into Apple platforms</td></tr>
+        <tr><th scope="row">Icon Monks</th><td><code>Image(iconMonks: .house)</code> or <code>IconMonkImage(.house)</code></td><td>Icon Monks Swift package</td></tr>
+      </tbody></table>
+      <p>Icon Monks uses the same icon names across its web, Flutter, Android and SwiftUI packages. This helps when an app and a website need matching icons.</p>`],
+        ['How do I make SwiftUI icons accessible?', `<table class="wide"><thead><tr><th scope="col">Situation</th><th scope="col">What to do</th></tr></thead><tbody>
+        <tr><th scope="row">Icon next to visible text</th><td>Hide the icon with <code>.accessibilityHidden(true)</code></td></tr>
+        <tr><th scope="row">Icon-only button</th><td>Put <code>.accessibilityLabel(...)</code> on the button</td></tr>
+        <tr><th scope="row">Standalone icon that carries meaning</th><td>Put <code>.accessibilityLabel(...)</code> on the icon</td></tr>
+      </tbody></table>
+      ${code('HStack {\n    IconMonkImage(.gear)\n        .accessibilityHidden(true)\n    Text("Settings")\n}\n\nButton {\n    // close the view\n} label: {\n    IconMonkImage(.x)\n}\n.accessibilityLabel("Close")\n\nIconMonkImage(.heart)\n    .accessibilityLabel("Favorite")')}
+      <p>The package does not add labels or hide icons by default. Test with VoiceOver and with larger text sizes. See <a href="${up}guides/accessible-icons/">how to make icons accessible</a>.</p>`],
+        ['How do I mirror SwiftUI icons for right-to-left languages?', `<p>Icon Monks has no mirroring option. For a directional icon, add Apple's modifier. Leave icons that should keep their direction, such as a clock or a check mark, without it.</p>
+      ${code('IconMonkImage(.arrowRight)\n    .flipsForRightToLeftLayoutDirection(true)')}
+      <p>This modifier mirrors the view only when the layout direction is right to left.</p>`],
+        ['How do I use the icons in UIKit and AppKit?', `<h3 class="sub">UIKit</h3>
+      ${code('import UIKit\nimport IconMonks\n\nlet tabIcon = IconMonk.gear.uiImage(.bold)\nlet imageView = UIImageView(image: tabIcon)\nimageView.tintColor = .systemPurple')}
+      <p><code>uiImage()</code> returns an optional <code>UIImage</code> in template mode.</p>
+      <h3 class="sub">AppKit</h3>
+      ${code('import AppKit\nimport IconMonks\n\nif let menuIcon = IconMonk.gear.nsImage(.light) {\n    menuIcon.isTemplate = true\n}')}`],
+        ['Can I use custom SVG icons in SwiftUI?', `<p>The Swift package already bundles its SVG files as vector assets, so you do not need to import them one by one. To use a single downloaded SVG, or an SVG of your own:</p>
+      <ol class="steps"><li>Download the SVG from <a href="${up}svg-icons/">SVG icons</a>.</li><li>In Xcode, open your asset catalog and add an image set. Drag the SVG into it.</li><li>In the image set settings, set Render As to Template Image, and turn on Preserve Vector Data if you want the vector data kept.</li><li>Display the asset by its name.</li></ol>
+      ${code('Image("heart-custom")\n    .resizable()\n    .scaledToFit()\n    .frame(width: 24, height: 24)\n    .foregroundStyle(.purple)')}
+      <p>Here <code>heart-custom</code> is an example name for an image set in your own app. The Icon Monks package does not load arbitrary SVG files at runtime.</p>`],
+        ['How many SwiftUI icons are included?', `<p>The Swift package includes 6,054 unique designs. Each comes in five weights, for 30,270 SwiftUI vector assets. Across the library, Icon Monks ships 30,270 SVGs and 90,810 files across SVG, Android and SwiftUI. Icon Monks is a free, open source library by <a href="https://www.designmonks.co/">Design Monks</a>, released under the <a href="${up}license/">MIT license</a>.</p>`],
+      ];
+    },
+    related: (up) => `<h2>Related pages</h2>
+  <ul class="cats"><li><a href="${up}guides/choose-icon-weight/">How to choose an icon weight</a></li><li><a href="${up}guides/change-icon-color-and-size/">How to change icon color and size</a></li><li><a href="${up}guides/accessible-icons/">How to make icons accessible</a></li><li><a href="${up}svg-icons/">SVG icons</a></li><li><a href="${up}license/">MIT license</a></li></ul>`,
     compareLink: true,
-    faq: [['Which platforms are supported?', 'iOS, iPadOS, macOS, tvOS and watchOS through Swift Package Manager.'],
-      ['Can I use them alongside SF Symbols?', 'Yes. They render as template images, so they follow foregroundStyle and tint the same way.'],
-      ['Is duotone included?', 'Yes. All five weights, including duotone, are available.']] },
+    faq: [
+      ['Which platforms are supported?', 'The Swift package supports iOS 14 and later, iPadOS 14 and later, macOS 11 and later, tvOS 14 and later, and watchOS 7 and later. It installs with Swift Package Manager. Package.swift does not list visionOS.'],
+      ['Can I use them alongside SF Symbols?', 'Yes. SF Symbols are Apple\'s built-in symbols and load with Image(systemName:). Icon Monks icons load with Image(iconMonks:) and render as template images, so both take the foreground color you set.'],
+      ['Is duotone included?', 'Yes. Use weight: .duotone. Duotone is one of five weights: light, regular, bold, fill and duotone. Its secondary path is drawn at 20% opacity in the same color as the main path.'],
+      ['Why is my SwiftUI icon the wrong size?', 'Call .resizable() on Image(iconMonks:) before applying .frame(width:height:). Add .scaledToFit() to keep its proportions. For an icon that grows with the user\'s text size, use IconMonkImage, which is 24 points by default.'],
+      ['Can I use custom SVG icons in SwiftUI?', 'Yes. Install the Icon Monks Swift package to use its bundled SVG assets by name. For a single SVG, download it and add it to an image set in your own Xcode asset catalog, then display it with Image and the asset name.'],
+      ['How do I find a SwiftUI icon name?', 'Convert the website\'s kebab-case name to camelCase. The icon arrow-right is IconMonk.arrowRight. Every icon page also shows SwiftUI code, and IconMonk.allCases lists every icon in the package.'],
+      ['Are Icon Monks SwiftUI icons free for commercial use?', 'Yes. Icon Monks is free and open source under the MIT license, for personal and commercial use. No attribution is needed in your interface.'],
+    ] },
   // Five weights in the Android AAR, including duotone. Compose icons are ImageVectors and XML icons are VectorDrawables.
   { path: 'jetpack-compose-icons/', short: 'Android icons', pkg: 'com.github.designmonks-llc:icon-monks', lang: 'Kotlin', install: `implementation("com.github.designmonks-llc:icon-monks:v${VERSION}")`, card: 'Gradle, via JitPack',
     blurb: 'Jetpack Compose ImageVectors and XML VectorDrawables.',
@@ -1620,6 +1697,7 @@ const PLATFORMS = [
     extraFacts: [['Requirements', 'minSdk 21']],
     preamble: `<p>Icon Monks gives Android apps Compose <code>ImageVector</code>s and XML <code>VectorDrawable</code>s in five weights, installed from <a href="https://jitpack.io/#designmonks-llc/icon-monks">JitPack</a> as <code>com.github.designmonks-llc:icon-monks:v${VERSION}</code>. Import one icon, such as <code>IconMonks.Regular.House</code>, and show it with the Compose <code>Icon</code> composable or an XML <code>ImageView</code>.</p>`,
     hidePopular: true,
+    afterPopular: (up) => `<p>For a native Apple app with the same icons, see <a href="${up}swiftui-icons/">SwiftUI icons</a>.</p>`,
     sections: (up) => {
       const androidWeights = ['light', 'regular', 'bold', 'fill', 'duotone'];
       const xmlName = (n, w) => `im_${n.replace(/-/g, '_')}${w === 'regular' ? '' : '_' + w}`;
@@ -1915,7 +1993,7 @@ const GUIDES = [
       ['Import many SVGs at once from GitHub or npm', `<ol class="steps"><li>Get the files from the <a href="https://github.com/designmonks-llc/icon-monks">Icon Monks GitHub repo</a> in the <code>svg/</code> folders, or install <code>@icon-monks/core</code> from npm, where the files are in <code>assets/bold</code>, <code>assets/duotone</code>, <code>assets/fill</code>, <code>assets/light</code> and <code>assets/regular</code>. See <a href="${up}svg-icons/">SVG icons</a>.</li><li>Pick one weight folder, or several.</li><li>Drag the SVG files onto the Figma canvas. Figma places each file as a vector layer.</li><li>Rename and group the layers, then make components if you want to reuse them.</li></ol><p>6,054 icons in five weights make 30,270 SVG files, so importing one weight at a time keeps the file lighter.</p>`],
       ['Figma plugin and Community file status', '<p>Icon Monks is on Figma Community as a free library file. A Figma plugin is in review and will be linked here once it is public.</p>', 'plugin-status'],
       ['Sketch, Illustrator and Framer', '<p>The same SVG works everywhere: paste it into Sketch or Framer, or open the SVG or PDF file in Illustrator. Because every icon is one flat path with no strokes, it does not need outlining or flattening, and it looks exactly like the coded version your developers ship.</p>'],
-      ['Keep design and code in sync', `<p>Use the same icon name in design and code. The <code>house</code> component in Figma is <code>&lt;House /&gt;</code> in React, <code>IconMonks.house</code> in Flutter and <code>.house</code> in SwiftUI, so handoff needs no lookup table. See <a href="${up}getting-started/">Get started</a> for each platform.</p>`],
+      ['Keep design and code in sync', `<p>Use the same icon name in design and code. The <code>house</code> component in Figma is <code>&lt;House /&gt;</code> in React, <code>IconMonks.house</code> in Flutter and <code>.house</code> in SwiftUI, so handoff needs no lookup table. See <a href="${up}getting-started/">Get started</a> for each platform.</p><p>For Apple apps, follow the <a href="${up}swiftui-icons/">SwiftUI icons</a> setup.</p>`],
     ],
     faq: [
       ['Is there a free icon library for Figma from Icon Monks?', 'Yes. 70,000+ Free Icons - Icon Monks Open Source Icon Library is free on Figma Community. It has 6,054 icons in five weights: light, regular, bold, fill and duotone.'],
@@ -1945,7 +2023,7 @@ const GUIDES = [
       ['React and Vue', code(`// React\n<Heart size={32} color="crimson" weight="fill" />\n\n<!-- Vue -->\n<Heart :size="32" color="crimson" weight="fill" />`) + '<p>Leave out <code>color</code> to inherit the text color. Set defaults for a whole tree with <code>IconContext</code> in React or <code>provide(IconContextKey, …)</code> in Vue.</p>'],
       ['Web component, icon font and SVG', code(`<icon-monks name="heart" size="32" color="crimson"></icon-monks>\n\n<i class="im im-heart" style="font-size: 32px; color: crimson"></i>\n\n<svg width="32" height="32" style="color: crimson"> … </svg>`) + '<p>Icon fonts and inline SVGs behave like text: change <code>font-size</code> or <code>width</code> and <code>color</code> in CSS, including on <code>:hover</code>.</p>'],
       ['Flutter', code(`Icon(IconMonks.heart, size: 32, color: Colors.red)\n\n// or for a whole subtree\nIconTheme(data: IconThemeData(size: 24, color: Colors.indigo), child: …)`)],
-      ['SwiftUI and UIKit', code(`IconMonkImage(.heart, weight: .fill, size: 32)   // scales with Dynamic Type\n    .foregroundStyle(.red)\n\nlet image = IconMonk.heart.uiImage(.bold)          // UIKit, tint with tintColor`)],
+      ['SwiftUI and UIKit', code(`IconMonkImage(.heart, weight: .fill, size: 32)   // scales with Dynamic Type\n    .foregroundStyle(.red)\n\nlet image = IconMonk.heart.uiImage(.bold)          // UIKit, tint with tintColor`) + '<p>For install steps and more weights, see <a href="../../swiftui-icons/">SwiftUI icons</a>.</p>'],
       ['Jetpack Compose', code(`Icon(\n    IconMonks.Fill.Heart,\n    contentDescription = "Favorite",\n    tint = Color.Red,\n    modifier = Modifier.size(32.dp),\n)`)],
     ],
     faq: [
@@ -1988,7 +2066,7 @@ const GUIDES = [
         + '<tr><td>Fill</td><td>Solid</td><td>Any</td><td>Selected tabs, active states, toggles</td></tr>'
         + '<tr><td>Duotone</td><td>Outline over a 20% tint</td><td>32 px and up</td><td>Illustrations, onboarding and empty states</td></tr></table>'],
       ['Pair outline and fill for states', '<p>A common pattern is regular for inactive items and fill for the active one, for example in a bottom navigation bar. Because every weight shares the same shape, the switch reads as a state change rather than a different icon. The <a href="../../showcase/">showcase</a> uses exactly this.</p>'],
-      ['Stay consistent', '<p>Pick one outline weight for a product and use it everywhere, then add fill for states and duotone for illustration. Mixing regular and bold outlines on one screen makes the interface look uneven.</p>'],
+      ['Stay consistent', '<p>Pick one outline weight for a product and use it everywhere, then add fill for states and duotone for illustration. Mixing regular and bold outlines on one screen makes the interface look uneven. See how to choose a weight in <a href="../../swiftui-icons/">SwiftUI icons</a>.</p>'],
     ],
     faq: [
       ['What is the default weight?', 'Regular, with a 12-unit stroke on the 256-unit grid, for icons at 24 px and up.'],
@@ -2116,7 +2194,7 @@ const GUIDES = [
       ['Check the license', `<h3 class="sub">Permissive licenses and commercial use</h3><p>A permissive license such as MIT, ISC or Apache 2.0 lets you ship in commercial products without credit in the interface. Confirm that client work and paid apps are allowed.</p><h3 class="sub">Read the license file in the repository</h3><p>Read the license file in the repository, and do not rely on a marketing page alone. Icon Monks publishes the <a href="${up}license/">MIT license</a> in full.</p>`],
       ['Check coverage and consistency', '<h3 class="sub">List the icons your product needs</h3><p>Write the icons your product needs before you compare libraries. Search each name and note any gaps.</p><h3 class="sub">One grid and one style</h3><p>Icons from one library should share a grid, stroke system and corner style. Mixing sets to fill gaps makes the interface look uneven. Icon Monks draws 6,054 icons on one 256-unit grid.</p>'],
       ['Check styles and weights', `<p>Check that the library has the styles and weights your design uses, such as outline, bold and fill. Icon Monks ships five weights: light, regular, bold, fill and duotone. See <a href="${up}guides/choose-icon-weight/">how to choose an icon weight</a>.</p>`],
-      ['Match the library to your stack', `<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names. If you pick icons with an AI coding tool, the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a> lets Claude, Cursor or VS Code search real names and insert SVG or code.</p>`],
+      ['Match the library to your stack', `<p>For React, Vue or Next.js, choose a library with typed components and per-icon modules. For Flutter, SwiftUI or Jetpack Compose, look for a real native package rather than raw SVG files, so icons tint and scale like system icons. For plain HTML or WordPress, an icon font or web component saves a build step. Icon Monks covers all of these with one set of names. If you pick icons with an AI coding tool, the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a> lets Claude, Cursor or VS Code search real names and insert SVG or code. For native iOS and macOS apps, see <a href="${up}swiftui-icons/">SwiftUI icons</a>.</p>`],
       ['Check bundle size and tree shaking', `<p>Only the icons you use should reach users. Prefer a library that exports each icon as its own module so the bundler can drop the rest. Raw <a href="${up}svg-icons/">SVG icons</a> also let you ship a single file per icon.</p>`],
       ['Check upkeep', `<p>Frameworks change, so the library should still get fixes and new icons. Look at recent releases on GitHub, npm or the package registry for your stack. Then follow <a href="${up}getting-started/">Get started</a> and try the package in a small branch. If you need a free set you can inspect, see the <a href="${up}topics/open-source-icons/">open source icons</a> page.</p>`],
       ['Test before you commit', '<p>List the 30 icons your product needs most, search for each one, and put them side by side at your real size, usually 20 or 24 px. Gaps and inconsistencies show up in minutes. Then check the license file in the repository, not just the website.</p>'],

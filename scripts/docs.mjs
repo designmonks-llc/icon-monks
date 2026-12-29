@@ -222,12 +222,12 @@ ${ABOUT.email ? `- Contact: ${ABOUT.email}\n` : ''}- About: ${SITE}about/
 - MCP server for AI coding tools: \`npx -y -p @icon-monks/core icon-monks-mcp\`
 - Flutter: \`flutter pub add icon_monks\`
 - Figma: free library on Figma Community, ${FIGMA_URL}
-- SwiftUI: Swift Package Manager, ${REPO}
+- SwiftUI: Swift Package Manager, ${REPO} (version ${version}, iOS 14+, macOS 11+, tvOS 14+, watchOS 7+)
 - Android: \`implementation("com.github.designmonks-llc:icon-monks:v${version}")\` from JitPack
 
 ## Docs
 
-${pages.PLATFORMS.map((p) => `- [${p.short}](${SITE}${p.path}): ${p.blurb.replace(/<([^>]+)>/g, '`<$1>`')}`).join('\n')}
+${pages.PLATFORMS.map((p) => `- [${p.short}](${SITE}${p.path}): ${(p.llmsDescription || p.blurb).replace(/<([^>]+)>/g, '`<$1>`')}`).join('\n')}
 - [Get started](${SITE}getting-started/)
 - [Categories](${SITE}categories/)
 - [Topics](${SITE}topics/): ${pages.topics.length} themed sets such as ${pages.topics.slice(0, 5).map((t) => t.tag).join(', ')}

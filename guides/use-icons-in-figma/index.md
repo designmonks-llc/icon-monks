@@ -95,6 +95,8 @@ The same SVG works everywhere: paste it into Sketch or Framer, or open the SVG o
 
 Use the same icon name in design and code. The `house` component in Figma is `<House />` in React, `IconMonks.house` in Flutter and `.house` in SwiftUI, so handoff needs no lookup table. See [Get started](https://www.iconmonks.co/getting-started/) for each platform.
 
+For Apple apps, follow the [SwiftUI icons](https://www.iconmonks.co/swiftui-icons/) setup.
+
 ## Frequently asked questions
 
 ### Is there a free icon library for Figma from Icon Monks?
