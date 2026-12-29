@@ -41,12 +41,7 @@ const files = (data.icons.length * data.weights.length).toLocaleString('en-US');
 // again as Android vector drawables and in the Swift asset catalog (the font and Flutter versions come on top).
 const assets = (3 * data.icons.length * data.weights.length).toLocaleString('en-US');
 const COUNT_NOTE = `The ${count} figure counts ready-to-use icon files: ${unique} icons in five weights make ${files} SVGs, and the same ${files} ship again as native Android vector drawables and as SwiftUI assets, ${assets} files in all before the icon font and Flutter versions.`;
-// Homepage-only copy for the live HTML, social tags, JSON-LD and noscript. Sitewide `count` stays for #15.
-const homeTitle = 'Icon Monks: 6,054 Free Open Source Icons in Five Weights';
-const homeDescription = 'Free, open source SVG icons with 6,054 designs in five weights, MIT licensed. Download SVG, PNG, WebP or PDF, or use React, Vue, Flutter, SwiftUI and Compose.';
-const homeImageAlt = 'Icon Monks: 6,054 designs in five weights, a product of Design Monks';
 const cats = [...new Set(data.icons.map((i) => i.category))];
-const homeCountFaq = `Icon Monks has ${unique} unique designs in ${cats.length} categories. Each design is drawn in five weights: light, regular (default), bold, fill and duotone. That makes ${files} SVGs. The same ${files} ship again as native Android vector drawables and as SwiftUI assets, for ${assets} files across SVG, Android and SwiftUI, before the icon font and Flutter versions.`;
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
 // Static sections, rendered at build time so search engines see them without running the icon browser.
@@ -95,8 +90,7 @@ const HOME_POPULAR = ['house', 'magnifying-glass', 'gear', 'user', 'bell', 'hear
   'plus', 'x', 'check', 'arrow-right', 'arrow-left', 'download', 'upload', 'lock', 'camera', 'phone', 'chat-circle', 'share-network', 'pencil', 'eye',
   'map-pin', 'clock', 'folder', 'file', 'image', 'play', 'pause', 'sun', 'moon', 'cloud', 'wifi-high', 'battery-full', 'globe', 'link',
   'credit-card', 'wallet', 'chart-bar', 'list', 'squares-four', 'sign-out', 'info', 'warning', 'question', 'sparkle', 'robot'];
-const HOME_FAQ = FAQ.map(([q, a]) => q === 'How many icons are in Icon Monks?' ? [q, homeCountFaq] : [q, a]);
-const faqHtml = HOME_FAQ.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('\n    ');
+const faqHtml = FAQ.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${a}</p></details>`).join('\n    ');
 
 // Shared chrome and inline UI icons: <!--__HEADER_THEME__-->, __HEADER__, /*__HEADER_CSS__*/, <!--__HEADER_JS__-->, __STUDIO__, __CREDIT__ and __ICON:name:size[:weight]__.
 const chrome = (html, opts = {}) => html
@@ -136,23 +130,23 @@ const description = `${count} free, open source SVG icons in 5 weights, MIT lice
 const ld = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'WebSite', '@id': `${SITE}#website`, name: 'Icon Monks', url: SITE, description: homeDescription, inLanguage: 'en',
+    { '@type': 'WebSite', '@id': `${SITE}#website`, name: 'Icon Monks', url: SITE, description, inLanguage: 'en',
       publisher: { '@id': `${SITE}#org` }, creator: { '@id': `${SITE}#org` },
       potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
-    { '@type': 'WebPage', '@id': `${SITE}#webpage`, url: SITE, name: homeTitle, isPartOf: { '@id': `${SITE}#website` }, about: { '@id': `${SITE}#code` },
+    { '@type': 'WebPage', '@id': `${SITE}#webpage`, url: SITE, name: title, isPartOf: { '@id': `${SITE}#website` }, about: { '@id': `${SITE}#code` },
       dateModified: released, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.hero .lede', '#faq summary h3'] } },
     orgLd(SITE),
     founderLd(SITE),
-    { '@type': 'FAQPage', '@id': `${SITE}#faq`, mainEntity: HOME_FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })) },
-    { '@type': 'SoftwareSourceCode', '@id': `${SITE}#code`, name: 'Icon Monks', description: homeDescription, url: SITE,
+    { '@type': 'FAQPage', '@id': `${SITE}#faq`, mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })) },
+    { '@type': 'SoftwareSourceCode', '@id': `${SITE}#code`, name: 'Icon Monks', description, url: SITE,
       codeRepository: REPO, license: 'https://opensource.org/licenses/MIT',
       programmingLanguage: ['TypeScript', 'Dart', 'Kotlin', 'Swift'], version, dateModified: released, author: { '@id': `${SITE}#org` }, sameAs: [...PRODUCT_SAME_AS, FIGMA_URL],
       keywords: ['icons', 'free icons', 'open source icons', 'icon library', 'svg icons', 'react icons', 'vue icons', 'flutter icons', 'swiftui icons', 'jetpack compose icons', ...cats.map((c) => `${c.toLowerCase()} icons`)].join(', '),
       image: `${SITE}og-image.png` },
   ],
 };
-const head = `<title>${esc(homeTitle)}</title>
-<meta name="description" content="${esc(homeDescription)}">
+const head = `<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}">
 <link rel="alternate" type="text/markdown" href="${SITE}index.md">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -161,19 +155,19 @@ const head = `<title>${esc(homeTitle)}</title>
 <meta name="keywords" content="free icons, open source icons, svg icons, icon library, react icons, vue icons, flutter icons, swiftui icons, jetpack compose icons, android icons, icon font, figma icons">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Icon Monks">
-<meta property="og:title" content="${esc(homeTitle)}">
-<meta property="og:description" content="${esc(homeDescription)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${SITE}">
 <meta property="og:image" content="${SITE}og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(homeImageAlt)}">
+<meta property="og:image:alt" content="Icon Monks: ${count} open source icons in five weights, a product of Design Monks">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(homeTitle)}">
-<meta name="twitter:description" content="${esc(homeDescription)}">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${SITE}og-image.png">
-<meta name="twitter:image:alt" content="${esc(homeImageAlt)}">
+<meta name="twitter:image:alt" content="Icon Monks: ${count} open source icons in five weights, a product of Design Monks">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -184,7 +178,7 @@ const head = `<title>${esc(homeTitle)}</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
-const noscript = `<noscript><p class="wrap">Icon Monks has ${unique} designs in five weights, ${files} SVGs, in ${cats.length} categories: ${cats.join(', ')}. The icon browser needs JavaScript; every icon is also on <a href="https://github.com/designmonks-llc/icon-monks/tree/main/svg">GitHub as SVG</a>.</p></noscript>`;
+const noscript = `<noscript><p class="wrap">Icon Monks has ${count} icons in ${cats.length} categories: ${cats.join(', ')}. The icon browser needs JavaScript; every icon is also on <a href="https://github.com/designmonks-llc/icon-monks/tree/main/svg">GitHub as SVG</a>.</p></noscript>`;
 const full = `<!doctype html>
 <html lang="en">
 <head>
@@ -298,7 +292,7 @@ ${catCounts.map(([c, k]) => `## ${c} (${k})
 ${data.icons.filter((i) => i.category === c).map((i) => `- ${i.name}: ${i.tags.filter((g) => g !== i.name).join(', ')}`).join('\n')}`).join('\n\n')}
 `);
 writeFileSync(new URL('site.webmanifest', root), JSON.stringify({
-  name: 'Icon Monks', short_name: 'Icon Monks', description: homeDescription, start_url: './', scope: './', display: 'standalone',
+  name: 'Icon Monks', short_name: 'Icon Monks', description, start_url: './', scope: './', display: 'standalone',
   background_color: '#f4f5f8', theme_color: '#aeacff',
   icons: [{ src: 'icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png' }, { src: 'favicon.svg', sizes: 'any', type: 'image/svg+xml' }],
 }, null, 2) + '\n');

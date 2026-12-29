@@ -1,7 +1,7 @@
 {
   "name": "Icon Monks",
   "short_name": "Icon Monks",
-  "description": "Free, open source SVG icons with 6,054 designs in five weights, MIT licensed. Download SVG, PNG, WebP or PDF, or use React, Vue, Flutter, SwiftUI and Compose.",
+  "description": "70,000+ free, open source SVG icons in 5 weights, MIT licensed. Download SVG, PNG, WebP or PDF, or install for React, Vue, Flutter, SwiftUI and Jetpack Compose.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
