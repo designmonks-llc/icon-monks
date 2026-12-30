@@ -102,7 +102,7 @@ url: https://www.iconmonks.co/topics/
 * [dashboard icons](https://www.iconmonks.co/topics/dashboard-icons/) 12
 * [data icons](https://www.iconmonks.co/topics/data-icons/) 25
 * [database icons](https://www.iconmonks.co/topics/database-icons/) 56
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [delivery icons](https://www.iconmonks.co/topics/delivery-icons/) 16
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24
 * [diamond icons](https://www.iconmonks.co/topics/diamond-icons/) 17

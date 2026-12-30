@@ -27,6 +27,8 @@ Keyboard icons cover keyboards, keys and shortcuts. Use them in settings, shortc
 * [keyboard-slash](https://www.iconmonks.co/icon/keyboard-slash/)
 * [backspace-reverse](https://www.iconmonks.co/icon/backspace-reverse/)
 
+For backspace and other delete keys, see [delete icons](https://www.iconmonks.co/topics/delete-icons/).
+
 ## At a glance
 
 | Icons in this set | 12 keyboard icons, from 6,054 in Icon Monks                                                   |
@@ -39,8 +41,8 @@ Keyboard icons cover keyboards, keys and shortcuts. Use them in settings, shortc
 
 ## Related topics
 
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [caret icons](https://www.iconmonks.co/topics/caret-icons/) 40
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
 * [lock icons](https://www.iconmonks.co/topics/lock-icons/) 71
 * [navigation icons](https://www.iconmonks.co/topics/navigation-icons/) 37
 
