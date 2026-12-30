@@ -32,6 +32,8 @@ url: https://www.iconmonks.co/topics/fitness-icons/
 * [person-squatting](https://www.iconmonks.co/icon/person-squatting/)
 * [apple-health-logo](https://www.iconmonks.co/icon/apple-health-logo/)
 
+For balls, courts, water sports, winter sports and games in the same library, see [sports icons](https://www.iconmonks.co/categories/sports/).
+
 ## At a glance
 
 | Icons in this set | 17 fitness icons, from 6,054 in Icon Monks                                                                    |

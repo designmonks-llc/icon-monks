@@ -75,6 +75,8 @@ url: https://www.iconmonks.co/topics/video-icons/
 * [video-camera-pencil](https://www.iconmonks.co/icon/video-camera-pencil/)
 * [video-camera-sparkle](https://www.iconmonks.co/icon/video-camera-sparkle/)
 
+For video and live streaming service logos, see [streaming icons](https://www.iconmonks.co/topics/streaming-icons/).
+
 ## At a glance
 
 | Icons in this set | 60 video icons, from 6,054 in Icon Monks                                                                      |

@@ -93,6 +93,8 @@ url: https://www.iconmonks.co/topics/music-icons/
 * [music-note-currency-dollar](https://www.iconmonks.co/icon/music-note-currency-dollar/)
 * [music-note-magnifying-glass](https://www.iconmonks.co/icon/music-note-magnifying-glass/)
 
+For music streaming service logos, see [streaming icons](https://www.iconmonks.co/topics/streaming-icons/).
+
 ## At a glance
 
 | Icons in this set | 78 music icons, from 6,054 in Icon Monks                                                                      |

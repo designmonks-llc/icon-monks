@@ -156,6 +156,18 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [car-sport](https://www.iconmonks.co/icon/car-sport/)
 * [puma-logo](https://www.iconmonks.co/icon/puma-logo/)
 
+## Sports icons that pair with it
+
+These icons sit next to the basketball icon for courts, other ball sports and match scores. Use the same weight for all of them so the set reads as one drawing.
+
+* [basketball-hoop](https://www.iconmonks.co/icon/basketball-hoop/)
+* [court-basketball](https://www.iconmonks.co/icon/court-basketball/)
+* [soccer-ball](https://www.iconmonks.co/icon/soccer-ball/)
+* [volleyball](https://www.iconmonks.co/icon/volleyball/)
+* [scoreboard](https://www.iconmonks.co/icon/scoreboard/)
+
+See all [sports icons](https://www.iconmonks.co/categories/sports/).
+
 ## Questions about the basketball icon
 
 ### Is the basketball icon free for commercial use?

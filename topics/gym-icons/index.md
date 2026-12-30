@@ -28,6 +28,8 @@ url: https://www.iconmonks.co/topics/gym-icons/
 * [chest-expander](https://www.iconmonks.co/icon/chest-expander/)
 * [protein-shaker](https://www.iconmonks.co/icon/protein-shaker/)
 
+For sports, fitness and game icons beyond the gym, see [sports icons](https://www.iconmonks.co/categories/sports/).
+
 ## At a glance
 
 | Icons in this set | 13 gym icons, from 6,054 in Icon Monks                                                        |

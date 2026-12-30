@@ -27,6 +27,8 @@ url: https://www.iconmonks.co/topics/broadcast-icons/
 * [satellite-dish](https://www.iconmonks.co/icon/satellite-dish/)
 * [broadcast-slash](https://www.iconmonks.co/icon/broadcast-slash/)
 
+For streaming service logos, the broadcast symbol and podcast icons together, see [streaming icons](https://www.iconmonks.co/topics/streaming-icons/).
+
 ## At a glance
 
 | Icons in this set | 12 broadcast icons, from 6,054 in Icon Monks                                                                  |

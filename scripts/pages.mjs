@@ -451,25 +451,35 @@ ${HEADER_JS}
           const topic = topics.find((o) => o.slug === topicSlug);
           return topic ? `<li><a href="${up}topics/${topicSlug}/">${label} <span>${topic.members.length}</span></a></li>` : '';
         }).filter(Boolean).join('') : '';
+        const relatedSports = catSlug === 'sports' ? [
+          ['fitness-icons', 'Fitness icons'],
+          ['gym-icons', 'Gym icons'],
+          ['game-icons', 'Game icons'],
+        ].map(([topicSlug, label]) => {
+          const topic = topics.find((o) => o.slug === topicSlug);
+          return topic ? `<li><a href="${up}topics/${topicSlug}/">${label} <span>${topic.members.length}</span></a></li>` : '';
+        }).filter(Boolean).join('') : '';
         return `
   <p class="actions"><a class="btn primary" href="${up}?category=${encodeURIComponent(c)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download in bulk-friendly formats.</span></p>
-  ${catSlug === 'time' ? timeIconGroups(list, up, tile) : `<ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>`}${c === 'Health' ? `
+  ${catSlug === 'time' ? timeIconGroups(list, up, tile) : catSlug === 'sports' ? sportsIconGroups(list, up, tile) : `<ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>`}${c === 'Health' ? `
   <p>For clinic, hospital and pharmacy screens, see the <a href="${up}topics/medical-icons/">medical icons</a> topic. It groups the health icons people look for when they search for medical icons, each in five weights.</p>` : ''}${c === 'Interface' ? `
   <p>For tabs, windows and browser toolbars, browse <a href="${up}topics/browser-icons/">browser icons</a>.</p>` : ''}${c === 'Brands' ? `
   <p>For website footers, share menus and link pages, see the <a href="${up}topics/social-media-icons/">social media icons</a> topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.</p>
   <p>For compatibility tables, the <a href="${up}topics/browser-icons/">browser icons</a> collection lists nine browser logos together.</p>` : ''}${CAT_AFTER[catSlug] ? `
-  ${CAT_AFTER[catSlug](list, up)}` : ''}${catSlug === 'time' ? `
+  ${CAT_AFTER[catSlug](list, up)}` : ''}${catSlug === 'time' || catSlug === 'sports' ? `
   <h2>At a glance</h2>
   ${factTable([
-    ['Icons in this set', `107 time icons, from ${count} in Icon Monks`],
+    ['Icons in this set', catSlug === 'sports' ? `135 sports icons, from ${count} in Icon Monks` : `107 time icons, from ${count} in Icon Monks`],
     ['Weights', 'Light, regular, bold, fill and duotone'],
     ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
     ['License', 'MIT: free for personal and commercial use, no attribution needed'],
-    ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { Alarm } from '@icon-monks/react'</code>`],
+    ['Install (React)', catSlug === 'sports' ? `<code>npm i @icon-monks/react</code>, then <code>import { Basketball } from '@icon-monks/react'</code>` : `<code>npm i @icon-monks/react</code>, then <code>import { Alarm } from '@icon-monks/react'</code>`],
     ['Version', `${VERSION}, released ${released}`],
   ])}` : ''}${relatedTime ? `
   <h2>Related time sets</h2>
-  <ul class="cats">${relatedTime}</ul>` : ''}
+  <ul class="cats">${relatedTime}</ul>` : ''}${relatedSports ? `
+  <h2>Related sports sets</h2>
+  <ul class="cats">${relatedSports}</ul>` : ''}
   <h2>Other categories</h2>
   <ul class="cats">${cats.filter((o) => o !== c).map((o) => `<li><a href="${up}categories/${slug(o)}/">${esc(o)} icons <span>${inCat[o].length}</span></a></li>`).join('')}</ul>
   <h2>Frequently asked questions</h2>
@@ -507,16 +517,16 @@ ${HEADER_JS}
     ];
     // open-source-icons supplies a full FAQ so the visible list and FAQPage stay in the approved order.
     // database-icons keeps the three default questions first, then the three added questions.
-    const qa = (t.slug === 'open-source-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons' || t.slug === 'delete-icons') && extraFaq
+    const qa = (t.slug === 'open-source-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons' || t.slug === 'delete-icons' || t.slug === 'streaming-icons' || t.slug === 'file-type-icons') && extraFaq
       ? (typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)
       : t.slug === 'database-icons' && extraFaq
         ? [...defaultFaq, ...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)]
         : [...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq || []), ...defaultFaq];
     const topicTitle = TOPIC_TITLE[t.slug] ? TOPIC_TITLE[t.slug](n) : t.title ? t.title(n) : `${n} Free ${t.name} Icons: SVG, PNG, React & Flutter | Icon Monks`;
     const topicDesc = TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in five weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
-    const topicH1 = t.slug === 'open-source-icons' ? 'Open source icons' : `${esc(t.name)} icons`;
+    const topicH1 = t.slug === 'open-source-icons' ? 'Open source icons' : t.slug === 'file-type-icons' ? 'File type icons' : `${esc(t.name)} icons`;
     const glance = factTable([
-      ['Icons in this set', t.slug === 'browser-icons' || t.slug === 'delete-icons' ? `${n} ${t.slug === 'delete-icons' ? 'delete' : 'browser'} icons, from ${count} in Icon Monks` : `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
+      ['Icons in this set', t.slug === 'browser-icons' || t.slug === 'delete-icons' || t.slug === 'streaming-icons' || t.slug === 'file-type-icons' ? `${n} ${t.slug === 'delete-icons' ? 'delete' : t.slug === 'streaming-icons' ? 'streaming' : t.slug === 'file-type-icons' ? 'file type' : 'browser'} icons, from ${count} in Icon Monks` : `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
       ['Weights', 'Light, regular, bold, fill and duotone'],
       ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
       ['License', t.slug === 'browser-icons' ? 'MIT: free for personal and commercial use, no attribution needed. Brand logos stay trademarks of their owners.' : `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
@@ -529,10 +539,10 @@ ${HEADER_JS}
       description: topicDesc,
       h1: topicH1,
       lede: TOPIC_LEDE[t.slug] ? TOPIC_LEDE[t.slug](n) : `${TOPIC_NOTES[t.slug] ? `${esc(TOPIC_NOTES[t.slug])}${t.slug === 'accessibility-icons' ? ' Read the <a href="../../guides/accessible-icons/">accessible icons guide</a> for hiding decorative icons, labeling icon-only buttons and checking contrast.' : ''} ` : ''}${n} free ${esc(low)} icons, each drawn in light, regular, bold, fill and duotone on the same 256-unit grid. ${from.length > 1 ? `Most come from the ${list(from.slice(0, 2).map(([c, k]) => `${esc(c.toLowerCase())} (${k})`))} sets` : `They all come from the ${esc(from[0][0].toLowerCase())} set`}, starting with ${esc(list(top))}.`,
-      crumbs: [['Topics', 'topics/'], [t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, path]],
-      image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
-      jsonld: [faq(qa), { '@type': 'CollectionPage', name: t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
-        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons' || t.slug === 'delete-icons' ? { description: topicDesc } : {}),
+      crumbs: [['Topics', 'topics/'], [t.slug === 'open-source-icons' ? 'Open source icons' : t.slug === 'file-type-icons' ? 'File type icons' : `${t.name} icons`, path]],
+      image: card(`topics/${t.slug}`, t.slug === 'file-type-icons' ? 'File type icons' : `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
+      jsonld: [faq(qa), { '@type': 'CollectionPage', name: t.slug === 'open-source-icons' ? 'Open source icons' : t.slug === 'file-type-icons' ? 'File type icons' : `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
+        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons' || t.slug === 'delete-icons' || t.slug === 'streaming-icons' || t.slug === 'file-type-icons' ? { description: topicDesc } : {}),
         mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${t.slug === 'ai-icons' ? iconDisplay(i.name) : title(i.name)} icon` })) } }],
       body: (up) => {
         const related = `${near.length ? `<h2>Related topics</h2>
@@ -556,7 +566,7 @@ ${HEADER_JS}
   <p>If you are comparing sets for a product, read <a href="${up}guides/choose-icon-library/">choosing an open source icon library</a>.</p>
   ${related}` : `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
-  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : t.slug === 'browser-icons' ? browserIconGroups(t.members, up, tile) : t.slug === 'ai-icons' ? aiIconGroups(t.members, up, tile) : t.slug === 'delete-icons' ? deleteIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
+  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : t.slug === 'browser-icons' ? browserIconGroups(t.members, up, tile) : t.slug === 'ai-icons' ? aiIconGroups(t.members, up, tile) : t.slug === 'delete-icons' ? deleteIconGroups(t.members, up, tile) : t.slug === 'streaming-icons' ? streamingIconGroups(t.members, up, tile) : t.slug === 'file-type-icons' ? fileTypeIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
   ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
   <h2>At a glance</h2>
   ${glance}
@@ -1064,12 +1074,15 @@ const CATEGORY_BLURBS = {
 };
 const CAT_TITLE = {
   time: 'Time Icons: 107 Free Clock & Calendar SVG & PNG | Icon Monks',
+  sports: 'Sports Icons: 135 Free Fitness & Game SVG & PNG | Icon Monks',
 };
 const CAT_DESC = {
   time: '107 free time icons in five weights: clocks, calendars, alarms, timers, stopwatches and hourglasses. Download SVG or PNG, or use them in React.',
+  sports: '135 free sports icons in five weights: balls, courts, gym and fitness gear, water and winter sports, and games. Download SVG or PNG, or use them in React.',
 };
 const CAT_LEDE = {
   time: 'Icon Monks has 107 free time icons: clock faces, clock variants for history, countdown and duration, alarms, timers, stopwatches, hourglasses, calendars, and timeline events. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
+  sports: 'Icon Monks has 135 free sports icons: balls, courts and fields, gym and fitness equipment, athletes, water and winter sports, archery and martial arts, plus chess, dice and card games. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
 };
 const CAT_FAQ = {
   time: [
@@ -1080,6 +1093,15 @@ const CAT_FAQ = {
     ['Can I download the time icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
     ['Is there a timer, stopwatch or hourglass icon?', 'Yes. The category includes timer and timer-slash, stopwatch and stopwatch-slash, and six hourglass icons that show different sand levels or a disabled hourglass.'],
     ['How do I use these time icons in React, Flutter or iOS?', 'Install the package for your platform and import an icon by name, for example Alarm in React or IconMonks.alarm in Flutter. Each icon page has copy-ready code for React, Vue, web components, the icon font, Flutter, SwiftUI and Jetpack Compose.'],
+  ],
+  sports: [
+    ['What does a sports icon look like?', 'A sports icon usually shows a ball, such as a basketball, soccer ball or tennis ball. Other common sports symbols are a dumbbell, a running person, a trophy or medal, and a whistle. This category includes all of them, plus equipment for water sports, winter sports, martial arts, and chess, dice and card games.'],
+    ['Which sports are included?', 'The category covers basketball, soccer, American football, rugby, baseball, cricket, tennis, badminton, golf, hockey, volleyball, bowling, swimming, skiing, snowboarding, cycling, hiking, boxing and martial arts, plus fitness equipment and games such as chess and dice.'],
+    ['Are there fitness and gym icons?', 'Yes. The fitness group includes barbell, dumbbell, weight, treadmill, exercise-bike, jump-rope and yoga, plus person-running and person-stretching. See the fitness icons and gym icons topics for the nearby sets.'],
+    ['Where is the trophy icon?', 'The plain trophy icon and the plain medal icon are in the business category. This page includes medal-first for first place, trophy-slash for a disabled trophy, and podium for rankings.'],
+    ['Are these sports icons free?', 'Yes. All 135 sports icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.'],
+    ['Can I download the sports icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
+    ['How do I use these sports icons in React, Flutter or iOS?', 'Install the package for your platform and import an icon by name, for example Basketball in React or IconMonks.basketball in Flutter. Each icon page has copy-ready code for React, Vue, web components, the icon font, Flutter, SwiftUI and Jetpack Compose.'],
   ],
 };
 
@@ -1169,6 +1191,18 @@ appendAfter(ICON_AFTER, 'calendar', (up) => `<h2>Calendar and time icons that pa
   <p>These icons sit next to the calendar icon for events, bookings, schedules and reminders. Use the same weight for all of them so the set reads as one drawing.</p>
   <ul class="cats"><li><a href="${up}icon/calendar-plus/">calendar-plus</a></li><li><a href="${up}icon/calendar-check/">calendar-check</a></li><li><a href="${up}icon/calendar-dots/">calendar-dots</a></li><li><a href="${up}icon/calendar-clock/">calendar-clock</a></li><li><a href="${up}icon/calendar-x/">calendar-x</a></li><li><a href="${up}icon/alarm/">alarm</a></li></ul>
   <p>See all <a href="${up}categories/time/">time icons</a> for clocks, calendars, alarms, timers and hourglasses, or browse <a href="${up}topics/calendar-icons/">calendar icons</a>.</p>`);
+appendAfter(ICON_AFTER, 'basketball', (up) => `<h2>Sports icons that pair with it</h2>
+  <p>These icons sit next to the basketball icon for courts, other ball sports and match scores. Use the same weight for all of them so the set reads as one drawing.</p>
+  <ul class="cats"><li><a href="${up}icon/basketball-hoop/">basketball-hoop</a></li><li><a href="${up}icon/court-basketball/">court-basketball</a></li><li><a href="${up}icon/soccer-ball/">soccer-ball</a></li><li><a href="${up}icon/volleyball/">volleyball</a></li><li><a href="${up}icon/scoreboard/">scoreboard</a></li></ul>
+  <p>See all <a href="${up}categories/sports/">sports icons</a>.</p>`);
+appendAfter(ICON_AFTER, 'broadcast', (up) => `<h2>Streaming icons that pair with it</h2>
+  <p>These icons sit next to the broadcast icon for podcasts, live streams, video, music and casting. Use the same weight for all of them so the set reads as one drawing.</p>
+  <ul class="cats"><li><a href="${up}icon/podcast/">podcast</a></li><li><a href="${up}icon/twitch-logo/">twitch-logo</a></li><li><a href="${up}icon/youtube-logo/">youtube-logo</a></li><li><a href="${up}icon/spotify-logo/">spotify-logo</a></li><li><a href="${up}icon/chromecast-logo/">chromecast-logo</a></li></ul>
+  <p>See all <a href="${up}topics/streaming-icons/">streaming icons</a>.</p>`);
+appendAfter(ICON_AFTER, 'file-pdf', (up) => `<h2>File type icons that pair with it</h2>
+  <p>These icons sit next to the PDF file icon in file lists, upload screens and download links. Use the same weight for all of them so the set reads as one drawing.</p>
+  <ul class="cats"><li><a href="${up}icon/file-doc/">file-doc</a></li><li><a href="${up}icon/file-xls/">file-xls</a></li><li><a href="${up}icon/file-ppt/">file-ppt</a></li><li><a href="${up}icon/file-zip/">file-zip</a></li><li><a href="${up}icon/file-txt/">file-txt</a></li></ul>
+  <p>See all <a href="${up}topics/file-type-icons/">file type icons</a>.</p>`);
 // Hand-written openings for the topic pages with the most search impressions, keyed by slug.
 const TOPIC_NOTES = {
   'database-icons': 'Database icons cover the data layer of a product: databases, tables, storage, backups, queries and sync. Use them in admin panels, infrastructure dashboards, data source pickers and settings screens, and pair them with the server, cloud and file icons so the whole stack reads as one set.',
@@ -1332,6 +1366,24 @@ const TOPIC_FAQ = {
     ['Is there an icon for tabs, bookmarks or private browsing?', 'Yes. Use browser-plus or tab for a new or single tab, tab-x to close a tab, bookmark-plus to save a page, puzzle-piece for extensions and incognito for private browsing.'],
     ['Can I use browser icons in React, Next.js or Flutter?', 'Yes. Install the package for your platform and import the icon by name, for example Browser from @icon-monks/react or IconMonks.browser in Flutter. The React icons also work in Next.js App Router Server Components.'],
   ],
+  'streaming-icons': [
+    ['What does a streaming icon look like?', 'A generic streaming icon usually shows a broadcast symbol, with curved signal waves around a center dot. For a named service, a streaming icon is that service\'s logo. This set includes the broadcast symbol, a podcast icon and logos of video, music and live streaming services.'],
+    ['Which streaming service logos are included?', 'Video services include Netflix, Prime Video, Disney Plus, HBO Max, Paramount Plus, Apple TV, YouTube, Vimeo, Bilibili and Crunchyroll. Music services include Spotify, Apple Music, YouTube Music, Deezer, Tidal, SoundCloud and Bandcamp. Live streaming services include Twitch, Kick and Periscope.'],
+    ['Is there a generic stream or live icon?', 'Yes. Use broadcast for a stream, live broadcast or signal. Use podcast for podcasts and audio shows.'],
+    ['Why is the Kafka logo in streaming icons?', 'kafka-logo carries the streaming tag because Apache Kafka streams data between systems. Use it for data pipelines and event streaming, and use the broadcast symbol or a service logo for video and music streaming.'],
+    ['Are these streaming icons free?', 'Yes. All 25 streaming icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface. Brand logos remain trademarks of their owners, so follow each brand\'s guidelines.'],
+    ['Can I download the streaming icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
+    ['Can I use streaming icons in React, Next.js or Flutter?', 'Yes. Install the package for your platform and import the icon by name, for example Broadcast from @icon-monks/react or IconMonks.broadcast in Flutter. The React icons also work in Next.js App Router Server Components.'],
+  ],
+  'file-type-icons': [
+    ['What is a file type icon?', 'A file type icon is a document shape labeled with a file extension, such as PDF, ZIP or MP3. It helps people recognize a file format in file lists, upload screens and download links without reading the file name.'],
+    ['Which file types are included?', 'The set includes PDF, DOC, TXT, MD, XLS, CSV, PPT, JPG, PNG, GIF, SVG, MP3, WAV, MP4, MOV, JS, TS, HTML, CSS, JSON, XML, PY, ZIP, 7Z and more. The groups on this page list every icon.'],
+    ['Is there a ZIP or archive file icon?', 'Yes. file-zip shows a ZIP archive and file-7z shows a 7Z archive. folder-zip shows a zipped folder.'],
+    ['What does the file ai icon mean?', 'file-ai is the Adobe Illustrator file type, a vector design file. For artificial intelligence features, use the AI icons set.'],
+    ['Are these file type icons free?', 'Yes. All 51 file type icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.'],
+    ['Can I download the file type icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
+    ['Can I use file type icons in React, Next.js or Flutter?', 'Yes. Install the package for your platform and import the icon by name, for example FilePdf from @icon-monks/react or IconMonks.filePdf in Flutter. The React icons also work in Next.js App Router Server Components.'],
+  ],
   'social-media-icons': (n, members) => [
     ['Which social media platforms are included?', `This page lists ${n} social and messaging icons, including Facebook, Instagram, LinkedIn, YouTube, TikTok, X, WhatsApp, Discord, Reddit, Threads, Telegram, Messenger and Snapchat. The grid on this page shows every icon in the set.`],
     ['Are LinkedIn, YouTube and WhatsApp icons available?', members.some((i) => i.name === 'linkedin-logo') && members.some((i) => i.name === 'youtube-logo') && members.some((i) => i.name === 'whatsapp-logo')
@@ -1390,6 +1442,14 @@ const TOPIC_EXPAND = {
       'browser-check', 'browser-lock', 'browser-shield', 'browser-warning', 'browser-prohibit', 'browser-slash', 'incognito', 'incognito-slash',
       'google-chrome-logo', 'safari-logo', 'firefox-logo', 'microsoft-edge-logo', 'brave-logo', 'opera-logo', 'opera-gx-logo', 'arc-browser-logo', 'tor-logo'],
   },
+  'streaming-icons': {
+    names: ['periscope-logo', 'broadcast', 'podcast'],
+    order: ['netflix-logo', 'prime-video-logo', 'disney-plus-logo', 'hbo-max-logo', 'paramount-plus-logo', 'apple-tv-logo', 'youtube-logo', 'vimeo-logo', 'bilibili-logo', 'crunchyroll-logo', 'spotify-logo', 'apple-music-logo', 'youtube-music-logo', 'deezer-logo', 'tidal-logo', 'soundcloud-logo', 'bandcamp-logo', 'twitch-logo', 'kick-logo', 'periscope-logo', 'obs-logo', 'chromecast-logo', 'broadcast', 'podcast', 'kafka-logo'],
+  },
+  'file-type-icons': {
+    names: ['file-ts', 'file-rs', 'file-zip', 'file-7z'],
+    order: ['file-pdf', 'file-doc', 'file-txt', 'file-md', 'file-mdx', 'file-csv', 'file-xls', 'file-ppt', 'file-key', 'file-jpg', 'file-png', 'file-gif', 'file-svg', 'file-bmp', 'file-tiff', 'file-heic', 'file-raw', 'file-psd', 'file-mp3', 'file-wav', 'file-aac', 'file-m4p', 'file-mp4', 'file-mov', 'file-avi', 'file-js', 'file-jsx', 'file-ts', 'file-tsx', 'file-html', 'file-css', 'file-sass', 'file-json', 'file-xml', 'file-xsl', 'file-yml', 'file-py', 'file-java', 'file-cs', 'file-rb', 'file-php', 'file-sh', 'file-sql', 'file-rs', 'file-ttf', 'file-otf', 'file-woff', 'file-zip', 'file-7z', 'file-exe', 'file-ai'],
+  },
 };
 const TOPIC_TITLE = {
   'database-icons': () => 'Free Database Icons for Diagrams and Apps | Icon Monks',
@@ -1400,6 +1460,8 @@ const TOPIC_TITLE = {
   'browser-icons': () => 'Browser Icons: 40 Free Web Browser SVG & PNG | Icon Monks',
   'ai-icons': () => '83 Free AI Icons: SVG & PNG for Agents and Apps | Icon Monks',
   'delete-icons': () => 'Delete Icons: 41 Free Trash & Remove SVG & PNG | Icon Monks',
+  'streaming-icons': () => 'Streaming Icons: 25 Free Video & Music SVG & PNG | Icon Monks',
+  'file-type-icons': () => 'File Type Icons: 51 Free PDF, ZIP & Code SVG & PNG | Icon Monks',
 };
 const TOPIC_DESC = {
   'database-icons': () => '56 free database icons in five weights for database diagrams, ER diagrams and admin panels. Download SVG or PNG, or use them in React, Next.js and Flutter.',
@@ -1410,6 +1472,8 @@ const TOPIC_DESC = {
   'browser-icons': () => '40 free browser icons in five weights: browser windows, tabs, bookmarks, private browsing and browser logos. Download SVG or PNG, or use them in React.',
   'ai-icons': () => '83 free AI icons in five weights: AI agents, robots, chatbots, sparkles, brains, chips and AI product logos. Download SVG or PNG, or use them in React.',
   'delete-icons': () => '41 free delete and remove icons in five weights: trash cans, bins, erasers, backspace and close marks. Download SVG or PNG, or use them in React.',
+  'streaming-icons': () => '25 free streaming icons in five weights: video, music and live streaming service logos, a broadcast symbol and a podcast icon. Download SVG or PNG, or use them in React.',
+  'file-type-icons': () => '51 free file type icons in five weights: PDF, Word, Excel, image, audio, video, code, font and archive files such as ZIP. Download SVG or PNG, or use them in React.',
 };
 const TOPIC_LEDE = {
   'database-icons': () => 'Icon Monks has 56 free database icons, each drawn in five weights: light, regular, bold, fill and duotone. The set includes the database symbol, database actions such as backup, sync, import and export, SQL file and query icons, three ER diagram relation icons, and logos of database products. Download any icon as SVG or PNG, or use it in React, Next.js, Vue, Flutter, SwiftUI and Jetpack Compose. All icons are MIT licensed.',
@@ -1420,6 +1484,8 @@ const TOPIC_LEDE = {
   'browser-icons': () => 'Icon Monks has 40 free browser icons: browser windows, tabs, bookmarks, browser extensions, private browsing and nine browser logos. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the <a href="../../">70,000+ free, open source icons in Icon Monks</a>, and they are MIT licensed.',
   'ai-icons': () => 'Icon Monks has 83 free AI icons for artificial intelligence features: AI agents, robots, chatbots, chat assistants, sparkles for generated content, brains, chips, neural networks and 36 AI product logos. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React, Tailwind CSS and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
   'delete-icons': () => 'Icon Monks has 41 free delete icons: trash cans, a recycle bin restore icon, erasers, backspace keys, clear marks, and close or remove symbols such as x and minus. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
+  'streaming-icons': () => 'Icon Monks has 25 free streaming icons: logos of video streaming services such as Netflix, Prime Video and Disney Plus, music streaming services such as Spotify and Apple Music, live streaming platforms such as Twitch and Kick, plus the broadcast symbol for a live stream, a podcast icon and the Kafka logo for data streaming. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed. Brand logos stay trademarks of their owners.',
+  'file-type-icons': () => 'Icon Monks has 51 free file type icons: documents such as PDF, DOC and TXT, spreadsheets, presentations, images, audio, video, code and markup files, fonts, and archives such as ZIP and 7Z. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
 };
 const DATABASE_GROUPS = [
   { title: 'Database symbol and actions', names: ['database', 'database-plus', 'database-minus', 'database-x', 'database-check', 'database-slash', 'database-lock', 'database-gear', 'database-clock', 'database-warning', 'database-leak', 'database-power', 'database-heart', 'database-star', 'database-smile', 'database-user', 'database-currency-dollar', 'database-lightning', 'database-pencil', 'database-magnifying-glass', 'database-bitcoin'] },
@@ -1487,6 +1553,58 @@ const timeIconGroups = (members, up, tile) => {
   <p>The plain <a href="${up}icon/clock/">clock icon</a> is in the interface set, and the plain <a href="${up}icon/calendar/">calendar icon</a> is in the files set.</p>` : ''}`).join('\n  ')}${leftover.length ? `
   <h3 class="sub">Other time icons</h3>
   <ul class="tiles">${leftover.map((i) => tile(i, up)).join('')}</ul>` : ''}`;
+};
+const SPORTS_GROUPS = [
+  { title: 'Ball sports, courts and fields', names: ['basketball', 'basketball-hoop', 'court-basketball', 'soccer-ball', 'soccer-ball-slash', 'soccer-field', 'football', 'football-helmet', 'football-slash', 'rugby', 'baseball', 'baseball-bat', 'baseball-helmet', 'cricket', 'tennis-ball', 'racquet', 'badminton', 'padel', 'pickleball', 'ping-pong', 'volleyball', 'handball', 'hockey', 'golf', 'golf-slash', 'disc-golf', 'bowling', 'billiard-ball', 'boules', 'beach-ball', 'cleats'] },
+  { title: 'Fitness, gym and training', names: ['barbell', 'barbell-slash', 'dumbbell', 'weight', 'lifting-belt', 'chest-press', 'chest-expander', 'battle-ropes', 'push-up-bars', 'exercise-ball', 'exercise-bike', 'treadmill', 'jump-rope', 'hula-hoop', 'protein-shaker', 'arm-flex', 'yoga', 'person-running', 'person-stretching', 'person-jumping', 'sneaker-move'] },
+  { title: 'Gymnastics, martial arts and outdoor adventure', names: ['gymnastics', 'acrobatic', 'person-tai-chi', 'martial-arts', 'boxing-glove', 'punching-bag', 'person-biking', 'person-hiking', 'person-throw', 'trampoline', 'monkey-bars', 'paraglider', 'cliff-jumping', 'saddle'] },
+  { title: 'Water sports', names: ['person-swimming', 'swim-cap', 'swim-fins', 'goggles', 'diving-mask', 'diving-mask-slash', 'scuba-diver', 'scuba-tank', 'water-polo', 'surfboard', 'kitesurfing', 'kayak', 'rowing', 'fishing', 'fishing-reel'] },
+  { title: 'Winter sports, skating and boards', names: ['person-skiing', 'person-snowboarding', 'ski-jump', 'curling', 'sled', 'ice-skate', 'roller-skate', 'skateboard', 'skateboard-slash'] },
+  { title: 'Archery, fencing, armor and safety gear', names: ['archery', 'bow', 'swords', 'fencing-mask', 'helmet', 'helmet-slash', 'greek-helmet', 'armored-boot', 'breastplate', 'knight-shield', 'target-slash'] },
+  { title: 'Games, chess, dice and cards', names: ['chess-king', 'chess-queen', 'chess-rook', 'chess-bishop', 'chess-knight', 'chess-pawn', 'go-game', 'meeple', 'dice-one', 'dice-two', 'dice-three', 'dice-four', 'dice-five', 'dice-six', 'dice-hexagon', 'domino', 'club', 'suit-club', 'suit-diamond', 'suit-heart', 'suit-spade', 'tic-tac-toe', 'crossword', 'puzzle-cube', 'arcade-spaceship'] },
+  { title: 'Scores, venues and awards', names: ['scoreboard', 'tournament', 'podium', 'medal-first', 'trophy-slash', 'whistle', 'stadium', 'flag-checkered', 'jersey'], note: 'awards' },
+];
+const sportsIconGroups = (members, up, tile) => {
+  const byMember = Object.fromEntries(members.map((i) => [i.name, i]));
+  const grouped = new Set(SPORTS_GROUPS.flatMap((g) => g.names));
+  const leftover = members.filter((i) => !grouped.has(i.name));
+  return `<h2>Icons in this set</h2>
+  ${SPORTS_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
+  <ul class="tiles">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => tile(i, up)).join('')}</ul>${g.note === 'awards' ? `
+  <p>The plain <a href="${up}icon/trophy/">trophy icon</a> and the plain <a href="${up}icon/medal/">medal icon</a> are in the business category.</p>` : ''}`).join('\n  ')}${leftover.length ? `
+  <h3 class="sub">Other sports icons</h3>
+  <ul class="tiles">${leftover.map((i) => tile(i, up)).join('')}</ul>` : ''}`;
+};
+const STREAMING_GROUPS = [
+  { title: 'Video streaming services', names: ['netflix-logo', 'prime-video-logo', 'disney-plus-logo', 'hbo-max-logo', 'paramount-plus-logo', 'apple-tv-logo', 'youtube-logo', 'vimeo-logo', 'bilibili-logo', 'crunchyroll-logo'] },
+  { title: 'Music streaming services', names: ['spotify-logo', 'apple-music-logo', 'youtube-music-logo', 'deezer-logo', 'tidal-logo', 'soundcloud-logo', 'bandcamp-logo'] },
+  { title: 'Live streaming, broadcast and podcasts', names: ['twitch-logo', 'kick-logo', 'periscope-logo', 'obs-logo', 'chromecast-logo', 'broadcast', 'podcast'], logos: true },
+  { title: 'Data streaming', names: ['kafka-logo'], note: 'kafka' },
+];
+const streamingIconGroups = (members, up, tile) => {
+  const byMember = Object.fromEntries(members.map((i) => [i.name, i]));
+  return `<h2>Icons in this set</h2>
+  ${STREAMING_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
+  <ul class="tiles">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => tile(i, up)).join('')}</ul>${g.logos ? `
+  <p>Brand logos stay trademarks of their owners.</p>` : ''}${g.note === 'kafka' ? `
+  <p>kafka-logo carries the streaming tag because Apache Kafka streams data between systems. Use it for data pipelines and event streaming.</p>` : ''}`).join('\n  ')}`;
+};
+const FILE_TYPE_GROUPS = [
+  { title: 'Documents and text', names: ['file-pdf', 'file-doc', 'file-txt', 'file-md', 'file-mdx', 'file-csv'] },
+  { title: 'Spreadsheets and presentations', names: ['file-xls', 'file-ppt', 'file-key'] },
+  { title: 'Images and design files', names: ['file-jpg', 'file-png', 'file-gif', 'file-svg', 'file-bmp', 'file-tiff', 'file-heic', 'file-raw', 'file-psd'] },
+  { title: 'Audio and video', names: ['file-mp3', 'file-wav', 'file-aac', 'file-m4p', 'file-mp4', 'file-mov', 'file-avi'] },
+  { title: 'Code, markup and data', names: ['file-js', 'file-jsx', 'file-ts', 'file-tsx', 'file-html', 'file-css', 'file-sass', 'file-json', 'file-xml', 'file-xsl', 'file-yml', 'file-py', 'file-java', 'file-cs', 'file-rb', 'file-php'] },
+  { title: 'Scripts and databases', names: ['file-sh', 'file-sql', 'file-rs'] },
+  { title: 'Fonts', names: ['file-ttf', 'file-otf', 'file-woff'] },
+  { title: 'Archives, programs and design sources', names: ['file-zip', 'file-7z', 'file-exe', 'file-ai'], note: 'archives' },
+];
+const fileTypeIconGroups = (members, up, tile) => {
+  const byMember = Object.fromEntries(members.map((i) => [i.name, i]));
+  return `<h2>Icons in this set</h2>
+  ${FILE_TYPE_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
+  <ul class="tiles">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => tile(i, up)).join('')}</ul>${g.note === 'archives' ? `
+  <p><a href="${up}icon/file-ai/">file-ai</a> is the Adobe Illustrator file type. For artificial intelligence features, see <a href="${up}topics/ai-icons/">AI icons</a>.</p>` : ''}`).join('\n  ')}`;
 };
 const AI_GROUPS = [
   { title: 'AI agents, robots and bots', names: ['ai-agent', 'robot', 'robot-face', 'chatbot', 'badge-ai'] },
@@ -1572,6 +1690,71 @@ export default function Schedule() {
     <ul>
       <li><CalendarCheck size={20} aria-hidden="true" /> Design review <Timer size={20} aria-label="Time left" /></li>
       <li><ClockCounterClockwise size={20} aria-hidden="true" /> Recent activity</li>
+    </ul>
+  );
+}`)}`;
+  },
+  sports: (list, up) => {
+    const names = new Set(list.map((i) => i.name));
+    const has = (name) => names.has(name);
+    const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
+    return `<h2>Which sports icon should you use?</h2>
+  <p>Use the table below.</p>
+  <table class="wide"><thead><tr><th>Need</th><th>Use</th><th>Example</th></tr></thead><tbody>
+    <tr><td>Show basketball</td><td>Basketball or basketball hoop</td><td>${icon('basketball', 'Basketball')}, ${icon('basketball-hoop', 'Basketball Hoop')}</td></tr>
+    <tr><td>Show soccer or football</td><td>Soccer ball, or a soccer field for a venue</td><td>${icon('soccer-ball', 'Soccer Ball')}, ${icon('soccer-field', 'Soccer Field')}</td></tr>
+    <tr><td>Show American football</td><td>Football or football helmet</td><td>${icon('football', 'Football')}, ${icon('football-helmet', 'Football Helmet')}</td></tr>
+    <tr><td>Show gym or strength training</td><td>Dumbbell or barbell</td><td>${icon('dumbbell', 'Dumbbell')}, ${icon('barbell', 'Barbell')}</td></tr>
+    <tr><td>Show running or cardio</td><td>Running person or treadmill</td><td>${icon('person-running', 'Person Running')}, ${icon('treadmill', 'Treadmill')}</td></tr>
+    <tr><td>Show swimming or diving</td><td>Swimming person or scuba diver</td><td>${icon('person-swimming', 'Person Swimming')}, ${icon('scuba-diver', 'Scuba Diver')}</td></tr>
+    <tr><td>Show winter sports</td><td>Skiing or snowboarding person</td><td>${icon('person-skiing', 'Person Skiing')}, ${icon('person-snowboarding', 'Person Snowboarding')}</td></tr>
+    <tr><td>Show a match score or ranking</td><td>Scoreboard or podium</td><td>${icon('scoreboard', 'Scoreboard')}, ${icon('podium', 'Podium')}</td></tr>
+    <tr><td>Show a winner</td><td>First place medal</td><td>${icon('medal-first', 'Medal First')}</td></tr>
+    <tr><td>Show a board game or chance</td><td>Chess piece or dice</td><td>${icon('chess-knight', 'Chess Knight')}, ${icon('dice-six', 'Dice Six')}</td></tr>
+  </tbody></table>
+  <p>Keep one sports symbol consistent across a product, and pair every icon-only sports button with an accessible label such as "Basketball" or "Start workout". Read the <a href="${up}guides/accessible-icons/">accessible icons guide</a>.</p>
+  <h2>Sports icons in apps and websites</h2>
+  <h3>Fitness and workout apps</h3>
+  <p>Use ${icon('dumbbell')} and ${icon('barbell')} for strength training, ${icon('treadmill')} and ${icon('exercise-bike')} for cardio machines, ${icon('jump-rope')} and ${icon('yoga')} for home workouts, ${icon('person-running')} for running, and ${icon('protein-shaker')} for nutrition. See <a href="${up}topics/fitness-icons/">fitness icons</a> and <a href="${up}topics/gym-icons/">gym icons</a> for the nearby sets.</p>
+  <h3>Scores, leagues and fantasy sports</h3>
+  <p>Use ${icon('scoreboard')} for a live score, ${icon('tournament')} for a bracket, ${icon('podium')} for rankings, ${icon('medal-first')} for first place, ${icon('whistle')} for a referee, ${icon('stadium')} for a venue, and ${icon('jersey')} for a team.</p>
+  <h3>Games, puzzles and recreation</h3>
+  <p>Use ${icon('chess-knight')} and the other chess pieces for board games, ${icon('dice-six')} for chance, ${icon('domino')} and ${icon('tic-tac-toe')} for table games, ${icon('puzzle-cube')} for puzzles, and ${icon('arcade-spaceship')} for arcade play. See <a href="${up}topics/game-icons/">game icons</a> for the nearby set.</p>
+  <h2>Download sports icons as SVG or PNG</h2>
+  <p>Open any icon page to download SVG in Light, Regular, Bold, Fill or Duotone. Open the icon in the icon browser to choose a size and color and export PNG, WebP or PDF. Use SVG for websites and apps that scale the icon. Use PNG for slides, documents and other places that need an image file. See the <a href="${up}guides/use-icons-in-figma/">Figma guide</a> and the guide to <a href="${up}guides/change-icon-color-and-size/">change icon color and size</a>.</p>
+  <h2>Use sports icons in code</h2>
+  <p>The snippets below use the basketball icon and a few related sports icons. Swap in any other name from the groups above. Install with <code>npm install @icon-monks/react</code>. Setup steps are on the <a href="${up}react-icons/">React icons</a>, <a href="${up}guides/nextjs-icons/">Next.js icons</a> and <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a> pages.</p>
+  <h3>HTML</h3>
+  ${code(`<img src="https://www.iconmonks.co/svg/regular/basketball.svg" alt="Basketball" width="24" height="24">`)}
+  <h3>Inline SVG</h3>
+  ${code(`<button type="button" aria-label="Basketball"><svg width="24" height="24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M54.86 199.09A5.98 5.98 0 0 0 56.91 201.14A102.06 102.06 0 1 0 26 128A101.92 101.92 0 0 0 54.86 199.09ZM86.44 88.88A101.56 101.56 0 0 0 68.6 60.38A89.48 89.48 0 0 1 122 38.19V122H94.06A101.61 101.61 0 0 0 86.44 88.88ZM134 38.19A89.49 89.49 0 0 1 187.4 60.38A101.6 101.6 0 0 0 161.94 122H134V38.19ZM45.07 92.97A89.62 89.62 0 0 1 60.12 68.9A89.62 89.62 0 0 1 82.04 122H38.19A89.32 89.32 0 0 1 45.07 92.97ZM180.65 93.49A89.59 89.59 0 0 1 195.88 68.9A89.47 89.47 0 0 1 217.81 122H173.96A89.63 89.63 0 0 1 180.65 93.49ZM75.35 162.51A89.59 89.59 0 0 1 60.12 187.1A89.47 89.47 0 0 1 38.19 134H82.04A89.63 89.63 0 0 1 75.35 162.51ZM122 217.81A89.49 89.49 0 0 1 68.6 195.62A101.6 101.6 0 0 0 94.06 134H122V217.81ZM169.56 167.12A101.56 101.56 0 0 0 187.4 195.62A89.48 89.48 0 0 1 134 217.81V134H161.94A101.61 101.61 0 0 0 169.56 167.12ZM210.93 163.03A89.62 89.62 0 0 1 195.88 187.1A89.62 89.62 0 0 1 173.96 134H217.81A89.32 89.32 0 0 1 210.93 163.03Z"/></svg></button>`)}
+  <h3>React</h3>
+  ${code(`import { Basketball, BasketballHoop, SoccerBall } from '@icon-monks/react';
+
+export default function SportsBar() {
+  return (
+    <div>
+      <button type="button" aria-label="Basketball"><Basketball size={24} /></button>
+      <button type="button" aria-label="Basketball hoop"><BasketballHoop size={24} weight="bold" /></button>
+      <button type="button" aria-label="Soccer"><SoccerBall size={24} /></button>
+    </div>
+  );
+}`)}
+  <h3>Tailwind CSS</h3>
+  <p>Import <code>Basketball</code> from <code>@icon-monks/react</code>.</p>
+  ${code(`<button type="button" className="inline-flex items-center gap-2 text-slate-700 dark:text-slate-200" aria-label="Basketball">
+  <Basketball className="size-6 shrink-0" weight="fill" aria-hidden="true" />
+</button>`)}
+  <h3>Next.js</h3>
+  <p>This App Router example is a Server Component. React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>.</p>
+  ${code(`// app/sports/page.jsx (a Server Component)
+import { Basketball, PersonRunning, Scoreboard } from '@icon-monks/react';
+
+export default function Sports() {
+  return (
+    <ul>
+      <li><Basketball size={20} aria-hidden="true" /> Game night <Scoreboard size={20} aria-label="Score" /></li>
+      <li><PersonRunning size={20} aria-hidden="true" /> Morning run</li>
     </ul>
   );
 }`)}`;
@@ -1895,7 +2078,143 @@ export default function SupportedBrowsers() {
   <p>The drawings on this page are MIT licensed and free for personal and commercial use. Brand names and logos remain trademarks of their owners, so follow each brand's guidelines. These icons are single-color marks for interfaces. For an official full-color logo, use the brand's own assets. See the <a href="${up}license/">MIT license</a> for reuse terms.</p>
   <p>Related topics include <a href="${up}topics/share-icons/">share icons</a>, <a href="${up}topics/community-icons/">community icons</a> and <a href="${up}topics/chat-icons/">chat icons</a>. The full logo set lives in the <a href="${up}categories/brands/">brand logos</a> category. Download SVG files from the <a href="${up}svg-icons/">SVG icons</a> page.</p>`;
   },
+  'streaming-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
+    return `<h2>Which streaming icon should you use?</h2>
+  <p>Use the table below.</p>
+  <table class="wide"><thead><tr><th>Need</th><th>Use</th><th>Example</th></tr></thead><tbody>
+    <tr><td>Show a live stream or broadcast in general</td><td>Broadcast symbol</td><td>${icon('broadcast', 'Broadcast')}</td></tr>
+    <tr><td>Show a named video streaming service</td><td>That service's logo</td><td>${icon('netflix-logo', 'Netflix logo')}, ${icon('prime-video-logo', 'Prime Video logo')}</td></tr>
+    <tr><td>Show a named music streaming service</td><td>That service's logo</td><td>${icon('spotify-logo', 'Spotify logo')}, ${icon('apple-music-logo', 'Apple Music logo')}</td></tr>
+    <tr><td>Show live streaming or gaming streams</td><td>Twitch or Kick logo</td><td>${icon('twitch-logo', 'Twitch logo')}, ${icon('kick-logo', 'Kick logo')}</td></tr>
+    <tr><td>Show a podcast</td><td>Podcast microphone</td><td>${icon('podcast', 'Podcast')}</td></tr>
+    <tr><td>Show casting to a TV</td><td>Chromecast logo</td><td>${icon('chromecast-logo', 'Chromecast logo')}</td></tr>
+    <tr><td>Show recording or producing a stream</td><td>OBS logo</td><td>${icon('obs-logo', 'OBS logo')}</td></tr>
+    <tr><td>Show data or event streaming</td><td>Kafka logo</td><td>${icon('kafka-logo', 'Kafka logo')}</td></tr>
+  </tbody></table>
+  <p>Keep one streaming symbol consistent across a product, and pair every icon-only streaming button with an accessible label such as "Watch live". Read the <a href="${up}guides/accessible-icons/">accessible icons guide</a>.</p>
+  <h2>Streaming icons in apps and websites</h2>
+  <h3>Watch and listen buttons and link pages</h3>
+  <p>Use ${icon('netflix-logo')} or ${icon('prime-video-logo')} on a watch button, ${icon('spotify-logo')} or ${icon('apple-music-logo')} on a listen button, and ${icon('youtube-logo')} on a video link. See <a href="${up}topics/video-icons/">video icons</a> and <a href="${up}topics/music-icons/">music icons</a> for the nearby sets.</p>
+  <h3>Live streaming and creator tools</h3>
+  <p>Use ${icon('broadcast')} for a live stream in general, ${icon('twitch-logo')} or ${icon('kick-logo')} for a named live platform, ${icon('obs-logo')} for recording or producing a stream, and ${icon('chromecast-logo')} for casting to a TV. See <a href="${up}topics/broadcast-icons/">broadcast icons</a> for the nearby set.</p>
+  <h3>Podcasts and audio apps</h3>
+  <p>Use ${icon('podcast')} for podcasts and audio shows, and ${icon('spotify-logo')} or ${icon('apple-music-logo')} when the app links to a music service. See <a href="${up}topics/audio-icons/">audio icons</a> for microphones, headphones and speakers.</p>
+  <h2>Download streaming icons as SVG or PNG</h2>
+  <p>Open any icon page to download SVG in Light, Regular, Bold, Fill or Duotone. Open the icon in the icon browser to choose a size and color and export PNG, WebP or PDF. Use SVG for websites and apps that scale the icon. Use PNG for slides, documents and other places that need an image file. See the <a href="${up}guides/use-icons-in-figma/">Figma guide</a> and the guide to <a href="${up}guides/change-icon-color-and-size/">change icon color and size</a>.</p>
+  <h2>Use streaming icons in code</h2>
+  <p>The snippets below use the broadcast icon and a few related streaming icons. Swap in any other name from the groups above. Install with <code>npm install @icon-monks/react</code>. Setup steps are on the <a href="${up}react-icons/">React icons</a>, <a href="${up}guides/nextjs-icons/">Next.js icons</a> and <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a> pages.</p>
+  <h3>HTML</h3>
+  ${code(`<img src="https://www.iconmonks.co/svg/regular/broadcast.svg" alt="Live stream" width="24" height="24">`)}
+  <h3>Inline SVG</h3>
+  ${code(`<button type="button" aria-label="Watch live"><svg width="24" height="24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M56.67 197.99A6 6 0 0 0 61.47 188Q38.55 162.38 38.55 128Q38.55 93.62 61.47 68A6 6 0 0 0 54.4 58.59A6 6 0 0 0 52.53 60Q26.55 89.04 26.55 128Q26.55 166.96 52.53 196A6 6 0 0 0 56.67 197.99ZM199.33 58.01A6 6 0 0 0 194.53 68Q217.45 93.62 217.45 128Q217.45 162.38 194.53 188A6 6 0 0 0 201.6 197.41A6 6 0 0 0 203.47 196Q229.45 166.96 229.45 128Q229.45 89.04 203.47 60A6 6 0 0 0 199.33 58.01ZM170.38 85.01A6 6 0 0 0 165.5 94.96A50 50 0 0 1 165.5 161.04A6 6 0 0 0 172.64 170.39A6 6 0 0 0 174.5 168.96A62 62 0 0 0 174.5 87.04A6 6 0 0 0 170.38 85.01ZM85.62 170.99A6 6 0 0 0 90.5 161.04A50 50 0 0 1 90.5 94.96A6 6 0 0 0 83.36 85.61A6 6 0 0 0 81.5 87.04A62 62 0 0 0 81.5 168.96A6 6 0 0 0 85.62 170.99ZM128 152A24 24 0 1 0 111.03 144.97A24 24 0 0 0 128 152ZM128 116A12 12 0 1 1 119.51 119.51A12 12 0 0 1 128 116Z"/></svg></button>`)}
+  <h3>React</h3>
+  ${code(`import { Broadcast, Podcast, TwitchLogo } from '@icon-monks/react';
+
+export default function LiveBar() {
+  return (
+    <div>
+      <button type="button" aria-label="Watch live"><Broadcast size={24} /></button>
+      <button type="button" aria-label="Podcast"><Podcast size={24} weight="bold" /></button>
+      <button type="button" aria-label="Twitch"><TwitchLogo size={24} /></button>
+    </div>
+  );
+}`)}
+  <h3>Tailwind CSS</h3>
+  <p>Import <code>Broadcast</code> from <code>@icon-monks/react</code>.</p>
+  ${code(`<button type="button" className="inline-flex items-center gap-2 text-slate-700 dark:text-slate-200" aria-label="Watch live">
+  <Broadcast className="size-6 shrink-0" weight="fill" aria-hidden="true" />
+</button>`)}
+  <h3>Next.js</h3>
+  <p>This App Router example is a Server Component. React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>.</p>
+  ${code(`// app/live/page.jsx (a Server Component)
+import { Broadcast, Podcast, YoutubeLogo } from '@icon-monks/react';
+
+export default function Live() {
+  return (
+    <ul>
+      <li><Broadcast size={20} aria-hidden="true" /> Live now <Broadcast size={20} aria-label="Watch live" /></li>
+      <li><Podcast size={20} aria-hidden="true" /> New episode</li>
+      <li><YoutubeLogo size={20} aria-hidden="true" /> Watch on YouTube</li>
+    </ul>
+  );
+}`)}`;
+  },
+  'file-type-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
+    return `<h2>Which file type icon should you use?</h2>
+  <p>Use the table below.</p>
+  <table class="wide"><thead><tr><th>Need</th><th>Use</th><th>Example</th></tr></thead><tbody>
+    <tr><td>Show a PDF document</td><td>PDF file</td><td>${icon('file-pdf', 'File Pdf')}</td></tr>
+    <tr><td>Show a Word document or plain text</td><td>DOC or TXT file</td><td>${icon('file-doc', 'File Doc')}, ${icon('file-txt', 'File Txt')}</td></tr>
+    <tr><td>Show a spreadsheet</td><td>XLS or CSV file</td><td>${icon('file-xls', 'File Xls')}, ${icon('file-csv', 'File Csv')}</td></tr>
+    <tr><td>Show slides</td><td>PPT or Keynote file</td><td>${icon('file-ppt', 'File Ppt')}, ${icon('file-key', 'File Key')}</td></tr>
+    <tr><td>Show a photo or image</td><td>JPG, PNG or SVG file</td><td>${icon('file-jpg', 'File Jpg')}, ${icon('file-png', 'File Png')}, ${icon('file-svg', 'File Svg')}</td></tr>
+    <tr><td>Show audio or video</td><td>MP3 or MP4 file</td><td>${icon('file-mp3', 'File Mp3')}, ${icon('file-mp4', 'File Mp4')}</td></tr>
+    <tr><td>Show source code</td><td>JS, TS or PY file</td><td>${icon('file-js', 'File Js')}, ${icon('file-ts', 'File Ts')}, ${icon('file-py', 'File Py')}</td></tr>
+    <tr><td>Show data or settings</td><td>JSON, XML or YML file</td><td>${icon('file-json', 'File Json')}, ${icon('file-yml', 'File Yml')}</td></tr>
+    <tr><td>Show a compressed archive</td><td>ZIP or 7Z file</td><td>${icon('file-zip', 'File Zip')}, ${icon('file-7z', 'File 7z')}</td></tr>
+    <tr><td>Show a font</td><td>TTF, OTF or WOFF file</td><td>${icon('file-ttf', 'File Ttf')}, ${icon('file-woff', 'File Woff')}</td></tr>
+  </tbody></table>
+  <p>Use the same file type icon style across a list, and add the file name or extension as text next to the icon so the format is clear without color.</p>
+  <h2>File type icons in apps and websites</h2>
+  <h3>File managers and document lists</h3>
+  <p>Use ${icon('file-pdf')}, ${icon('file-doc')} and ${icon('file-txt')} in a document list, ${icon('file-xls')} and ${icon('file-csv')} for spreadsheets, and ${icon('file-zip')} for an archive. See <a href="${up}topics/document-icons/">document icons</a> and <a href="${up}topics/folder-icons/">folder icons</a> for the nearby sets.</p>
+  <h3>Upload and download screens</h3>
+  <p>Show ${icon('file-jpg')}, ${icon('file-png')} or ${icon('file-svg')} next to an image upload, ${icon('file-mp3')} or ${icon('file-mp4')} next to media, and ${icon('file-zip')} or ${icon('file-7z')} next to a compressed download. Pair each icon with the file name so the format is clear.</p>
+  <h3>Code editors and developer tools</h3>
+  <p>Use ${icon('file-js')}, ${icon('file-ts')}, ${icon('file-py')} and ${icon('file-html')} in a file tree, ${icon('file-json')} and ${icon('file-yml')} for data and settings, and ${icon('file-sql')} for a database script. See <a href="${up}topics/code-icons/">code icons</a> for the nearby set.</p>
+  <h2>Download file type icons as SVG or PNG</h2>
+  <p>Open any icon page to download SVG in Light, Regular, Bold, Fill or Duotone. Open the icon in the icon browser to choose a size and color and export PNG, WebP or PDF. Use SVG for websites and apps that scale the icon. Use PNG for slides, documents and other places that need an image file. See the <a href="${up}guides/use-icons-in-figma/">Figma guide</a> and the guide to <a href="${up}guides/change-icon-color-and-size/">change icon color and size</a>.</p>
+  <h2>Use file type icons in code</h2>
+  <p>The snippets below use the PDF file icon and a few related file type icons. Swap in any other name from the groups above. Install with <code>npm install @icon-monks/react</code>. Setup steps are on the <a href="${up}react-icons/">React icons</a>, <a href="${up}guides/nextjs-icons/">Next.js icons</a> and <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a> pages.</p>
+  <h3>HTML</h3>
+  ${code(`<img src="https://www.iconmonks.co/svg/regular/file-pdf.svg" alt="PDF file" width="24" height="24">`)}
+  <h3>Inline SVG</h3>
+  ${code(`<button type="button" aria-label="PDF file"><svg width="24" height="24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M51.76 132.24A6 6 0 0 0 62 128V38H146V80A6 6 0 0 0 152 86H194V128A6 6 0 0 0 205.54 130.3A6 6 0 0 0 206 128V80A6 6 0 0 0 204.24 75.76L156.24 27.76A6 6 0 0 0 152 26H56A6 6 0 0 0 50 32V128A6 6 0 0 0 51.76 132.24ZM158 74V46.49L185.51 74H158ZM106.76 155.76A6 6 0 0 0 105 160V224A6 6 0 0 0 111 230H125.95A28.75 28.75 0 0 0 155 201V183.05A28.75 28.75 0 0 0 126 154H111A6 6 0 0 0 106.76 155.76ZM40.76 228.24A6 6 0 0 0 51 224V201H62A23.5 23.5 0 0 0 78.62 160.88A23.5 23.5 0 0 0 62 154H45A6 6 0 0 0 39 160V224A6 6 0 0 0 40.76 228.24ZM215.24 164.24A6 6 0 0 0 211 154H181A6 6 0 0 0 175 160V224A6 6 0 0 0 186.54 226.3A6 6 0 0 0 187 224V198H205A6 6 0 0 0 207.3 186.46A6 6 0 0 0 205 186H187V166H211A6 6 0 0 0 215.24 164.24ZM143 182.95V201A16.8 16.8 0 0 1 126.05 218H117V166H126A16.8 16.8 0 0 1 143 182.95ZM70.13 169.37A11.5 11.5 0 0 1 62 189H51V166H62A11.5 11.5 0 0 1 70.13 169.37Z"/></svg></button>`)}
+  <h3>React</h3>
+  ${code(`import { FilePdf, FileDoc, FileZip } from '@icon-monks/react';
+
+export default function FileList() {
+  return (
+    <div>
+      <button type="button" aria-label="PDF file"><FilePdf size={24} /></button>
+      <button type="button" aria-label="Word document"><FileDoc size={24} weight="bold" /></button>
+      <button type="button" aria-label="ZIP archive"><FileZip size={24} /></button>
+    </div>
+  );
+}`)}
+  <h3>Tailwind CSS</h3>
+  <p>Import <code>FilePdf</code> from <code>@icon-monks/react</code>.</p>
+  ${code(`<button type="button" className="inline-flex items-center gap-2 text-slate-700 dark:text-slate-200" aria-label="PDF file">
+  <FilePdf className="size-6 shrink-0" weight="fill" aria-hidden="true" />
+</button>`)}
+  <h3>Next.js</h3>
+  <p>This App Router example is a Server Component. React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>.</p>
+  ${code(`// app/files/page.jsx (a Server Component)
+import { FilePdf, FileDoc, FileZip } from '@icon-monks/react';
+
+export default function Files() {
+  return (
+    <ul>
+      <li><FilePdf size={20} aria-hidden="true" /> report.pdf</li>
+      <li><FileDoc size={20} aria-hidden="true" /> notes.doc</li>
+      <li><FileZip size={20} aria-hidden="true" /> archive.zip</li>
+    </ul>
+  );
+}`)}`;
+  },
 };
+appendAfter(TOPIC_AFTER, 'fitness-icons', (n, members, up) => `<p>For balls, courts, water sports, winter sports and games in the same library, see <a href="${up}categories/sports/">sports icons</a>.</p>`);
+appendAfter(TOPIC_AFTER, 'gym-icons', (n, members, up) => `<p>For sports, fitness and game icons beyond the gym, see <a href="${up}categories/sports/">sports icons</a>.</p>`);
+appendAfter(TOPIC_AFTER, 'game-icons', (n, members, up) => `<p>For chess, dice, cards and sports equipment in one category, see <a href="${up}categories/sports/">sports icons</a>.</p>`);
+appendAfter(TOPIC_AFTER, 'broadcast-icons', (n, members, up) => `<p>For streaming service logos, the broadcast symbol and podcast icons together, see <a href="${up}topics/streaming-icons/">streaming icons</a>.</p>`);
+appendAfter(TOPIC_AFTER, 'video-icons', (n, members, up) => `<p>For video and live streaming service logos, see <a href="${up}topics/streaming-icons/">streaming icons</a>.</p>`);
+appendAfter(TOPIC_AFTER, 'music-icons', (n, members, up) => `<p>For music streaming service logos, see <a href="${up}topics/streaming-icons/">streaming icons</a>.</p>`);
+appendAfter(TOPIC_AFTER, 'document-icons', (n, members, up) => `<p>For icons labeled with a file extension, such as PDF, ZIP and MP3, see <a href="${up}topics/file-type-icons/">file type icons</a>.</p>`);
+appendAfter(TOPIC_AFTER, 'folder-icons', (n, members, up) => `<p>For file type icons used in file lists and upload screens, see <a href="${up}topics/file-type-icons/">file type icons</a>.</p>`);
 // Topics the homepage lists first: the ones people search for most, ahead of the biggest sets.
 const FEATURED_TOPICS = ['database-icons', 'hand-icons', 'glass-icons', 'delete-icons', 'animation-icons', 'office-icons', 'gear-icons', 'bank-icons',
   'browser-icons', 'cloud-icons', 'eye-icons', 'star-icons', 'clock-icons', 'focus-icons', 'keyboard-icons', 'wallet-icons', 'ai-icons', 'money-icons', 'accessibility-icons', 'circled-number-icons', 'adobe-logo-icons'];
