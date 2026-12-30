@@ -1,6 +1,6 @@
 ---
-title: "Salesforce Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Salesforce logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Salesforce Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Salesforce logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/salesforce-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/salesforce-logo/
 
 # Salesforce logo icon
 
-The Salesforce logo icon is a free single-color icon of the Salesforce mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Salesforce name and logo remain trademarks of their owner.
+The Salesforce logo icon is a free single-color icon of the Salesforce mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Salesforce name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/salesforce-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=salesforce-logo) 
 
@@ -47,7 +47,7 @@ Download the Salesforce logo icon as SVG in light, regular, bold, fill or duoton
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/salesforce-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/salesforce-logo-duotone.svg) |
 
-## About the salesforce logo icon
+## About the Salesforce logo icon
 
 Use it to stand for salesforce, crm and cloud. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Salesforce logo SVG”, “Salesforce icon”, “Salesf
 
 Pairs well with the [cloud](https://www.iconmonks.co/icon/cloud/) icon. Use the same weight for all of them so they read as one set.
 
-## When to use the salesforce logo icon
+## When to use the Salesforce logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the salesforce logo icon in your code
+## Use the Salesforce logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Salesforce icon for interfaces. For the official full-color logo, use Salesforce's own brand assets.
 
-## Collections with the salesforce logo icon
+## Collections with the Salesforce logo icon
 
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
 
@@ -172,17 +172,21 @@ This is a single-color Salesforce icon for interfaces. For the official full-col
 * [cloud-fog](https://www.iconmonks.co/icon/cloud-fog/)
 * [cloud-gear](https://www.iconmonks.co/icon/cloud-gear/)
 
-## Questions about the salesforce logo icon
+## Questions about the Salesforce logo icon
 
 ### Is this the official Salesforce logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Salesforce mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Salesforce's own brand assets and follow its guidelines. The drawing is MIT licensed; the Salesforce name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Salesforce mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Salesforce's own brand assets and follow its guidelines. The drawing is MIT licensed. The Salesforce name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the salesforce logo icon?
+### Can I download the Salesforce logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Salesforce logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the salesforce logo icon should I use?
+### How do I change the color and size of the Salesforce logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Salesforce logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

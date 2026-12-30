@@ -1,6 +1,6 @@
 ---
-title: "Shazam Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Shazam logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Shazam Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Shazam logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/shazam-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/shazam-logo/
 
 # Shazam logo icon
 
-The Shazam logo icon is a free single-color icon of the Shazam mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Shazam name and logo remain trademarks of their owner.
+The Shazam logo icon is a free single-color icon of the Shazam mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Shazam name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/shazam-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=shazam-logo) 
 
@@ -47,7 +47,7 @@ Download the Shazam logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/shazam-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/shazam-logo-duotone.svg) |
 
-## About the shazam logo icon
+## About the Shazam logo icon
 
 Use it to stand for shazam, apple and music recognition. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Shazam logo SVG”, “Shazam icon”, “Shazam symbol�
 
 Pairs well with the [lyrics](https://www.iconmonks.co/icon/lyrics/), [music note](https://www.iconmonks.co/icon/music-note/) and [eye scan](https://www.iconmonks.co/icon/eye-scan/) icons, which share the “music” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the shazam logo icon
+## When to use the Shazam logo icon
 
 * Listen-on and watch-on buttons, media embeds and creator link pages
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the shazam logo icon in your code
+## Use the Shazam logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Shazam icon for interfaces. For the official full-color logo, use Shazam's own brand assets.
 
-## Collections with the shazam logo icon
+## Collections with the Shazam logo icon
 
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
@@ -174,17 +174,21 @@ This is a single-color Shazam icon for interfaces. For the official full-color l
 * [image-scan](https://www.iconmonks.co/icon/image-scan/)
 * [microphone-sparkle](https://www.iconmonks.co/icon/microphone-sparkle/)
 
-## Questions about the shazam logo icon
+## Questions about the Shazam logo icon
 
 ### Is this the official Shazam logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Shazam mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Shazam's own brand assets and follow its guidelines. The drawing is MIT licensed; the Shazam name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Shazam mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Shazam's own brand assets and follow its guidelines. The drawing is MIT licensed. The Shazam name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the shazam logo icon?
+### Can I download the Shazam logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Shazam logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the shazam logo icon should I use?
+### How do I change the color and size of the Shazam logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Shazam logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

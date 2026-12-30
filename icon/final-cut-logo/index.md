@@ -1,6 +1,6 @@
 ---
-title: "Final Cut Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Final Cut logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Final Cut Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Final Cut logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/final-cut-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/final-cut-logo/
 
 # Final Cut logo icon
 
-The Final Cut logo icon is a free single-color icon of the Final Cut mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Final Cut name and logo remain trademarks of their owner.
+The Final Cut logo icon is a free single-color icon of the Final Cut mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Final Cut name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/final-cut-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=final-cut-logo) 
 
@@ -47,7 +47,7 @@ Download the Final Cut logo icon as SVG in light, regular, bold, fill or duotone
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/final-cut-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/final-cut-logo-duotone.svg) |
 
-## About the final cut logo icon
+## About the Final Cut logo icon
 
 The Final Cut logo icon stands for Final Cut, the video editing app from Apple. Use it in export menus, creator tool lists and film workflows next to other editing and media marks.
 
@@ -57,13 +57,13 @@ Also searched for as “Final Cut logo SVG”, “Final Cut icon”, “Final Cu
 
 Pairs well with the [apple half](https://www.iconmonks.co/icon/apple-half/), [file video](https://www.iconmonks.co/icon/file-video/) and [film strip](https://www.iconmonks.co/icon/film-strip/) icons, which share the “film” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the final cut logo icon
+## When to use the Final Cut logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the final cut logo icon in your code
+## Use the Final Cut logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Final Cut icon for interfaces. For the official full-color logo, use Final Cut's own brand assets.
 
-## Collections with the final cut logo icon
+## Collections with the Final Cut logo icon
 
 * [film icons](https://www.iconmonks.co/topics/film-icons/) 13
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
@@ -175,17 +175,21 @@ This is a single-color Final Cut icon for interfaces. For the official full-colo
 * [director-chair](https://www.iconmonks.co/icon/director-chair/)
 * [eraser-plus](https://www.iconmonks.co/icon/eraser-plus/)
 
-## Questions about the final cut logo icon
+## Questions about the Final Cut logo icon
 
 ### Is this the official Final Cut logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Final Cut mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Final Cut's own brand assets and follow its guidelines. The drawing is MIT licensed; the Final Cut name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Final Cut mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Final Cut's own brand assets and follow its guidelines. The drawing is MIT licensed. The Final Cut name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the final cut logo icon?
+### Can I download the Final Cut logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Final Cut logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the final cut logo icon should I use?
+### How do I change the color and size of the Final Cut logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Final Cut logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

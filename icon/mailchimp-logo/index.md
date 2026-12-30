@@ -1,6 +1,6 @@
 ---
-title: "Mailchimp Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Mailchimp logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Mailchimp Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Mailchimp logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/mailchimp-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/mailchimp-logo/
 
 # Mailchimp logo icon
 
-The Mailchimp logo icon is a free single-color icon of the Mailchimp mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Mailchimp name and logo remain trademarks of their owner.
+The Mailchimp logo icon is a free single-color icon of the Mailchimp mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Mailchimp name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/mailchimp-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=mailchimp-logo) 
 
@@ -47,7 +47,7 @@ Download the Mailchimp logo icon as SVG in light, regular, bold, fill or duotone
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/mailchimp-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/mailchimp-logo-duotone.svg) |
 
-## About the mailchimp logo icon
+## About the Mailchimp logo icon
 
 Use it to stand for mailchimp, email marketing and newsletter. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Mailchimp logo SVG”, “Mailchimp icon”, “Mailchim
 
 Pairs well with the [ad circle](https://www.iconmonks.co/icon/ad-circle/), [badge ad](https://www.iconmonks.co/icon/badge-ad/) and [brochure](https://www.iconmonks.co/icon/brochure/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the mailchimp logo icon
+## When to use the Mailchimp logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the mailchimp logo icon in your code
+## Use the Mailchimp logo icon in your code
 
 ### React
 
@@ -168,17 +168,21 @@ This is a single-color Mailchimp icon for interfaces. For the official full-colo
 * [envelope-bitcoin](https://www.iconmonks.co/icon/envelope-bitcoin/)
 * [envelope-check](https://www.iconmonks.co/icon/envelope-check/)
 
-## Questions about the mailchimp logo icon
+## Questions about the Mailchimp logo icon
 
 ### Is this the official Mailchimp logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Mailchimp mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Mailchimp's own brand assets and follow its guidelines. The drawing is MIT licensed; the Mailchimp name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Mailchimp mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Mailchimp's own brand assets and follow its guidelines. The drawing is MIT licensed. The Mailchimp name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the mailchimp logo icon?
+### Can I download the Mailchimp logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Mailchimp logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the mailchimp logo icon should I use?
+### How do I change the color and size of the Mailchimp logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Mailchimp logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

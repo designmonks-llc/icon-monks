@@ -1,6 +1,6 @@
 ---
-title: "Google Play Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Google Play logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Google Play Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Google Play logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/google-play-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/google-play-logo/
 
 # Google Play logo icon
 
-The Google Play logo icon is a free single-color icon of the Google Play mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google Play name and logo remain trademarks of their owner.
+The Google Play logo icon is a free single-color icon of the Google Play mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Google Play name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/google-play-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-play-logo) 
 
@@ -47,7 +47,7 @@ Download the Google Play logo icon as SVG in light, regular, bold, fill or duoto
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/google-play-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/google-play-logo-duotone.svg) |
 
-## About the google play logo icon
+## About the Google Play logo icon
 
 Use it to stand for google play, play store and android. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Google Play logo SVG”, “Google Play icon”, “Goog
 
 Pairs well with the [app switcher](https://www.iconmonks.co/icon/app-switcher/), [dots nine circle](https://www.iconmonks.co/icon/dots-nine-circle/) and [robot](https://www.iconmonks.co/icon/robot/) icons, which share the “android” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the google play logo icon
+## When to use the Google Play logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the google play logo icon in your code
+## Use the Google Play logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Google Play icon for interfaces. For the official full-color logo, use Google Play's own brand assets.
 
-## Collections with the google play logo icon
+## Collections with the Google Play logo icon
 
 * [play icons](https://www.iconmonks.co/topics/play-icons/) 18
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
@@ -173,17 +173,21 @@ This is a single-color Google Play icon for interfaces. For the official full-co
 * [squares-list](https://www.iconmonks.co/icon/squares-list/)
 * [clock-play](https://www.iconmonks.co/icon/clock-play/)
 
-## Questions about the google play logo icon
+## Questions about the Google Play logo icon
 
 ### Is this the official Google Play logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Play mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Play's own brand assets and follow its guidelines. The drawing is MIT licensed; the Google Play name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Play mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Play's own brand assets and follow its guidelines. The drawing is MIT licensed. The Google Play name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the google play logo icon?
+### Can I download the Google Play logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Google Play logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the google play logo icon should I use?
+### How do I change the color and size of the Google Play logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Google Play logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "MongoDB Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the MongoDB logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "MongoDB Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the MongoDB logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/mongodb-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/mongodb-logo/
 
 # MongoDB logo icon
 
-The MongoDB logo icon is a free single-color icon of the MongoDB mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the MongoDB name and logo remain trademarks of their owner.
+The MongoDB logo icon is a free single-color icon of the MongoDB mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The MongoDB name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/mongodb-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=mongodb-logo) 
 
@@ -47,7 +47,7 @@ Download the MongoDB logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/mongodb-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/mongodb-logo-duotone.svg) |
 
-## About the mongodb logo icon
+## About the MongoDB logo icon
 
 Use it to stand for mongodb, mongo and database. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “MongoDB logo SVG”, “MongoDB icon”, “MongoDB symb
 
 Pairs well with the [cannabis](https://www.iconmonks.co/icon/cannabis/), [clover](https://www.iconmonks.co/icon/clover/) and [house leaf](https://www.iconmonks.co/icon/house-leaf/) icons, which share the “leaf” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the mongodb logo icon
+## When to use the MongoDB logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the mongodb logo icon in your code
+## Use the MongoDB logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color MongoDB icon for interfaces. For the official full-color logo, use MongoDB's own brand assets.
 
-## Collections with the mongodb logo icon
+## Collections with the MongoDB logo icon
 
 * [database icons](https://www.iconmonks.co/topics/database-icons/) 56
 
@@ -173,17 +173,21 @@ This is a single-color MongoDB icon for interfaces. For the official full-color 
 * [database-arrow-down](https://www.iconmonks.co/icon/database-arrow-down/)
 * [database-arrow-up](https://www.iconmonks.co/icon/database-arrow-up/)
 
-## Questions about the mongodb logo icon
+## Questions about the MongoDB logo icon
 
 ### Is this the official MongoDB logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the MongoDB mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use MongoDB's own brand assets and follow its guidelines. The drawing is MIT licensed; the MongoDB name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the MongoDB mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use MongoDB's own brand assets and follow its guidelines. The drawing is MIT licensed. The MongoDB name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the mongodb logo icon?
+### Can I download the MongoDB logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the MongoDB logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the mongodb logo icon should I use?
+### How do I change the color and size of the MongoDB logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the MongoDB logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "LottieFiles Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the LottieFiles logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "LottieFiles Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the LottieFiles logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/lottiefiles-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/lottiefiles-logo/
 
 # LottieFiles logo icon
 
-The LottieFiles logo icon is a free single-color icon of the LottieFiles mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the LottieFiles name and logo remain trademarks of their owner.
+The LottieFiles logo icon is a free single-color icon of the LottieFiles mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The LottieFiles name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/lottiefiles-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=lottiefiles-logo) 
 
@@ -47,7 +47,7 @@ Download the LottieFiles logo icon as SVG in light, regular, bold, fill or duoto
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/lottiefiles-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/lottiefiles-logo-duotone.svg) |
 
-## About the lottiefiles logo icon
+## About the LottieFiles logo icon
 
 Use it to stand for lottiefiles, lottie and animation. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “LottieFiles logo SVG”, “LottieFiles icon”, “Lott
 
 Pairs well with the [animation](https://www.iconmonks.co/icon/animation/), [reduce motion](https://www.iconmonks.co/icon/reduce-motion/) and [blur motion](https://www.iconmonks.co/icon/blur-motion/) icons, which share the “animation” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the lottiefiles logo icon
+## When to use the LottieFiles logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the lottiefiles logo icon in your code
+## Use the LottieFiles logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color LottieFiles icon for interfaces. For the official full-color logo, use LottieFiles's own brand assets.
 
-## Collections with the lottiefiles logo icon
+## Collections with the LottieFiles logo icon
 
 * [animation icons](https://www.iconmonks.co/topics/animation-icons/) 22
 
@@ -172,17 +172,21 @@ This is a single-color LottieFiles icon for interfaces. For the official full-co
 * [ease-in](https://www.iconmonks.co/icon/ease-in/)
 * [ease-in-out](https://www.iconmonks.co/icon/ease-in-out/)
 
-## Questions about the lottiefiles logo icon
+## Questions about the LottieFiles logo icon
 
 ### Is this the official LottieFiles logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the LottieFiles mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use LottieFiles's own brand assets and follow its guidelines. The drawing is MIT licensed; the LottieFiles name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the LottieFiles mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use LottieFiles's own brand assets and follow its guidelines. The drawing is MIT licensed. The LottieFiles name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the lottiefiles logo icon?
+### Can I download the LottieFiles logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the LottieFiles logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the lottiefiles logo icon should I use?
+### How do I change the color and size of the LottieFiles logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the LottieFiles logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

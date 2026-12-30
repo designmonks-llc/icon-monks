@@ -1,6 +1,6 @@
 ---
-title: "Gojek Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Gojek logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Gojek Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Gojek logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/gojek-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/gojek-logo/
 
 # Gojek logo icon
 
-The Gojek logo icon is a free single-color icon of the Gojek mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Gojek name and logo remain trademarks of their owner.
+The Gojek logo icon is a free single-color icon of the Gojek mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Gojek name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/gojek-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=gojek-logo) 
 
@@ -47,7 +47,7 @@ Download the Gojek logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/gojek-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/gojek-logo-duotone.svg) |
 
-## About the gojek logo icon
+## About the Gojek logo icon
 
 Use it to stand for gojek, ride hailing and delivery. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Gojek logo SVG”, “Gojek icon”, “Gojek symbol”,
 
 Pairs well with the [bedug](https://www.iconmonks.co/icon/bedug/), [ketupat](https://www.iconmonks.co/icon/ketupat/) and [stupa](https://www.iconmonks.co/icon/stupa/) icons, which share the “indonesia” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the gojek logo icon
+## When to use the Gojek logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the gojek logo icon in your code
+## Use the Gojek logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Gojek icon for interfaces. For the official full-color logo, use Gojek's own brand assets.
 
-## Collections with the gojek logo icon
+## Collections with the Gojek logo icon
 
 * [delivery icons](https://www.iconmonks.co/topics/delivery-icons/) 16
 
@@ -172,17 +172,21 @@ This is a single-color Gojek icon for interfaces. For the official full-color lo
 * [hand-package](https://www.iconmonks.co/icon/hand-package/)
 * [mailbox](https://www.iconmonks.co/icon/mailbox/)
 
-## Questions about the gojek logo icon
+## Questions about the Gojek logo icon
 
 ### Is this the official Gojek logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Gojek mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Gojek's own brand assets and follow its guidelines. The drawing is MIT licensed; the Gojek name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Gojek mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Gojek's own brand assets and follow its guidelines. The drawing is MIT licensed. The Gojek name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the gojek logo icon?
+### Can I download the Gojek logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Gojek logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the gojek logo icon should I use?
+### How do I change the color and size of the Gojek logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Gojek logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

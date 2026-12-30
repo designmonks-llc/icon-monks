@@ -1,6 +1,6 @@
 ---
-title: "Design Monks Logo Icon SVG for UI, Free Download"
-description: "Get the Design Monks logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Design Monks Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Design Monks logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/design-monks-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/design-monks-logo/
 
 # Design Monks logo icon
 
-The Design Monks logo icon is a free single-color icon of the Design Monks mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Design Monks name and logo remain trademarks of their owner.
+The Design Monks logo icon is a free single-color icon of the Design Monks mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Design Monks name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/design-monks-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=design-monks-logo) 
 
@@ -47,7 +47,7 @@ Download the Design Monks logo icon as SVG in light, regular, bold, fill or duot
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/design-monks-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/design-monks-logo-duotone.svg) |
 
-## About the design monks logo icon
+## About the Design Monks logo icon
 
 Use it to stand for design monks, logo and brand. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Design Monks logo SVG”, “Design Monks icon”, “De
 
 Pairs well with the [calendar smile](https://www.iconmonks.co/icon/calendar-smile/), [clipboard smile](https://www.iconmonks.co/icon/clipboard-smile/) and [database smile](https://www.iconmonks.co/icon/database-smile/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the design monks logo icon
+## When to use the Design Monks logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the design monks logo icon in your code
+## Use the Design Monks logo icon in your code
 
 ### React
 
@@ -167,17 +167,21 @@ This is a single-color Design Monks icon for interfaces. For the official full-c
 * [chat-text](https://www.iconmonks.co/icon/chat-text/)
 * [chat-thought](https://www.iconmonks.co/icon/chat-thought/)
 
-## Questions about the design monks logo icon
+## Questions about the Design Monks logo icon
 
 ### Is this the official Design Monks logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Design Monks mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Design Monks's own brand assets and follow its guidelines. The drawing is MIT licensed; the Design Monks name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Design Monks mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Design Monks's own brand assets and follow its guidelines. The drawing is MIT licensed. The Design Monks name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the design monks logo icon?
+### Can I download the Design Monks logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Design Monks logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the design monks logo icon should I use?
+### How do I change the color and size of the Design Monks logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Design Monks logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

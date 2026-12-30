@@ -1,6 +1,6 @@
 ---
-title: "PHP Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the PHP logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "PHP Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the PHP logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/php-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/php-logo/
 
 # PHP logo icon
 
-The PHP logo icon is a free single-color icon of the PHP mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the PHP name and logo remain trademarks of their owner.
+The PHP logo icon is a free single-color icon of the PHP mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The PHP name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/php-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=php-logo) 
 
@@ -47,7 +47,7 @@ Download the PHP logo icon as SVG in light, regular, bold, fill or duotone. PNG,
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/php-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/php-logo-duotone.svg) |
 
-## About the php logo icon
+## About the PHP logo icon
 
 Use it to stand for php, programming language and web development. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “PHP logo SVG”, “PHP icon”, “PHP symbol”, “pr
 
 Pairs well with the [text c](https://www.iconmonks.co/icon/text-c/), [globe](https://www.iconmonks.co/icon/globe/) and [cloud database](https://www.iconmonks.co/icon/cloud-database/) icons, which share the “programming language” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the php logo icon
+## When to use the PHP logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the php logo icon in your code
+## Use the PHP logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color PHP icon for interfaces. For the official full-color logo, use PHP's own brand assets.
 
-## Collections with the php logo icon
+## Collections with the PHP logo icon
 
 * [server icons](https://www.iconmonks.co/topics/server-icons/) 15
 * [programming language icons](https://www.iconmonks.co/topics/programming-language-icons/) 27
@@ -173,17 +173,21 @@ This is a single-color PHP icon for interfaces. For the official full-color logo
 * [hard-drive-network](https://www.iconmonks.co/icon/hard-drive-network/)
 * [hard-drives](https://www.iconmonks.co/icon/hard-drives/)
 
-## Questions about the php logo icon
+## Questions about the PHP logo icon
 
 ### Is this the official PHP logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the PHP mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use PHP's own brand assets and follow its guidelines. The drawing is MIT licensed; the PHP name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the PHP mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use PHP's own brand assets and follow its guidelines. The drawing is MIT licensed. The PHP name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the php logo icon?
+### Can I download the PHP logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the PHP logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the php logo icon should I use?
+### How do I change the color and size of the PHP logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the PHP logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

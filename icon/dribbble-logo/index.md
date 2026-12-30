@@ -1,6 +1,6 @@
 ---
-title: "Dribbble Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Dribbble logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Dribbble Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Dribbble logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/dribbble-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/dribbble-logo/
 
 # Dribbble logo icon
 
-The Dribbble logo icon is a free single-color icon of the Dribbble mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Dribbble name and logo remain trademarks of their owner.
+The Dribbble logo icon is a free single-color icon of the Dribbble mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Dribbble name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/dribbble-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=dribbble-logo) 
 
@@ -47,7 +47,7 @@ Download the Dribbble logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/dribbble-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/dribbble-logo-duotone.svg) |
 
-## About the dribbble logo icon
+## About the Dribbble logo icon
 
 Use it to stand for dribbble, design and community. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “Dribbble logo SVG”, “Dribbble icon”, “Dribbble s
 
 Pairs well with the [briefcase](https://www.iconmonks.co/icon/briefcase/), [chart pie bitcoin](https://www.iconmonks.co/icon/chart-pie-bitcoin/) and [community](https://www.iconmonks.co/icon/community/) icons, which share the “community” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the dribbble logo icon
+## When to use the Dribbble logo icon
 
 * Social links in footers, share menus and “sign in with” buttons
 * Tool stacks in portfolios, design system docs and import or export menus
@@ -63,7 +63,7 @@ Pairs well with the [briefcase](https://www.iconmonks.co/icon/briefcase/), [char
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the dribbble logo icon in your code
+## Use the Dribbble logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Dribbble icon for interfaces. For the official full-color logo, use Dribbble's own brand assets.
 
-## Collections with the dribbble logo icon
+## Collections with the Dribbble logo icon
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
 * [ball icons](https://www.iconmonks.co/topics/ball-icons/) 23
@@ -176,17 +176,21 @@ This is a single-color Dribbble icon for interfaces. For the official full-color
 * [billiard-ball](https://www.iconmonks.co/icon/billiard-ball/)
 * [bowling](https://www.iconmonks.co/icon/bowling/)
 
-## Questions about the dribbble logo icon
+## Questions about the Dribbble logo icon
 
 ### Is this the official Dribbble logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Dribbble mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Dribbble's own brand assets and follow its guidelines. The drawing is MIT licensed; the Dribbble name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Dribbble mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Dribbble's own brand assets and follow its guidelines. The drawing is MIT licensed. The Dribbble name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the dribbble logo icon?
+### Can I download the Dribbble logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Dribbble logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the dribbble logo icon should I use?
+### How do I change the color and size of the Dribbble logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Dribbble logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

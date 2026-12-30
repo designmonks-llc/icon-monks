@@ -1,6 +1,6 @@
 ---
-title: "Node.js Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Node.js logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Node.js Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Node.js logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/nodejs-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/nodejs-logo/
 
 # Node.js logo icon
 
-The Node.js logo icon is a free single-color icon of the Node.js mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Node.js name and logo remain trademarks of their owner.
+The Node.js logo icon is a free single-color icon of the Node.js mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Node.js name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/nodejs-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=nodejs-logo) 
 
@@ -47,7 +47,7 @@ Download the Node.js logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/nodejs-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/nodejs-logo-duotone.svg) |
 
-## About the node.js logo icon
+## About the Node.js logo icon
 
 Use it to stand for nodejs, node.js and node. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Node.js logo SVG”, “Node.js icon”, “Node.js symb
 
 Pairs well with the [bezier node](https://www.iconmonks.co/icon/bezier-node/), [graph arrow down](https://www.iconmonks.co/icon/graph-arrow-down/) and [pen nib minus](https://www.iconmonks.co/icon/pen-nib-minus/) icons, which share the “node” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the node.js logo icon
+## When to use the Node.js logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the node.js logo icon in your code
+## Use the Node.js logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Node.js icon for interfaces. For the official full-color logo, use Node.js's own brand assets.
 
-## Collections with the node.js logo icon
+## Collections with the Node.js logo icon
 
 * [server icons](https://www.iconmonks.co/topics/server-icons/) 15
 * [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
@@ -175,17 +175,21 @@ This is a single-color Node.js icon for interfaces. For the official full-color 
 * [database](https://www.iconmonks.co/icon/database/)
 * [database-network](https://www.iconmonks.co/icon/database-network/)
 
-## Questions about the node.js logo icon
+## Questions about the Node.js logo icon
 
 ### Is this the official Node.js logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Node.js mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Node.js's own brand assets and follow its guidelines. The drawing is MIT licensed; the Node.js name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Node.js mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Node.js's own brand assets and follow its guidelines. The drawing is MIT licensed. The Node.js name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the node.js logo icon?
+### Can I download the Node.js logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Node.js logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the node.js logo icon should I use?
+### How do I change the color and size of the Node.js logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Node.js logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

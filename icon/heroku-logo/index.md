@@ -1,6 +1,6 @@
 ---
-title: "Heroku Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Heroku logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Heroku Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Heroku logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/heroku-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/heroku-logo/
 
 # Heroku logo icon
 
-The Heroku logo icon is a free single-color icon of the Heroku mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Heroku name and logo remain trademarks of their owner.
+The Heroku logo icon is a free single-color icon of the Heroku mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Heroku name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/heroku-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=heroku-logo) 
 
@@ -47,7 +47,7 @@ Download the Heroku logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/heroku-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/heroku-logo-duotone.svg) |
 
-## About the heroku logo icon
+## About the Heroku logo icon
 
 Use it to stand for heroku, hosting and cloud. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Heroku logo SVG”, “Heroku icon”, “Heroku symbol�
 
 Pairs well with the [cube send](https://www.iconmonks.co/icon/cube-send/), [scale platform](https://www.iconmonks.co/icon/scale-platform/) and [cloud database](https://www.iconmonks.co/icon/cloud-database/) icons, which share the “hosting” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the heroku logo icon
+## When to use the Heroku logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the heroku logo icon in your code
+## Use the Heroku logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Heroku icon for interfaces. For the official full-color logo, use Heroku's own brand assets.
 
-## Collections with the heroku logo icon
+## Collections with the Heroku logo icon
 
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
 
@@ -173,17 +173,21 @@ This is a single-color Heroku icon for interfaces. For the official full-color l
 * [cloud-currency-dollar](https://www.iconmonks.co/icon/cloud-currency-dollar/)
 * [cloud-drizzle](https://www.iconmonks.co/icon/cloud-drizzle/)
 
-## Questions about the heroku logo icon
+## Questions about the Heroku logo icon
 
 ### Is this the official Heroku logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Heroku mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Heroku's own brand assets and follow its guidelines. The drawing is MIT licensed; the Heroku name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Heroku mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Heroku's own brand assets and follow its guidelines. The drawing is MIT licensed. The Heroku name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the heroku logo icon?
+### Can I download the Heroku logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Heroku logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the heroku logo icon should I use?
+### How do I change the color and size of the Heroku logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Heroku logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

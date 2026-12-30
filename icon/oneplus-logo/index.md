@@ -1,6 +1,6 @@
 ---
-title: "OnePlus Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the OnePlus logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "OnePlus Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the OnePlus logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/oneplus-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/oneplus-logo/
 
 # OnePlus logo icon
 
-The OnePlus logo icon is a free single-color icon of the OnePlus mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the OnePlus name and logo remain trademarks of their owner.
+The OnePlus logo icon is a free single-color icon of the OnePlus mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The OnePlus name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/oneplus-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=oneplus-logo) 
 
@@ -47,7 +47,7 @@ Download the OnePlus logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/oneplus-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/oneplus-logo-duotone.svg) |
 
-## About the oneplus logo icon
+## About the OnePlus logo icon
 
 Use it to stand for oneplus, 1+ and phone. The regular weight is a single path made of 3 shapes.
 
@@ -55,13 +55,13 @@ Also searched for as “OnePlus logo SVG”, “OnePlus icon”, “OnePlus symb
 
 Pairs well with the [device mobile](https://www.iconmonks.co/icon/device-mobile/) icon, which shares the “phone” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the oneplus logo icon
+## When to use the OnePlus logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the oneplus logo icon in your code
+## Use the OnePlus logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color OnePlus icon for interfaces. For the official full-color logo, use OnePlus's own brand assets.
 
-## Collections with the oneplus logo icon
+## Collections with the OnePlus logo icon
 
 * [phone icons](https://www.iconmonks.co/topics/phone-icons/) 65
 
@@ -172,17 +172,21 @@ This is a single-color OnePlus icon for interfaces. For the official full-color 
 * [device-mobile-push-pin](https://www.iconmonks.co/icon/device-mobile-push-pin/)
 * [device-mobile-sparkle](https://www.iconmonks.co/icon/device-mobile-sparkle/)
 
-## Questions about the oneplus logo icon
+## Questions about the OnePlus logo icon
 
 ### Is this the official OnePlus logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the OnePlus mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use OnePlus's own brand assets and follow its guidelines. The drawing is MIT licensed; the OnePlus name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the OnePlus mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use OnePlus's own brand assets and follow its guidelines. The drawing is MIT licensed. The OnePlus name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the oneplus logo icon?
+### Can I download the OnePlus logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the OnePlus logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the oneplus logo icon should I use?
+### How do I change the color and size of the OnePlus logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the OnePlus logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

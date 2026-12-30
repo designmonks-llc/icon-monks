@@ -1,6 +1,6 @@
 ---
-title: "Ethereum Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Ethereum logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Ethereum Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Ethereum logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/ethereum-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/ethereum-logo/
 
 # Ethereum logo icon
 
-The Ethereum logo icon is a free single-color icon of the Ethereum mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Ethereum name and logo remain trademarks of their owner.
+The Ethereum logo icon is a free single-color icon of the Ethereum mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Ethereum name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/ethereum-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=ethereum-logo) 
 
@@ -47,7 +47,7 @@ Download the Ethereum logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/ethereum-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/ethereum-logo-duotone.svg) |
 
-## About the ethereum logo icon
+## About the Ethereum logo icon
 
 Use it to stand for ethereum, eth and crypto. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Ethereum logo SVG”, “Ethereum icon”, “Ethereum s
 
 Pairs well with the [blockchain](https://www.iconmonks.co/icon/blockchain/), [database bitcoin](https://www.iconmonks.co/icon/database-bitcoin/) and [shield blockchain](https://www.iconmonks.co/icon/shield-blockchain/) icons, which share the “crypto” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the ethereum logo icon
+## When to use the Ethereum logo icon
 
 * Wallet connect screens, token lists and exchange dashboards
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the ethereum logo icon in your code
+## Use the Ethereum logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Ethereum icon for interfaces. For the official full-color logo, use Ethereum's own brand assets.
 
-## Collections with the ethereum logo icon
+## Collections with the Ethereum logo icon
 
 * [crypto icons](https://www.iconmonks.co/topics/crypto-icons/) 41
 
@@ -173,17 +173,21 @@ This is a single-color Ethereum icon for interfaces. For the official full-color
 * [cloud-bitcoin](https://www.iconmonks.co/icon/cloud-bitcoin/)
 * [coin-bitcoin](https://www.iconmonks.co/icon/coin-bitcoin/)
 
-## Questions about the ethereum logo icon
+## Questions about the Ethereum logo icon
 
 ### Is this the official Ethereum logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Ethereum mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Ethereum's own brand assets and follow its guidelines. The drawing is MIT licensed; the Ethereum name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Ethereum mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Ethereum's own brand assets and follow its guidelines. The drawing is MIT licensed. The Ethereum name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the ethereum logo icon?
+### Can I download the Ethereum logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Ethereum logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the ethereum logo icon should I use?
+### How do I change the color and size of the Ethereum logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Ethereum logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "Diners Club Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Diners Club logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Diners Club Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Diners Club logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/diners-club-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/diners-club-logo/
 
 # Diners Club logo icon
 
-The Diners Club logo icon is a free single-color icon of the Diners Club mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Diners Club name and logo remain trademarks of their owner.
+The Diners Club logo icon is a free single-color icon of the Diners Club mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Diners Club name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/diners-club-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=diners-club-logo) 
 
@@ -47,7 +47,7 @@ Download the Diners Club logo icon as SVG in light, regular, bold, fill or duoto
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/diners-club-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/diners-club-logo-duotone.svg) |
 
-## About the diners club logo icon
+## About the Diners Club logo icon
 
 Use it to stand for diners club, credit card and payment. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Diners Club logo SVG”, “Diners Club icon”, “Dine
 
 Pairs well with the [credit card](https://www.iconmonks.co/icon/credit-card/) icon, which shares the “payment” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the diners club logo icon
+## When to use the Diners Club logo icon
 
 * Checkout payment-method rows, invoices and billing settings
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the diners club logo icon in your code
+## Use the Diners Club logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Diners Club icon for interfaces. For the official full-color logo, use Diners Club's own brand assets.
 
-## Collections with the diners club logo icon
+## Collections with the Diners Club logo icon
 
 * [payment icons](https://www.iconmonks.co/topics/payment-icons/) 30
 
@@ -172,17 +172,21 @@ This is a single-color Diners Club icon for interfaces. For the official full-co
 * [credit-card-slash](https://www.iconmonks.co/icon/credit-card-slash/)
 * [credit-card-swap](https://www.iconmonks.co/icon/credit-card-swap/)
 
-## Questions about the diners club logo icon
+## Questions about the Diners Club logo icon
 
 ### Is this the official Diners Club logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Diners Club mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Diners Club's own brand assets and follow its guidelines. The drawing is MIT licensed; the Diners Club name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Diners Club mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Diners Club's own brand assets and follow its guidelines. The drawing is MIT licensed. The Diners Club name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the diners club logo icon?
+### Can I download the Diners Club logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Diners Club logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the diners club logo icon should I use?
+### How do I change the color and size of the Diners Club logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Diners Club logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

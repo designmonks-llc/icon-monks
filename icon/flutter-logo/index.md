@@ -1,6 +1,6 @@
 ---
-title: "Flutter Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Flutter logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Flutter Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Flutter logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/flutter-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/flutter-logo/
 
 # Flutter logo icon
 
-The Flutter logo icon is a free single-color icon of the Flutter mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Flutter name and logo remain trademarks of their owner.
+The Flutter logo icon is a free single-color icon of the Flutter mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Flutter name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/flutter-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=flutter-logo) 
 
@@ -47,7 +47,7 @@ Download the Flutter logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/flutter-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/flutter-logo-duotone.svg) |
 
-## About the flutter logo icon
+## About the Flutter logo icon
 
 Use it to stand for flutter, dart and google. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Flutter logo SVG”, “Flutter icon”, “Flutter symb
 
 Pairs well with the [scale platform](https://www.iconmonks.co/icon/scale-platform/), [arrows cross](https://www.iconmonks.co/icon/arrows-cross/) and [earth layers](https://www.iconmonks.co/icon/earth-layers/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the flutter logo icon
+## When to use the Flutter logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the flutter logo icon in your code
+## Use the Flutter logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Flutter icon for interfaces. For the official full-color logo, use Flutter's own brand assets.
 
-## Collections with the flutter logo icon
+## Collections with the Flutter logo icon
 
 * [framework icons](https://www.iconmonks.co/topics/framework-icons/) 16
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
@@ -176,17 +176,21 @@ This is a single-color Flutter icon for interfaces. For the official full-color 
 * [device-mobile](https://www.iconmonks.co/icon/device-mobile/)
 * [device-mobile-arrow-down](https://www.iconmonks.co/icon/device-mobile-arrow-down/)
 
-## Questions about the flutter logo icon
+## Questions about the Flutter logo icon
 
 ### Is this the official Flutter logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Flutter mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Flutter's own brand assets and follow its guidelines. The drawing is MIT licensed; the Flutter name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Flutter mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Flutter's own brand assets and follow its guidelines. The drawing is MIT licensed. The Flutter name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the flutter logo icon?
+### Can I download the Flutter logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Flutter logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the flutter logo icon should I use?
+### How do I change the color and size of the Flutter logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Flutter logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

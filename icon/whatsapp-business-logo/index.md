@@ -1,6 +1,6 @@
 ---
-title: "WhatsApp Business Logo Icon SVG for UI, Free Download"
-description: "Get the WhatsApp Business logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "WhatsApp Business Logo Icon SVG & PNG, Free Download"
+description: "Download the WhatsApp Business logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/whatsapp-business-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/whatsapp-business-logo/
 
 # WhatsApp Business logo icon
 
-The WhatsApp Business logo icon is a free single-color icon of the WhatsApp Business mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the WhatsApp Business name and logo remain trademarks of their owner.
+The WhatsApp Business logo icon is a free single-color icon of the WhatsApp Business mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The WhatsApp Business name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/whatsapp-business-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=whatsapp-business-logo) 
 
@@ -47,7 +47,7 @@ Download the WhatsApp Business logo icon as SVG in light, regular, bold, fill or
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/whatsapp-business-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/whatsapp-business-logo-duotone.svg) |
 
-## About the whatsapp business logo icon
+## About the WhatsApp Business logo icon
 
 Use it to stand for whatsapp, whatsapp business and business. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “WhatsApp Business logo SVG”, “WhatsApp Business icon
 
 Pairs well with the [briefcase](https://www.iconmonks.co/icon/briefcase/), [calculator slash](https://www.iconmonks.co/icon/calculator-slash/) and [certificate slash](https://www.iconmonks.co/icon/certificate-slash/) icons, which share the “business” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the whatsapp business logo icon
+## When to use the WhatsApp Business logo icon
 
 * Social links in footers, share menus and “sign in with” buttons
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the whatsapp business logo icon in your code
+## Use the WhatsApp Business logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color WhatsApp Business icon for interfaces. For the official full-color logo, use WhatsApp Business's own brand assets.
 
-## Collections with the whatsapp business logo icon
+## Collections with the WhatsApp Business logo icon
 
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
@@ -175,17 +175,21 @@ This is a single-color WhatsApp Business icon for interfaces. For the official f
 * [chat](https://www.iconmonks.co/icon/chat/)
 * [chat-arrow-clockwise](https://www.iconmonks.co/icon/chat-arrow-clockwise/)
 
-## Questions about the whatsapp business logo icon
+## Questions about the WhatsApp Business logo icon
 
 ### Is this the official WhatsApp Business logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the WhatsApp Business mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use WhatsApp Business's own brand assets and follow its guidelines. The drawing is MIT licensed; the WhatsApp Business name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the WhatsApp Business mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use WhatsApp Business's own brand assets and follow its guidelines. The drawing is MIT licensed. The WhatsApp Business name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the whatsapp business logo icon?
+### Can I download the WhatsApp Business logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the WhatsApp Business logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the whatsapp business logo icon should I use?
+### How do I change the color and size of the WhatsApp Business logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the WhatsApp Business logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

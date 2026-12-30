@@ -1,6 +1,6 @@
 ---
-title: "Apple Finder Logo Icon SVG for UI, Free Download"
-description: "Get the Apple Finder logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Apple Finder Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Apple Finder logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/apple-finder-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/apple-finder-logo/
 
 # Apple Finder logo icon
 
-The Apple Finder logo icon is a free single-color icon of the Apple Finder mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Apple Finder name and logo remain trademarks of their owner.
+The Apple Finder logo icon is a free single-color icon of the Apple Finder mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Apple Finder name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/apple-finder-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=apple-finder-logo) 
 
@@ -47,7 +47,7 @@ Download the Apple Finder logo icon as SVG in light, regular, bold, fill or duot
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/apple-finder-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/apple-finder-logo-duotone.svg) |
 
-## About the apple finder logo icon
+## About the Apple Finder logo icon
 
 It is a finder logo variant of the apple icon, so it keeps the exact outline of the [apple](https://www.iconmonks.co/icon/apple/) icon. Use it to stand for finder, apple and macos. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Apple Finder logo SVG”, “Apple Finder icon”, “Ap
 
 Pairs well with the [bookmarks](https://www.iconmonks.co/icon/bookmarks/), [user tie](https://www.iconmonks.co/icon/user-tie/) and [archive slash](https://www.iconmonks.co/icon/archive-slash/) icons, which share the “files” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the apple finder logo icon
+## When to use the Apple Finder logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the apple finder logo icon in your code
+## Use the Apple Finder logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Apple Finder icon for interfaces. For the official full-color logo, use Apple Finder's own brand assets.
 
-## Collections with the apple finder logo icon
+## Collections with the Apple Finder logo icon
 
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
@@ -174,17 +174,21 @@ This is a single-color Apple Finder icon for interfaces. For the official full-c
 * [apple-half](https://www.iconmonks.co/icon/apple-half/)
 * [app-window](https://www.iconmonks.co/icon/app-window/)
 
-## Questions about the apple finder logo icon
+## Questions about the Apple Finder logo icon
 
 ### Is this the official Apple Finder logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Apple Finder mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Apple Finder's own brand assets and follow its guidelines. The drawing is MIT licensed; the Apple Finder name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Apple Finder mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Apple Finder's own brand assets and follow its guidelines. The drawing is MIT licensed. The Apple Finder name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the apple finder logo icon?
+### Can I download the Apple Finder logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Apple Finder logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### What is the difference between the apple finder logo and apple icons?
+### How do I change the color and size of the Apple Finder logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### What is the difference between the Apple Finder logo and apple icons?
 
 The apple finder logo icon is a finder logo variant of the apple icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 

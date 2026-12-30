@@ -1,6 +1,6 @@
 ---
-title: "Evernote Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Evernote logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Evernote Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Evernote logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/evernote-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/evernote-logo/
 
 # Evernote logo icon
 
-The Evernote logo icon is a free single-color icon of the Evernote mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Evernote name and logo remain trademarks of their owner.
+The Evernote logo icon is a free single-color icon of the Evernote mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Evernote name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/evernote-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=evernote-logo) 
 
@@ -47,7 +47,7 @@ Download the Evernote logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/evernote-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/evernote-logo-duotone.svg) |
 
-## About the evernote logo icon
+## About the Evernote logo icon
 
 Use it to stand for evernote, notes and note-taking. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Evernote logo SVG”, “Evernote icon”, “Evernote s
 
 Pairs well with the [elephant](https://www.iconmonks.co/icon/elephant/), [notes](https://www.iconmonks.co/icon/notes/) and [clipboard text](https://www.iconmonks.co/icon/clipboard-text/) icons, which share the “notes” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the evernote logo icon
+## When to use the Evernote logo icon
 
 * Integration directories, import menus and workspace connectors
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the evernote logo icon in your code
+## Use the Evernote logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Evernote icon for interfaces. For the official full-color logo, use Evernote's own brand assets.
 
-## Collections with the evernote logo icon
+## Collections with the Evernote logo icon
 
 * [productivity icons](https://www.iconmonks.co/topics/productivity-icons/) 15
 * [notes icons](https://www.iconmonks.co/topics/notes-icons/) 20
@@ -174,17 +174,21 @@ This is a single-color Evernote icon for interfaces. For the official full-color
 * [notes-slash](https://www.iconmonks.co/icon/notes-slash/)
 * [writing](https://www.iconmonks.co/icon/writing/)
 
-## Questions about the evernote logo icon
+## Questions about the Evernote logo icon
 
 ### Is this the official Evernote logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Evernote mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Evernote's own brand assets and follow its guidelines. The drawing is MIT licensed; the Evernote name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Evernote mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Evernote's own brand assets and follow its guidelines. The drawing is MIT licensed. The Evernote name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the evernote logo icon?
+### Can I download the Evernote logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Evernote logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the evernote logo icon should I use?
+### How do I change the color and size of the Evernote logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Evernote logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

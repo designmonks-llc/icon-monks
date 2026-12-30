@@ -1,6 +1,6 @@
 ---
-title: "Groww Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Groww logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Groww Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Groww logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/groww-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/groww-logo/
 
 # Groww logo icon
 
-The Groww logo icon is a free single-color icon of the Groww mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Groww name and logo remain trademarks of their owner.
+The Groww logo icon is a free single-color icon of the Groww mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Groww name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/groww-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=groww-logo) 
 
@@ -47,7 +47,7 @@ Download the Groww logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/groww-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/groww-logo-duotone.svg) |
 
-## About the groww logo icon
+## About the Groww logo icon
 
 Use it to stand for groww, investing and stocks. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Groww logo SVG”, “Groww icon”, “Groww symbol”,
 
 Pairs well with the [trend up](https://www.iconmonks.co/icon/trend-up/), [business plan](https://www.iconmonks.co/icon/business-plan/) and [options call](https://www.iconmonks.co/icon/options-call/) icons, which share the “stocks” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the groww logo icon
+## When to use the Groww logo icon
 
 * Checkout payment-method rows, invoices and billing settings
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the groww logo icon in your code
+## Use the Groww logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Groww icon for interfaces. For the official full-color logo, use Groww's own brand assets.
 
-## Collections with the groww logo icon
+## Collections with the Groww logo icon
 
 * [finance icons](https://www.iconmonks.co/topics/finance-icons/) 26
 
@@ -173,17 +173,21 @@ This is a single-color Groww icon for interfaces. For the official full-color lo
 * [order-stop-loss](https://www.iconmonks.co/icon/order-stop-loss/)
 * [bank](https://www.iconmonks.co/icon/bank/)
 
-## Questions about the groww logo icon
+## Questions about the Groww logo icon
 
 ### Is this the official Groww logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Groww mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Groww's own brand assets and follow its guidelines. The drawing is MIT licensed; the Groww name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Groww mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Groww's own brand assets and follow its guidelines. The drawing is MIT licensed. The Groww name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the groww logo icon?
+### Can I download the Groww logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Groww logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the groww logo icon should I use?
+### How do I change the color and size of the Groww logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Groww logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

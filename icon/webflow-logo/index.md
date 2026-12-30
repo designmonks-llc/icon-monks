@@ -1,6 +1,6 @@
 ---
-title: "Webflow Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Webflow logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Webflow Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Webflow logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/webflow-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/webflow-logo/
 
 # Webflow logo icon
 
-The Webflow logo icon is a free single-color icon of the Webflow mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Webflow name and logo remain trademarks of their owner.
+The Webflow logo icon is a free single-color icon of the Webflow mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Webflow name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/webflow-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=webflow-logo) 
 
@@ -47,7 +47,7 @@ Download the Webflow logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/webflow-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/webflow-logo-duotone.svg) |
 
-## About the webflow logo icon
+## About the Webflow logo icon
 
 Use it to stand for webflow, website builder and web design. The regular weight is a single path made of 1 shape.
 
@@ -55,13 +55,13 @@ Also searched for as “Webflow logo SVG”, “Webflow icon”, “Webflow symb
 
 Pairs well with the [browser](https://www.iconmonks.co/icon/browser/), [construction worker](https://www.iconmonks.co/icon/construction-worker/) and [file html](https://www.iconmonks.co/icon/file-html/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the webflow logo icon
+## When to use the Webflow logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the webflow logo icon in your code
+## Use the Webflow logo icon in your code
 
 ### React
 
@@ -168,17 +168,21 @@ This is a single-color Webflow icon for interfaces. For the official full-color 
 * [crop-3-2](https://www.iconmonks.co/icon/crop-3-2/)
 * [diabolo](https://www.iconmonks.co/icon/diabolo/)
 
-## Questions about the webflow logo icon
+## Questions about the Webflow logo icon
 
 ### Is this the official Webflow logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Webflow mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Webflow's own brand assets and follow its guidelines. The drawing is MIT licensed; the Webflow name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Webflow mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Webflow's own brand assets and follow its guidelines. The drawing is MIT licensed. The Webflow name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the webflow logo icon?
+### Can I download the Webflow logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Webflow logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the webflow logo icon should I use?
+### How do I change the color and size of the Webflow logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Webflow logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

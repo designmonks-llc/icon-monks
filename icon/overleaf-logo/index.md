@@ -1,6 +1,6 @@
 ---
-title: "Overleaf Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Overleaf logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Overleaf Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Overleaf logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/overleaf-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/overleaf-logo/
 
 # Overleaf logo icon
 
-The Overleaf logo icon is a free single-color icon of the Overleaf mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Overleaf name and logo remain trademarks of their owner.
+The Overleaf logo icon is a free single-color icon of the Overleaf mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Overleaf name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/overleaf-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=overleaf-logo) 
 
@@ -47,7 +47,7 @@ Download the Overleaf logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/overleaf-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/overleaf-logo-duotone.svg) |
 
-## About the overleaf logo icon
+## About the Overleaf logo icon
 
 Use it to stand for overleaf, latex and writing. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Overleaf logo SVG”, “Overleaf icon”, “Overleaf s
 
 Pairs well with the [brain magnifying glass](https://www.iconmonks.co/icon/brain-magnifying-glass/), [files](https://www.iconmonks.co/icon/files/) and [folder paperclip](https://www.iconmonks.co/icon/folder-paperclip/) icons, which share the “research” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the overleaf logo icon
+## When to use the Overleaf logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the overleaf logo icon in your code
+## Use the Overleaf logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Overleaf icon for interfaces. For the official full-color logo, use Overleaf's own brand assets.
 
-## Collections with the overleaf logo icon
+## Collections with the Overleaf logo icon
 
 * [writing icons](https://www.iconmonks.co/topics/writing-icons/) 14
 
@@ -172,17 +172,21 @@ This is a single-color Overleaf icon for interfaces. For the official full-color
 * [writing](https://www.iconmonks.co/icon/writing/)
 * [writing-slash](https://www.iconmonks.co/icon/writing-slash/)
 
-## Questions about the overleaf logo icon
+## Questions about the Overleaf logo icon
 
 ### Is this the official Overleaf logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Overleaf mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Overleaf's own brand assets and follow its guidelines. The drawing is MIT licensed; the Overleaf name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Overleaf mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Overleaf's own brand assets and follow its guidelines. The drawing is MIT licensed. The Overleaf name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the overleaf logo icon?
+### Can I download the Overleaf logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Overleaf logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the overleaf logo icon should I use?
+### How do I change the color and size of the Overleaf logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Overleaf logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

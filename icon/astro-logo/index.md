@@ -1,6 +1,6 @@
 ---
-title: "Astro Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Astro logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Astro Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Astro logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/astro-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/astro-logo/
 
 # Astro logo icon
 
-The Astro logo icon is a free single-color icon of the Astro mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Astro name and logo remain trademarks of their owner.
+The Astro logo icon is a free single-color icon of the Astro mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Astro name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/astro-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=astro-logo) 
 
@@ -47,7 +47,7 @@ Download the Astro logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/astro-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/astro-logo-duotone.svg) |
 
-## About the astro logo icon
+## About the Astro logo icon
 
 Use it to stand for astro, web framework and static site. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Astro logo SVG”, “Astro icon”, “Astro symbol”,
 
 Pairs well with the [coin rocket](https://www.iconmonks.co/icon/coin-rocket/), [jetpack](https://www.iconmonks.co/icon/jetpack/) and [rocket](https://www.iconmonks.co/icon/rocket/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the astro logo icon
+## When to use the Astro logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the astro logo icon in your code
+## Use the Astro logo icon in your code
 
 ### React
 
@@ -168,17 +168,21 @@ This is a single-color Astro icon for interfaces. For the official full-color lo
 * [favicon](https://www.iconmonks.co/icon/favicon/)
 * [browser](https://www.iconmonks.co/icon/browser/)
 
-## Questions about the astro logo icon
+## Questions about the Astro logo icon
 
 ### Is this the official Astro logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Astro mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Astro's own brand assets and follow its guidelines. The drawing is MIT licensed; the Astro name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Astro mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Astro's own brand assets and follow its guidelines. The drawing is MIT licensed. The Astro name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the astro logo icon?
+### Can I download the Astro logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Astro logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the astro logo icon should I use?
+### How do I change the color and size of the Astro logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Astro logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

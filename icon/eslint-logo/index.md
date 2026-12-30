@@ -1,6 +1,6 @@
 ---
-title: "ESLint Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the ESLint logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "ESLint Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the ESLint logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/eslint-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/eslint-logo/
 
 # ESLint logo icon
 
-The ESLint logo icon is a free single-color icon of the ESLint mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ESLint name and logo remain trademarks of their owner.
+The ESLint logo icon is a free single-color icon of the ESLint mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The ESLint name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/eslint-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=eslint-logo) 
 
@@ -47,7 +47,7 @@ Download the ESLint logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/eslint-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/eslint-logo-duotone.svg) |
 
-## About the eslint logo icon
+## About the ESLint logo icon
 
 Use it to stand for eslint, linter and javascript. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “ESLint logo SVG”, “ESLint icon”, “ESLint symbol�
 
 Pairs well with the [air quality](https://www.iconmonks.co/icon/air-quality/), [badge hq](https://www.iconmonks.co/icon/badge-hq/) and [file js](https://www.iconmonks.co/icon/file-js/) icons, which share the “javascript” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the eslint logo icon
+## When to use the ESLint logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the eslint logo icon in your code
+## Use the ESLint logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color ESLint icon for interfaces. For the official full-color logo, use ESLint's own brand assets.
 
-## Collections with the eslint logo icon
+## Collections with the ESLint logo icon
 
 * [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
 
@@ -172,17 +172,21 @@ This is a single-color ESLint icon for interfaces. For the official full-color l
 * [brackets-contain-end](https://www.iconmonks.co/icon/brackets-contain-end/)
 * [brackets-contain-start](https://www.iconmonks.co/icon/brackets-contain-start/)
 
-## Questions about the eslint logo icon
+## Questions about the ESLint logo icon
 
 ### Is this the official ESLint logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the ESLint mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ESLint's own brand assets and follow its guidelines. The drawing is MIT licensed; the ESLint name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the ESLint mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ESLint's own brand assets and follow its guidelines. The drawing is MIT licensed. The ESLint name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the eslint logo icon?
+### Can I download the ESLint logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the ESLint logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the eslint logo icon should I use?
+### How do I change the color and size of the ESLint logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the ESLint logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

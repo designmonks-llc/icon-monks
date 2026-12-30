@@ -1,6 +1,6 @@
 ---
-title: "World of Warcraft Logo Icon SVG for UI, Free Download"
-description: "Get the World of Warcraft logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "World of Warcraft Logo Icon SVG & PNG, Free Download"
+description: "Download the World of Warcraft logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/world-of-warcraft-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/world-of-warcraft-logo/
 
 # World of Warcraft logo icon
 
-The World of Warcraft logo icon is a free single-color icon of the World of Warcraft mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the World of Warcraft name and logo remain trademarks of their owner.
+The World of Warcraft logo icon is a free single-color icon of the World of Warcraft mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The World of Warcraft name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/world-of-warcraft-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=world-of-warcraft-logo) 
 
@@ -47,7 +47,7 @@ Download the World of Warcraft logo icon as SVG in light, regular, bold, fill or
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/world-of-warcraft-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/world-of-warcraft-logo-duotone.svg) |
 
-## About the world of warcraft logo icon
+## About the World of Warcraft logo icon
 
 Use it to stand for world of warcraft, warcraft and wow. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “World of Warcraft logo SVG”, “World of Warcraft icon
 
 Pairs well with the [smiley surprised](https://www.iconmonks.co/icon/smiley-surprised/), [arcade spaceship](https://www.iconmonks.co/icon/arcade-spaceship/) and [game controller](https://www.iconmonks.co/icon/game-controller/) icons, which share the “wow” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the world of warcraft logo icon
+## When to use the World of Warcraft logo icon
 
 * Platform badges, game launchers and community links
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the world of warcraft logo icon in your code
+## Use the World of Warcraft logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color World of Warcraft icon for interfaces. For the official full-color logo, use World of Warcraft's own brand assets.
 
-## Collections with the world of warcraft logo icon
+## Collections with the World of Warcraft logo icon
 
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
 * [game icons](https://www.iconmonks.co/topics/game-icons/) 42
@@ -176,17 +176,21 @@ This is a single-color World of Warcraft icon for interfaces. For the official f
 * [globe-minus](https://www.iconmonks.co/icon/globe-minus/)
 * [globe-plus](https://www.iconmonks.co/icon/globe-plus/)
 
-## Questions about the world of warcraft logo icon
+## Questions about the World of Warcraft logo icon
 
 ### Is this the official World of Warcraft logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the World of Warcraft mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use World of Warcraft's own brand assets and follow its guidelines. The drawing is MIT licensed; the World of Warcraft name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the World of Warcraft mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use World of Warcraft's own brand assets and follow its guidelines. The drawing is MIT licensed. The World of Warcraft name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the world of warcraft logo icon?
+### Can I download the World of Warcraft logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the World of Warcraft logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the world of warcraft logo icon should I use?
+### How do I change the color and size of the World of Warcraft logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the World of Warcraft logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

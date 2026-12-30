@@ -1,6 +1,6 @@
 ---
-title: "Picasa Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Picasa logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Picasa Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Picasa logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/picasa-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/picasa-logo/
 
 # Picasa logo icon
 
-The Picasa logo icon is a free single-color icon of the Picasa mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Picasa name and logo remain trademarks of their owner.
+The Picasa logo icon is a free single-color icon of the Picasa mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Picasa name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/picasa-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=picasa-logo) 
 
@@ -47,7 +47,7 @@ Download the Picasa logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/picasa-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/picasa-logo-duotone.svg) |
 
-## About the picasa logo icon
+## About the Picasa logo icon
 
 Use it to stand for picasa, google and photo gallery. The regular weight is a single path made of 8 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Picasa logo SVG”, “Picasa icon”, “Picasa symbol�
 
 Pairs well with the [images](https://www.iconmonks.co/icon/images/), [folder image](https://www.iconmonks.co/icon/folder-image/) and [photo album](https://www.iconmonks.co/icon/photo-album/) icons, which share the “photos” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the picasa logo icon
+## When to use the Picasa logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the picasa logo icon in your code
+## Use the Picasa logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Picasa icon for interfaces. For the official full-color logo, use Picasa's own brand assets.
 
-## Collections with the picasa logo icon
+## Collections with the Picasa logo icon
 
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 
@@ -172,17 +172,21 @@ This is a single-color Picasa icon for interfaces. For the official full-color l
 * [carousel-horizontal](https://www.iconmonks.co/icon/carousel-horizontal/)
 * [carousel-vertical](https://www.iconmonks.co/icon/carousel-vertical/)
 
-## Questions about the picasa logo icon
+## Questions about the Picasa logo icon
 
 ### Is this the official Picasa logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Picasa mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Picasa's own brand assets and follow its guidelines. The drawing is MIT licensed; the Picasa name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Picasa mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Picasa's own brand assets and follow its guidelines. The drawing is MIT licensed. The Picasa name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the picasa logo icon?
+### Can I download the Picasa logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Picasa logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the picasa logo icon should I use?
+### How do I change the color and size of the Picasa logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Picasa logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "Google Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Google logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Google Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Google logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/google-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/google-logo/
 
 # Google logo icon
 
-The Google logo icon is a free single-color icon of the Google mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google name and logo remain trademarks of their owner.
+The Google logo icon is a free single-color icon of the Google mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Google name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/google-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-logo) 
 
@@ -47,7 +47,7 @@ Download the Google logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/google-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/google-logo-duotone.svg) |
 
-## About the google logo icon
+## About the Google logo icon
 
 Use it to stand for google, search and search engine. The regular weight is a single path made of 1 shape.
 
@@ -55,13 +55,13 @@ Also searched for as “Google logo SVG”, “Google icon”, “Google symbol�
 
 Pairs well with the [magnifying glass chart](https://www.iconmonks.co/icon/magnifying-glass-chart/), [car turbine](https://www.iconmonks.co/icon/car-turbine/) and [engine](https://www.iconmonks.co/icon/engine/) icons, which share the “search engine” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the google logo icon
+## When to use the Google logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the google logo icon in your code
+## Use the Google logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Google icon for interfaces. For the official full-color logo, use Google's own brand assets.
 
-## Collections with the google logo icon
+## Collections with the Google logo icon
 
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
 * [search icons](https://www.iconmonks.co/topics/search-icons/) 53
@@ -172,17 +172,21 @@ This is a single-color Google icon for interfaces. For the official full-color l
 * [briefcase-magnifying-glass](https://www.iconmonks.co/icon/briefcase-magnifying-glass/)
 * [browser-magnifying-glass](https://www.iconmonks.co/icon/browser-magnifying-glass/)
 
-## Questions about the google logo icon
+## Questions about the Google logo icon
 
 ### Is this the official Google logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Google mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google's own brand assets and follow its guidelines. The drawing is MIT licensed; the Google name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Google mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google's own brand assets and follow its guidelines. The drawing is MIT licensed. The Google name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the google logo icon?
+### Can I download the Google logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Google logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the google logo icon should I use?
+### How do I change the color and size of the Google logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Google logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

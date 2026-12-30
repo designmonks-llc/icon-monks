@@ -1,6 +1,6 @@
 ---
-title: "ClickUp Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the ClickUp logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "ClickUp Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the ClickUp logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/clickup-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/clickup-logo/
 
 # ClickUp logo icon
 
-The ClickUp logo icon is a free single-color icon of the ClickUp mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ClickUp name and logo remain trademarks of their owner.
+The ClickUp logo icon is a free single-color icon of the ClickUp mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The ClickUp name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/clickup-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=clickup-logo) 
 
@@ -47,7 +47,7 @@ Download the ClickUp logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/clickup-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/clickup-logo-duotone.svg) |
 
-## About the clickup logo icon
+## About the ClickUp logo icon
 
 Use it to stand for clickup, project management and productivity. The regular weight is a single path made of 2 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “ClickUp logo SVG”, “ClickUp icon”, “ClickUp symb
 
 Pairs well with the [folder kanban](https://www.iconmonks.co/icon/folder-kanban/), [kanban](https://www.iconmonks.co/icon/kanban/) and [storefront gear](https://www.iconmonks.co/icon/storefront-gear/) icons, which share the “tasks” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the clickup logo icon
+## When to use the ClickUp logo icon
 
 * Integration directories, import menus and workspace connectors
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the clickup logo icon in your code
+## Use the ClickUp logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color ClickUp icon for interfaces. For the official full-color logo, use ClickUp's own brand assets.
 
-## Collections with the clickup logo icon
+## Collections with the ClickUp logo icon
 
 * [tasks icons](https://www.iconmonks.co/topics/tasks-icons/) 12
 * [productivity icons](https://www.iconmonks.co/topics/productivity-icons/) 15
@@ -171,17 +171,21 @@ This is a single-color ClickUp icon for interfaces. For the official full-color 
 * [list-checks](https://www.iconmonks.co/icon/list-checks/)
 * [subtask](https://www.iconmonks.co/icon/subtask/)
 
-## Questions about the clickup logo icon
+## Questions about the ClickUp logo icon
 
 ### Is this the official ClickUp logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the ClickUp mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ClickUp's own brand assets and follow its guidelines. The drawing is MIT licensed; the ClickUp name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the ClickUp mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ClickUp's own brand assets and follow its guidelines. The drawing is MIT licensed. The ClickUp name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the clickup logo icon?
+### Can I download the ClickUp logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the ClickUp logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the clickup logo icon should I use?
+### How do I change the color and size of the ClickUp logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the ClickUp logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

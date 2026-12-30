@@ -1,6 +1,6 @@
 ---
-title: "McDonald's Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the McDonald's logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "McDonald's Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the McDonald's logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/mcdonalds-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/mcdonalds-logo/
 
 # McDonald's logo icon
 
-The McDonald's logo icon is a free single-color icon of the McDonald's mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the McDonald's name and logo remain trademarks of their owner.
+The McDonald's logo icon is a free single-color icon of the McDonald's mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The McDonald's name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/mcdonalds-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=mcdonalds-logo) 
 
@@ -47,7 +47,7 @@ Download the McDonald's logo icon as SVG in light, regular, bold, fill or duoton
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/mcdonalds-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/mcdonalds-logo-duotone.svg) |
 
-## About the mcdonald's logo icon
+## About the McDonald's logo icon
 
 Use it to stand for mcdonalds, fast food and golden arches. The regular weight is a single path made of 1 shape.
 
@@ -55,13 +55,13 @@ Also searched for as “McDonald's logo SVG”, “McDonald's icon”, “McDona
 
 Pairs well with the [grid golden ratio](https://www.iconmonks.co/icon/grid-golden-ratio/), [fork knife](https://www.iconmonks.co/icon/fork-knife/) and [french fries](https://www.iconmonks.co/icon/french-fries/) icons, which share the “fast food” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the mcdonald's logo icon
+## When to use the McDonald's logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the mcdonald's logo icon in your code
+## Use the McDonald's logo icon in your code
 
 ### React
 
@@ -168,17 +168,21 @@ This is a single-color McDonald's icon for interfaces. For the official full-col
 * [dining-table-umbrella](https://www.iconmonks.co/icon/dining-table-umbrella/)
 * [person-cloche](https://www.iconmonks.co/icon/person-cloche/)
 
-## Questions about the mcdonald's logo icon
+## Questions about the McDonald's logo icon
 
 ### Is this the official McDonald's logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the McDonald's mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use McDonald's's own brand assets and follow its guidelines. The drawing is MIT licensed; the McDonald's name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the McDonald's mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use McDonald's's own brand assets and follow its guidelines. The drawing is MIT licensed. The McDonald's name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the mcdonald's logo icon?
+### Can I download the McDonald's logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the McDonald's logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the mcdonald's logo icon should I use?
+### How do I change the color and size of the McDonald's logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the McDonald's logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

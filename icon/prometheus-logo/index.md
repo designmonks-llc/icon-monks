@@ -1,6 +1,6 @@
 ---
-title: "Prometheus Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Prometheus logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Prometheus Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Prometheus logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/prometheus-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/prometheus-logo/
 
 # Prometheus logo icon
 
-The Prometheus logo icon is a free single-color icon of the Prometheus mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Prometheus name and logo remain trademarks of their owner.
+The Prometheus logo icon is a free single-color icon of the Prometheus mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Prometheus name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/prometheus-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=prometheus-logo) 
 
@@ -47,7 +47,7 @@ Download the Prometheus logo icon as SVG in light, regular, bold, fill or duoton
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/prometheus-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/prometheus-logo-duotone.svg) |
 
-## About the prometheus logo icon
+## About the Prometheus logo icon
 
 Use it to stand for prometheus, monitoring and metrics. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Prometheus logo SVG”, “Prometheus icon”, “Promet
 
 Pairs well with the [copyleft](https://www.iconmonks.co/icon/copyleft/), [shield eye](https://www.iconmonks.co/icon/shield-eye/) and [code arrow down](https://www.iconmonks.co/icon/code-arrow-down/) icons, which share the “monitoring” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the prometheus logo icon
+## When to use the Prometheus logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the prometheus logo icon in your code
+## Use the Prometheus logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Prometheus icon for interfaces. For the official full-color logo, use Prometheus's own brand assets.
 
-## Collections with the prometheus logo icon
+## Collections with the Prometheus logo icon
 
 * [open source icons](https://www.iconmonks.co/topics/open-source-icons/) 22
 
@@ -173,17 +173,21 @@ This is a single-color Prometheus icon for interfaces. For the official full-col
 * [arrow-square-out](https://www.iconmonks.co/icon/arrow-square-out/)
 * [book-open](https://www.iconmonks.co/icon/book-open/)
 
-## Questions about the prometheus logo icon
+## Questions about the Prometheus logo icon
 
 ### Is this the official Prometheus logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Prometheus mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Prometheus's own brand assets and follow its guidelines. The drawing is MIT licensed; the Prometheus name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Prometheus mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Prometheus's own brand assets and follow its guidelines. The drawing is MIT licensed. The Prometheus name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the prometheus logo icon?
+### Can I download the Prometheus logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Prometheus logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the prometheus logo icon should I use?
+### How do I change the color and size of the Prometheus logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Prometheus logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

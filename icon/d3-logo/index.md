@@ -1,6 +1,6 @@
 ---
-title: "D3 Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the D3 logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "D3 Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the D3 logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/d3-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/d3-logo/
 
 # D3 logo icon
 
-The D3 logo icon is a free single-color icon of the D3 mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the D3 name and logo remain trademarks of their owner.
+The D3 logo icon is a free single-color icon of the D3 mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The D3 name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/d3-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=d3-logo) 
 
@@ -47,7 +47,7 @@ Download the D3 logo icon as SVG in light, regular, bold, fill or duotone. PNG, 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/d3-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/d3-logo-duotone.svg) |
 
-## About the d3 logo icon
+## About the D3 logo icon
 
 Use it to stand for d3, d3.js and data visualization. The regular weight is a single path made of 2 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “D3 logo SVG”, “D3 icon”, “D3 symbol”, “d3.js
 
 Pairs well with the [file js](https://www.iconmonks.co/icon/file-js/), [text js](https://www.iconmonks.co/icon/text-js/) and [arrows transfer diagonal](https://www.iconmonks.co/icon/arrows-transfer-diagonal/) icons, which share the “javascript” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the d3 logo icon
+## When to use the D3 logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the d3 logo icon in your code
+## Use the D3 logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color D3 icon for interfaces. For the official full-color logo, use D3's own brand assets.
 
-## Collections with the d3 logo icon
+## Collections with the D3 logo icon
 
 * [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
 
@@ -173,17 +173,21 @@ This is a single-color D3 icon for interfaces. For the official full-color logo,
 * [data-saver](https://www.iconmonks.co/icon/data-saver/)
 * [database](https://www.iconmonks.co/icon/database/)
 
-## Questions about the d3 logo icon
+## Questions about the D3 logo icon
 
 ### Is this the official D3 logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the D3 mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use D3's own brand assets and follow its guidelines. The drawing is MIT licensed; the D3 name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the D3 mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use D3's own brand assets and follow its guidelines. The drawing is MIT licensed. The D3 name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the d3 logo icon?
+### Can I download the D3 logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the D3 logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the d3 logo icon should I use?
+### How do I change the color and size of the D3 logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the D3 logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

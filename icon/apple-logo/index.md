@@ -1,6 +1,6 @@
 ---
-title: "Apple Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Apple logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Apple Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Apple logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/apple-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/apple-logo/
 
 # Apple logo icon
 
-The Apple logo icon is a free single-color icon of the Apple mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Apple name and logo remain trademarks of their owner.
+The Apple logo icon is a free single-color icon of the Apple mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Apple name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/apple-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=apple-logo) 
 
@@ -47,7 +47,7 @@ Download the Apple logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/apple-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/apple-logo-duotone.svg) |
 
-## About the apple logo icon
+## About the Apple logo icon
 
 It is a logo variant of the apple icon, so it keeps the exact outline of the [apple](https://www.iconmonks.co/icon/apple/) icon. Use it to stand for apple, mac and iphone. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Apple logo SVG”, “Apple icon”, “Apple symbol”,
 
 Pairs well with the [molecule hexagon](https://www.iconmonks.co/icon/molecule-hexagon/), [command](https://www.iconmonks.co/icon/command/) and [key option](https://www.iconmonks.co/icon/key-option/) icons, which share the “mac” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the apple logo icon
+## When to use the Apple logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the apple logo icon in your code
+## Use the Apple logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Apple icon for interfaces. For the official full-color logo, use Apple's own brand assets.
 
-## Collections with the apple logo icon
+## Collections with the Apple logo icon
 
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
 
@@ -164,17 +164,21 @@ This is a single-color Apple icon for interfaces. For the official full-color lo
 * [apple](https://www.iconmonks.co/icon/apple/)
 * [apple-half](https://www.iconmonks.co/icon/apple-half/)
 
-## Questions about the apple logo icon
+## Questions about the Apple logo icon
 
 ### Is this the official Apple logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Apple mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Apple's own brand assets and follow its guidelines. The drawing is MIT licensed; the Apple name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Apple mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Apple's own brand assets and follow its guidelines. The drawing is MIT licensed. The Apple name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the apple logo icon?
+### Can I download the Apple logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Apple logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### What is the difference between the apple logo and apple icons?
+### How do I change the color and size of the Apple logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### What is the difference between the Apple logo and apple icons?
 
 The apple logo icon is a logo variant of the apple icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 

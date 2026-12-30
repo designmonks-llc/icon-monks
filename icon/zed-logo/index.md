@@ -1,6 +1,6 @@
 ---
-title: "Zed Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Zed logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Zed Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Zed logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/zed-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/zed-logo/
 
 # Zed logo icon
 
-The Zed logo icon is a free single-color icon of the Zed mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Zed name and logo remain trademarks of their owner.
+The Zed logo icon is a free single-color icon of the Zed mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Zed name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/zed-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=zed-logo) 
 
@@ -47,7 +47,7 @@ Download the Zed logo icon as SVG in light, regular, bold, fill or duotone. PNG,
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/zed-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/zed-logo-duotone.svg) |
 
-## About the zed logo icon
+## About the Zed logo icon
 
 Use it to stand for zed, code editor and editor. The regular weight is a single path made of 1 shape.
 
@@ -55,14 +55,14 @@ Also searched for as “Zed logo SVG”, “Zed icon”, “Zed symbol”, “co
 
 Pairs well with the [device mobile code](https://www.iconmonks.co/icon/device-mobile-code/), [laptop code](https://www.iconmonks.co/icon/laptop-code/) and [box model](https://www.iconmonks.co/icon/box-model/) icons, which share the “editor” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the zed logo icon
+## When to use the Zed logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the zed logo icon in your code
+## Use the Zed logo icon in your code
 
 ### React
 
@@ -169,17 +169,21 @@ This is a single-color Zed icon for interfaces. For the official full-color logo
 * [basket-code](https://www.iconmonks.co/icon/basket-code/)
 * [bell-code](https://www.iconmonks.co/icon/bell-code/)
 
-## Questions about the zed logo icon
+## Questions about the Zed logo icon
 
 ### Is this the official Zed logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Zed mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Zed's own brand assets and follow its guidelines. The drawing is MIT licensed; the Zed name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Zed mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Zed's own brand assets and follow its guidelines. The drawing is MIT licensed. The Zed name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the zed logo icon?
+### Can I download the Zed logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Zed logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the zed logo icon should I use?
+### How do I change the color and size of the Zed logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Zed logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

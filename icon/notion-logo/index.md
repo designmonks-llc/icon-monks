@@ -1,6 +1,6 @@
 ---
-title: "Notion Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Notion logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Notion Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Notion logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/notion-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/notion-logo/
 
 # Notion logo icon
 
-The Notion logo icon is a free single-color icon of the Notion mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Notion name and logo remain trademarks of their owner.
+The Notion logo icon is a free single-color icon of the Notion mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Notion name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/notion-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=notion-logo) 
 
@@ -47,7 +47,7 @@ Download the Notion logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/notion-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/notion-logo-duotone.svg) |
 
-## About the notion logo icon
+## About the Notion logo icon
 
 Use it to stand for notion, notes and workspace. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “Notion logo SVG”, “Notion icon”, “Notion symbol�
 
 Pairs well with the [desk](https://www.iconmonks.co/icon/desk/), [person desk](https://www.iconmonks.co/icon/person-desk/) and [clipboard text](https://www.iconmonks.co/icon/clipboard-text/) icons, which share the “notes” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the notion logo icon
+## When to use the Notion logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * Integration directories, import menus and workspace connectors
@@ -63,7 +63,7 @@ Pairs well with the [desk](https://www.iconmonks.co/icon/desk/), [person desk](h
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the notion logo icon in your code
+## Use the Notion logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Notion icon for interfaces. For the official full-color logo, use Notion's own brand assets.
 
-## Collections with the notion logo icon
+## Collections with the Notion logo icon
 
 * [productivity icons](https://www.iconmonks.co/topics/productivity-icons/) 15
 * [notes icons](https://www.iconmonks.co/topics/notes-icons/) 20
@@ -176,17 +176,21 @@ This is a single-color Notion icon for interfaces. For the official full-color l
 * [notes](https://www.iconmonks.co/icon/notes/)
 * [notes-slash](https://www.iconmonks.co/icon/notes-slash/)
 
-## Questions about the notion logo icon
+## Questions about the Notion logo icon
 
 ### Is this the official Notion logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Notion mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Notion's own brand assets and follow its guidelines. The drawing is MIT licensed; the Notion name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Notion mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Notion's own brand assets and follow its guidelines. The drawing is MIT licensed. The Notion name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the notion logo icon?
+### Can I download the Notion logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Notion logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the notion logo icon should I use?
+### How do I change the color and size of the Notion logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Notion logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

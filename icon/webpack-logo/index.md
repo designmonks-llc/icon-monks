@@ -1,6 +1,6 @@
 ---
-title: "webpack Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the webpack logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "webpack Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the webpack logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/webpack-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/webpack-logo/
 
 # webpack logo icon
 
-The webpack logo icon is a free single-color icon of the webpack mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the webpack name and logo remain trademarks of their owner.
+The webpack logo icon is a free single-color icon of the webpack mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The webpack name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/webpack-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=webpack-logo) 
 
@@ -178,11 +178,15 @@ This is a single-color webpack icon for interfaces. For the official full-color 
 
 ### Is this the official webpack logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the webpack mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use webpack's own brand assets and follow its guidelines. The drawing is MIT licensed; the webpack name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the webpack mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use webpack's own brand assets and follow its guidelines. The drawing is MIT licensed. The webpack name and logo stay trademarks of their owner.
+
+### Can I download the webpack logo as an SVG or PNG?
+
+Yes. This page has a free SVG download of the webpack logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
 ### How do I change the color and size of the webpack logo icon?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
 
 ### Which weight of the webpack logo icon should I use?
 

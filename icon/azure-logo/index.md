@@ -1,6 +1,6 @@
 ---
-title: "Azure Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Azure logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Azure Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Azure logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/azure-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/azure-logo/
 
 # Azure logo icon
 
-The Azure logo icon is a free single-color icon of the Azure mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Azure name and logo remain trademarks of their owner.
+The Azure logo icon is a free single-color icon of the Azure mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Azure name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/azure-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=azure-logo) 
 
@@ -47,7 +47,7 @@ Download the Azure logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/azure-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/azure-logo-duotone.svg) |
 
-## About the azure logo icon
+## About the Azure logo icon
 
 Use it to stand for azure, microsoft and cloud. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Azure logo SVG”, “Azure icon”, “Azure symbol”,
 
 Pairs well with the [cloud database](https://www.iconmonks.co/icon/cloud-database/) icon, which shares the “hosting” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the azure logo icon
+## When to use the Azure logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the azure logo icon in your code
+## Use the Azure logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Azure icon for interfaces. For the official full-color logo, use Azure's own brand assets.
 
-## Collections with the azure logo icon
+## Collections with the Azure logo icon
 
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
@@ -173,17 +173,21 @@ This is a single-color Azure icon for interfaces. For the official full-color lo
 * [cloud-fog](https://www.iconmonks.co/icon/cloud-fog/)
 * [cloud-gear](https://www.iconmonks.co/icon/cloud-gear/)
 
-## Questions about the azure logo icon
+## Questions about the Azure logo icon
 
 ### Is this the official Azure logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Azure mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Azure's own brand assets and follow its guidelines. The drawing is MIT licensed; the Azure name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Azure mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Azure's own brand assets and follow its guidelines. The drawing is MIT licensed. The Azure name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the azure logo icon?
+### Can I download the Azure logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Azure logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the azure logo icon should I use?
+### How do I change the color and size of the Azure logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Azure logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

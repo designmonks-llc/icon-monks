@@ -1,6 +1,6 @@
 ---
-title: "Java Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Java logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Java Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Java logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/java-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/java-logo/
 
 # Java logo icon
 
-The Java logo icon is a free single-color icon of the Java mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Java name and logo remain trademarks of their owner.
+The Java logo icon is a free single-color icon of the Java mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Java name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/java-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=java-logo) 
 
@@ -47,7 +47,7 @@ Download the Java logo icon as SVG in light, regular, bold, fill or duotone. PNG
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/java-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/java-logo-duotone.svg) |
 
-## About the java logo icon
+## About the Java logo icon
 
 Use it to stand for java, oracle and programming language. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Java logo SVG”, “Java icon”, “Java symbol”, �
 
 Pairs well with the [text c](https://www.iconmonks.co/icon/text-c/), [cafe](https://www.iconmonks.co/icon/cafe/) and [coffee](https://www.iconmonks.co/icon/coffee/) icons, which share the “programming language” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the java logo icon
+## When to use the Java logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the java logo icon in your code
+## Use the Java logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Java icon for interfaces. For the official full-color logo, use Java's own brand assets.
 
-## Collections with the java logo icon
+## Collections with the Java logo icon
 
 * [programming language icons](https://www.iconmonks.co/topics/programming-language-icons/) 27
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
@@ -174,17 +174,21 @@ This is a single-color Java icon for interfaces. For the official full-color log
 * [code-asterisk](https://www.iconmonks.co/icon/code-asterisk/)
 * [code-block](https://www.iconmonks.co/icon/code-block/)
 
-## Questions about the java logo icon
+## Questions about the Java logo icon
 
 ### Is this the official Java logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Java mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Java's own brand assets and follow its guidelines. The drawing is MIT licensed; the Java name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Java mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Java's own brand assets and follow its guidelines. The drawing is MIT licensed. The Java name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the java logo icon?
+### Can I download the Java logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Java logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the java logo icon should I use?
+### How do I change the color and size of the Java logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Java logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

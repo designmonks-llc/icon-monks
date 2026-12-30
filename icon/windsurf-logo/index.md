@@ -1,6 +1,6 @@
 ---
-title: "Windsurf Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Windsurf logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Windsurf Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Windsurf logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/windsurf-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/windsurf-logo/
 
 # Windsurf logo icon
 
-The Windsurf logo icon is a free single-color icon of the Windsurf mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Windsurf name and logo remain trademarks of their owner.
+The Windsurf logo icon is a free single-color icon of the Windsurf mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Windsurf name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/windsurf-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=windsurf-logo) 
 
@@ -47,7 +47,7 @@ Download the Windsurf logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/windsurf-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/windsurf-logo-duotone.svg) |
 
-## About the windsurf logo icon
+## About the Windsurf logo icon
 
 Use it to stand for windsurf, codeium and code editor. The regular weight is a single path made of 1 shape.
 
@@ -55,7 +55,7 @@ Also searched for as “Windsurf logo SVG”, “Windsurf icon”, “Windsurf s
 
 Pairs well with the [device mobile code](https://www.iconmonks.co/icon/device-mobile-code/), [laptop code](https://www.iconmonks.co/icon/laptop-code/) and [box model](https://www.iconmonks.co/icon/box-model/) icons, which share the “coding” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the windsurf logo icon
+## When to use the Windsurf logo icon
 
 * Model and provider pickers in AI apps, “powered by” badges and AI integration lists
 * Tech-stack sections, docs, integration lists and developer portfolios
@@ -63,7 +63,7 @@ Pairs well with the [device mobile code](https://www.iconmonks.co/icon/device-mo
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the windsurf logo icon in your code
+## Use the Windsurf logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Windsurf icon for interfaces. For the official full-color logo, use Windsurf's own brand assets.
 
-## Collections with the windsurf logo icon
+## Collections with the Windsurf logo icon
 
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
@@ -175,17 +175,21 @@ This is a single-color Windsurf icon for interfaces. For the official full-color
 * [basket-code](https://www.iconmonks.co/icon/basket-code/)
 * [bell-code](https://www.iconmonks.co/icon/bell-code/)
 
-## Questions about the windsurf logo icon
+## Questions about the Windsurf logo icon
 
 ### Is this the official Windsurf logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Windsurf mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Windsurf's own brand assets and follow its guidelines. The drawing is MIT licensed; the Windsurf name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Windsurf mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Windsurf's own brand assets and follow its guidelines. The drawing is MIT licensed. The Windsurf name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the windsurf logo icon?
+### Can I download the Windsurf logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Windsurf logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the windsurf logo icon should I use?
+### How do I change the color and size of the Windsurf logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Windsurf logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "Gitea Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Gitea logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Gitea Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Gitea logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/gitea-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/gitea-logo/
 
 # Gitea logo icon
 
-The Gitea logo icon is a free single-color icon of the Gitea mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Gitea name and logo remain trademarks of their owner.
+The Gitea logo icon is a free single-color icon of the Gitea mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Gitea name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/gitea-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=gitea-logo) 
 
@@ -47,7 +47,7 @@ Download the Gitea logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/gitea-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/gitea-logo-duotone.svg) |
 
-## About the gitea logo icon
+## About the Gitea logo icon
 
 Use it to stand for gitea, git and code hosting. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Gitea logo SVG”, “Gitea icon”, “Gitea symbol”,
 
 Pairs well with the [git repository](https://www.iconmonks.co/icon/git-repository/), [folder code](https://www.iconmonks.co/icon/folder-code/) and [copyleft](https://www.iconmonks.co/icon/copyleft/) icons, which share the “git” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the gitea logo icon
+## When to use the Gitea logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the gitea logo icon in your code
+## Use the Gitea logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Gitea icon for interfaces. For the official full-color logo, use Gitea's own brand assets.
 
-## Collections with the gitea logo icon
+## Collections with the Gitea logo icon
 
 * [git icons](https://www.iconmonks.co/topics/git-icons/) 21
 * [open source icons](https://www.iconmonks.co/topics/open-source-icons/) 22
@@ -175,17 +175,21 @@ This is a single-color Gitea icon for interfaces. For the official full-color lo
 * [git-cherry-pick](https://www.iconmonks.co/icon/git-cherry-pick/)
 * [git-commit](https://www.iconmonks.co/icon/git-commit/)
 
-## Questions about the gitea logo icon
+## Questions about the Gitea logo icon
 
 ### Is this the official Gitea logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Gitea mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Gitea's own brand assets and follow its guidelines. The drawing is MIT licensed; the Gitea name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Gitea mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Gitea's own brand assets and follow its guidelines. The drawing is MIT licensed. The Gitea name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the gitea logo icon?
+### Can I download the Gitea logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Gitea logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the gitea logo icon should I use?
+### How do I change the color and size of the Gitea logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Gitea logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

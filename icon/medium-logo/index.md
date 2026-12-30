@@ -1,6 +1,6 @@
 ---
-title: "Medium Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Medium logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Medium Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Medium logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/medium-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/medium-logo/
 
 # Medium logo icon
 
-The Medium logo icon is a free single-color icon of the Medium mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Medium name and logo remain trademarks of their owner.
+The Medium logo icon is a free single-color icon of the Medium mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Medium name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/medium-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=medium-logo) 
 
@@ -47,7 +47,7 @@ Download the Medium logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/medium-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/medium-logo-duotone.svg) |
 
-## About the medium logo icon
+## About the Medium logo icon
 
 Use it to stand for medium, blogging and writing. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Medium logo SVG”, “Medium icon”, “Medium symbol�
 
 Pairs well with the [thermometer half](https://www.iconmonks.co/icon/thermometer-half/), [markdown](https://www.iconmonks.co/icon/markdown/) and [notebook pencil](https://www.iconmonks.co/icon/notebook-pencil/) icons, which share the “medium” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the medium logo icon
+## When to use the Medium logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the medium logo icon in your code
+## Use the Medium logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Medium icon for interfaces. For the official full-color logo, use Medium's own brand assets.
 
-## Collections with the medium logo icon
+## Collections with the Medium logo icon
 
 * [writing icons](https://www.iconmonks.co/topics/writing-icons/) 14
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
@@ -173,17 +173,21 @@ This is a single-color Medium icon for interfaces. For the official full-color l
 * [text-direction-rtl](https://www.iconmonks.co/icon/text-direction-rtl/)
 * [text-grammar](https://www.iconmonks.co/icon/text-grammar/)
 
-## Questions about the medium logo icon
+## Questions about the Medium logo icon
 
 ### Is this the official Medium logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Medium mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Medium's own brand assets and follow its guidelines. The drawing is MIT licensed; the Medium name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Medium mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Medium's own brand assets and follow its guidelines. The drawing is MIT licensed. The Medium name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the medium logo icon?
+### Can I download the Medium logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Medium logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the medium logo icon should I use?
+### How do I change the color and size of the Medium logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Medium logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

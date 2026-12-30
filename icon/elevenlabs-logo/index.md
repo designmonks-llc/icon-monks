@@ -1,6 +1,6 @@
 ---
-title: "ElevenLabs Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the ElevenLabs logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "ElevenLabs Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the ElevenLabs logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/elevenlabs-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/elevenlabs-logo/
 
 # ElevenLabs logo icon
 
-The ElevenLabs logo icon is a free single-color icon of the ElevenLabs mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ElevenLabs name and logo remain trademarks of their owner.
+The ElevenLabs logo icon is a free single-color icon of the ElevenLabs mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The ElevenLabs name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/elevenlabs-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=elevenlabs-logo) 
 
@@ -47,7 +47,7 @@ Download the ElevenLabs logo icon as SVG in light, regular, bold, fill or duoton
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/elevenlabs-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/elevenlabs-logo-duotone.svg) |
 
-## About the elevenlabs logo icon
+## About the ElevenLabs logo icon
 
 Use it to stand for elevenlabs, eleven labs and ai. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “ElevenLabs logo SVG”, “ElevenLabs icon”, “Eleven
 
 Pairs well with the [speech to text](https://www.iconmonks.co/icon/speech-to-text/), [text to speech](https://www.iconmonks.co/icon/text-to-speech/) and [clock hour 11](https://www.iconmonks.co/icon/clock-hour-11/) icons, which share the “audio” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the elevenlabs logo icon
+## When to use the ElevenLabs logo icon
 
 * Model and provider pickers in AI apps, “powered by” badges and AI integration lists
 * Listen-on and watch-on buttons, media embeds and creator link pages
@@ -63,7 +63,7 @@ Pairs well with the [speech to text](https://www.iconmonks.co/icon/speech-to-tex
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the elevenlabs logo icon in your code
+## Use the ElevenLabs logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color ElevenLabs icon for interfaces. For the official full-color logo, use ElevenLabs's own brand assets.
 
-## Collections with the elevenlabs logo icon
+## Collections with the ElevenLabs logo icon
 
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
@@ -176,17 +176,21 @@ This is a single-color ElevenLabs icon for interfaces. For the official full-col
 * [waveform-sparkle](https://www.iconmonks.co/icon/waveform-sparkle/)
 * [lectern](https://www.iconmonks.co/icon/lectern/)
 
-## Questions about the elevenlabs logo icon
+## Questions about the ElevenLabs logo icon
 
 ### Is this the official ElevenLabs logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the ElevenLabs mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ElevenLabs's own brand assets and follow its guidelines. The drawing is MIT licensed; the ElevenLabs name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the ElevenLabs mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ElevenLabs's own brand assets and follow its guidelines. The drawing is MIT licensed. The ElevenLabs name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the elevenlabs logo icon?
+### Can I download the ElevenLabs logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the ElevenLabs logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the elevenlabs logo icon should I use?
+### How do I change the color and size of the ElevenLabs logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the ElevenLabs logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

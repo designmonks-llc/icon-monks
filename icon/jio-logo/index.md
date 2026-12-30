@@ -1,6 +1,6 @@
 ---
-title: "Jio Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Jio logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Jio Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Jio logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/jio-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/jio-logo/
 
 # Jio logo icon
 
-The Jio logo icon is a free single-color icon of the Jio mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Jio name and logo remain trademarks of their owner.
+The Jio logo icon is a free single-color icon of the Jio mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Jio name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/jio-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=jio-logo) 
 
@@ -47,7 +47,7 @@ Download the Jio logo icon as SVG in light, regular, bold, fill or duotone. PNG,
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/jio-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/jio-logo-duotone.svg) |
 
-## About the jio logo icon
+## About the Jio logo icon
 
 Use it to stand for jio, reliance jio and telecom. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Jio logo SVG”, “Jio icon”, “Jio symbol”, “re
 
 Pairs well with the [cell signal full](https://www.iconmonks.co/icon/cell-signal-full/), [mobile data](https://www.iconmonks.co/icon/mobile-data/) and [signal 2g](https://www.iconmonks.co/icon/signal-2g/) icons, which share the “mobile network” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the jio logo icon
+## When to use the Jio logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the jio logo icon in your code
+## Use the Jio logo icon in your code
 
 ### React
 
@@ -168,17 +168,21 @@ This is a single-color Jio icon for interfaces. For the official full-color logo
 * [currency-rupee-circle](https://www.iconmonks.co/icon/currency-rupee-circle/)
 * [seal-currency-rupee](https://www.iconmonks.co/icon/seal-currency-rupee/)
 
-## Questions about the jio logo icon
+## Questions about the Jio logo icon
 
 ### Is this the official Jio logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Jio mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Jio's own brand assets and follow its guidelines. The drawing is MIT licensed; the Jio name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Jio mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Jio's own brand assets and follow its guidelines. The drawing is MIT licensed. The Jio name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the jio logo icon?
+### Can I download the Jio logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Jio logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the jio logo icon should I use?
+### How do I change the color and size of the Jio logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Jio logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

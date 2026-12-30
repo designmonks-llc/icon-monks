@@ -1,6 +1,6 @@
 ---
-title: "OpenShift Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the OpenShift logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "OpenShift Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the OpenShift logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/openshift-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/openshift-logo/
 
 # OpenShift logo icon
 
-The OpenShift logo icon is a free single-color icon of the OpenShift mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the OpenShift name and logo remain trademarks of their owner.
+The OpenShift logo icon is a free single-color icon of the OpenShift mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The OpenShift name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/openshift-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=openshift-logo) 
 
@@ -47,7 +47,7 @@ Download the OpenShift logo icon as SVG in light, regular, bold, fill or duotone
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/openshift-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/openshift-logo-duotone.svg) |
 
-## About the openshift logo icon
+## About the OpenShift logo icon
 
 Use it to stand for openshift, red hat and kubernetes. The regular weight is a single path made of 3 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “OpenShift logo SVG”, “OpenShift icon”, “OpenShif
 
 Pairs well with the [envelope gift](https://www.iconmonks.co/icon/envelope-gift/), [fire extinguisher](https://www.iconmonks.co/icon/fire-extinguisher/) and [red envelope](https://www.iconmonks.co/icon/red-envelope/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the openshift logo icon
+## When to use the OpenShift logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the openshift logo icon in your code
+## Use the OpenShift logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color OpenShift icon for interfaces. For the official full-color logo, use OpenShift's own brand assets.
 
-## Collections with the openshift logo icon
+## Collections with the OpenShift logo icon
 
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
 
@@ -173,17 +173,21 @@ This is a single-color OpenShift icon for interfaces. For the official full-colo
 * [construction-worker](https://www.iconmonks.co/icon/construction-worker/)
 * [cowboy-hat](https://www.iconmonks.co/icon/cowboy-hat/)
 
-## Questions about the openshift logo icon
+## Questions about the OpenShift logo icon
 
 ### Is this the official OpenShift logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the OpenShift mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use OpenShift's own brand assets and follow its guidelines. The drawing is MIT licensed; the OpenShift name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the OpenShift mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use OpenShift's own brand assets and follow its guidelines. The drawing is MIT licensed. The OpenShift name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the openshift logo icon?
+### Can I download the OpenShift logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the OpenShift logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the openshift logo icon should I use?
+### How do I change the color and size of the OpenShift logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the OpenShift logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

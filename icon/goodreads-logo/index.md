@@ -1,6 +1,6 @@
 ---
-title: "Goodreads Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Goodreads logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Goodreads Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Goodreads logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/goodreads-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/goodreads-logo/
 
 # Goodreads logo icon
 
-The Goodreads logo icon is a free single-color icon of the Goodreads mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Goodreads name and logo remain trademarks of their owner.
+The Goodreads logo icon is a free single-color icon of the Goodreads mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Goodreads name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/goodreads-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=goodreads-logo) 
 
@@ -47,7 +47,7 @@ Download the Goodreads logo icon as SVG in light, regular, bold, fill or duotone
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/goodreads-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/goodreads-logo-duotone.svg) |
 
-## About the goodreads logo icon
+## About the Goodreads logo icon
 
 Use it to stand for goodreads, books and reading. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Goodreads logo SVG”, “Goodreads icon”, “Goodread
 
 Pairs well with the [books](https://www.iconmonks.co/icon/books/), [folder books](https://www.iconmonks.co/icon/folder-books/) and [bookshelf](https://www.iconmonks.co/icon/bookshelf/) icons, which share the “books” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the goodreads logo icon
+## When to use the Goodreads logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the goodreads logo icon in your code
+## Use the Goodreads logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Goodreads icon for interfaces. For the official full-color logo, use Goodreads's own brand assets.
 
-## Collections with the goodreads logo icon
+## Collections with the Goodreads logo icon
 
 * [reading icons](https://www.iconmonks.co/topics/reading-icons/) 13
 
@@ -172,17 +172,21 @@ This is a single-color Goodreads icon for interfaces. For the official full-colo
 * [book-plus](https://www.iconmonks.co/icon/book-plus/)
 * [desk-lamp](https://www.iconmonks.co/icon/desk-lamp/)
 
-## Questions about the goodreads logo icon
+## Questions about the Goodreads logo icon
 
 ### Is this the official Goodreads logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Goodreads mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Goodreads's own brand assets and follow its guidelines. The drawing is MIT licensed; the Goodreads name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Goodreads mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Goodreads's own brand assets and follow its guidelines. The drawing is MIT licensed. The Goodreads name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the goodreads logo icon?
+### Can I download the Goodreads logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Goodreads logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the goodreads logo icon should I use?
+### How do I change the color and size of the Goodreads logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Goodreads logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

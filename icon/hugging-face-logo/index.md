@@ -1,6 +1,6 @@
 ---
-title: "Hugging Face Logo Icon SVG for UI, Free Download"
-description: "Get the Hugging Face logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Hugging Face Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Hugging Face logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/hugging-face-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/hugging-face-logo/
 
 # Hugging Face logo icon
 
-The Hugging Face logo icon is a free single-color icon of the Hugging Face mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Hugging Face name and logo remain trademarks of their owner.
+The Hugging Face logo icon is a free single-color icon of the Hugging Face mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Hugging Face name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/hugging-face-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=hugging-face-logo) 
 
@@ -47,7 +47,7 @@ Download the Hugging Face logo icon as SVG in light, regular, bold, fill or duot
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/hugging-face-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/hugging-face-logo-duotone.svg) |
 
-## About the hugging face logo icon
+## About the Hugging Face logo icon
 
 Use it to stand for hugging face, huggingface and ai. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Hugging Face logo SVG”, “Hugging Face icon”, “Hu
 
 Pairs well with the [badge ai](https://www.iconmonks.co/icon/badge-ai/), [cloud sparkle](https://www.iconmonks.co/icon/cloud-sparkle/) and [cpu sparkle](https://www.iconmonks.co/icon/cpu-sparkle/) icons, which share the “ai” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the hugging face logo icon
+## When to use the Hugging Face logo icon
 
 * Model and provider pickers in AI apps, “powered by” badges and AI integration lists
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the hugging face logo icon in your code
+## Use the Hugging Face logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Hugging Face icon for interfaces. For the official full-color logo, use Hugging Face's own brand assets.
 
-## Collections with the hugging face logo icon
+## Collections with the Hugging Face logo icon
 
 * [face icons](https://www.iconmonks.co/topics/face-icons/) 35
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
@@ -175,17 +175,21 @@ This is a single-color Hugging Face icon for interfaces. For the official full-c
 * [smiley-cool](https://www.iconmonks.co/icon/smiley-cool/)
 * [smiley-devil](https://www.iconmonks.co/icon/smiley-devil/)
 
-## Questions about the hugging face logo icon
+## Questions about the Hugging Face logo icon
 
 ### Is this the official Hugging Face logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Hugging Face mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Hugging Face's own brand assets and follow its guidelines. The drawing is MIT licensed; the Hugging Face name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Hugging Face mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Hugging Face's own brand assets and follow its guidelines. The drawing is MIT licensed. The Hugging Face name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the hugging face logo icon?
+### Can I download the Hugging Face logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Hugging Face logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the hugging face logo icon should I use?
+### How do I change the color and size of the Hugging Face logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Hugging Face logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

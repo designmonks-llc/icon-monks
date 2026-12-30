@@ -1,6 +1,6 @@
 ---
-title: "Element Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Element logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Element Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Element logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/element-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/element-logo/
 
 # Element logo icon
 
-The Element logo icon is a free single-color icon of the Element mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Element name and logo remain trademarks of their owner.
+The Element logo icon is a free single-color icon of the Element mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Element name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/element-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=element-logo) 
 
@@ -47,7 +47,7 @@ Download the Element logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/element-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/element-logo-duotone.svg) |
 
-## About the element logo icon
+## About the Element logo icon
 
 Use it to stand for element, matrix and messenger. The regular weight is a single path made of 4 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “Element logo SVG”, “Element icon”, “Element symb
 
 Pairs well with the [grid 4x4](https://www.iconmonks.co/icon/grid-4x4/), [matrix](https://www.iconmonks.co/icon/matrix/) and [member of](https://www.iconmonks.co/icon/member-of/) icons, which share the “matrix” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the element logo icon
+## When to use the Element logo icon
 
 * Social links in footers, share menus and “sign in with” buttons
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the element logo icon in your code
+## Use the Element logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Element icon for interfaces. For the official full-color logo, use Element's own brand assets.
 
-## Collections with the element logo icon
+## Collections with the Element logo icon
 
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
@@ -174,17 +174,21 @@ This is a single-color Element icon for interfaces. For the official full-color 
 * [chat-arrow-down](https://www.iconmonks.co/icon/chat-arrow-down/)
 * [chat-arrow-up](https://www.iconmonks.co/icon/chat-arrow-up/)
 
-## Questions about the element logo icon
+## Questions about the Element logo icon
 
 ### Is this the official Element logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Element mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Element's own brand assets and follow its guidelines. The drawing is MIT licensed; the Element name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Element mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Element's own brand assets and follow its guidelines. The drawing is MIT licensed. The Element name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the element logo icon?
+### Can I download the Element logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Element logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the element logo icon should I use?
+### How do I change the color and size of the Element logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Element logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

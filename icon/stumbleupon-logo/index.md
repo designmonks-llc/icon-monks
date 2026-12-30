@@ -1,6 +1,6 @@
 ---
-title: "StumbleUpon Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the StumbleUpon logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "StumbleUpon Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the StumbleUpon logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/stumbleupon-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/stumbleupon-logo/
 
 # StumbleUpon logo icon
 
-The StumbleUpon logo icon is a free single-color icon of the StumbleUpon mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the StumbleUpon name and logo remain trademarks of their owner.
+The StumbleUpon logo icon is a free single-color icon of the StumbleUpon mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The StumbleUpon name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/stumbleupon-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=stumbleupon-logo) 
 
@@ -47,7 +47,7 @@ Download the StumbleUpon logo icon as SVG in light, regular, bold, fill or duoto
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/stumbleupon-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/stumbleupon-logo-duotone.svg) |
 
-## About the stumbleupon logo icon
+## About the StumbleUpon logo icon
 
 Use it to stand for stumbleupon, discovery and social. The regular weight is a single path made of 1 shape.
 
@@ -55,13 +55,13 @@ Also searched for as “StumbleUpon logo SVG”, “StumbleUpon icon”, “Stum
 
 Pairs well with the [share network](https://www.iconmonks.co/icon/share-network/), [social distancing](https://www.iconmonks.co/icon/social-distancing/) and [arrow bend double up right](https://www.iconmonks.co/icon/arrow-bend-double-up-right/) icons, which share the “social” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the stumbleupon logo icon
+## When to use the StumbleUpon logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the stumbleupon logo icon in your code
+## Use the StumbleUpon logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color StumbleUpon icon for interfaces. For the official full-color logo, use StumbleUpon's own brand assets.
 
-## Collections with the stumbleupon logo icon
+## Collections with the StumbleUpon logo icon
 
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [share icons](https://www.iconmonks.co/topics/share-icons/) 57
@@ -173,17 +173,21 @@ This is a single-color StumbleUpon icon for interfaces. For the official full-co
 * [calendar-arrow-up](https://www.iconmonks.co/icon/calendar-arrow-up/)
 * [calendar-share](https://www.iconmonks.co/icon/calendar-share/)
 
-## Questions about the stumbleupon logo icon
+## Questions about the StumbleUpon logo icon
 
 ### Is this the official StumbleUpon logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the StumbleUpon mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use StumbleUpon's own brand assets and follow its guidelines. The drawing is MIT licensed; the StumbleUpon name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the StumbleUpon mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use StumbleUpon's own brand assets and follow its guidelines. The drawing is MIT licensed. The StumbleUpon name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the stumbleupon logo icon?
+### Can I download the StumbleUpon logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the StumbleUpon logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the stumbleupon logo icon should I use?
+### How do I change the color and size of the StumbleUpon logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the StumbleUpon logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

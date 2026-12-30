@@ -1,6 +1,6 @@
 ---
-title: "VLC Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the VLC logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "VLC Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the VLC logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/vlc-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/vlc-logo/
 
 # VLC logo icon
 
-The VLC logo icon is a free single-color icon of the VLC mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the VLC name and logo remain trademarks of their owner.
+The VLC logo icon is a free single-color icon of the VLC mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The VLC name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/vlc-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=vlc-logo) 
 
@@ -47,7 +47,7 @@ Download the VLC logo icon as SVG in light, regular, bold, fill or duotone. PNG,
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/vlc-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/vlc-logo-duotone.svg) |
 
-## About the vlc logo icon
+## About the VLC logo icon
 
 Use it to stand for vlc, videolan and media player. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “VLC logo SVG”, “VLC icon”, “VLC symbol”, “vi
 
 Pairs well with the [picture in picture](https://www.iconmonks.co/icon/picture-in-picture/), [record player](https://www.iconmonks.co/icon/record-player/) and [folder video](https://www.iconmonks.co/icon/folder-video/) icons, which share the “video” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the vlc logo icon
+## When to use the VLC logo icon
 
 * Listen-on and watch-on buttons, media embeds and creator link pages
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the vlc logo icon in your code
+## Use the VLC logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color VLC icon for interfaces. For the official full-color logo, use VLC's own brand assets.
 
-## Collections with the vlc logo icon
+## Collections with the VLC logo icon
 
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
 
@@ -173,17 +173,21 @@ This is a single-color VLC icon for interfaces. For the official full-color logo
 * [ice-cream](https://www.iconmonks.co/icon/ice-cream/)
 * [traffic-cone](https://www.iconmonks.co/icon/traffic-cone/)
 
-## Questions about the vlc logo icon
+## Questions about the VLC logo icon
 
 ### Is this the official VLC logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the VLC mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use VLC's own brand assets and follow its guidelines. The drawing is MIT licensed; the VLC name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the VLC mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use VLC's own brand assets and follow its guidelines. The drawing is MIT licensed. The VLC name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the vlc logo icon?
+### Can I download the VLC logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the VLC logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the vlc logo icon should I use?
+### How do I change the color and size of the VLC logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the VLC logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

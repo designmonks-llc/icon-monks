@@ -1,6 +1,6 @@
 ---
-title: "KLM Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the KLM logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "KLM Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the KLM logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/klm-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/klm-logo/
 
 # KLM logo icon
 
-The KLM logo icon is a free single-color icon of the KLM mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the KLM name and logo remain trademarks of their owner.
+The KLM logo icon is a free single-color icon of the KLM mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The KLM name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/klm-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=klm-logo) 
 
@@ -47,7 +47,7 @@ Download the KLM logo icon as SVG in light, regular, bold, fill or duotone. PNG,
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/klm-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/klm-logo-duotone.svg) |
 
-## About the klm logo icon
+## About the KLM logo icon
 
 Use it to stand for klm, royal dutch airlines and airline. The regular weight is a single path made of 6 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “KLM logo SVG”, “KLM icon”, “KLM symbol”, “ro
 
 Pairs well with the [crown](https://www.iconmonks.co/icon/crown/), [palace](https://www.iconmonks.co/icon/palace/) and [user crown](https://www.iconmonks.co/icon/user-crown/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the klm logo icon
+## When to use the KLM logo icon
 
 * Booking results, loyalty program lists and travel itineraries
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the klm logo icon in your code
+## Use the KLM logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color KLM icon for interfaces. For the official full-color logo, use KLM's own brand assets.
 
-## Collections with the klm logo icon
+## Collections with the KLM logo icon
 
 * [travel icons](https://www.iconmonks.co/topics/travel-icons/) 31
 
@@ -173,17 +173,21 @@ This is a single-color KLM icon for interfaces. For the official full-color logo
 * [backpack](https://www.iconmonks.co/icon/backpack/)
 * [bag-duffle](https://www.iconmonks.co/icon/bag-duffle/)
 
-## Questions about the klm logo icon
+## Questions about the KLM logo icon
 
 ### Is this the official KLM logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the KLM mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use KLM's own brand assets and follow its guidelines. The drawing is MIT licensed; the KLM name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the KLM mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use KLM's own brand assets and follow its guidelines. The drawing is MIT licensed. The KLM name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the klm logo icon?
+### Can I download the KLM logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the KLM logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the klm logo icon should I use?
+### How do I change the color and size of the KLM logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the KLM logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

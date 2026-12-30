@@ -1,6 +1,6 @@
 ---
-title: "Plaid Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Plaid logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Plaid Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Plaid logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/plaid-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/plaid-logo/
 
 # Plaid logo icon
 
-The Plaid logo icon is a free single-color icon of the Plaid mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Plaid name and logo remain trademarks of their owner.
+The Plaid logo icon is a free single-color icon of the Plaid mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Plaid name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/plaid-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=plaid-logo) 
 
@@ -47,7 +47,7 @@ Download the Plaid logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/plaid-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/plaid-logo-duotone.svg) |
 
-## About the plaid logo icon
+## About the Plaid logo icon
 
 Use it to stand for plaid, fintech and banking api. The regular weight is a single path made of 17 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Plaid logo SVG”, “Plaid icon”, “Plaid symbol”,
 
 Pairs well with the [ai gateway](https://www.iconmonks.co/icon/ai-gateway/), [api](https://www.iconmonks.co/icon/api/) and [rotate key](https://www.iconmonks.co/icon/rotate-key/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the plaid logo icon
+## When to use the Plaid logo icon
 
 * Checkout payment-method rows, invoices and billing settings
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the plaid logo icon in your code
+## Use the Plaid logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Plaid icon for interfaces. For the official full-color logo, use Plaid's own brand assets.
 
-## Collections with the plaid logo icon
+## Collections with the Plaid logo icon
 
 * [finance icons](https://www.iconmonks.co/topics/finance-icons/) 26
 
@@ -173,17 +173,21 @@ This is a single-color Plaid icon for interfaces. For the official full-color lo
 * [tax](https://www.iconmonks.co/icon/tax/)
 * [wallet](https://www.iconmonks.co/icon/wallet/)
 
-## Questions about the plaid logo icon
+## Questions about the Plaid logo icon
 
 ### Is this the official Plaid logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Plaid mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Plaid's own brand assets and follow its guidelines. The drawing is MIT licensed; the Plaid name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Plaid mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Plaid's own brand assets and follow its guidelines. The drawing is MIT licensed. The Plaid name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the plaid logo icon?
+### Can I download the Plaid logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Plaid logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the plaid logo icon should I use?
+### How do I change the color and size of the Plaid logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Plaid logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

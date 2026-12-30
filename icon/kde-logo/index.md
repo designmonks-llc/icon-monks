@@ -1,6 +1,6 @@
 ---
-title: "KDE Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the KDE logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "KDE Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the KDE logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/kde-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/kde-logo/
 
 # KDE logo icon
 
-The KDE logo icon is a free single-color icon of the KDE mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the KDE name and logo remain trademarks of their owner.
+The KDE logo icon is a free single-color icon of the KDE mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The KDE name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/kde-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=kde-logo) 
 
@@ -47,7 +47,7 @@ Download the KDE logo icon as SVG in light, regular, bold, fill or duotone. PNG,
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/kde-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/kde-logo-duotone.svg) |
 
-## About the kde logo icon
+## About the KDE logo icon
 
 Use it to stand for kde, plasma and desktop. The regular weight is a single path made of 2 shapes.
 
@@ -55,7 +55,7 @@ Also searched for as “KDE logo SVG”, “KDE icon”, “KDE symbol”, “pl
 
 Pairs well with the [copyleft](https://www.iconmonks.co/icon/copyleft/), [monitor gear](https://www.iconmonks.co/icon/monitor-gear/) and [code arrow down](https://www.iconmonks.co/icon/code-arrow-down/) icons, which share the “desktop” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the kde logo icon
+## When to use the KDE logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * Download pages, system requirements and compatibility tables
@@ -63,7 +63,7 @@ Pairs well with the [copyleft](https://www.iconmonks.co/icon/copyleft/), [monito
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the kde logo icon in your code
+## Use the KDE logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color KDE icon for interfaces. For the official full-color logo, use KDE's own brand assets.
 
-## Collections with the kde logo icon
+## Collections with the KDE logo icon
 
 * [open source icons](https://www.iconmonks.co/topics/open-source-icons/) 22
 * [desktop icons](https://www.iconmonks.co/topics/desktop-icons/) 24
@@ -177,17 +177,21 @@ This is a single-color KDE icon for interfaces. For the official full-color logo
 * [computer-tower](https://www.iconmonks.co/icon/computer-tower/)
 * [monitor](https://www.iconmonks.co/icon/monitor/)
 
-## Questions about the kde logo icon
+## Questions about the KDE logo icon
 
 ### Is this the official KDE logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the KDE mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use KDE's own brand assets and follow its guidelines. The drawing is MIT licensed; the KDE name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the KDE mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use KDE's own brand assets and follow its guidelines. The drawing is MIT licensed. The KDE name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the kde logo icon?
+### Can I download the KDE logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the KDE logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the kde logo icon should I use?
+### How do I change the color and size of the KDE logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the KDE logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

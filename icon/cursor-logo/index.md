@@ -1,6 +1,6 @@
 ---
-title: "Cursor Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Cursor logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Cursor Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Cursor logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/cursor-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/cursor-logo/
 
 # Cursor logo icon
 
-The Cursor logo icon is a free single-color icon of the Cursor mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Cursor name and logo remain trademarks of their owner.
+The Cursor logo icon is a free single-color icon of the Cursor mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Cursor name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/cursor-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=cursor-logo) 
 
@@ -47,7 +47,7 @@ Download the Cursor logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/cursor-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/cursor-logo-duotone.svg) |
 
-## About the cursor logo icon
+## About the Cursor logo icon
 
 It is a logo variant of the cursor icon, so it keeps the exact outline of the [cursor](https://www.iconmonks.co/icon/cursor/) icon. Use it to stand for cursor, cursor editor and code editor. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “Cursor logo SVG”, “Cursor icon”, “Cursor symbol�
 
 Pairs well with the [device mobile code](https://www.iconmonks.co/icon/device-mobile-code/), [laptop code](https://www.iconmonks.co/icon/laptop-code/) and [box model](https://www.iconmonks.co/icon/box-model/) icons, which share the “coding” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the cursor logo icon
+## When to use the Cursor logo icon
 
 * Model and provider pickers in AI apps, “powered by” badges and AI integration lists
 * Tech-stack sections, docs, integration lists and developer portfolios
@@ -63,7 +63,7 @@ Pairs well with the [device mobile code](https://www.iconmonks.co/icon/device-mo
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the cursor logo icon in your code
+## Use the Cursor logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Cursor icon for interfaces. For the official full-color logo, use Cursor's own brand assets.
 
-## Collections with the cursor logo icon
+## Collections with the Cursor logo icon
 
 * [cube icons](https://www.iconmonks.co/topics/cube-icons/) 20
 * [cursor icons](https://www.iconmonks.co/topics/cursor-icons/) 30
@@ -178,17 +178,21 @@ This is a single-color Cursor icon for interfaces. For the official full-color l
 * [cube-focus](https://www.iconmonks.co/icon/cube-focus/)
 * [cube-move](https://www.iconmonks.co/icon/cube-move/)
 
-## Questions about the cursor logo icon
+## Questions about the Cursor logo icon
 
 ### Is this the official Cursor logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Cursor mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Cursor's own brand assets and follow its guidelines. The drawing is MIT licensed; the Cursor name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Cursor mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Cursor's own brand assets and follow its guidelines. The drawing is MIT licensed. The Cursor name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the cursor logo icon?
+### Can I download the Cursor logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Cursor logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### What is the difference between the cursor logo and cursor icons?
+### How do I change the color and size of the Cursor logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### What is the difference between the Cursor logo and cursor icons?
 
 The cursor logo icon is a logo variant of the cursor icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 

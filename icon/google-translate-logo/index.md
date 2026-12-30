@@ -1,6 +1,6 @@
 ---
-title: "Google Translate Logo Icon SVG for UI, Free Download"
-description: "Get the Google Translate logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Google Translate Logo Icon SVG & PNG, Free Download"
+description: "Download the Google Translate logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/google-translate-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/google-translate-logo/
 
 # Google Translate logo icon
 
-The Google Translate logo icon is a free single-color icon of the Google Translate mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google Translate name and logo remain trademarks of their owner.
+The Google Translate logo icon is a free single-color icon of the Google Translate mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Google Translate name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/google-translate-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-translate-logo) 
 
@@ -47,7 +47,7 @@ Download the Google Translate logo icon as SVG in light, regular, bold, fill or 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/google-translate-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/google-translate-logo-duotone.svg) |
 
-## About the google translate logo icon
+## About the Google Translate logo icon
 
 Use it to stand for google translate, google and translation. The regular weight is a single path made of 7 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Google Translate logo SVG”, “Google Translate icon�
 
 Pairs well with the [book letter a](https://www.iconmonks.co/icon/book-letter-a/), [vocabulary](https://www.iconmonks.co/icon/vocabulary/) and [cube move](https://www.iconmonks.co/icon/cube-move/) icons, which share the “language” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the google translate logo icon
+## When to use the Google Translate logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the google translate logo icon in your code
+## Use the Google Translate logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Google Translate icon for interfaces. For the official full-color logo, use Google Translate's own brand assets.
 
-## Collections with the google translate logo icon
+## Collections with the Google Translate logo icon
 
 * [language icons](https://www.iconmonks.co/topics/language-icons/) 24
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
@@ -173,17 +173,21 @@ This is a single-color Google Translate icon for interfaces. For the official fu
 * [alphabet-cyrillic](https://www.iconmonks.co/icon/alphabet-cyrillic/)
 * [alphabet-devanagari](https://www.iconmonks.co/icon/alphabet-devanagari/)
 
-## Questions about the google translate logo icon
+## Questions about the Google Translate logo icon
 
 ### Is this the official Google Translate logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Translate mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Translate's own brand assets and follow its guidelines. The drawing is MIT licensed; the Google Translate name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Translate mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Translate's own brand assets and follow its guidelines. The drawing is MIT licensed. The Google Translate name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the google translate logo icon?
+### Can I download the Google Translate logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Google Translate logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the google translate logo icon should I use?
+### How do I change the color and size of the Google Translate logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Google Translate logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "Adobe XD Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Adobe XD logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Adobe XD Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Adobe XD logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/adobe-xd-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/adobe-xd-logo/
 
 # Adobe XD logo icon
 
-The Adobe XD logo icon is a free single-color icon of the Adobe XD mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Adobe XD name and logo remain trademarks of their owner.
+The Adobe XD logo icon is a free single-color icon of the Adobe XD mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Adobe XD name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/adobe-xd-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=adobe-xd-logo) 
 
@@ -47,7 +47,7 @@ Download the Adobe XD logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/adobe-xd-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/adobe-xd-logo-duotone.svg) |
 
-## About the adobe xd logo icon
+## About the Adobe XD logo icon
 
 Use it to stand for adobe xd, xd and adobe. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Adobe XD logo SVG”, “Adobe XD icon”, “Adobe XD s
 
 Pairs well with the [angle tool](https://www.iconmonks.co/icon/angle-tool/), [axe](https://www.iconmonks.co/icon/axe/) and [chisel](https://www.iconmonks.co/icon/chisel/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the adobe xd logo icon
+## When to use the Adobe XD logo icon
 
 * Tool stacks in portfolios, design system docs and import or export menus
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the adobe xd logo icon in your code
+## Use the Adobe XD logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Adobe XD icon for interfaces. For the official full-color logo, use Adobe XD's own brand assets.
 
-## Collections with the adobe xd logo icon
+## Collections with the Adobe XD logo icon
 
 * [adobe logo icons](https://www.iconmonks.co/topics/adobe-logo-icons/) 10
 
@@ -174,17 +174,21 @@ This is a single-color Adobe XD icon for interfaces. For the official full-color
 * [pen-nib-plus](https://www.iconmonks.co/icon/pen-nib-plus/)
 * [pickaxe](https://www.iconmonks.co/icon/pickaxe/)
 
-## Questions about the adobe xd logo icon
+## Questions about the Adobe XD logo icon
 
 ### Is this the official Adobe XD logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Adobe XD mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Adobe XD's own brand assets and follow its guidelines. The drawing is MIT licensed; the Adobe XD name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Adobe XD mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Adobe XD's own brand assets and follow its guidelines. The drawing is MIT licensed. The Adobe XD name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the adobe xd logo icon?
+### Can I download the Adobe XD logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Adobe XD logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the adobe xd logo icon should I use?
+### How do I change the color and size of the Adobe XD logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Adobe XD logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
