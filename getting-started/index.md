@@ -43,6 +43,8 @@ The web component and the icon font load from a CDN, and every icon is also a st
 <img src="https://www.iconmonks.co/svg/bold/heart-bold.svg" alt="" width="24" height="24">
 ```
 
+For attributes, frameworks and self-hosting, see [web component icons](https://www.iconmonks.co/web-components/).
+
 ## 3\. Pick a weight
 
 Light, regular and bold are outlines with 8, 12 and 16-unit strokes on a 256-unit grid. Fill is solid and duotone layers the outline over a 20% tint. Regular is the default. Use bold for small sizes and fill for selected states. On [Flutter](https://www.iconmonks.co/flutter-icons/), the package ships light, regular, bold and fill. On [Android](https://www.iconmonks.co/jetpack-compose-icons/), Jetpack Compose and XML include all five weights, including duotone.
