@@ -109,6 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the broadcast icon
 
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [signal icons](https://www.iconmonks.co/topics/signal-icons/) 34
 
 ## Tags
@@ -156,6 +157,18 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [cell-tower](https://www.iconmonks.co/icon/cell-tower/)
 * [car-signal](https://www.iconmonks.co/icon/car-signal/)
 * [screencast](https://www.iconmonks.co/icon/screencast/)
+
+## Streaming icons that pair with it
+
+These icons sit next to the broadcast icon for podcasts, live streams, video, music and casting. Use the same weight for all of them so the set reads as one drawing.
+
+* [podcast](https://www.iconmonks.co/icon/podcast/)
+* [twitch-logo](https://www.iconmonks.co/icon/twitch-logo/)
+* [youtube-logo](https://www.iconmonks.co/icon/youtube-logo/)
+* [spotify-logo](https://www.iconmonks.co/icon/spotify-logo/)
+* [chromecast-logo](https://www.iconmonks.co/icon/chromecast-logo/)
+
+See all [streaming icons](https://www.iconmonks.co/topics/streaming-icons/).
 
 ## Questions about the broadcast icon
 

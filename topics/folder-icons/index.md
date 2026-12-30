@@ -61,6 +61,8 @@ url: https://www.iconmonks.co/topics/folder-icons/
 * [folder-currency-dollar](https://www.iconmonks.co/icon/folder-currency-dollar/)
 * [folder-magnifying-glass](https://www.iconmonks.co/icon/folder-magnifying-glass/)
 
+For file type icons used in file lists and upload screens, see [file type icons](https://www.iconmonks.co/topics/file-type-icons/).
+
 ## At a glance
 
 | Icons in this set | 46 folder icons, from 6,054 in Icon Monks                                                     |

@@ -236,6 +236,9 @@ ${pages.PLATFORMS.map((p) => `- [${p.short}](${SITE}${p.path}): ${(p.llmsDescrip
 - [AI icons](${SITE}topics/ai-icons/): 83 free AI icons in five weights: AI agents, robots, chatbots, sparkles, brains, chips and AI product logos. Download SVG or PNG, or use them in React.
 - [Delete icons](${SITE}topics/delete-icons/): 41 free delete icons in five weights: trash cans, erasers, backspace keys, clear marks and remove symbols. Download SVG or PNG, or use them in React.
 - [Time icons](${SITE}categories/time/): 107 free time icons in five weights: clocks, calendars, alarms, timers, stopwatches and hourglasses. Download SVG or PNG, or use them in React.
+- [Sports icons](${SITE}categories/sports/): 135 free sports icons in five weights: balls, courts, gym and fitness gear, water and winter sports, and games. Download SVG or PNG, or use them in React.
+- [Streaming icons](${SITE}topics/streaming-icons/): 25 free streaming icons in five weights: video, music and live streaming service logos, a broadcast symbol and a podcast icon. Download SVG or PNG, or use them in React.
+- [File type icons](${SITE}topics/file-type-icons/): 51 free file type icons in five weights: PDF, Word, Excel, image, audio, video, code, font and archive files. Download SVG or PNG, or use them in React.
 - [License](${SITE}license/)
 - [About Icon Monks](${SITE}about/)
 - [Full icon list](${SITE}llms-full.txt): every icon name with its category and tags

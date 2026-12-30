@@ -57,6 +57,8 @@ url: https://www.iconmonks.co/topics/game-icons/
 * [super-mario-toad](https://www.iconmonks.co/icon/super-mario-toad/)
 * [game-controller-sparkle](https://www.iconmonks.co/icon/game-controller-sparkle/)
 
+For chess, dice, cards and sports equipment in one category, see [sports icons](https://www.iconmonks.co/categories/sports/).
+
 ## At a glance
 
 | Icons in this set | 42 game icons, from 6,054 in Icon Monks                                                                       |

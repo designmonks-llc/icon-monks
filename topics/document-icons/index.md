@@ -106,6 +106,8 @@ url: https://www.iconmonks.co/topics/document-icons/
 * [file-currency-pound](https://www.iconmonks.co/icon/file-currency-pound/)
 * [file-currency-dollar](https://www.iconmonks.co/icon/file-currency-dollar/)
 
+For icons labeled with a file extension, such as PDF, ZIP and MP3, see [file type icons](https://www.iconmonks.co/topics/file-type-icons/).
+
 ## At a glance
 
 | Icons in this set | 91 document icons, from 6,054 in Icon Monks                                                                   |

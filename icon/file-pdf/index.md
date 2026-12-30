@@ -107,7 +107,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the file pdf icon
 
-* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 51
 * [document icons](https://www.iconmonks.co/topics/document-icons/) 91
 
 ## Tags
@@ -155,6 +155,18 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [keyboard](https://www.iconmonks.co/icon/keyboard/)
 * [plug-type-a](https://www.iconmonks.co/icon/plug-type-a/)
 * [plug-type-c](https://www.iconmonks.co/icon/plug-type-c/)
+
+## File type icons that pair with it
+
+These icons sit next to the PDF file icon in file lists, upload screens and download links. Use the same weight for all of them so the set reads as one drawing.
+
+* [file-doc](https://www.iconmonks.co/icon/file-doc/)
+* [file-xls](https://www.iconmonks.co/icon/file-xls/)
+* [file-ppt](https://www.iconmonks.co/icon/file-ppt/)
+* [file-zip](https://www.iconmonks.co/icon/file-zip/)
+* [file-txt](https://www.iconmonks.co/icon/file-txt/)
+
+See all [file type icons](https://www.iconmonks.co/topics/file-type-icons/).
 
 ## Questions about the file pdf icon
 
