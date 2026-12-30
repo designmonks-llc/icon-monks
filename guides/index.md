@@ -51,7 +51,7 @@ Short, practical answers to the questions designers and developers ask most abou
 
 ## How to use icons with Tailwind CSS
 
- Style icons with Tailwind CSS: size with size-6, color with text-\*, plus hover and dark mode, in React, Vue, plain HTML and the Icon Monks icon font.
+ Style Tailwind CSS icons with size-6 and text-\* classes. Code for React, Vue, inline SVG, web components and the icon font, plus hover, dark mode and fixes.
 
 [](https://www.iconmonks.co/guides/choose-icon-library/): 
 

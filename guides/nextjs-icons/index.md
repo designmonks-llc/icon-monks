@@ -59,7 +59,7 @@ Each icon is its own ES module and the package declares `sideEffects: false`, so
 
 ## Pages Router, static export and Vercel
 
-Nothing changes in the Pages Router. Import and render icons as usual. Static export (`output: 'export'`) and deploys to Vercel or any Node host work the same way, because the icons render to plain SVG.
+Nothing changes in the Pages Router. Import and render icons as usual. Static export (`output: 'export'`) and deploys to Vercel or any Node host work the same way, because the icons render to plain SVG. To style icons with Tailwind classes, see [Tailwind CSS icons](https://www.iconmonks.co/guides/tailwind-css-icons/).
 
 ## Frequently asked questions
 

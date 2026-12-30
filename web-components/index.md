@@ -49,6 +49,8 @@ import '@icon-monks/web';
 
 See the [accessible icons guide](https://www.iconmonks.co/guides/accessible-icons/) for hiding decorative icons and labeling controls.
 
+To size and color the element with Tailwind CSS, see [Tailwind CSS icons](https://www.iconmonks.co/guides/tailwind-css-icons/).
+
 ## Popular icons
 
 * [house](https://www.iconmonks.co/icon/house/)
