@@ -85,6 +85,8 @@ Clock icons cover time, schedules, history, timers and deadlines. Use them for t
 * [clock-counter-clockwise](https://www.iconmonks.co/icon/clock-counter-clockwise/)
 * [clock-counter-clockwise-slash](https://www.iconmonks.co/icon/clock-counter-clockwise-slash/)
 
+For calendars, alarms, timers and hourglasses in the same set, see the [time icons](https://www.iconmonks.co/categories/time/) category.
+
 ## At a glance
 
 | Icons in this set | 70 clock icons, from 6,054 in Icon Monks                                                      |

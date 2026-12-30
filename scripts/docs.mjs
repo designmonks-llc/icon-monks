@@ -235,6 +235,7 @@ ${pages.PLATFORMS.map((p) => `- [${p.short}](${SITE}${p.path}): ${(p.llmsDescrip
 - [Browser icons](${SITE}topics/browser-icons/): 40 free browser icons in five weights: browser windows, tabs, bookmarks, private browsing and browser logos. Download SVG or PNG, or use them in React.
 - [AI icons](${SITE}topics/ai-icons/): 83 free AI icons in five weights: AI agents, robots, chatbots, sparkles, brains, chips and AI product logos. Download SVG or PNG, or use them in React.
 - [Delete icons](${SITE}topics/delete-icons/): 41 free delete icons in five weights: trash cans, erasers, backspace keys, clear marks and remove symbols. Download SVG or PNG, or use them in React.
+- [Time icons](${SITE}categories/time/): 107 free time icons in five weights: clocks, calendars, alarms, timers, stopwatches and hourglasses. Download SVG or PNG, or use them in React.
 - [License](${SITE}license/)
 - [About Icon Monks](${SITE}about/)
 - [Full icon list](${SITE}llms-full.txt): every icon name with its category and tags

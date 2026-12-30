@@ -58,6 +58,8 @@ url: https://www.iconmonks.co/topics/calendar-icons/
 * [calendar-currency-dollar](https://www.iconmonks.co/icon/calendar-currency-dollar/)
 * [calendar-magnifying-glass](https://www.iconmonks.co/icon/calendar-magnifying-glass/)
 
+For clocks, alarms, timers and hourglasses in the same set, see the [time icons](https://www.iconmonks.co/categories/time/) category.
+
 ## At a glance
 
 | Icons in this set | 43 calendar icons, from 6,054 in Icon Monks                                                                   |

@@ -156,6 +156,19 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [calendar-clock](https://www.iconmonks.co/icon/calendar-clock/)
 * [calendar-code](https://www.iconmonks.co/icon/calendar-code/)
 
+## Calendar and time icons that pair with it
+
+These icons sit next to the calendar icon for events, bookings, schedules and reminders. Use the same weight for all of them so the set reads as one drawing.
+
+* [calendar-plus](https://www.iconmonks.co/icon/calendar-plus/)
+* [calendar-check](https://www.iconmonks.co/icon/calendar-check/)
+* [calendar-dots](https://www.iconmonks.co/icon/calendar-dots/)
+* [calendar-clock](https://www.iconmonks.co/icon/calendar-clock/)
+* [calendar-x](https://www.iconmonks.co/icon/calendar-x/)
+* [alarm](https://www.iconmonks.co/icon/alarm/)
+
+See all [time icons](https://www.iconmonks.co/categories/time/) for clocks, calendars, alarms, timers and hourglasses, or browse [calendar icons](https://www.iconmonks.co/topics/calendar-icons/).
+
 ## Questions about the calendar icon
 
 ### Is the calendar icon free for commercial use?
