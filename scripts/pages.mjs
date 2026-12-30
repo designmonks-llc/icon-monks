@@ -1967,7 +1967,7 @@ const PLATFORMS = [
     sections: [
       ['Install', '<p>From a CDN, with no build step:</p>' + code(`<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@${VERSION}"></script>`) + '<p>Or from npm:</p>' + code(`npm install @icon-monks/web\n\n// once, anywhere in your app\nimport '@icon-monks/web';`)],
       ['Use an icon', code(`<icon-monks name="house"></icon-monks>\n<icon-monks name="heart" weight="fill" size="32" color="crimson" label="Favorite"></icon-monks>`)],
-      ['Attributes', '<p><code>name</code>, <code>weight</code>, <code>size</code>, <code>color</code>, <code>mirrored</code> and <code>label</code>. Icons are hidden from screen readers unless you set <code>label</code>, which becomes the accessible name.</p><p>See the <a href="../guides/accessible-icons/">accessible icons guide</a> for hiding decorative icons and labeling controls.</p>'],
+      ['Attributes', '<p><code>name</code>, <code>weight</code>, <code>size</code>, <code>color</code>, <code>mirrored</code> and <code>label</code>. Icons are hidden from screen readers unless you set <code>label</code>, which becomes the accessible name.</p><p>See the <a href="../guides/accessible-icons/">accessible icons guide</a> for hiding decorative icons and labeling controls.</p><p>To size and color the element with Tailwind CSS, see <a href="../guides/tailwind-css-icons/">Tailwind CSS icons</a>.</p>'],
     ],
     compareLink: true,
     faq: [['Does it work in Angular?', 'Yes. Add CUSTOM_ELEMENTS_SCHEMA to the module or standalone component that uses it, then use the element in templates.'],
@@ -2531,7 +2531,7 @@ const GUIDES = [
         + '<tr><td>Flutter</td><td><code>size: 32</code></td><td><code>color: Colors.red</code></td></tr>'
         + '<tr><td>SwiftUI</td><td><code>size: 32</code></td><td><code>.foregroundStyle(.red)</code></td></tr>'
         + '<tr><td>Jetpack Compose</td><td><code>Modifier.size(32.dp)</code></td><td><code>tint = Color.Red</code></td></tr></table>'],
-      ['React and Vue', code(`// React\n<Heart size={32} color="crimson" weight="fill" />\n\n<!-- Vue -->\n<Heart :size="32" color="crimson" weight="fill" />`) + '<p>Leave out <code>color</code> to inherit the text color. Set defaults for a whole tree with <code>IconContext</code> in React or <code>provide(IconContextKey, …)</code> in Vue.</p>'],
+      ['React and Vue', code(`// React\n<Heart size={32} color="crimson" weight="fill" />\n\n<!-- Vue -->\n<Heart :size="32" color="crimson" weight="fill" />`) + '<p>Leave out <code>color</code> to inherit the text color. Set defaults for a whole tree with <code>IconContext</code> in React or <code>provide(IconContextKey, …)</code> in Vue.</p><p>With Tailwind CSS, use size and text color classes instead. See <a href="../../guides/tailwind-css-icons/">Tailwind CSS icons</a>.</p>'],
       ['Web component, icon font and SVG', code(`<icon-monks name="heart" size="32" color="crimson"></icon-monks>\n\n<i class="im im-heart" style="font-size: 32px; color: crimson"></i>\n\n<svg width="32" height="32" style="color: crimson"> … </svg>`) + '<p>Icon fonts and inline SVGs behave like text: change <code>font-size</code> or <code>width</code> and <code>color</code> in CSS, including on <code>:hover</code>. For setup and weights, see the <a href="../../icon-font/">icon font</a> page.</p>'],
       ['Flutter', code(`Icon(IconMonks.heart, size: 32, color: Colors.red)\n\n// or for a whole subtree\nIconTheme(data: IconThemeData(size: 24, color: Colors.indigo), child: …)`)],
       ['SwiftUI and UIKit', code(`IconMonkImage(.heart, weight: .fill, size: 32)   // scales with Dynamic Type\n    .foregroundStyle(.red)\n\nlet image = IconMonk.heart.uiImage(.bold)          // UIKit, tint with tintColor`) + '<p>For install steps and more weights, see <a href="../../swiftui-icons/">SwiftUI icons</a>.</p>'],
@@ -2601,7 +2601,7 @@ const GUIDES = [
       ['Set defaults with IconContext', code(`// app/icon-defaults.tsx\n'use client';\nimport { IconContext } from '@icon-monks/react';\n\nexport function IconDefaults({ children }) {\n  return <IconContext.Provider value={{ size: 20, weight: 'bold' }}>{children}</IconContext.Provider>;\n}\n\n// app/layout.tsx: wrap {children} in <IconDefaults>`)
         + `<p>A context provider has to live in a client component, so put it in its own small file. Server Components cannot read context, so the defaults apply to icons rendered inside client components. Pass props to icons in Server Components. For the full list of props and <code>IconContext.Provider</code> defaults, see <a href="${up}react-icons/">React icons</a>.</p>`],
       ['Keep the bundle small', '<p>Each icon is its own ES module and the package declares <code>sideEffects: false</code>, so Next.js only bundles the icons you import. Icons used only in Server Components add nothing to the browser bundle. In client components each costs about 1 KB. Deep imports such as <code>@icon-monks/react/icons/House</code> work too.</p>'],
-      ['Pages Router, static export and Vercel', '<p>Nothing changes in the Pages Router. Import and render icons as usual. Static export (<code>output: \'export\'</code>) and deploys to Vercel or any Node host work the same way, because the icons render to plain SVG.</p>'],
+      ['Pages Router, static export and Vercel', `<p>Nothing changes in the Pages Router. Import and render icons as usual. Static export (<code>output: 'export'</code>) and deploys to Vercel or any Node host work the same way, because the icons render to plain SVG. To style icons with Tailwind classes, see <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a>.</p>`],
     ],
     faq: [
       ['Do Icon Monks icons work in React Server Components?', 'Yes, from version 0.4.3. Import them in a Server Component and they render to SVG in the server HTML with no client JavaScript.'],
@@ -2667,25 +2667,75 @@ const GUIDES = [
       ['How do I label an icon-only button?', 'Add aria-label to the button, for example aria-label="Close", and add aria-hidden="true" to the icon inside it. A visually hidden text span inside the button also works.'],
       ['Does the icon-monks web component need aria-hidden?', 'No. The element sets aria-hidden="true" by default. Add a label attribute when the icon carries meaning on its own, and the element switches to role="img" with that aria-label.'],
     ] },
-  { path: 'guides/tailwind-css-icons/', short: 'Tailwind CSS', published: '2026-10-29', icons: ['tailwind-css-logo', 'palette', 'arrows-out', 'code'],
-    title: 'How to Use Icons with Tailwind CSS | Icon Monks',
-    description: 'Style icons with Tailwind CSS: size with size-6, color with text-*, plus hover and dark mode, in React, Vue, plain HTML and the Icon Monks icon font.',
+  { path: 'guides/tailwind-css-icons/', short: 'Tailwind CSS', published: '2026-10-29', modified: '2026-12-30', icons: ['tailwind-css-logo', 'palette', 'arrows-out', 'code'],
+    title: 'Tailwind CSS Icons: Size, Color and Dark Mode | Icon Monks',
+    description: 'Style Tailwind CSS icons with size-6 and text-* classes. Code for React, Vue, inline SVG, web components and the icon font, plus hover, dark mode and fixes.',
     h1: 'How to use icons with Tailwind CSS',
-    lede: 'Icon Monks icons draw in currentColor and accept a className, so Tailwind utilities style them like text. Use size-* or w-* h-* for size and text-* for color, and every Tailwind state, including hover:, group-hover: and dark:, just works.',
-    sections: () => [
-      ['React and Vue', code(`// React\n<Heart className="size-6 text-rose-600 hover:text-rose-700 dark:text-rose-400" weight="fill" />\n\n<!-- Vue -->\n<Heart class="size-6 text-rose-600" weight="fill" />`)
-        + '<p>Class sizes win over the default <code>1em</code> size, because CSS outranks the SVG width and height attributes. Leave out the <code>color</code> prop so the <code>text-*</code> class decides the color.</p>'
-        + '<p>See <a href="../../topics/browser-icons/">browser icons</a> for window, tab and logo icons you can style this way.</p>'],
-      ['Plain HTML and the web component', code(`<!-- web component: size and color follow the element's font size and text color -->\n<icon-monks name="heart" class="text-2xl text-rose-600"></icon-monks>\n\n<!-- icon font -->\n<i class="im im-heart text-2xl text-rose-600"></i>`)
-        + '<p>Without a <code>size</code> attribute the web component is <code>1em</code> tall, so <code>text-xl</code>, <code>text-2xl</code> and so on set its size, just like the <a href="../../icon-font/">icon font</a>.</p>'],
-      ['Icons inside buttons', code(`<button class="group inline-flex items-center gap-2 rounded-lg px-4 py-2 text-slate-700 hover:bg-slate-100">\n  <Gear aria-hidden="true" className="size-5 text-slate-500 group-hover:text-slate-900" />\n  Settings\n</button>`)
-        + '<p>Use <code>gap-*</code> on a flex parent for the space between icon and label, and <code>group-hover:</code> to change the icon color when the whole button is hovered. Match the icon size to the text: <code>size-4</code> with <code>text-sm</code>, <code>size-5</code> with <code>text-base</code>.</p>'],
-      ['Duotone with Tailwind', '<p>The duotone weight paints its tint at 20% opacity of the same color, so a single <code>text-*</code> class colors both layers. No extra classes are needed.</p>'],
+    lede: 'To style icons with Tailwind CSS, add a size class such as <code>size-6</code> and a text color class such as <code>text-rose-600</code> to the icon. Icon Monks icons are drawn in <code>currentColor</code>, so <code>text-*</code> classes set their color and <code>size-*</code> classes set their size. The same classes work in React, Vue, inline SVG and the icon font, with no Tailwind plugin. Icon Monks has 70,000+ free icons under the MIT license.',
+    steps: [
+      ['Pick a package', 'Use @icon-monks/react for React and Next.js, @icon-monks/vue for Vue and Nuxt, the icon-monks web component or the icon font for plain HTML, or copy an SVG file.'],
+      ['Add the icon', 'Import the icon by name, or add the element or class for your platform.'],
+      ['Set the size', 'Add size-6 for 24 px, or size-5 for 20 px. On the web component and the icon font, use a text size class such as text-2xl.'],
+      ['Set the color', 'Add a text color class such as text-slate-700, and leave out the color prop or attribute.'],
+      ['Add states', 'Use hover:, group-hover: and dark: with text color classes.'],
+    ],
+    sections: (up) => [
+      ['At a glance', '<table class="wide"><thead><tr><th>Platform</th><th>Size with Tailwind</th><th>Color with Tailwind</th></tr></thead><tbody>'
+        + '<tr><td>React (<code>@icon-monks/react</code>)</td><td><code>size-6</code> (24 px) or <code>w-6 h-6</code></td><td><code>text-rose-600</code> (leave out <code>color</code> prop)</td></tr>'
+        + '<tr><td>Vue (<code>@icon-monks/vue</code>)</td><td><code>size-6</code> (24 px) or <code>w-6 h-6</code></td><td><code>text-rose-600</code> (leave out <code>color</code> prop)</td></tr>'
+        + '<tr><td>Inline SVG</td><td><code>size-6</code> (24 px) or <code>w-6 h-6</code></td><td><code>text-rose-600</code> (with <code>fill="currentColor"</code>)</td></tr>'
+        + '<tr><td>SVG in an img tag</td><td><code>size-6</code> (24 px)</td><td>Not possible with <code>text-*</code>. Use inline SVG.</td></tr>'
+        + '<tr><td>Web component (<code>&lt;icon-monks&gt;</code>)</td><td><code>text-2xl</code> (24 px) or <code>size="24"</code></td><td><code>text-rose-600</code> (leave out <code>color</code> attribute)</td></tr>'
+        + '<tr><td>Icon font (<code>@icon-monks/font</code>)</td><td><code>text-2xl</code> (24 px)</td><td><code>text-rose-600</code></td></tr>'
+        + '<tr><td>Weights</td><td colspan="2">Five in SVG packages (<code>Light</code>, <code>Regular</code> default, <code>Bold</code>, <code>Fill</code>, <code>Duotone</code>) and four single-color weights in the icon font (no duotone).</td></tr>'
+        + '<tr><td>Library</td><td colspan="2">70,000+ free icons, MIT license.</td></tr>'
+        + '</tbody></table>'],
+      ['React', code(`import { Heart } from '@icon-monks/react';\n\n<Heart className="size-6 text-rose-600 hover:text-rose-700 dark:text-rose-400" weight="fill" />`)
+        + `<p><code>size-6</code> wins over the default <code>1em</code> size, and it also wins over a <code>size</code> prop. Leave out <code>color</code> so <code>text-*</code> controls the fill. See <a href="${up}react-icons/">React icons</a> for install and props.</p>`],
+      ['Vue', code(`<script setup>\nimport { Heart } from '@icon-monks/vue';\n</script>\n\n<template>\n  <Heart class="size-6 text-rose-600" weight="fill" />\n</template>`)
+        + `<p>The <code>class</code> falls through to the <code>&lt;svg&gt;</code>, so the same size and color classes apply. See <a href="${up}vue-icons/">Vue icons</a> for install and props.</p>`],
+      ['Inline SVG and img', code(`<svg class="size-6 text-rose-600" aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M179.92 182.79Q230 139.49 230 98.05A56 56 0 0 0 148.07 47.96A55.14 55.14 0 0 0 128 65.53A55.31 55.31 0 0 0 107.93 47.96A55.94 55.94 0 0 0 26 98Q26 139.49 76.08 182.79Q91.39 196.03 109.73 207.94A226.71 226.71 0 0 0 125.14 217.28A6 6 0 0 0 130.86 217.28A226.87 226.87 0 0 0 146.27 207.94Q164.61 196.03 179.92 182.79ZM38 98A43.97 43.97 0 0 1 102.37 58.59A44 44 0 0 1 122.48 80.35A6 6 0 0 0 133.52 80.35A44 44 0 0 1 218 97.95Q218 134.01 172.08 173.71Q157.39 186.41 139.73 197.87Q132.98 202.26 128 205.13Q123.02 202.26 116.27 197.87Q98.61 186.41 83.92 173.71Q38 134.01 38 98Z"/></svg>`)
+        + code(`<img src="/svg/regular/heart.svg" alt="" class="size-6">`)
+        + `<p>Inline SVG with <code>fill="currentColor"</code> takes the text color from <code>text-*</code>. An icon loaded with an <code>&lt;img&gt;</code> tag can take a size class, and <code>text-*</code> does not reach inside the image. Use inline SVG when you need to change the color. See <a href="${up}svg-icons/">SVG icons</a> for files and helpers.</p>`],
+      ['Web component', code(`<script src="https://cdn.jsdelivr.net/npm/@icon-monks/web@${VERSION}"></script>`)
+        + code(`<icon-monks name="heart" class="text-2xl text-rose-600"></icon-monks>\n<icon-monks name="heart" size="24" class="text-rose-600"></icon-monks>`)
+        + `<p>Without a <code>size</code> attribute, the drawn inner <code>&lt;svg&gt;</code> is <code>1em</code> tall, so a text size class such as <code>text-2xl</code> sets 24 px. You can also set <code>size="24"</code>. A <code>size-6</code> class on <code>&lt;icon-monks&gt;</code> sizes the host element and leaves the drawn inner <code>&lt;svg&gt;</code> at 16 px (<code>1em</code>). Use <code>text-2xl</code>, <code>size="24"</code>, or <code>size-6 [&amp;&gt;svg]:size-full</code>. Leave out the <code>color</code> attribute so <code>text-*</code> sets the color. See <a href="${up}web-components/">web components</a> for attributes and install.</p>`],
+      ['Icon font', code(`<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon-monks/font@${VERSION}/dist/index.css">`)
+        + code(`<i class="im im-heart text-2xl text-rose-600" aria-hidden="true"></i>\n<i class="im im-heart im-bold text-2xl text-rose-600" aria-hidden="true"></i>`)
+        + `<p>The icon font ships four single-color weights (<code>light</code>, <code>regular</code>, <code>bold</code>, <code>fill</code>) and no duotone. Size the glyph with a text size class and color it with a text color class. See the <a href="${up}icon-font/">icon font</a> for weights and setup.</p>`],
+      ['Size reference', '<table class="wide"><thead><tr><th>Class</th><th>Size</th></tr></thead><tbody>'
+        + '<tr><td><code>size-4</code></td><td>16 px</td></tr>'
+        + '<tr><td><code>size-5</code></td><td>20 px</td></tr>'
+        + '<tr><td><code>size-6</code></td><td>24 px</td></tr>'
+        + '<tr><td><code>size-8</code></td><td>32 px</td></tr>'
+        + '<tr><td><code>w-6 h-6</code></td><td>24 px</td></tr>'
+        + '</tbody></table>'
+        + '<p><code>size-*</code> has been built in since Tailwind CSS 3.4. <code>w-6 h-6</code> sets the same 24 px size.</p>'],
+      ['Color, hover and dark mode', code(`<Heart className="size-6 text-slate-700 hover:text-slate-900 dark:text-slate-300" />`)
+        + `<p><code>hover:</code> changes the color when the pointer is over the icon. <code>dark:</code> follows <code>prefers-color-scheme</code> by default unless the project configures class-based dark mode. See <a href="${up}guides/change-icon-color-and-size/">how to change icon color and size</a> for props and CSS on every platform.</p>`],
+      ['Icons inside buttons', code(`<button type="button" className="group inline-flex items-center gap-2 rounded-lg px-4 py-2 text-slate-700 hover:bg-slate-100">\n  <Gear aria-hidden="true" className="size-5 shrink-0 text-slate-500 group-hover:text-slate-900" />\n  Settings\n</button>`)
+        + code(`<button type="button" aria-label="Search" className="inline-flex items-center justify-center rounded-lg p-2 text-slate-700 hover:bg-slate-100">\n  <MagnifyingGlass aria-hidden="true" className="size-6" />\n</button>`)
+        + `<p>Use <code>group</code> on the button and <code>group-hover:</code> on the icon so the icon color changes when the whole control is hovered. Add <code>shrink-0</code> so a flex row cannot squash the icon. An icon-only button needs <code>aria-label</code> on the button and <code>aria-hidden="true"</code> on the icon. See the <a href="${up}guides/accessible-icons/">accessible icons guide</a> for labels, contrast and target size.</p>`],
+      ['Duotone with Tailwind', '<p>Duotone icons use <code>currentColor</code> with a 20% opacity secondary layer, so a single <code>text-*</code> class colors both layers automatically. The icon font does not include duotone.</p>'],
+      ['Tailwind CSS v4', '<p><code>size-*</code>, <code>text-*</code>, <code>hover:</code>, <code>group-hover:</code> and <code>dark:</code> work the same in Tailwind CSS v3.4 and v4. In v4, import Tailwind with <code>@import "tailwindcss";</code> and keep full class names in templates. Avoid building class names dynamically by string concatenation.</p>'],
+      ['Troubleshooting', '<table class="wide"><thead><tr><th>Problem</th><th>Fix</th></tr></thead><tbody>'
+        + '<tr><td>Icon ignores the text color class</td><td>Remove the <code>color</code> prop or attribute, because it sets a fixed <code>fill</code> that overrides <code>currentColor</code>.</td></tr>'
+        + '<tr><td>Web component ignores <code>size-6</code></td><td>The inner SVG defaults to <code>1em</code>. Use <code>text-2xl</code>, <code>size="24"</code>, or <code>size-6 [&amp;&gt;svg]:size-full</code>.</td></tr>'
+        + '<tr><td>Icon squashed in a flex row</td><td>Add <code>shrink-0</code> to the icon class list.</td></tr>'
+        + '<tr><td>Icon sits on its own line</td><td>Tailwind Preflight sets <code>svg</code> to <code>display: block</code>. Wrap the icon and label in <code>inline-flex items-center gap-2</code>.</td></tr>'
+        + '<tr><td><code>dark:</code> ignores the theme toggle</td><td><code>dark:</code> follows <code>prefers-color-scheme</code> by default. Configure a custom dark variant for class-based toggles.</td></tr>'
+        + '<tr><td>Tailwind classes have no effect</td><td>Confirm full class names appear in source files scanned by Tailwind (never assemble class strings dynamically).</td></tr>'
+        + '</tbody></table>'],
+      ['Related pages', `<ul class="cats"><li><a href="${up}react-icons/">React icons</a></li><li><a href="${up}vue-icons/">Vue icons</a></li><li><a href="${up}guides/nextjs-icons/">Next.js icons</a></li><li><a href="${up}web-components/">Web components</a></li><li><a href="${up}icon-font/">Icon font</a></li><li><a href="${up}svg-icons/">SVG icons</a></li><li><a href="${up}guides/change-icon-color-and-size/">Change icon color and size</a></li><li><a href="${up}guides/accessible-icons/">Accessible icons</a></li><li><a href="${up}icon/tailwind-css-logo/">Tailwind CSS logo</a></li></ul>`],
     ],
     faq: [
+      ['How do I change icon size in Tailwind CSS?', 'Add a size class to the icon, for example size-6 for 24 px or size-5 for 20 px. w-6 h-6 does the same. On the web component and the icon font, use a text size class such as text-2xl, or the size attribute on the web component.'],
+      ['How do I change icon color in Tailwind CSS?', 'Add a text color class such as text-rose-600. Icon Monks icons use currentColor, so they take the text color. Leave out the color prop or attribute, because it sets a fixed fill.'],
       ['Do I need a Tailwind plugin for Icon Monks?', 'No. The icons use currentColor and accept a class, so the utilities you already have are enough.'],
-      ['Why is my icon the wrong size with Tailwind?', 'Check that you are not also passing a size prop or attribute that a later style overrides, and that the icon is not inside a flex row that shrinks it. Add shrink-0 if it does.'],
+      ['Why is my icon the wrong size with Tailwind?', 'A size-* class wins over the size prop, so check for another CSS rule, or check that the icon is not squeezed by a flex row. Add shrink-0 if it is. On the web component, size-6 does not resize the drawn icon, so use text-2xl or size="24".'],
+      ['Do these classes work with Tailwind CSS v4?', 'Yes. size-*, text-*, hover:, group-hover: and dark: work the same in Tailwind CSS v3.4 and v4.'],
       ['Can I use Icon Monks with Tailwind in Next.js or Nuxt?', 'Yes. Install the React or Vue package and add classes as shown above. See the Next.js guide for Server Component setup.'],
+      ['Are Icon Monks icons free to use with Tailwind CSS?', 'Yes. Icon Monks has 70,000+ free icons under the MIT license, so you can use them in personal and commercial projects.'],
     ] },
   { path: 'guides/choose-icon-library/', short: 'Choosing a library', published: '2026-10-29', icons: ['list-checks', 'scales', 'stack', 'device-mobile'],
     title: 'How to Choose an Icon Library: A Checklist | Icon Monks',

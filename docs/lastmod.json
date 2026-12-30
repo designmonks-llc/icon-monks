@@ -47,15 +47,15 @@
 "compare/tabler-icons-alternative/":["b8828de94b4b","2026-12-23"],
 "flutter-icons/":["650a3879176b","2026-12-29"],
 "getting-started/":["5100c21e9ea2","2026-12-23"],
-"guides/":["c13c75b55338","2026-12-28"],
+"guides/":["680ecb88e203","2026-12-30"],
 "guides/accessible-icons/":["d10d74f4808a","2026-12-28"],
-"guides/change-icon-color-and-size/":["c920d5646f28","2026-12-29"],
+"guides/change-icon-color-and-size/":["5d80a573bdf8","2026-12-30"],
 "guides/choose-icon-library/":["610c02fc4a4e","2026-12-29"],
 "guides/choose-icon-weight/":["6d13a39cde8f","2026-12-29"],
 "guides/icon-mcp-server/":["5bae20685bbe","2026-12-29"],
-"guides/nextjs-icons/":["254c89381fdc","2026-12-28"],
+"guides/nextjs-icons/":["ba507d505fc7","2026-12-30"],
 "guides/svg-vs-icon-font/":["5acf2a5d6ff5","2026-12-23"],
-"guides/tailwind-css-icons/":["694bb0dbde8c","2026-12-29"],
+"guides/tailwind-css-icons/":["5078663726fa","2026-12-30"],
 "guides/use-icons-in-figma/":["a1ce0301d0c4","2026-12-29"],
 "icon-font/":["1b76390aae46","2026-12-29"],
 "icon/a-b-test-slash/":["00ffd4a2b076","2026-12-23"],
@@ -6384,5 +6384,5 @@
 "topics/writing-icons/":["1b41887532bc","2026-12-23"],
 "topics/zodiac-icons/":["1a2375608691","2026-12-23"],
 "vue-icons/":["460dc61faf7f","2026-12-28"],
-"web-components/":["5cbf60b8d57e","2026-12-28"]
+"web-components/":["c261a3ca026f","2026-12-30"]
 }

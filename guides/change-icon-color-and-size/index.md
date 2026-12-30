@@ -37,6 +37,8 @@ Every Icon Monks icon draws in currentColor, so by default it takes the text col
 
 Leave out `color` to inherit the text color. Set defaults for a whole tree with `IconContext` in React or `provide(IconContextKey, …)` in Vue.
 
+With Tailwind CSS, use size and text color classes instead. See [Tailwind CSS icons](https://www.iconmonks.co/guides/tailwind-css-icons/).
+
 ## Web component, icon font and SVG
 
 ```
