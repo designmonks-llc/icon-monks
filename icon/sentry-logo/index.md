@@ -1,6 +1,6 @@
 ---
-title: "Sentry Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Sentry logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Sentry Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Sentry logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/sentry-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/sentry-logo/
 
 # Sentry logo icon
 
-The Sentry logo icon is a free single-color icon of the Sentry mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Sentry name and logo remain trademarks of their owner.
+The Sentry logo icon is a free single-color icon of the Sentry mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Sentry name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/sentry-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=sentry-logo) 
 
@@ -47,7 +47,7 @@ Download the Sentry logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/sentry-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/sentry-logo-duotone.svg) |
 
-## About the sentry logo icon
+## About the Sentry logo icon
 
 Use it to stand for sentry, error tracking and monitoring. The regular weight is a single path made of 2 shapes.
 
@@ -55,13 +55,13 @@ Also searched for as “Sentry logo SVG”, “Sentry icon”, “Sentry symbol�
 
 Pairs well with the [briefcase clock](https://www.iconmonks.co/icon/briefcase-clock/), [fork knife scan](https://www.iconmonks.co/icon/fork-knife-scan/) and [letter spacing](https://www.iconmonks.co/icon/letter-spacing/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the sentry logo icon
+## When to use the Sentry logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the sentry logo icon in your code
+## Use the Sentry logo icon in your code
 
 ### React
 
@@ -167,17 +167,21 @@ This is a single-color Sentry icon for interfaces. For the official full-color l
 * [bug](https://www.iconmonks.co/icon/bug/)
 * [calendar-warning](https://www.iconmonks.co/icon/calendar-warning/)
 
-## Questions about the sentry logo icon
+## Questions about the Sentry logo icon
 
 ### Is this the official Sentry logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Sentry mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Sentry's own brand assets and follow its guidelines. The drawing is MIT licensed; the Sentry name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Sentry mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Sentry's own brand assets and follow its guidelines. The drawing is MIT licensed. The Sentry name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the sentry logo icon?
+### Can I download the Sentry logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Sentry logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the sentry logo icon should I use?
+### How do I change the color and size of the Sentry logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Sentry logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

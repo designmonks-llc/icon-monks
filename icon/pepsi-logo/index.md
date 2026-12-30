@@ -1,6 +1,6 @@
 ---
-title: "Pepsi Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Pepsi logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Pepsi Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Pepsi logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/pepsi-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/pepsi-logo/
 
 # Pepsi logo icon
 
-The Pepsi logo icon is a free single-color icon of the Pepsi mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Pepsi name and logo remain trademarks of their owner.
+The Pepsi logo icon is a free single-color icon of the Pepsi mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Pepsi name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/pepsi-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=pepsi-logo) 
 
@@ -47,7 +47,7 @@ Download the Pepsi logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/pepsi-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/pepsi-logo-duotone.svg) |
 
-## About the pepsi logo icon
+## About the Pepsi logo icon
 
 Use it to stand for pepsi, pepsico and soda. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Pepsi logo SVG”, “Pepsi icon”, “Pepsi symbol”,
 
 Pairs well with the [soda](https://www.iconmonks.co/icon/soda/), [cup straw](https://www.iconmonks.co/icon/cup-straw/) and [ice cube](https://www.iconmonks.co/icon/ice-cube/) icons, which share the “soda” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the pepsi logo icon
+## When to use the Pepsi logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the pepsi logo icon in your code
+## Use the Pepsi logo icon in your code
 
 ### React
 
@@ -159,17 +159,21 @@ This is a single-color Pepsi icon for interfaces. For the official full-color lo
 * [cup-straw](https://www.iconmonks.co/icon/cup-straw/)
 * [ice-cube](https://www.iconmonks.co/icon/ice-cube/)
 
-## Questions about the pepsi logo icon
+## Questions about the Pepsi logo icon
 
 ### Is this the official Pepsi logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Pepsi mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Pepsi's own brand assets and follow its guidelines. The drawing is MIT licensed; the Pepsi name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Pepsi mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Pepsi's own brand assets and follow its guidelines. The drawing is MIT licensed. The Pepsi name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the pepsi logo icon?
+### Can I download the Pepsi logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Pepsi logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the pepsi logo icon should I use?
+### How do I change the color and size of the Pepsi logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Pepsi logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

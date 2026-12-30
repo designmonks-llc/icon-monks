@@ -1,6 +1,6 @@
 ---
-title: "Fedora Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Fedora logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Fedora Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Fedora logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/fedora-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/fedora-logo/
 
 # Fedora logo icon
 
-The Fedora logo icon is a free single-color icon of the Fedora mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Fedora name and logo remain trademarks of their owner.
+The Fedora logo icon is a free single-color icon of the Fedora mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Fedora name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/fedora-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=fedora-logo) 
 
@@ -47,7 +47,7 @@ Download the Fedora logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/fedora-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/fedora-logo-duotone.svg) |
 
-## About the fedora logo icon
+## About the Fedora logo icon
 
 Use it to stand for fedora, linux and operating system. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “Fedora logo SVG”, “Fedora icon”, “Fedora symbol�
 
 Pairs well with the [hat](https://www.iconmonks.co/icon/hat/), [copyleft](https://www.iconmonks.co/icon/copyleft/) and [envelope gift](https://www.iconmonks.co/icon/envelope-gift/) icons, which share the “fedora” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the fedora logo icon
+## When to use the Fedora logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * Download pages, system requirements and compatibility tables
@@ -63,7 +63,7 @@ Pairs well with the [hat](https://www.iconmonks.co/icon/hat/), [copyleft](https:
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the fedora logo icon in your code
+## Use the Fedora logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Fedora icon for interfaces. For the official full-color logo, use Fedora's own brand assets.
 
-## Collections with the fedora logo icon
+## Collections with the Fedora logo icon
 
 * [operating system icons](https://www.iconmonks.co/topics/operating-system-icons/) 12
 * [open source icons](https://www.iconmonks.co/topics/open-source-icons/) 22
@@ -175,17 +175,21 @@ This is a single-color Fedora icon for interfaces. For the official full-color l
 * [chef-hat](https://www.iconmonks.co/icon/chef-hat/)
 * [chef-hat-slash](https://www.iconmonks.co/icon/chef-hat-slash/)
 
-## Questions about the fedora logo icon
+## Questions about the Fedora logo icon
 
 ### Is this the official Fedora logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Fedora mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Fedora's own brand assets and follow its guidelines. The drawing is MIT licensed; the Fedora name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Fedora mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Fedora's own brand assets and follow its guidelines. The drawing is MIT licensed. The Fedora name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the fedora logo icon?
+### Can I download the Fedora logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Fedora logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the fedora logo icon should I use?
+### How do I change the color and size of the Fedora logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Fedora logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

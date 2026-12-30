@@ -1,6 +1,6 @@
 ---
-title: "NVIDIA Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the NVIDIA logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "NVIDIA Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the NVIDIA logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/nvidia-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/nvidia-logo/
 
 # NVIDIA logo icon
 
-The NVIDIA logo icon is a free single-color icon of the NVIDIA mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the NVIDIA name and logo remain trademarks of their owner.
+The NVIDIA logo icon is a free single-color icon of the NVIDIA mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The NVIDIA name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/nvidia-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=nvidia-logo) 
 
@@ -47,7 +47,7 @@ Download the NVIDIA logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/nvidia-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/nvidia-logo-duotone.svg) |
 
-## About the nvidia logo icon
+## About the NVIDIA logo icon
 
 Use it to stand for nvidia, gpu and graphics. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “NVIDIA logo SVG”, “NVIDIA icon”, “NVIDIA symbol�
 
 Pairs well with the [graphics card](https://www.iconmonks.co/icon/graphics-card/), [chips bag](https://www.iconmonks.co/icon/chips-bag/) and [french fries](https://www.iconmonks.co/icon/french-fries/) icons, which share the “gpu” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the nvidia logo icon
+## When to use the NVIDIA logo icon
 
 * Model and provider pickers in AI apps, “powered by” badges and AI integration lists
 * Platform badges, game launchers and community links
@@ -63,7 +63,7 @@ Pairs well with the [graphics card](https://www.iconmonks.co/icon/graphics-card/
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the nvidia logo icon in your code
+## Use the NVIDIA logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color NVIDIA icon for interfaces. For the official full-color logo, use NVIDIA's own brand assets.
 
-## Collections with the nvidia logo icon
+## Collections with the NVIDIA logo icon
 
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
@@ -175,17 +175,21 @@ This is a single-color NVIDIA icon for interfaces. For the official full-color l
 * [headset](https://www.iconmonks.co/icon/headset/)
 * [joystick](https://www.iconmonks.co/icon/joystick/)
 
-## Questions about the nvidia logo icon
+## Questions about the NVIDIA logo icon
 
 ### Is this the official NVIDIA logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the NVIDIA mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use NVIDIA's own brand assets and follow its guidelines. The drawing is MIT licensed; the NVIDIA name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the NVIDIA mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use NVIDIA's own brand assets and follow its guidelines. The drawing is MIT licensed. The NVIDIA name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the nvidia logo icon?
+### Can I download the NVIDIA logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the NVIDIA logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the nvidia logo icon should I use?
+### How do I change the color and size of the NVIDIA logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the NVIDIA logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

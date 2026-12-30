@@ -1,6 +1,6 @@
 ---
-title: "AWS Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the AWS logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "AWS Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the AWS logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/aws-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/aws-logo/
 
 # AWS logo icon
 
-The AWS logo icon is a free single-color icon of the AWS mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the AWS name and logo remain trademarks of their owner.
+The AWS logo icon is a free single-color icon of the AWS mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The AWS name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/aws-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=aws-logo) 
 
@@ -47,7 +47,7 @@ Download the AWS logo icon as SVG in light, regular, bold, fill or duotone. PNG,
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/aws-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/aws-logo-duotone.svg) |
 
-## About the aws logo icon
+## About the AWS logo icon
 
 Use it to stand for aws, amazon web services and cloud. The regular weight is a single path made of 6 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “AWS logo SVG”, “AWS icon”, “AWS symbol”, “am
 
 Pairs well with the [pencil ruler](https://www.iconmonks.co/icon/pencil-ruler/), [browser](https://www.iconmonks.co/icon/browser/) and [file html](https://www.iconmonks.co/icon/file-html/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the aws logo icon
+## When to use the AWS logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the aws logo icon in your code
+## Use the AWS logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color AWS icon for interfaces. For the official full-color logo, use AWS's own brand assets.
 
-## Collections with the aws logo icon
+## Collections with the AWS logo icon
 
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
 
@@ -172,17 +172,21 @@ This is a single-color AWS icon for interfaces. For the official full-color logo
 * [file-html](https://www.iconmonks.co/icon/file-html/)
 * [file-woff](https://www.iconmonks.co/icon/file-woff/)
 
-## Questions about the aws logo icon
+## Questions about the AWS logo icon
 
 ### Is this the official AWS logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the AWS mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use AWS's own brand assets and follow its guidelines. The drawing is MIT licensed; the AWS name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the AWS mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use AWS's own brand assets and follow its guidelines. The drawing is MIT licensed. The AWS name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the aws logo icon?
+### Can I download the AWS logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the AWS logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the aws logo icon should I use?
+### How do I change the color and size of the AWS logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the AWS logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

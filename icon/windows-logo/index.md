@@ -1,6 +1,6 @@
 ---
-title: "Windows Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Windows logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Windows Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Windows logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/windows-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/windows-logo/
 
 # Windows logo icon
 
-The Windows logo icon is a free single-color icon of the Windows mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Windows name and logo remain trademarks of their owner.
+The Windows logo icon is a free single-color icon of the Windows mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Windows name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/windows-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=windows-logo) 
 
@@ -47,7 +47,7 @@ Download the Windows logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/windows-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/windows-logo-duotone.svg) |
 
-## About the windows logo icon
+## About the Windows logo icon
 
 Use it to stand for windows, microsoft and operating system. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Windows logo SVG”, “Windows icon”, “Windows symb
 
 Pairs well with the [app switcher](https://www.iconmonks.co/icon/app-switcher/), [browsers](https://www.iconmonks.co/icon/browsers/) and [tabs](https://www.iconmonks.co/icon/tabs/) icons, which share the “windows” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the windows logo icon
+## When to use the Windows logo icon
 
 * Download pages, system requirements and compatibility tables
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the windows logo icon in your code
+## Use the Windows logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Windows icon for interfaces. For the official full-color logo, use Windows's own brand assets.
 
-## Collections with the windows logo icon
+## Collections with the Windows logo icon
 
 * [operating system icons](https://www.iconmonks.co/topics/operating-system-icons/) 12
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
@@ -174,17 +174,21 @@ This is a single-color Windows icon for interfaces. For the official full-color 
 * [clock-play](https://www.iconmonks.co/icon/clock-play/)
 * [dots-nine](https://www.iconmonks.co/icon/dots-nine/)
 
-## Questions about the windows logo icon
+## Questions about the Windows logo icon
 
 ### Is this the official Windows logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Windows mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Windows's own brand assets and follow its guidelines. The drawing is MIT licensed; the Windows name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Windows mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Windows's own brand assets and follow its guidelines. The drawing is MIT licensed. The Windows name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the windows logo icon?
+### Can I download the Windows logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Windows logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the windows logo icon should I use?
+### How do I change the color and size of the Windows logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Windows logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

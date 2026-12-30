@@ -1,6 +1,6 @@
 ---
-title: "Kraken Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Kraken logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Kraken Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Kraken logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/kraken-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/kraken-logo/
 
 # Kraken logo icon
 
-The Kraken logo icon is a free single-color icon of the Kraken mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Kraken name and logo remain trademarks of their owner.
+The Kraken logo icon is a free single-color icon of the Kraken mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Kraken name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/kraken-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=kraken-logo) 
 
@@ -47,7 +47,7 @@ Download the Kraken logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/kraken-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/kraken-logo-duotone.svg) |
 
-## About the kraken logo icon
+## About the Kraken logo icon
 
 Use it to stand for kraken, crypto and exchange. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Kraken logo SVG”, “Kraken icon”, “Kraken symbol�
 
 Pairs well with the [currency exchange bitcoin](https://www.iconmonks.co/icon/currency-exchange-bitcoin/), [brain bitcoin](https://www.iconmonks.co/icon/brain-bitcoin/) and [camera bitcoin](https://www.iconmonks.co/icon/camera-bitcoin/) icons, which share the “crypto” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the kraken logo icon
+## When to use the Kraken logo icon
 
 * Wallet connect screens, token lists and exchange dashboards
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the kraken logo icon in your code
+## Use the Kraken logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Kraken icon for interfaces. For the official full-color logo, use Kraken's own brand assets.
 
-## Collections with the kraken logo icon
+## Collections with the Kraken logo icon
 
 * [exchange icons](https://www.iconmonks.co/topics/exchange-icons/) 23
 * [crypto icons](https://www.iconmonks.co/topics/crypto-icons/) 41
@@ -175,17 +175,21 @@ This is a single-color Kraken icon for interfaces. For the official full-color l
 * [cpu-bitcoin](https://www.iconmonks.co/icon/cpu-bitcoin/)
 * [credit-card-bitcoin](https://www.iconmonks.co/icon/credit-card-bitcoin/)
 
-## Questions about the kraken logo icon
+## Questions about the Kraken logo icon
 
 ### Is this the official Kraken logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Kraken mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Kraken's own brand assets and follow its guidelines. The drawing is MIT licensed; the Kraken name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Kraken mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Kraken's own brand assets and follow its guidelines. The drawing is MIT licensed. The Kraken name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the kraken logo icon?
+### Can I download the Kraken logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Kraken logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the kraken logo icon should I use?
+### How do I change the color and size of the Kraken logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Kraken logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

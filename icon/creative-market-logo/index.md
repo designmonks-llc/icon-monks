@@ -1,6 +1,6 @@
 ---
-title: "Creative Market Logo Icon SVG for UI, Free Download"
-description: "Get the Creative Market logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Creative Market Logo Icon SVG & PNG, Free Download"
+description: "Download the Creative Market logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/creative-market-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/creative-market-logo/
 
 # Creative Market logo icon
 
-The Creative Market logo icon is a free single-color icon of the Creative Market mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Creative Market name and logo remain trademarks of their owner.
+The Creative Market logo icon is a free single-color icon of the Creative Market mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Creative Market name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/creative-market-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=creative-market-logo) 
 
@@ -47,7 +47,7 @@ Download the Creative Market logo icon as SVG in light, regular, bold, fill or d
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/creative-market-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/creative-market-logo-duotone.svg) |
 
-## About the creative market logo icon
+## About the Creative Market logo icon
 
 Use it to stand for creative market, marketplace and shop. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Creative Market logo SVG”, “Creative Market icon”,
 
 Pairs well with the [storefront](https://www.iconmonks.co/icon/storefront/), [shopping bag](https://www.iconmonks.co/icon/shopping-bag/) and [chart candlestick](https://www.iconmonks.co/icon/chart-candlestick/) icons, which share the “shop” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the creative market logo icon
+## When to use the Creative Market logo icon
 
 * Marketplace links, “available on” badges and store locators
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the creative market logo icon in your code
+## Use the Creative Market logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Creative Market icon for interfaces. For the official full-color logo, use Creative Market's own brand assets.
 
-## Collections with the creative market logo icon
+## Collections with the Creative Market logo icon
 
 * [store icons](https://www.iconmonks.co/topics/store-icons/) 17
 
@@ -173,17 +173,21 @@ This is a single-color Creative Market icon for interfaces. For the official ful
 * [sign-a-frame](https://www.iconmonks.co/icon/sign-a-frame/)
 * [creative-commons](https://www.iconmonks.co/icon/creative-commons/)
 
-## Questions about the creative market logo icon
+## Questions about the Creative Market logo icon
 
 ### Is this the official Creative Market logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Creative Market mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Creative Market's own brand assets and follow its guidelines. The drawing is MIT licensed; the Creative Market name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Creative Market mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Creative Market's own brand assets and follow its guidelines. The drawing is MIT licensed. The Creative Market name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the creative market logo icon?
+### Can I download the Creative Market logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Creative Market logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the creative market logo icon should I use?
+### How do I change the color and size of the Creative Market logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Creative Market logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

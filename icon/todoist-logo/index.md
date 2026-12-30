@@ -1,6 +1,6 @@
 ---
-title: "Todoist Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Todoist logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Todoist Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Todoist logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/todoist-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/todoist-logo/
 
 # Todoist logo icon
 
-The Todoist logo icon is a free single-color icon of the Todoist mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Todoist name and logo remain trademarks of their owner.
+The Todoist logo icon is a free single-color icon of the Todoist mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Todoist name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/todoist-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=todoist-logo) 
 
@@ -47,7 +47,7 @@ Download the Todoist logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/todoist-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/todoist-logo-duotone.svg) |
 
-## About the todoist logo icon
+## About the Todoist logo icon
 
 Use it to stand for todoist, to-do and tasks. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Todoist logo SVG”, “Todoist icon”, “Todoist symb
 
 Pairs well with the [list checks](https://www.iconmonks.co/icon/list-checks/), [subtask](https://www.iconmonks.co/icon/subtask/) and [checkup list](https://www.iconmonks.co/icon/checkup-list/) icons, which share the “tasks” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the todoist logo icon
+## When to use the Todoist logo icon
 
 * Integration directories, import menus and workspace connectors
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the todoist logo icon in your code
+## Use the Todoist logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Todoist icon for interfaces. For the official full-color logo, use Todoist's own brand assets.
 
-## Collections with the todoist logo icon
+## Collections with the Todoist logo icon
 
 * [tasks icons](https://www.iconmonks.co/topics/tasks-icons/) 12
 * [productivity icons](https://www.iconmonks.co/topics/productivity-icons/) 15
@@ -171,17 +171,21 @@ This is a single-color Todoist icon for interfaces. For the official full-color 
 * [folder-kanban](https://www.iconmonks.co/icon/folder-kanban/)
 * [kanban](https://www.iconmonks.co/icon/kanban/)
 
-## Questions about the todoist logo icon
+## Questions about the Todoist logo icon
 
 ### Is this the official Todoist logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Todoist mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Todoist's own brand assets and follow its guidelines. The drawing is MIT licensed; the Todoist name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Todoist mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Todoist's own brand assets and follow its guidelines. The drawing is MIT licensed. The Todoist name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the todoist logo icon?
+### Can I download the Todoist logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Todoist logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the todoist logo icon should I use?
+### How do I change the color and size of the Todoist logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Todoist logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

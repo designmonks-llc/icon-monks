@@ -1,6 +1,6 @@
 ---
-title: "Citroën Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Citroën logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Citroën Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Citroën logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/citroen-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/citroen-logo/
 
 # Citroën logo icon
 
-The Citroën logo icon is a free single-color icon of the Citroën mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Citroën name and logo remain trademarks of their owner.
+The Citroën logo icon is a free single-color icon of the Citroën mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Citroën name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/citroen-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=citroen-logo) 
 
@@ -47,7 +47,7 @@ Download the Citroën logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/citroen-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/citroen-logo-duotone.svg) |
 
-## About the citroën logo icon
+## About the Citroën logo icon
 
 Use it to stand for citroen, chevrons and france. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Citroën logo SVG”, “Citroën icon”, “Citroën s
 
 Pairs well with the [eiffel tower](https://www.iconmonks.co/icon/eiffel-tower/), [car battery](https://www.iconmonks.co/icon/car-battery/) and [caret bar contract](https://www.iconmonks.co/icon/caret-bar-contract/) icons, which share the “chevrons” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the citroën logo icon
+## When to use the Citroën logo icon
 
 * Vehicle pickers, dealer listings and car comparison tables
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the citroën logo icon in your code
+## Use the Citroën logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Citroën icon for interfaces. For the official full-color logo, use Citroën's own brand assets.
 
-## Collections with the citroën logo icon
+## Collections with the Citroën logo icon
 
 * [car icons](https://www.iconmonks.co/topics/car-icons/) 67
 
@@ -173,17 +173,21 @@ This is a single-color Citroën icon for interfaces. For the official full-color
 * [military-rank](https://www.iconmonks.co/icon/military-rank/)
 * [air-freshener](https://www.iconmonks.co/icon/air-freshener/)
 
-## Questions about the citroën logo icon
+## Questions about the Citroën logo icon
 
 ### Is this the official Citroën logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Citroën mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Citroën's own brand assets and follow its guidelines. The drawing is MIT licensed; the Citroën name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Citroën mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Citroën's own brand assets and follow its guidelines. The drawing is MIT licensed. The Citroën name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the citroën logo icon?
+### Can I download the Citroën logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Citroën logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the citroën logo icon should I use?
+### How do I change the color and size of the Citroën logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Citroën logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

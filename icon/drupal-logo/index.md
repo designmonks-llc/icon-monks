@@ -1,6 +1,6 @@
 ---
-title: "Drupal Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Drupal logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Drupal Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Drupal logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/drupal-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/drupal-logo/
 
 # Drupal logo icon
 
-The Drupal logo icon is a free single-color icon of the Drupal mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Drupal name and logo remain trademarks of their owner.
+The Drupal logo icon is a free single-color icon of the Drupal mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Drupal name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/drupal-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=drupal-logo) 
 
@@ -47,7 +47,7 @@ Download the Drupal logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/drupal-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/drupal-logo-duotone.svg) |
 
-## About the drupal logo icon
+## About the Drupal logo icon
 
 Use it to stand for drupal, cms and content management. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Drupal logo SVG”, “Drupal icon”, “Drupal symbol�
 
 Pairs well with the [arrow autofit content](https://www.iconmonks.co/icon/arrow-autofit-content/), [badge explicit](https://www.iconmonks.co/icon/badge-explicit/) and [card text](https://www.iconmonks.co/icon/card-text/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the drupal logo icon
+## When to use the Drupal logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the drupal logo icon in your code
+## Use the Drupal logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Drupal icon for interfaces. For the official full-color logo, use Drupal's own brand assets.
 
-## Collections with the drupal logo icon
+## Collections with the Drupal logo icon
 
 * [drop icons](https://www.iconmonks.co/topics/drop-icons/) 34
 
@@ -171,17 +171,21 @@ This is a single-color Drupal icon for interfaces. For the official full-color l
 * [arrow-down-to-dot](https://www.iconmonks.co/icon/arrow-down-to-dot/)
 * [blood-type](https://www.iconmonks.co/icon/blood-type/)
 
-## Questions about the drupal logo icon
+## Questions about the Drupal logo icon
 
 ### Is this the official Drupal logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Drupal mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Drupal's own brand assets and follow its guidelines. The drawing is MIT licensed; the Drupal name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Drupal mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Drupal's own brand assets and follow its guidelines. The drawing is MIT licensed. The Drupal name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the drupal logo icon?
+### Can I download the Drupal logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Drupal logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the drupal logo icon should I use?
+### How do I change the color and size of the Drupal logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Drupal logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

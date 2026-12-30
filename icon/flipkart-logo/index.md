@@ -1,6 +1,6 @@
 ---
-title: "Flipkart Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Flipkart logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Flipkart Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Flipkart logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/flipkart-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/flipkart-logo/
 
 # Flipkart logo icon
 
-The Flipkart logo icon is a free single-color icon of the Flipkart mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Flipkart name and logo remain trademarks of their owner.
+The Flipkart logo icon is a free single-color icon of the Flipkart mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Flipkart name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/flipkart-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=flipkart-logo) 
 
@@ -47,7 +47,7 @@ Download the Flipkart logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/flipkart-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/flipkart-logo-duotone.svg) |
 
-## About the flipkart logo icon
+## About the Flipkart logo icon
 
 Use it to stand for flipkart, shopping and ecommerce. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Flipkart logo SVG”, “Flipkart icon”, “Flipkart s
 
 Pairs well with the [shopping cart](https://www.iconmonks.co/icon/shopping-cart/), [basket](https://www.iconmonks.co/icon/basket/) and [currency rupee](https://www.iconmonks.co/icon/currency-rupee/) icons, which share the “shopping” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the flipkart logo icon
+## When to use the Flipkart logo icon
 
 * Marketplace links, “available on” badges and store locators
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the flipkart logo icon in your code
+## Use the Flipkart logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Flipkart icon for interfaces. For the official full-color logo, use Flipkart's own brand assets.
 
-## Collections with the flipkart logo icon
+## Collections with the Flipkart logo icon
 
 * [store icons](https://www.iconmonks.co/topics/store-icons/) 17
 * [shopping icons](https://www.iconmonks.co/topics/shopping-icons/) 66
@@ -174,17 +174,21 @@ This is a single-color Flipkart icon for interfaces. For the official full-color
 * [floppy-disk-arrow-down](https://www.iconmonks.co/icon/floppy-disk-arrow-down/)
 * [storefront](https://www.iconmonks.co/icon/storefront/)
 
-## Questions about the flipkart logo icon
+## Questions about the Flipkart logo icon
 
 ### Is this the official Flipkart logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Flipkart mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Flipkart's own brand assets and follow its guidelines. The drawing is MIT licensed; the Flipkart name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Flipkart mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Flipkart's own brand assets and follow its guidelines. The drawing is MIT licensed. The Flipkart name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the flipkart logo icon?
+### Can I download the Flipkart logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Flipkart logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the flipkart logo icon should I use?
+### How do I change the color and size of the Flipkart logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Flipkart logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

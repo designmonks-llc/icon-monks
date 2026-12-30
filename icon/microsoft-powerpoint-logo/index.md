@@ -1,6 +1,6 @@
 ---
-title: "Microsoft PowerPoint Logo Icon SVG for UI, Free Download"
-description: "Get the Microsoft PowerPoint logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Microsoft PowerPoint Logo Icon SVG & PNG, Free Download"
+description: "Download the Microsoft PowerPoint logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/microsoft-powerpoint-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/microsoft-powerpoint-logo/
 
 # Microsoft PowerPoint logo icon
 
-The Microsoft PowerPoint logo icon is a free single-color icon of the Microsoft PowerPoint mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Microsoft PowerPoint name and logo remain trademarks of their owner.
+The Microsoft PowerPoint logo icon is a free single-color icon of the Microsoft PowerPoint mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Microsoft PowerPoint name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/microsoft-powerpoint-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=microsoft-powerpoint-logo) 
 
@@ -47,7 +47,7 @@ Download the Microsoft PowerPoint logo icon as SVG in light, regular, bold, fill
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/microsoft-powerpoint-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/microsoft-powerpoint-logo-duotone.svg) |
 
-## About the microsoft powerpoint logo icon
+## About the Microsoft PowerPoint logo icon
 
 Use it to stand for microsoft powerpoint, powerpoint and microsoft. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Microsoft PowerPoint logo SVG”, “Microsoft PowerPoin
 
 Pairs well with the [file ppt](https://www.iconmonks.co/icon/file-ppt/), [presentation](https://www.iconmonks.co/icon/presentation/) and [projector screen chart](https://www.iconmonks.co/icon/projector-screen-chart/) icons, which share the “powerpoint” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the microsoft powerpoint logo icon
+## When to use the Microsoft PowerPoint logo icon
 
 * Integration directories, import menus and workspace connectors
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the microsoft powerpoint logo icon in your code
+## Use the Microsoft PowerPoint logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Microsoft PowerPoint icon for interfaces. For the official full-color logo, use Microsoft PowerPoint's own brand assets.
 
-## Collections with the microsoft powerpoint logo icon
+## Collections with the Microsoft PowerPoint logo icon
 
 * [presentation icons](https://www.iconmonks.co/topics/presentation-icons/) 21
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
@@ -176,17 +176,21 @@ This is a single-color Microsoft PowerPoint icon for interfaces. For the officia
 * [laser-pointer](https://www.iconmonks.co/icon/laser-pointer/)
 * [presentation-bitcoin](https://www.iconmonks.co/icon/presentation-bitcoin/)
 
-## Questions about the microsoft powerpoint logo icon
+## Questions about the Microsoft PowerPoint logo icon
 
 ### Is this the official Microsoft PowerPoint logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Microsoft PowerPoint mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Microsoft PowerPoint's own brand assets and follow its guidelines. The drawing is MIT licensed; the Microsoft PowerPoint name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Microsoft PowerPoint mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Microsoft PowerPoint's own brand assets and follow its guidelines. The drawing is MIT licensed. The Microsoft PowerPoint name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the microsoft powerpoint logo icon?
+### Can I download the Microsoft PowerPoint logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Microsoft PowerPoint logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the microsoft powerpoint logo icon should I use?
+### How do I change the color and size of the Microsoft PowerPoint logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Microsoft PowerPoint logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "Upwork Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Upwork logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Upwork Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Upwork logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/upwork-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/upwork-logo/
 
 # Upwork logo icon
 
-The Upwork logo icon is a free single-color icon of the Upwork mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Upwork name and logo remain trademarks of their owner.
+The Upwork logo icon is a free single-color icon of the Upwork mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Upwork name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/upwork-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=upwork-logo) 
 
@@ -47,7 +47,7 @@ Download the Upwork logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/upwork-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/upwork-logo-duotone.svg) |
 
-## About the upwork logo icon
+## About the Upwork logo icon
 
 Use it to stand for upwork, freelance and marketplace. The regular weight is a single path made of 3 shapes.
 
@@ -55,13 +55,13 @@ Also searched for as “Upwork logo SVG”, “Upwork icon”, “Upwork symbol�
 
 Pairs well with the [briefcase](https://www.iconmonks.co/icon/briefcase/), [glove](https://www.iconmonks.co/icon/glove/) and [jackhammer](https://www.iconmonks.co/icon/jackhammer/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the upwork logo icon
+## When to use the Upwork logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the upwork logo icon in your code
+## Use the Upwork logo icon in your code
 
 ### React
 
@@ -164,17 +164,21 @@ This is a single-color Upwork icon for interfaces. For the official full-color l
 * [person-desk](https://www.iconmonks.co/icon/person-desk/)
 * [user-monitor](https://www.iconmonks.co/icon/user-monitor/)
 
-## Questions about the upwork logo icon
+## Questions about the Upwork logo icon
 
 ### Is this the official Upwork logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Upwork mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Upwork's own brand assets and follow its guidelines. The drawing is MIT licensed; the Upwork name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Upwork mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Upwork's own brand assets and follow its guidelines. The drawing is MIT licensed. The Upwork name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the upwork logo icon?
+### Can I download the Upwork logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Upwork logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the upwork logo icon should I use?
+### How do I change the color and size of the Upwork logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Upwork logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

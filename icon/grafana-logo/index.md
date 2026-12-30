@@ -1,6 +1,6 @@
 ---
-title: "Grafana Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Grafana logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Grafana Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Grafana logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/grafana-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/grafana-logo/
 
 # Grafana logo icon
 
-The Grafana logo icon is a free single-color icon of the Grafana mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Grafana name and logo remain trademarks of their owner.
+The Grafana logo icon is a free single-color icon of the Grafana mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Grafana name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/grafana-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=grafana-logo) 
 
@@ -47,7 +47,7 @@ Download the Grafana logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/grafana-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/grafana-logo-duotone.svg) |
 
-## About the grafana logo icon
+## About the Grafana logo icon
 
 Use it to stand for grafana, monitoring and dashboards. The regular weight is a single path made of 2 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Grafana logo SVG”, “Grafana icon”, “Grafana symb
 
 Pairs well with the [shield eye](https://www.iconmonks.co/icon/shield-eye/) icon, which shares the “monitoring” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the grafana logo icon
+## When to use the Grafana logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the grafana logo icon in your code
+## Use the Grafana logo icon in your code
 
 ### React
 
@@ -157,17 +157,21 @@ This is a single-color Grafana icon for interfaces. For the official full-color 
 
 * [shield-eye](https://www.iconmonks.co/icon/shield-eye/)
 
-## Questions about the grafana logo icon
+## Questions about the Grafana logo icon
 
 ### Is this the official Grafana logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Grafana mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Grafana's own brand assets and follow its guidelines. The drawing is MIT licensed; the Grafana name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Grafana mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Grafana's own brand assets and follow its guidelines. The drawing is MIT licensed. The Grafana name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the grafana logo icon?
+### Can I download the Grafana logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Grafana logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the grafana logo icon should I use?
+### How do I change the color and size of the Grafana logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Grafana logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

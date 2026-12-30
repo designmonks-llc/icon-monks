@@ -1,6 +1,6 @@
 ---
-title: "Angular Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Angular logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Angular Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Angular logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/angular-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/angular-logo/
 
 # Angular logo icon
 
-The Angular logo icon is a free single-color icon of the Angular mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Angular name and logo remain trademarks of their owner.
+The Angular logo icon is a free single-color icon of the Angular mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Angular name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/angular-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=angular-logo) 
 
@@ -47,7 +47,7 @@ Download the Angular logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/angular-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/angular-logo-duotone.svg) |
 
-## About the angular logo icon
+## About the Angular logo icon
 
 Use it to stand for angular, framework and javascript. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Angular logo SVG”, “Angular icon”, “Angular symb
 
 Pairs well with the [file ts](https://www.iconmonks.co/icon/file-ts/), [api slash](https://www.iconmonks.co/icon/api-slash/) and [assembly slash](https://www.iconmonks.co/icon/assembly-slash/) icons, which share the “typescript” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the angular logo icon
+## When to use the Angular logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the angular logo icon in your code
+## Use the Angular logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Angular icon for interfaces. For the official full-color logo, use Angular's own brand assets.
 
-## Collections with the angular logo icon
+## Collections with the Angular logo icon
 
 * [framework icons](https://www.iconmonks.co/topics/framework-icons/) 16
 * [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
@@ -174,17 +174,21 @@ This is a single-color Angular icon for interfaces. For the official full-color 
 * [notebook-code](https://www.iconmonks.co/icon/notebook-code/)
 * [file-js](https://www.iconmonks.co/icon/file-js/)
 
-## Questions about the angular logo icon
+## Questions about the Angular logo icon
 
 ### Is this the official Angular logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Angular mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Angular's own brand assets and follow its guidelines. The drawing is MIT licensed; the Angular name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Angular mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Angular's own brand assets and follow its guidelines. The drawing is MIT licensed. The Angular name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the angular logo icon?
+### Can I download the Angular logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Angular logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the angular logo icon should I use?
+### How do I change the color and size of the Angular logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Angular logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

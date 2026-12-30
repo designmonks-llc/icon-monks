@@ -1,6 +1,6 @@
 ---
-title: "Arsenal Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Arsenal logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Arsenal Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Arsenal logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/arsenal-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/arsenal-logo/
 
 # Arsenal logo icon
 
-The Arsenal logo icon is a free single-color icon of the Arsenal mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Arsenal name and logo remain trademarks of their owner.
+The Arsenal logo icon is a free single-color icon of the Arsenal mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Arsenal name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/arsenal-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=arsenal-logo) 
 
@@ -47,7 +47,7 @@ Download the Arsenal logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/arsenal-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/arsenal-logo-duotone.svg) |
 
-## About the arsenal logo icon
+## About the Arsenal logo icon
 
 Use it to stand for arsenal, gunners and football. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Arsenal logo SVG”, “Arsenal icon”, “Arsenal symb
 
 Pairs well with the [cleats](https://www.iconmonks.co/icon/cleats/), [soccer ball](https://www.iconmonks.co/icon/soccer-ball/) and [club](https://www.iconmonks.co/icon/club/) icons, which share the “football” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the arsenal logo icon
+## When to use the Arsenal logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the arsenal logo icon in your code
+## Use the Arsenal logo icon in your code
 
 ### React
 
@@ -168,17 +168,21 @@ This is a single-color Arsenal icon for interfaces. For the official full-color 
 * [football-helmet](https://www.iconmonks.co/icon/football-helmet/)
 * [football-slash](https://www.iconmonks.co/icon/football-slash/)
 
-## Questions about the arsenal logo icon
+## Questions about the Arsenal logo icon
 
 ### Is this the official Arsenal logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Arsenal mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Arsenal's own brand assets and follow its guidelines. The drawing is MIT licensed; the Arsenal name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Arsenal mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Arsenal's own brand assets and follow its guidelines. The drawing is MIT licensed. The Arsenal name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the arsenal logo icon?
+### Can I download the Arsenal logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Arsenal logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the arsenal logo icon should I use?
+### How do I change the color and size of the Arsenal logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Arsenal logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

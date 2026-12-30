@@ -1,6 +1,6 @@
 ---
-title: "SlideShare Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the SlideShare logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "SlideShare Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the SlideShare logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/slideshare-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/slideshare-logo/
 
 # SlideShare logo icon
 
-The SlideShare logo icon is a free single-color icon of the SlideShare mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the SlideShare name and logo remain trademarks of their owner.
+The SlideShare logo icon is a free single-color icon of the SlideShare mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The SlideShare name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/slideshare-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=slideshare-logo) 
 
@@ -47,7 +47,7 @@ Download the SlideShare logo icon as SVG in light, regular, bold, fill or duoton
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/slideshare-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/slideshare-logo-duotone.svg) |
 
-## About the slideshare logo icon
+## About the SlideShare logo icon
 
 Use it to stand for slideshare, presentation and slides. The regular weight is a single path made of 8 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “SlideShare logo SVG”, “SlideShare icon”, “SlideS
 
 Pairs well with the [file slides](https://www.iconmonks.co/icon/file-slides/), [presentation](https://www.iconmonks.co/icon/presentation/) and [projector screen chart](https://www.iconmonks.co/icon/projector-screen-chart/) icons, which share the “presentation” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the slideshare logo icon
+## When to use the SlideShare logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the slideshare logo icon in your code
+## Use the SlideShare logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color SlideShare icon for interfaces. For the official full-color logo, use SlideShare's own brand assets.
 
-## Collections with the slideshare logo icon
+## Collections with the SlideShare logo icon
 
 * [presentation icons](https://www.iconmonks.co/topics/presentation-icons/) 21
 
@@ -172,17 +172,21 @@ This is a single-color SlideShare icon for interfaces. For the official full-col
 * [carousel](https://www.iconmonks.co/icon/carousel/)
 * [carousel-horizontal](https://www.iconmonks.co/icon/carousel-horizontal/)
 
-## Questions about the slideshare logo icon
+## Questions about the SlideShare logo icon
 
 ### Is this the official SlideShare logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the SlideShare mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use SlideShare's own brand assets and follow its guidelines. The drawing is MIT licensed; the SlideShare name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the SlideShare mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use SlideShare's own brand assets and follow its guidelines. The drawing is MIT licensed. The SlideShare name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the slideshare logo icon?
+### Can I download the SlideShare logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the SlideShare logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the slideshare logo icon should I use?
+### How do I change the color and size of the SlideShare logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the SlideShare logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

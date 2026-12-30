@@ -1,6 +1,6 @@
 ---
-title: "Adobe Illustrator Logo Icon SVG for UI, Free Download"
-description: "Get the Adobe Illustrator logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Adobe Illustrator Logo Icon SVG & PNG, Free Download"
+description: "Download the Adobe Illustrator logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/adobe-illustrator-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/adobe-illustrator-logo/
 
 # Adobe Illustrator logo icon
 
-The Adobe Illustrator logo icon is a free single-color icon of the Adobe Illustrator mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Adobe Illustrator name and logo remain trademarks of their owner.
+The Adobe Illustrator logo icon is a free single-color icon of the Adobe Illustrator mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Adobe Illustrator name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/adobe-illustrator-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=adobe-illustrator-logo) 
 
@@ -47,7 +47,7 @@ Download the Adobe Illustrator logo icon as SVG in light, regular, bold, fill or
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/adobe-illustrator-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/adobe-illustrator-logo-duotone.svg) |
 
-## About the adobe illustrator logo icon
+## About the Adobe Illustrator logo icon
 
 Use it to stand for illustrator, adobe and ai. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “Adobe Illustrator logo SVG”, “Adobe Illustrator icon
 
 Pairs well with the [file vector](https://www.iconmonks.co/icon/file-vector/), [align key object](https://www.iconmonks.co/icon/align-key-object/) and [pen nib](https://www.iconmonks.co/icon/pen-nib/) icons, which share the “illustrator” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the adobe illustrator logo icon
+## When to use the Adobe Illustrator logo icon
 
 * Model and provider pickers in AI apps, “powered by” badges and AI integration lists
 * Tool stacks in portfolios, design system docs and import or export menus
@@ -63,7 +63,7 @@ Pairs well with the [file vector](https://www.iconmonks.co/icon/file-vector/), [
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the adobe illustrator logo icon in your code
+## Use the Adobe Illustrator logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Adobe Illustrator icon for interfaces. For the official full-color logo, use Adobe Illustrator's own brand assets.
 
-## Collections with the adobe illustrator logo icon
+## Collections with the Adobe Illustrator logo icon
 
 * [adobe logo icons](https://www.iconmonks.co/topics/adobe-logo-icons/) 10
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
@@ -175,17 +175,21 @@ This is a single-color Adobe Illustrator icon for interfaces. For the official f
 * [file-ai](https://www.iconmonks.co/icon/file-ai/)
 * [line-cap](https://www.iconmonks.co/icon/line-cap/)
 
-## Questions about the adobe illustrator logo icon
+## Questions about the Adobe Illustrator logo icon
 
 ### Is this the official Adobe Illustrator logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Adobe Illustrator mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Adobe Illustrator's own brand assets and follow its guidelines. The drawing is MIT licensed; the Adobe Illustrator name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Adobe Illustrator mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Adobe Illustrator's own brand assets and follow its guidelines. The drawing is MIT licensed. The Adobe Illustrator name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the adobe illustrator logo icon?
+### Can I download the Adobe Illustrator logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Adobe Illustrator logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the adobe illustrator logo icon should I use?
+### How do I change the color and size of the Adobe Illustrator logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Adobe Illustrator logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

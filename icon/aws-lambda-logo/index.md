@@ -1,6 +1,6 @@
 ---
-title: "AWS Lambda Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the AWS Lambda logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "AWS Lambda Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the AWS Lambda logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/aws-lambda-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/aws-lambda-logo/
 
 # AWS Lambda logo icon
 
-The AWS Lambda logo icon is a free single-color icon of the AWS Lambda mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the AWS Lambda name and logo remain trademarks of their owner.
+The AWS Lambda logo icon is a free single-color icon of the AWS Lambda mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The AWS Lambda name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/aws-lambda-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=aws-lambda-logo) 
 
@@ -47,7 +47,7 @@ Download the AWS Lambda logo icon as SVG in light, regular, bold, fill or duoton
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/aws-lambda-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/aws-lambda-logo-duotone.svg) |
 
-## About the aws lambda logo icon
+## About the AWS Lambda logo icon
 
 Use it to stand for aws lambda, aws and amazon. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “AWS Lambda logo SVG”, “AWS Lambda icon”, “AWS La
 
 Pairs well with the [cloud](https://www.iconmonks.co/icon/cloud/) icon. Use the same weight for all of them so they read as one set.
 
-## When to use the aws lambda logo icon
+## When to use the AWS Lambda logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the aws lambda logo icon in your code
+## Use the AWS Lambda logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color AWS Lambda icon for interfaces. For the official full-color logo, use AWS Lambda's own brand assets.
 
-## Collections with the aws lambda logo icon
+## Collections with the AWS Lambda logo icon
 
 * [cloud icons](https://www.iconmonks.co/topics/cloud-icons/) 72
 
@@ -174,17 +174,21 @@ This is a single-color AWS Lambda icon for interfaces. For the official full-col
 * [cloud-database](https://www.iconmonks.co/icon/cloud-database/)
 * [cloud-drizzle](https://www.iconmonks.co/icon/cloud-drizzle/)
 
-## Questions about the aws lambda logo icon
+## Questions about the AWS Lambda logo icon
 
 ### Is this the official AWS Lambda logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the AWS Lambda mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use AWS Lambda's own brand assets and follow its guidelines. The drawing is MIT licensed; the AWS Lambda name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the AWS Lambda mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use AWS Lambda's own brand assets and follow its guidelines. The drawing is MIT licensed. The AWS Lambda name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the aws lambda logo icon?
+### Can I download the AWS Lambda logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the AWS Lambda logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the aws lambda logo icon should I use?
+### How do I change the color and size of the AWS Lambda logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the AWS Lambda logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

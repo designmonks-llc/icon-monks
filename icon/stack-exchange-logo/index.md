@@ -1,6 +1,6 @@
 ---
-title: "Stack Exchange Logo Icon SVG for UI, Free Download"
-description: "Get the Stack Exchange logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Stack Exchange Logo Icon SVG & PNG, Free Download"
+description: "Download the Stack Exchange logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/stack-exchange-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/stack-exchange-logo/
 
 # Stack Exchange logo icon
 
-The Stack Exchange logo icon is a free single-color icon of the Stack Exchange mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Stack Exchange name and logo remain trademarks of their owner.
+The Stack Exchange logo icon is a free single-color icon of the Stack Exchange mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Stack Exchange name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/stack-exchange-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=stack-exchange-logo) 
 
@@ -47,7 +47,7 @@ Download the Stack Exchange logo icon as SVG in light, regular, bold, fill or du
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/stack-exchange-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/stack-exchange-logo-duotone.svg) |
 
-## About the stack exchange logo icon
+## About the Stack Exchange logo icon
 
 It is a exchange logo variant of the stack icon, so it keeps the exact outline of the [stack](https://www.iconmonks.co/icon/stack/) icon. Use it to stand for stack exchange, questions and answers. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Stack Exchange logo SVG”, “Stack Exchange icon”, �
 
 Pairs well with the [community](https://www.iconmonks.co/icon/community/), [houses](https://www.iconmonks.co/icon/houses/) and [users](https://www.iconmonks.co/icon/users/) icons, which share the “community” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the stack exchange logo icon
+## When to use the Stack Exchange logo icon
 
 * Social links in footers, share menus and “sign in with” buttons
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the stack exchange logo icon in your code
+## Use the Stack Exchange logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Stack Exchange icon for interfaces. For the official full-color logo, use Stack Exchange's own brand assets.
 
-## Collections with the stack exchange logo icon
+## Collections with the Stack Exchange logo icon
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
 * [exchange icons](https://www.iconmonks.co/topics/exchange-icons/) 23
@@ -175,17 +175,21 @@ This is a single-color Stack Exchange icon for interfaces. For the official full
 * [coins-swap](https://www.iconmonks.co/icon/coins-swap/)
 * [credit-card-swap](https://www.iconmonks.co/icon/credit-card-swap/)
 
-## Questions about the stack exchange logo icon
+## Questions about the Stack Exchange logo icon
 
 ### Is this the official Stack Exchange logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Stack Exchange mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Stack Exchange's own brand assets and follow its guidelines. The drawing is MIT licensed; the Stack Exchange name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Stack Exchange mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Stack Exchange's own brand assets and follow its guidelines. The drawing is MIT licensed. The Stack Exchange name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the stack exchange logo icon?
+### Can I download the Stack Exchange logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Stack Exchange logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### What is the difference between the stack exchange logo and stack icons?
+### How do I change the color and size of the Stack Exchange logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### What is the difference between the Stack Exchange logo and stack icons?
 
 The stack exchange logo icon is a exchange logo variant of the stack icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 

@@ -1,6 +1,6 @@
 ---
-title: "Bandcamp Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Bandcamp logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Bandcamp Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Bandcamp logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/bandcamp-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/bandcamp-logo/
 
 # Bandcamp logo icon
 
-The Bandcamp logo icon is a free single-color icon of the Bandcamp mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Bandcamp name and logo remain trademarks of their owner.
+The Bandcamp logo icon is a free single-color icon of the Bandcamp mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Bandcamp name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/bandcamp-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bandcamp-logo) 
 
@@ -47,7 +47,7 @@ Download the Bandcamp logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/bandcamp-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/bandcamp-logo-duotone.svg) |
 
-## About the bandcamp logo icon
+## About the Bandcamp logo icon
 
 Use it to stand for bandcamp, music and artists. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “Bandcamp logo SVG”, “Bandcamp icon”, “Bandcamp s
 
 Pairs well with the [archive](https://www.iconmonks.co/icon/archive/), [basket](https://www.iconmonks.co/icon/basket/) and [box arrow down](https://www.iconmonks.co/icon/box-arrow-down/) icons, which share the “store” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the bandcamp logo icon
+## When to use the Bandcamp logo icon
 
 * Listen-on and watch-on buttons, media embeds and creator link pages
 * Marketplace links, “available on” badges and store locators
@@ -63,7 +63,7 @@ Pairs well with the [archive](https://www.iconmonks.co/icon/archive/), [basket](
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the bandcamp logo icon in your code
+## Use the Bandcamp logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Bandcamp icon for interfaces. For the official full-color logo, use Bandcamp's own brand assets.
 
-## Collections with the bandcamp logo icon
+## Collections with the Bandcamp logo icon
 
 * [store icons](https://www.iconmonks.co/topics/store-icons/) 17
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
@@ -176,17 +176,21 @@ This is a single-color Bandcamp icon for interfaces. For the official full-color
 * [storefront-slash](https://www.iconmonks.co/icon/storefront-slash/)
 * [album](https://www.iconmonks.co/icon/album/)
 
-## Questions about the bandcamp logo icon
+## Questions about the Bandcamp logo icon
 
 ### Is this the official Bandcamp logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Bandcamp mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Bandcamp's own brand assets and follow its guidelines. The drawing is MIT licensed; the Bandcamp name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Bandcamp mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Bandcamp's own brand assets and follow its guidelines. The drawing is MIT licensed. The Bandcamp name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the bandcamp logo icon?
+### Can I download the Bandcamp logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Bandcamp logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the bandcamp logo icon should I use?
+### How do I change the color and size of the Bandcamp logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Bandcamp logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

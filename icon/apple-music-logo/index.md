@@ -1,6 +1,6 @@
 ---
-title: "Apple Music Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Apple Music logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Apple Music Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Apple Music logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/apple-music-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/apple-music-logo/
 
 # Apple Music logo icon
 
-The Apple Music logo icon is a free single-color icon of the Apple Music mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Apple Music name and logo remain trademarks of their owner.
+The Apple Music logo icon is a free single-color icon of the Apple Music mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Apple Music name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/apple-music-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=apple-music-logo) 
 
@@ -47,7 +47,7 @@ Download the Apple Music logo icon as SVG in light, regular, bold, fill or duoto
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/apple-music-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/apple-music-logo-duotone.svg) |
 
-## About the apple music logo icon
+## About the Apple Music logo icon
 
 It is a music logo variant of the apple icon, so it keeps the exact outline of the [apple](https://www.iconmonks.co/icon/apple/) icon. Use it to stand for apple music, music and streaming. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Apple Music logo SVG”, “Apple Music icon”, “Appl
 
 Pairs well with the [lyrics](https://www.iconmonks.co/icon/lyrics/), [album](https://www.iconmonks.co/icon/album/) and [alto clef](https://www.iconmonks.co/icon/alto-clef/) icons, which share the “music” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the apple music logo icon
+## When to use the Apple Music logo icon
 
 * Listen-on and watch-on buttons, media embeds and creator link pages
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the apple music logo icon in your code
+## Use the Apple Music logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Apple Music icon for interfaces. For the official full-color logo, use Apple Music's own brand assets.
 
-## Collections with the apple music logo icon
+## Collections with the Apple Music logo icon
 
 * [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
@@ -176,17 +176,21 @@ This is a single-color Apple Music icon for interfaces. For the official full-co
 * [bass-clef](https://www.iconmonks.co/icon/bass-clef/)
 * [boombox](https://www.iconmonks.co/icon/boombox/)
 
-## Questions about the apple music logo icon
+## Questions about the Apple Music logo icon
 
 ### Is this the official Apple Music logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Apple Music mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Apple Music's own brand assets and follow its guidelines. The drawing is MIT licensed; the Apple Music name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Apple Music mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Apple Music's own brand assets and follow its guidelines. The drawing is MIT licensed. The Apple Music name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the apple music logo icon?
+### Can I download the Apple Music logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Apple Music logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### What is the difference between the apple music logo and apple icons?
+### How do I change the color and size of the Apple Music logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### What is the difference between the Apple Music logo and apple icons?
 
 The apple music logo icon is a music logo variant of the apple icon. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.
 

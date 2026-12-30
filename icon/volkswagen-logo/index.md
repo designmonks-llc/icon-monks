@@ -1,6 +1,6 @@
 ---
-title: "Volkswagen Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Volkswagen logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Volkswagen Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Volkswagen logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/volkswagen-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/volkswagen-logo/
 
 # Volkswagen logo icon
 
-The Volkswagen logo icon is a free single-color icon of the Volkswagen mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Volkswagen name and logo remain trademarks of their owner.
+The Volkswagen logo icon is a free single-color icon of the Volkswagen mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Volkswagen name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/volkswagen-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=volkswagen-logo) 
 
@@ -47,7 +47,7 @@ Download the Volkswagen logo icon as SVG in light, regular, bold, fill or duoton
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/volkswagen-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/volkswagen-logo-duotone.svg) |
 
-## About the volkswagen logo icon
+## About the Volkswagen logo icon
 
 Use it to stand for volkswagen, vw and car. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Volkswagen logo SVG”, “Volkswagen icon”, “Volksw
 
 Pairs well with the [car battery](https://www.iconmonks.co/icon/car-battery/), [air freshener](https://www.iconmonks.co/icon/air-freshener/) and [automatic gearbox](https://www.iconmonks.co/icon/automatic-gearbox/) icons, which share the “car” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the volkswagen logo icon
+## When to use the Volkswagen logo icon
 
 * Vehicle pickers, dealer listings and car comparison tables
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the volkswagen logo icon in your code
+## Use the Volkswagen logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Volkswagen icon for interfaces. For the official full-color logo, use Volkswagen's own brand assets.
 
-## Collections with the volkswagen logo icon
+## Collections with the Volkswagen logo icon
 
 * [car icons](https://www.iconmonks.co/topics/car-icons/) 67
 
@@ -172,17 +172,21 @@ This is a single-color Volkswagen icon for interfaces. For the official full-col
 * [car-electric](https://www.iconmonks.co/icon/car-electric/)
 * [car-fan](https://www.iconmonks.co/icon/car-fan/)
 
-## Questions about the volkswagen logo icon
+## Questions about the Volkswagen logo icon
 
 ### Is this the official Volkswagen logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Volkswagen mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Volkswagen's own brand assets and follow its guidelines. The drawing is MIT licensed; the Volkswagen name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Volkswagen mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Volkswagen's own brand assets and follow its guidelines. The drawing is MIT licensed. The Volkswagen name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the volkswagen logo icon?
+### Can I download the Volkswagen logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Volkswagen logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the volkswagen logo icon should I use?
+### How do I change the color and size of the Volkswagen logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Volkswagen logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

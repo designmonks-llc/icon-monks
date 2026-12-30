@@ -69,12 +69,12 @@ const BRAND_DISPLAY = {
 };
 const brandDisplay = (name) => BRAND_DISPLAY[name] || title(name).replace(/ Logo$/, '');
 const logoPageTitle = (brand) => {
-  const full = `${brand} Logo Icon SVG for UI, Free Download | Icon Monks`;
-  return full.length > 60 ? `${brand} Logo Icon SVG for UI, Free Download` : full;
+  const full = `${brand} Logo Icon SVG & PNG, Free Download | Icon Monks`;
+  return full.length > 60 ? `${brand} Logo Icon SVG & PNG, Free Download` : full;
 };
 const logoPageDescription = (brand) => {
-  const text = `Get the ${brand} logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose.`;
-  return text.length < 150 ? `${text} No sign-up.` : text;
+  const text = `Download the ${brand} logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose.`;
+  return text.length < 145 ? `${text} No sign-up.` : text;
 };
 const svgFile = (name, w) => `svg/${w}/${name}${w === 'regular' ? '' : '-' + w}.svg`;
 // Page content minus build dates, hashed: equal fingerprints mean nothing a reader sees has changed.
@@ -274,6 +274,7 @@ ${HEADER_JS}
     const brandName = i.category === 'Brands' && i.name.endsWith('-logo') ? brandDisplay(i.name) : null;
     const T = brandName ? `${brandName} Logo` : iconDisplay(i.name);
     const t = brandName ? T.toLowerCase() : iconDisplayLower(i.name);
+    const h = brandName ? `${brandName} logo` : t;
     const tags = i.tags.filter((g) => g !== i.name);
     // Related: same category, ranked by shared name parts and tags, so house-* variants and homes come first.
     const parts = i.name.split('-');
@@ -304,10 +305,10 @@ ${HEADER_JS}
     ].filter(Boolean).join(' ');
     const pairNote = (up) => pairs.length ? `<p>Pairs well with the ${list(pairs.map((r) => link(r, up)))} ${pairs.length === 1 ? 'icon' : 'icons'}${shared ? `, which ${pairs.length === 1 ? 'shares' : 'share'} the “${esc(shared)}” theme` : ''}. Use the same weight for all of them so they read as one set.</p>` : '';
     const third = variants.length
-      ? [`Are there variants of the ${t} icon?`, `Yes. The ${t} icon has ${variants.length === 10 ? 'ten or more' : variants.length} ${variants.length === 1 ? 'variant' : 'variants'}, including ${list(variants.slice(0, 4).map((v) => title(v.name).toLowerCase()))}. Each one keeps the same base shape and comes in all five weights.`]
+      ? [`Are there variants of the ${h} icon?`, `Yes. The ${t} icon has ${variants.length === 10 ? 'ten or more' : variants.length} ${variants.length === 1 ? 'variant' : 'variants'}, including ${list(variants.slice(0, 4).map((v) => title(v.name).toLowerCase()))}. Each one keeps the same base shape and comes in all five weights.`]
       : base
-        ? [`What is the difference between the ${t} and ${title(base).toLowerCase()} icons?`, `The ${t} icon is ${modifier(i.name.slice(base.length + 1), title(base).toLowerCase())}. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.`]
-        : [`Which weight of the ${t} icon should I use?`, `Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.`];
+        ? [`What is the difference between the ${h} and ${title(base).toLowerCase()} icons?`, `The ${t} icon is ${modifier(i.name.slice(base.length + 1), title(base).toLowerCase())}. Both share the same outline and come in all five weights, so you can swap one for the other to show a change of state.`]
+        : [`Which weight of the ${h} icon should I use?`, `Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.`];
     // Other names, concrete uses and a Unicode twin, so pages built from one template still differ in substance.
     const lowBrand = brandName && brandName.toLowerCase();
     const aka = [...new Set((brandName
@@ -324,9 +325,12 @@ ${HEADER_JS}
     const uni = unicodeOf(i.name);
     const qa = [
       brandName
-        ? [`Is this the official ${brandName} logo?`, `No. It is a single-color icon drawn by Icon Monks in the proportions of the ${brandName} mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ${brandName}'s own brand assets and follow its guidelines. The drawing is MIT licensed; the ${brandName} name and logo stay trademarks of their owner.`]
+        ? [`Is this the official ${brandName} logo?`, `No. It is a single-color icon drawn by Icon Monks in the proportions of the ${brandName} mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use ${brandName}'s own brand assets and follow its guidelines. The drawing is MIT licensed. The ${brandName} name and logo stay trademarks of their owner.`]
         : [`Is the ${t} icon free for commercial use?`, `Yes. The ${t} icon is released under the MIT license, so you can use it in personal, client and commercial projects without paying or adding credit in your interface.`],
-      [`How do I change the color and size of the ${t} icon?`, `The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.`],
+      ...(brandName ? [[`Can I download the ${brandName} logo as an SVG or PNG?`, `Yes. This page has a free SVG download of the ${brandName} logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.`]] : []),
+      [`How do I change the color and size of the ${h} icon?`, brandName
+        ? `The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.`
+        : `The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.`],
       third,
       ...(brandName ? [[`Can I use the ${brandName} logo icon in my app?`, `Yes. The drawing is MIT licensed, so you can use the ${brandName} logo icon in personal, client and commercial projects. The ${brandName} name and logo remain trademarks of their owner.`]] : []),
       ...(uni ? [[`Is there a Unicode symbol for the ${t} icon?`, `Yes. The closest Unicode character is ${uni.ch} (${uni.cp}), written ${uni.ent} in HTML. Use the character in plain text and the SVG icon in interfaces, where it keeps the same weight and size as the rest of your icons.`]] : []),
@@ -360,7 +364,7 @@ ${HEADER_JS}
       description: iconDesc,
       h1: logo ? `${esc(brand)} logo icon` : `${esc(T)} icon`,
       lede: ICON_LEDE[i.name] ? ICON_LEDE[i.name] : logo
-        ? `The ${esc(brand)} logo icon is a free single-color icon of the ${esc(brand)} mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the ${esc(brand)} name and logo remain trademarks of their owner.`
+        ? `The ${esc(brand)} logo icon is a free single-color icon of the ${esc(brand)} mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The ${esc(brand)} name and logo remain trademarks of their owner.`
         : `The ${esc(t)} icon is a free ${esc(i.category.toLowerCase())} icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.`,
       crumbs: [[`${i.category} icons`, `categories/${slug(i.category)}/`], [T, path]],
       image: cardImage, square: true,
@@ -380,23 +384,23 @@ ${HEADER_JS}
   <h2>Download the ${esc(brand)} logo icon</h2>
   <p>Download the ${esc(brand)} logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.</p>
   ${factTable(data.weights.map((w) => [w[0].toUpperCase() + w.slice(1), `<a href="${up}${svgFile(i.name, w)}" download>SVG</a>`]))}` : ''}
-  <h2>About the ${esc(t)} icon</h2>
+  <h2>About the ${esc(h)} icon</h2>
   ${ICON_NOTES[i.name] ? `<p>${esc(ICON_NOTES[i.name])}</p>` : ''}
   <p>${describe(up)}</p>
   ${aka.length ? `<p>Also searched for as ${esc(list(aka.map((w) => `“${w}”`)))}.</p>` : ''}
   ${pairNote(up)}
-  <h2>When to use the ${esc(t)} icon</h2>
+  <h2>When to use the ${esc(h)} icon</h2>
   ${uses.length ? `<ul>${uses.map((u) => `<li>${esc(u[0].toUpperCase() + u.slice(1))}</li>`).join('')}</ul>` : ''}
   <p>It belongs to the <a href="${up}categories/${slug(i.category)}/">${esc(i.category.toLowerCase())} set</a>, made for ${esc(blurb)}. Pair it with the related icons below so a screen stays in one visual style.</p>
   ${uni ? `<h2>Unicode equivalent</h2>
   <p class="unicode"><span class="uchar">${esc(uni.ch)}</span> <code>${uni.cp}</code> <code>${esc(uni.ent)}</code></p>
   <p>Copy ${esc(uni.ch)} to type the ${esc(t)} symbol in plain text, chats or spreadsheets. In a product, use the SVG above: Unicode symbols change shape from font to font, while the icon stays the same everywhere.</p>` : ''}
-  <h2>Use the ${esc(t)} icon in your code</h2>
+  <h2>Use the ${esc(h)} icon in your code</h2>
   <div class="codes">${Object.entries(SNIP).map(([k, f]) => `<div class="code"><h3>${k}</h3><pre><code>${esc(f(i.name, 'regular'))}</code></pre></div>`).join('')}</div>
   <p>Need setup steps? See the <a href="${up}getting-started/">getting started guide</a> or the setup page for ${list(PLATFORMS.map((p) => `<a href="${up}${p.path}">${p.short.replace(/ icons$/, '')}</a>`))}.</p>${logo ? `
   <h2>Official logo or icon?</h2>
   <p>This is a single-color ${esc(brand)} icon for interfaces. For the official full-color logo, use ${esc(brand)}'s own brand assets.</p>` : ''}
-  ${inTopics.length ? `<h2>Collections with the ${esc(t)} icon</h2>
+  ${inTopics.length ? `<h2>Collections with the ${esc(h)} icon</h2>
   <ul class="cats">${inTopics.map((o) => `<li>${topicLink(o, up)} <span>${o.members.length}</span></li>`).join('')}</ul>` : ''}
   ${tags.length ? `<h2>Tags</h2><ul class="tags">${tags.map((g) => topicOf.has(g) ? `<li><a href="${up}topics/${topicOf.get(g).slug}/">${esc(g)}</a></li>` : `<li><span>${esc(g)}</span></li>`).join('')}</ul>` : ''}
   <h2>Related ${esc(i.category.toLowerCase())} icons</h2>
@@ -405,7 +409,7 @@ ${HEADER_JS}
   ${similar.length ? `<h2>Similar icons in other categories</h2>
   <ul class="tiles">${similar.map((r) => tile(r, up)).join('')}</ul>` : ''}${ICON_AFTER[i.name] ? `
   ${ICON_AFTER[i.name](up)}` : ''}
-  <h2>Questions about the ${esc(t)} icon</h2>
+  <h2>Questions about the ${esc(h)} icon</h2>
   <div class="faq">${qa.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>`,
     }));
   }
@@ -1071,6 +1075,8 @@ const ICON_NOTES = {
   'visual-studio-code-logo': 'The Visual Studio Code logo icon stands for Visual Studio Code, the code editor from Microsoft. Use it in developer docs, extension lists and tool pickers next to other editor marks.',
   'chatgpt-logo': 'The ChatGPT logo icon stands for ChatGPT, the AI assistant from OpenAI. Use it in model pickers, integration lists and AI feature labels next to the other AI brand marks.',
   'bitbucket-logo': 'The Bitbucket logo icon stands for Bitbucket, the Git repository hosting service from Atlassian. Use it in CI dashboards, repo pickers and developer integration lists next to other source control marks.',
+  'azure-devops-logo': 'The Azure DevOps logo icon stands for Azure DevOps, the Microsoft service for planning, code repositories, pipelines and testing. Use it in CI dashboards, developer tool lists and integration pages next to other DevOps and Microsoft marks.',
+  'microsoft-visio-logo': 'The Microsoft Visio logo icon stands for Microsoft Visio, the diagramming app in Microsoft 365. Use it in diagram tool lists, export menus and integration pages next to other Microsoft product marks.',
 };
 const ICON_LEDE = {
   'ai-agent': 'The AI agent icon is a free robot head with a sparkle from Icon Monks, used for AI agents, agentic AI and autonomous assistants. It comes in five weights: light, regular, bold, fill and duotone. Download it as SVG or PNG with a transparent background, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. It is MIT licensed.',

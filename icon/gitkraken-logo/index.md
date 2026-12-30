@@ -1,6 +1,6 @@
 ---
-title: "GitKraken Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the GitKraken logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "GitKraken Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the GitKraken logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/gitkraken-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/gitkraken-logo/
 
 # GitKraken logo icon
 
-The GitKraken logo icon is a free single-color icon of the GitKraken mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the GitKraken name and logo remain trademarks of their owner.
+The GitKraken logo icon is a free single-color icon of the GitKraken mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The GitKraken name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/gitkraken-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=gitkraken-logo) 
 
@@ -47,7 +47,7 @@ Download the GitKraken logo icon as SVG in light, regular, bold, fill or duotone
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/gitkraken-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/gitkraken-logo-duotone.svg) |
 
-## About the gitkraken logo icon
+## About the GitKraken logo icon
 
 Use it to stand for gitkraken, git and git client. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “GitKraken logo SVG”, “GitKraken icon”, “GitKrake
 
 Pairs well with the [octopus](https://www.iconmonks.co/icon/octopus/) and [git branch](https://www.iconmonks.co/icon/git-branch/) icons, which share the “git” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the gitkraken logo icon
+## When to use the GitKraken logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the gitkraken logo icon in your code
+## Use the GitKraken logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color GitKraken icon for interfaces. For the official full-color logo, use GitKraken's own brand assets.
 
-## Collections with the gitkraken logo icon
+## Collections with the GitKraken logo icon
 
 * [git icons](https://www.iconmonks.co/topics/git-icons/) 21
 
@@ -172,17 +172,21 @@ This is a single-color GitKraken icon for interfaces. For the official full-colo
 * [git-merge-warning](https://www.iconmonks.co/icon/git-merge-warning/)
 * [git-pull-request](https://www.iconmonks.co/icon/git-pull-request/)
 
-## Questions about the gitkraken logo icon
+## Questions about the GitKraken logo icon
 
 ### Is this the official GitKraken logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the GitKraken mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use GitKraken's own brand assets and follow its guidelines. The drawing is MIT licensed; the GitKraken name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the GitKraken mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use GitKraken's own brand assets and follow its guidelines. The drawing is MIT licensed. The GitKraken name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the gitkraken logo icon?
+### Can I download the GitKraken logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the GitKraken logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the gitkraken logo icon should I use?
+### How do I change the color and size of the GitKraken logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the GitKraken logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

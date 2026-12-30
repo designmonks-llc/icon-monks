@@ -1,6 +1,6 @@
 ---
-title: "Obsidian Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Obsidian logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Obsidian Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Obsidian logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/obsidian-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/obsidian-logo/
 
 # Obsidian logo icon
 
-The Obsidian logo icon is a free single-color icon of the Obsidian mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Obsidian name and logo remain trademarks of their owner.
+The Obsidian logo icon is a free single-color icon of the Obsidian mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Obsidian name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/obsidian-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=obsidian-logo) 
 
@@ -47,7 +47,7 @@ Download the Obsidian logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/obsidian-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/obsidian-logo-duotone.svg) |
 
-## About the obsidian logo icon
+## About the Obsidian logo icon
 
 Use it to stand for obsidian, notes and markdown. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Obsidian logo SVG”, “Obsidian icon”, “Obsidian s
 
 Pairs well with the [notes](https://www.iconmonks.co/icon/notes/), [book sparkle](https://www.iconmonks.co/icon/book-sparkle/) and [cell tower](https://www.iconmonks.co/icon/cell-tower/) icons, which share the “notes” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the obsidian logo icon
+## When to use the Obsidian logo icon
 
 * Integration directories, import menus and workspace connectors
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the obsidian logo icon in your code
+## Use the Obsidian logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Obsidian icon for interfaces. For the official full-color logo, use Obsidian's own brand assets.
 
-## Collections with the obsidian logo icon
+## Collections with the Obsidian logo icon
 
 * [notes icons](https://www.iconmonks.co/topics/notes-icons/) 20
 
@@ -173,17 +173,21 @@ This is a single-color Obsidian icon for interfaces. For the official full-color
 * [music-notes-minus](https://www.iconmonks.co/icon/music-notes-minus/)
 * [music-notes-plus](https://www.iconmonks.co/icon/music-notes-plus/)
 
-## Questions about the obsidian logo icon
+## Questions about the Obsidian logo icon
 
 ### Is this the official Obsidian logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Obsidian mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Obsidian's own brand assets and follow its guidelines. The drawing is MIT licensed; the Obsidian name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Obsidian mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Obsidian's own brand assets and follow its guidelines. The drawing is MIT licensed. The Obsidian name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the obsidian logo icon?
+### Can I download the Obsidian logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Obsidian logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the obsidian logo icon should I use?
+### How do I change the color and size of the Obsidian logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Obsidian logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

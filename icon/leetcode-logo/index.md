@@ -1,6 +1,6 @@
 ---
-title: "LeetCode Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the LeetCode logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "LeetCode Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the LeetCode logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/leetcode-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/leetcode-logo/
 
 # LeetCode logo icon
 
-The LeetCode logo icon is a free single-color icon of the LeetCode mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the LeetCode name and logo remain trademarks of their owner.
+The LeetCode logo icon is a free single-color icon of the LeetCode mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The LeetCode name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/leetcode-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=leetcode-logo) 
 
@@ -47,7 +47,7 @@ Download the LeetCode logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/leetcode-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/leetcode-logo-duotone.svg) |
 
-## About the leetcode logo icon
+## About the LeetCode logo icon
 
 Use it to stand for leetcode, coding and algorithm. The regular weight is a single path made of 2 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “LeetCode logo SVG”, “LeetCode icon”, “LeetCode s
 
 Pairs well with the [laptop code](https://www.iconmonks.co/icon/laptop-code/), [device mobile code](https://www.iconmonks.co/icon/device-mobile-code/) and [code](https://www.iconmonks.co/icon/code/) icons, which share the “coding” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the leetcode logo icon
+## When to use the LeetCode logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the leetcode logo icon in your code
+## Use the LeetCode logo icon in your code
 
 ### React
 
@@ -169,17 +169,21 @@ This is a single-color LeetCode icon for interfaces. For the official full-color
 * [file-code](https://www.iconmonks.co/icon/file-code/)
 * [text-c](https://www.iconmonks.co/icon/text-c/)
 
-## Questions about the leetcode logo icon
+## Questions about the LeetCode logo icon
 
 ### Is this the official LeetCode logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the LeetCode mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use LeetCode's own brand assets and follow its guidelines. The drawing is MIT licensed; the LeetCode name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the LeetCode mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use LeetCode's own brand assets and follow its guidelines. The drawing is MIT licensed. The LeetCode name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the leetcode logo icon?
+### Can I download the LeetCode logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the LeetCode logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the leetcode logo icon should I use?
+### How do I change the color and size of the LeetCode logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the LeetCode logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "Ionic Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Ionic logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Ionic Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Ionic logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/ionic-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/ionic-logo/
 
 # Ionic logo icon
 
-The Ionic logo icon is a free single-color icon of the Ionic mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Ionic name and logo remain trademarks of their owner.
+The Ionic logo icon is a free single-color icon of the Ionic mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Ionic name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/ionic-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=ionic-logo) 
 
@@ -47,7 +47,7 @@ Download the Ionic logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/ionic-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/ionic-logo-duotone.svg) |
 
-## About the ionic logo icon
+## About the Ionic logo icon
 
 Use it to stand for ionic, mobile and hybrid app. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Ionic logo SVG”, “Ionic icon”, “Ionic symbol”,
 
 Pairs well with the [device mobile arrow down](https://www.iconmonks.co/icon/device-mobile-arrow-down/) and [app notification](https://www.iconmonks.co/icon/app-notification/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the ionic logo icon
+## When to use the Ionic logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the ionic logo icon in your code
+## Use the Ionic logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Ionic icon for interfaces. For the official full-color logo, use Ionic's own brand assets.
 
-## Collections with the ionic logo icon
+## Collections with the Ionic logo icon
 
 * [framework icons](https://www.iconmonks.co/topics/framework-icons/) 16
 * [mobile icons](https://www.iconmonks.co/topics/mobile-icons/) 52
@@ -173,17 +173,21 @@ This is a single-color Ionic icon for interfaces. For the official full-color lo
 * [app-window-minus](https://www.iconmonks.co/icon/app-window-minus/)
 * [app-window-plus](https://www.iconmonks.co/icon/app-window-plus/)
 
-## Questions about the ionic logo icon
+## Questions about the Ionic logo icon
 
 ### Is this the official Ionic logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Ionic mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Ionic's own brand assets and follow its guidelines. The drawing is MIT licensed; the Ionic name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Ionic mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Ionic's own brand assets and follow its guidelines. The drawing is MIT licensed. The Ionic name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the ionic logo icon?
+### Can I download the Ionic logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Ionic logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the ionic logo icon should I use?
+### How do I change the color and size of the Ionic logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Ionic logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

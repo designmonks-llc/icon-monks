@@ -1,6 +1,6 @@
 ---
-title: "Google Chat Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Google Chat logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Google Chat Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Google Chat logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/google-chat-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/google-chat-logo/
 
 # Google Chat logo icon
 
-The Google Chat logo icon is a free single-color icon of the Google Chat mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google Chat name and logo remain trademarks of their owner.
+The Google Chat logo icon is a free single-color icon of the Google Chat mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Google Chat name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/google-chat-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-chat-logo) 
 
@@ -47,7 +47,7 @@ Download the Google Chat logo icon as SVG in light, regular, bold, fill or duoto
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/google-chat-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/google-chat-logo-duotone.svg) |
 
-## About the google chat logo icon
+## About the Google Chat logo icon
 
 Use it to stand for google chat, google and chat. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Google Chat logo SVG”, “Google Chat icon”, “Goog
 
 Pairs well with the [handball](https://www.iconmonks.co/icon/handball/), [pennant](https://www.iconmonks.co/icon/pennant/) and [tree structure clock](https://www.iconmonks.co/icon/tree-structure-clock/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the google chat logo icon
+## When to use the Google Chat logo icon
 
 * Social links in footers, share menus and “sign in with” buttons
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the google chat logo icon in your code
+## Use the Google Chat logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Google Chat icon for interfaces. For the official full-color logo, use Google Chat's own brand assets.
 
-## Collections with the google chat logo icon
+## Collections with the Google Chat logo icon
 
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [google icons](https://www.iconmonks.co/topics/google-icons/) 51
@@ -176,17 +176,21 @@ This is a single-color Google Chat icon for interfaces. For the official full-co
 * [chat-arrow-down](https://www.iconmonks.co/icon/chat-arrow-down/)
 * [chat-arrow-up](https://www.iconmonks.co/icon/chat-arrow-up/)
 
-## Questions about the google chat logo icon
+## Questions about the Google Chat logo icon
 
 ### Is this the official Google Chat logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Chat mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Chat's own brand assets and follow its guidelines. The drawing is MIT licensed; the Google Chat name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Chat mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Chat's own brand assets and follow its guidelines. The drawing is MIT licensed. The Google Chat name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the google chat logo icon?
+### Can I download the Google Chat logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Google Chat logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the google chat logo icon should I use?
+### How do I change the color and size of the Google Chat logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Google Chat logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

@@ -1,6 +1,6 @@
 ---
-title: "Unsplash Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Unsplash logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Unsplash Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Unsplash logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/unsplash-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/unsplash-logo/
 
 # Unsplash logo icon
 
-The Unsplash logo icon is a free single-color icon of the Unsplash mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Unsplash name and logo remain trademarks of their owner.
+The Unsplash logo icon is a free single-color icon of the Unsplash mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Unsplash name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/unsplash-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=unsplash-logo) 
 
@@ -47,7 +47,7 @@ Download the Unsplash logo icon as SVG in light, regular, bold, fill or duotone.
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/unsplash-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/unsplash-logo-duotone.svg) |
 
-## About the unsplash logo icon
+## About the Unsplash logo icon
 
 Use it to stand for unsplash, photo and image. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Unsplash logo SVG”, “Unsplash icon”, “Unsplash s
 
 Pairs well with the [image composition](https://www.iconmonks.co/icon/image-composition/), [boxes](https://www.iconmonks.co/icon/boxes/) and [chart candlestick](https://www.iconmonks.co/icon/chart-candlestick/) icons, which share the “image” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the unsplash logo icon
+## When to use the Unsplash logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the unsplash logo icon in your code
+## Use the Unsplash logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Unsplash icon for interfaces. For the official full-color logo, use Unsplash's own brand assets.
 
-## Collections with the unsplash logo icon
+## Collections with the Unsplash logo icon
 
 * [photo icons](https://www.iconmonks.co/topics/photo-icons/) 47
 * [image icons](https://www.iconmonks.co/topics/image-icons/) 51
@@ -173,17 +173,21 @@ This is a single-color Unsplash icon for interfaces. For the official full-color
 * [image-arrow-up](https://www.iconmonks.co/icon/image-arrow-up/)
 * [image-broken](https://www.iconmonks.co/icon/image-broken/)
 
-## Questions about the unsplash logo icon
+## Questions about the Unsplash logo icon
 
 ### Is this the official Unsplash logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Unsplash mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Unsplash's own brand assets and follow its guidelines. The drawing is MIT licensed; the Unsplash name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Unsplash mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Unsplash's own brand assets and follow its guidelines. The drawing is MIT licensed. The Unsplash name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the unsplash logo icon?
+### Can I download the Unsplash logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Unsplash logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the unsplash logo icon should I use?
+### How do I change the color and size of the Unsplash logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Unsplash logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

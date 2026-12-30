@@ -1,6 +1,6 @@
 ---
-title: "Under Armour Logo Icon SVG for UI, Free Download"
-description: "Get the Under Armour logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Under Armour Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Under Armour logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/under-armour-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/under-armour-logo/
 
 # Under Armour logo icon
 
-The Under Armour logo icon is a free single-color icon of the Under Armour mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Under Armour name and logo remain trademarks of their owner.
+The Under Armour logo icon is a free single-color icon of the Under Armour mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Under Armour name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/under-armour-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=under-armour-logo) 
 
@@ -47,7 +47,7 @@ Download the Under Armour logo icon as SVG in light, regular, bold, fill or duot
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/under-armour-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/under-armour-logo-duotone.svg) |
 
-## About the under armour logo icon
+## About the Under Armour logo icon
 
 Use it to stand for under armour, sportswear and fashion. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Under Armour logo SVG”, “Under Armour icon”, “Un
 
 Pairs well with the [barricade](https://www.iconmonks.co/icon/barricade/), [belt](https://www.iconmonks.co/icon/belt/) and [dress](https://www.iconmonks.co/icon/dress/) icons, which share the “fashion” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the under armour logo icon
+## When to use the Under Armour logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the under armour logo icon in your code
+## Use the Under Armour logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Under Armour icon for interfaces. For the official full-color logo, use Under Armour's own brand assets.
 
-## Collections with the under armour logo icon
+## Collections with the Under Armour logo icon
 
 * [fashion icons](https://www.iconmonks.co/topics/fashion-icons/) 12
 
@@ -172,17 +172,21 @@ This is a single-color Under Armour icon for interfaces. For the official full-c
 * [archery](https://www.iconmonks.co/icon/archery/)
 * [badminton](https://www.iconmonks.co/icon/badminton/)
 
-## Questions about the under armour logo icon
+## Questions about the Under Armour logo icon
 
 ### Is this the official Under Armour logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Under Armour mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Under Armour's own brand assets and follow its guidelines. The drawing is MIT licensed; the Under Armour name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Under Armour mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Under Armour's own brand assets and follow its guidelines. The drawing is MIT licensed. The Under Armour name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the under armour logo icon?
+### Can I download the Under Armour logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Under Armour logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the under armour logo icon should I use?
+### How do I change the color and size of the Under Armour logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Under Armour logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

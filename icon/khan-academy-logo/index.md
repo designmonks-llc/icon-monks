@@ -1,6 +1,6 @@
 ---
-title: "Khan Academy Logo Icon SVG for UI, Free Download"
-description: "Get the Khan Academy logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Khan Academy Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Khan Academy logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/khan-academy-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/khan-academy-logo/
 
 # Khan Academy logo icon
 
-The Khan Academy logo icon is a free single-color icon of the Khan Academy mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Khan Academy name and logo remain trademarks of their owner.
+The Khan Academy logo icon is a free single-color icon of the Khan Academy mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Khan Academy name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/khan-academy-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=khan-academy-logo) 
 
@@ -47,7 +47,7 @@ Download the Khan Academy logo icon as SVG in light, regular, bold, fill or duot
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/khan-academy-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/khan-academy-logo-duotone.svg) |
 
-## About the khan academy logo icon
+## About the Khan Academy logo icon
 
 The Khan Academy logo icon stands for Khan Academy, the online learning platform. Use it in education apps, course lists and classroom tools next to other learning marks.
 
@@ -57,13 +57,13 @@ Also searched for as “Khan Academy logo SVG”, “Khan Academy icon”, “Kh
 
 Pairs well with the [graduation cap](https://www.iconmonks.co/icon/graduation-cap/), [school](https://www.iconmonks.co/icon/school/) and [book globe](https://www.iconmonks.co/icon/book-globe/) icons, which share the “learning” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the khan academy logo icon
+## When to use the Khan Academy logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the khan academy logo icon in your code
+## Use the Khan Academy logo icon in your code
 
 ### React
 
@@ -170,17 +170,21 @@ This is a single-color Khan Academy icon for interfaces. For the official full-c
 * [school-slash](https://www.iconmonks.co/icon/school-slash/)
 * [abacus-slash](https://www.iconmonks.co/icon/abacus-slash/)
 
-## Questions about the khan academy logo icon
+## Questions about the Khan Academy logo icon
 
 ### Is this the official Khan Academy logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Khan Academy mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Khan Academy's own brand assets and follow its guidelines. The drawing is MIT licensed; the Khan Academy name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Khan Academy mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Khan Academy's own brand assets and follow its guidelines. The drawing is MIT licensed. The Khan Academy name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the khan academy logo icon?
+### Can I download the Khan Academy logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Khan Academy logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the khan academy logo icon should I use?
+### How do I change the color and size of the Khan Academy logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Khan Academy logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

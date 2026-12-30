@@ -1,6 +1,6 @@
 ---
-title: "Claude Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Claude logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Claude Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Claude logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/claude-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/claude-logo/
 
 # Claude logo icon
 
-The Claude logo icon is a free single-color icon of the Claude mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Claude name and logo remain trademarks of their owner.
+The Claude logo icon is a free single-color icon of the Claude mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Claude name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/claude-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=claude-logo) 
 
@@ -47,7 +47,7 @@ Download the Claude logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/claude-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/claude-logo-duotone.svg) |
 
-## About the claude logo icon
+## About the Claude logo icon
 
 The Claude logo icon stands for Claude, the AI assistant made by Anthropic. Use it in model pickers, integration lists and AI feature labels next to the other AI brand marks.
 
@@ -57,14 +57,14 @@ Also searched for as “Claude logo SVG”, “Claude icon”, “Claude symbol�
 
 Pairs well with the [ai agent](https://www.iconmonks.co/icon/ai-agent/), [chat sparkle](https://www.iconmonks.co/icon/chat-sparkle/) and [chatbot](https://www.iconmonks.co/icon/chatbot/) icons, which share the “ai” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the claude logo icon
+## When to use the Claude logo icon
 
 * Model and provider pickers in AI apps, “powered by” badges and AI integration lists
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the claude logo icon in your code
+## Use the Claude logo icon in your code
 
 ### React
 
@@ -123,7 +123,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Claude icon for interfaces. For the official full-color logo, use Claude's own brand assets.
 
-## Collections with the claude logo icon
+## Collections with the Claude logo icon
 
 * [AI icons](https://www.iconmonks.co/topics/ai-icons/) 83
 
@@ -171,17 +171,21 @@ This is a single-color Claude icon for interfaces. For the official full-color l
 * [smart-speaker](https://www.iconmonks.co/icon/smart-speaker/)
 * [user-sparkle](https://www.iconmonks.co/icon/user-sparkle/)
 
-## Questions about the claude logo icon
+## Questions about the Claude logo icon
 
 ### Is this the official Claude logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Claude mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Claude's own brand assets and follow its guidelines. The drawing is MIT licensed; the Claude name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Claude mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Claude's own brand assets and follow its guidelines. The drawing is MIT licensed. The Claude name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the claude logo icon?
+### Can I download the Claude logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Claude logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the claude logo icon should I use?
+### How do I change the color and size of the Claude logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Claude logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

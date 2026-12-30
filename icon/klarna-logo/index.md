@@ -1,6 +1,6 @@
 ---
-title: "Klarna Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Klarna logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Klarna Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Klarna logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/klarna-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/klarna-logo/
 
 # Klarna logo icon
 
-The Klarna logo icon is a free single-color icon of the Klarna mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Klarna name and logo remain trademarks of their owner.
+The Klarna logo icon is a free single-color icon of the Klarna mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Klarna name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/klarna-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=klarna-logo) 
 
@@ -47,7 +47,7 @@ Download the Klarna logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/klarna-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/klarna-logo-duotone.svg) |
 
-## About the klarna logo icon
+## About the Klarna logo icon
 
 Use it to stand for klarna, payment and fintech. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Klarna logo SVG”, “Klarna icon”, “Klarna symbol�
 
 Pairs well with the [contactless](https://www.iconmonks.co/icon/contactless/), [credit card hand](https://www.iconmonks.co/icon/credit-card-hand/) and [hand card](https://www.iconmonks.co/icon/hand-card/) icons, which share the “payment” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the klarna logo icon
+## When to use the Klarna logo icon
 
 * Checkout payment-method rows, invoices and billing settings
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the klarna logo icon in your code
+## Use the Klarna logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Klarna icon for interfaces. For the official full-color logo, use Klarna's own brand assets.
 
-## Collections with the klarna logo icon
+## Collections with the Klarna logo icon
 
 * [payment icons](https://www.iconmonks.co/topics/payment-icons/) 30
 
@@ -173,17 +173,21 @@ This is a single-color Klarna icon for interfaces. For the official full-color l
 * [basket](https://www.iconmonks.co/icon/basket/)
 * [gold-bars-plus](https://www.iconmonks.co/icon/gold-bars-plus/)
 
-## Questions about the klarna logo icon
+## Questions about the Klarna logo icon
 
 ### Is this the official Klarna logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Klarna mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Klarna's own brand assets and follow its guidelines. The drawing is MIT licensed; the Klarna name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Klarna mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Klarna's own brand assets and follow its guidelines. The drawing is MIT licensed. The Klarna name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the klarna logo icon?
+### Can I download the Klarna logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Klarna logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the klarna logo icon should I use?
+### How do I change the color and size of the Klarna logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Klarna logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

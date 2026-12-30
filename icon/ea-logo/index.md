@@ -1,6 +1,6 @@
 ---
-title: "EA Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the EA logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "EA Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the EA logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/ea-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/ea-logo/
 
 # EA logo icon
 
-The EA logo icon is a free single-color icon of the EA mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the EA name and logo remain trademarks of their owner.
+The EA logo icon is a free single-color icon of the EA mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The EA name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/ea-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=ea-logo) 
 
@@ -47,7 +47,7 @@ Download the EA logo icon as SVG in light, regular, bold, fill or duotone. PNG, 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/ea-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/ea-logo-duotone.svg) |
 
-## About the ea logo icon
+## About the EA logo icon
 
 Use it to stand for ea, electronic arts and game. The regular weight is a single path made of 3 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “EA logo SVG”, “EA icon”, “EA symbol”, “elect
 
 Pairs well with the [boxing glove](https://www.iconmonks.co/icon/boxing-glove/), [martial arts](https://www.iconmonks.co/icon/martial-arts/) and [person tai chi](https://www.iconmonks.co/icon/person-tai-chi/) icons. Use the same weight for all of them so they read as one set.
 
-## When to use the ea logo icon
+## When to use the EA logo icon
 
 * Platform badges, game launchers and community links
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the ea logo icon in your code
+## Use the EA logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color EA icon for interfaces. For the official full-color logo, use EA's own brand assets.
 
-## Collections with the ea logo icon
+## Collections with the EA logo icon
 
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
 * [game icons](https://www.iconmonks.co/topics/game-icons/) 42
@@ -174,17 +174,21 @@ This is a single-color EA icon for interfaces. For the official full-color logo,
 * [joystick](https://www.iconmonks.co/icon/joystick/)
 * [basketball](https://www.iconmonks.co/icon/basketball/)
 
-## Questions about the ea logo icon
+## Questions about the EA logo icon
 
 ### Is this the official EA logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the EA mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use EA's own brand assets and follow its guidelines. The drawing is MIT licensed; the EA name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the EA mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use EA's own brand assets and follow its guidelines. The drawing is MIT licensed. The EA name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the ea logo icon?
+### Can I download the EA logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the EA logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the ea logo icon should I use?
+### How do I change the color and size of the EA logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the EA logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

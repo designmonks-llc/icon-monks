@@ -1,6 +1,6 @@
 ---
-title: "New York Yankees Logo Icon SVG for UI, Free Download"
-description: "Get the New York Yankees logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "New York Yankees Logo Icon SVG & PNG, Free Download"
+description: "Download the New York Yankees logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/new-york-yankees-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/new-york-yankees-logo/
 
 # New York Yankees logo icon
 
-The New York Yankees logo icon is a free single-color icon of the New York Yankees mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the New York Yankees name and logo remain trademarks of their owner.
+The New York Yankees logo icon is a free single-color icon of the New York Yankees mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The New York Yankees name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/new-york-yankees-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=new-york-yankees-logo) 
 
@@ -47,7 +47,7 @@ Download the New York Yankees logo icon as SVG in light, regular, bold, fill or 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/new-york-yankees-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/new-york-yankees-logo-duotone.svg) |
 
-## About the new york yankees logo icon
+## About the New York Yankees logo icon
 
 Use it to stand for new york yankees, yankees and ny. The regular weight is a single path made of 2 shapes.
 
@@ -55,13 +55,13 @@ Also searched for as “New York Yankees logo SVG”, “New York Yankees icon�
 
 Pairs well with the [skyscraper spire](https://www.iconmonks.co/icon/skyscraper-spire/), [baseball](https://www.iconmonks.co/icon/baseball/) and [club](https://www.iconmonks.co/icon/club/) icons, which share the “baseball” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the new york yankees logo icon
+## When to use the New York Yankees logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the new york yankees logo icon in your code
+## Use the New York Yankees logo icon in your code
 
 ### React
 
@@ -165,17 +165,21 @@ This is a single-color New York Yankees icon for interfaces. For the official fu
 * [golf](https://www.iconmonks.co/icon/golf/)
 * [suit-club](https://www.iconmonks.co/icon/suit-club/)
 
-## Questions about the new york yankees logo icon
+## Questions about the New York Yankees logo icon
 
 ### Is this the official New York Yankees logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the New York Yankees mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use New York Yankees's own brand assets and follow its guidelines. The drawing is MIT licensed; the New York Yankees name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the New York Yankees mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use New York Yankees's own brand assets and follow its guidelines. The drawing is MIT licensed. The New York Yankees name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the new york yankees logo icon?
+### Can I download the New York Yankees logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the New York Yankees logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the new york yankees logo icon should I use?
+### How do I change the color and size of the New York Yankees logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the New York Yankees logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

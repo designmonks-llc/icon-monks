@@ -1,6 +1,6 @@
 ---
-title: "SharePoint Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the SharePoint logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "SharePoint Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the SharePoint logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/sharepoint-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/sharepoint-logo/
 
 # SharePoint logo icon
 
-The SharePoint logo icon is a free single-color icon of the SharePoint mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the SharePoint name and logo remain trademarks of their owner.
+The SharePoint logo icon is a free single-color icon of the SharePoint mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The SharePoint name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/sharepoint-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=sharepoint-logo) 
 
@@ -47,7 +47,7 @@ Download the SharePoint logo icon as SVG in light, regular, bold, fill or duoton
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/sharepoint-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/sharepoint-logo-duotone.svg) |
 
-## About the sharepoint logo icon
+## About the SharePoint logo icon
 
 Use it to stand for sharepoint, microsoft sharepoint and microsoft. The regular weight is a single path made of 6 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “SharePoint logo SVG”, “SharePoint icon”, “ShareP
 
 Pairs well with the [users sparkle](https://www.iconmonks.co/icon/users-sparkle/), [binder clip](https://www.iconmonks.co/icon/binder-clip/) and [briefcase](https://www.iconmonks.co/icon/briefcase/) icons, which share the “collaboration” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the sharepoint logo icon
+## When to use the SharePoint logo icon
 
 * Integration directories, import menus and workspace connectors
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the sharepoint logo icon in your code
+## Use the SharePoint logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color SharePoint icon for interfaces. For the official full-color logo, use SharePoint's own brand assets.
 
-## Collections with the sharepoint logo icon
+## Collections with the SharePoint logo icon
 
 * [microsoft icons](https://www.iconmonks.co/topics/microsoft-icons/) 30
 * [office icons](https://www.iconmonks.co/topics/office-icons/) 33
@@ -175,17 +175,21 @@ This is a single-color SharePoint icon for interfaces. For the official full-col
 * [building-office-plus](https://www.iconmonks.co/icon/building-office-plus/)
 * [building-office-slash](https://www.iconmonks.co/icon/building-office-slash/)
 
-## Questions about the sharepoint logo icon
+## Questions about the SharePoint logo icon
 
 ### Is this the official SharePoint logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the SharePoint mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use SharePoint's own brand assets and follow its guidelines. The drawing is MIT licensed; the SharePoint name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the SharePoint mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use SharePoint's own brand assets and follow its guidelines. The drawing is MIT licensed. The SharePoint name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the sharepoint logo icon?
+### Can I download the SharePoint logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the SharePoint logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the sharepoint logo icon should I use?
+### How do I change the color and size of the SharePoint logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the SharePoint logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

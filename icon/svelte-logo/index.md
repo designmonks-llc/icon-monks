@@ -1,6 +1,6 @@
 ---
-title: "Svelte Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Svelte logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Svelte Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Svelte logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/svelte-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/svelte-logo/
 
 # Svelte logo icon
 
-The Svelte logo icon is a free single-color icon of the Svelte mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Svelte name and logo remain trademarks of their owner.
+The Svelte logo icon is a free single-color icon of the Svelte mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Svelte name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/svelte-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=svelte-logo) 
 
@@ -47,7 +47,7 @@ Download the Svelte logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/svelte-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/svelte-logo-duotone.svg) |
 
-## About the svelte logo icon
+## About the Svelte logo icon
 
 Use it to stand for svelte, sveltejs and framework. The regular weight is a single path made of 3 shapes.
 
@@ -55,14 +55,14 @@ Also searched for as “Svelte logo SVG”, “Svelte icon”, “Svelte symbol�
 
 Pairs well with the [file js](https://www.iconmonks.co/icon/file-js/) and [text js](https://www.iconmonks.co/icon/text-js/) icons, which share the “javascript” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the svelte logo icon
+## When to use the Svelte logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the svelte logo icon in your code
+## Use the Svelte logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Svelte icon for interfaces. For the official full-color logo, use Svelte's own brand assets.
 
-## Collections with the svelte logo icon
+## Collections with the Svelte logo icon
 
 * [framework icons](https://www.iconmonks.co/topics/framework-icons/) 16
 * [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
@@ -163,17 +163,21 @@ This is a single-color Svelte icon for interfaces. For the official full-color l
 * [file-js](https://www.iconmonks.co/icon/file-js/)
 * [text-js](https://www.iconmonks.co/icon/text-js/)
 
-## Questions about the svelte logo icon
+## Questions about the Svelte logo icon
 
 ### Is this the official Svelte logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Svelte mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Svelte's own brand assets and follow its guidelines. The drawing is MIT licensed; the Svelte name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Svelte mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Svelte's own brand assets and follow its guidelines. The drawing is MIT licensed. The Svelte name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the svelte logo icon?
+### Can I download the Svelte logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Svelte logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the svelte logo icon should I use?
+### How do I change the color and size of the Svelte logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Svelte logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

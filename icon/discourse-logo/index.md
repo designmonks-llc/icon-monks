@@ -1,6 +1,6 @@
 ---
-title: "Discourse Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Discourse logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Discourse Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Discourse logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/discourse-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/discourse-logo/
 
 # Discourse logo icon
 
-The Discourse logo icon is a free single-color icon of the Discourse mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Discourse name and logo remain trademarks of their owner.
+The Discourse logo icon is a free single-color icon of the Discourse mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Discourse name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/discourse-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=discourse-logo) 
 
@@ -47,7 +47,7 @@ Download the Discourse logo icon as SVG in light, regular, bold, fill or duotone
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/discourse-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/discourse-logo-duotone.svg) |
 
-## About the discourse logo icon
+## About the Discourse logo icon
 
 Use it to stand for discourse, forum and discussion. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Discourse logo SVG”, “Discourse icon”, “Discours
 
 Pairs well with the [chats](https://www.iconmonks.co/icon/chats/), [community](https://www.iconmonks.co/icon/community/) and [houses](https://www.iconmonks.co/icon/houses/) icons, which share the “discussion” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the discourse logo icon
+## When to use the Discourse logo icon
 
 * Social links in footers, share menus and “sign in with” buttons
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the discourse logo icon in your code
+## Use the Discourse logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Discourse icon for interfaces. For the official full-color logo, use Discourse's own brand assets.
 
-## Collections with the discourse logo icon
+## Collections with the Discourse logo icon
 
 * [community icons](https://www.iconmonks.co/topics/community-icons/) 18
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
@@ -175,17 +175,21 @@ This is a single-color Discourse icon for interfaces. For the official full-colo
 * [chat-chart](https://www.iconmonks.co/icon/chat-chart/)
 * [chat-check](https://www.iconmonks.co/icon/chat-check/)
 
-## Questions about the discourse logo icon
+## Questions about the Discourse logo icon
 
 ### Is this the official Discourse logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Discourse mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Discourse's own brand assets and follow its guidelines. The drawing is MIT licensed; the Discourse name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Discourse mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Discourse's own brand assets and follow its guidelines. The drawing is MIT licensed. The Discourse name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the discourse logo icon?
+### Can I download the Discourse logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Discourse logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the discourse logo icon should I use?
+### How do I change the color and size of the Discourse logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Discourse logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

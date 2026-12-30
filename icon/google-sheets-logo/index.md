@@ -1,6 +1,6 @@
 ---
-title: "Google Sheets Logo Icon SVG for UI, Free Download"
-description: "Get the Google Sheets logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose."
+title: "Google Sheets Logo Icon SVG & PNG, Free Download"
+description: "Download the Google Sheets logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose."
 url: https://www.iconmonks.co/icon/google-sheets-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/google-sheets-logo/
 
 # Google Sheets logo icon
 
-The Google Sheets logo icon is a free single-color icon of the Google Sheets mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Google Sheets name and logo remain trademarks of their owner.
+The Google Sheets logo icon is a free single-color icon of the Google Sheets mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Google Sheets name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/google-sheets-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-sheets-logo) 
 
@@ -47,7 +47,7 @@ Download the Google Sheets logo icon as SVG in light, regular, bold, fill or duo
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/google-sheets-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/google-sheets-logo-duotone.svg) |
 
-## About the google sheets logo icon
+## About the Google Sheets logo icon
 
 Use it to stand for google sheets, google and spreadsheet. The regular weight is a single path made of 8 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Google Sheets logo SVG”, “Google Sheets icon”, “
 
 Pairs well with the [cells merge](https://www.iconmonks.co/icon/cells-merge/), [file spreadsheet](https://www.iconmonks.co/icon/file-spreadsheet/) and [freeze row](https://www.iconmonks.co/icon/freeze-row/) icons, which share the “spreadsheet” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the google sheets logo icon
+## When to use the Google Sheets logo icon
 
 * Integration directories, import menus and workspace connectors
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the google sheets logo icon in your code
+## Use the Google Sheets logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Google Sheets icon for interfaces. For the official full-color logo, use Google Sheets's own brand assets.
 
-## Collections with the google sheets logo icon
+## Collections with the Google Sheets logo icon
 
 * [productivity icons](https://www.iconmonks.co/topics/productivity-icons/) 15
 * [spreadsheet icons](https://www.iconmonks.co/topics/spreadsheet-icons/) 26
@@ -176,17 +176,21 @@ This is a single-color Google Sheets icon for interfaces. For the official full-
 * [table-freeze](https://www.iconmonks.co/icon/table-freeze/)
 * [table-freeze-column](https://www.iconmonks.co/icon/table-freeze-column/)
 
-## Questions about the google sheets logo icon
+## Questions about the Google Sheets logo icon
 
 ### Is this the official Google Sheets logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Sheets mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Sheets's own brand assets and follow its guidelines. The drawing is MIT licensed; the Google Sheets name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Google Sheets mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Google Sheets's own brand assets and follow its guidelines. The drawing is MIT licensed. The Google Sheets name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the google sheets logo icon?
+### Can I download the Google Sheets logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Google Sheets logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the google sheets logo icon should I use?
+### How do I change the color and size of the Google Sheets logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Google Sheets logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

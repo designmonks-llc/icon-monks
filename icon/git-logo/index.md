@@ -1,6 +1,6 @@
 ---
-title: "Git Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Git logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Git Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Git logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/git-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/git-logo/
 
 # Git logo icon
 
-The Git logo icon is a free single-color icon of the Git mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Git name and logo remain trademarks of their owner.
+The Git logo icon is a free single-color icon of the Git mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Git name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/git-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=git-logo) 
 
@@ -47,7 +47,7 @@ Download the Git logo icon as SVG in light, regular, bold, fill or duotone. PNG,
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/git-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/git-logo-duotone.svg) |
 
-## About the git logo icon
+## About the Git logo icon
 
 Use it to stand for git, version control and source control. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Git logo SVG”, “Git icon”, “Git symbol”, “ve
 
 Pairs well with the [arrows split](https://www.iconmonks.co/icon/arrows-split/) icon, which shares the “branch” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the git logo icon
+## When to use the Git logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the git logo icon in your code
+## Use the Git logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Git icon for interfaces. For the official full-color logo, use Git's own brand assets.
 
-## Collections with the git logo icon
+## Collections with the Git logo icon
 
 * [git icons](https://www.iconmonks.co/topics/git-icons/) 21
 
@@ -171,17 +171,21 @@ This is a single-color Git icon for interfaces. For the official full-color logo
 * [git-repository](https://www.iconmonks.co/icon/git-repository/)
 * [arrows-split](https://www.iconmonks.co/icon/arrows-split/)
 
-## Questions about the git logo icon
+## Questions about the Git logo icon
 
 ### Is this the official Git logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Git mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Git's own brand assets and follow its guidelines. The drawing is MIT licensed; the Git name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Git mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Git's own brand assets and follow its guidelines. The drawing is MIT licensed. The Git name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the git logo icon?
+### Can I download the Git logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Git logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the git logo icon should I use?
+### How do I change the color and size of the Git logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Git logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

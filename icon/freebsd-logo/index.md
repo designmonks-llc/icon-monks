@@ -1,6 +1,6 @@
 ---
-title: "FreeBSD Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the FreeBSD logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "FreeBSD Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the FreeBSD logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/freebsd-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/freebsd-logo/
 
 # FreeBSD logo icon
 
-The FreeBSD logo icon is a free single-color icon of the FreeBSD mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the FreeBSD name and logo remain trademarks of their owner.
+The FreeBSD logo icon is a free single-color icon of the FreeBSD mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The FreeBSD name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/freebsd-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=freebsd-logo) 
 
@@ -47,7 +47,7 @@ Download the FreeBSD logo icon as SVG in light, regular, bold, fill or duotone. 
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/freebsd-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/freebsd-logo-duotone.svg) |
 
-## About the freebsd logo icon
+## About the FreeBSD logo icon
 
 Use it to stand for freebsd, bsd and unix. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,7 +55,7 @@ Also searched for as “FreeBSD logo SVG”, “FreeBSD icon”, “FreeBSD symb
 
 Pairs well with the [copyleft](https://www.iconmonks.co/icon/copyleft/), [axis 3d](https://www.iconmonks.co/icon/axis-3d/) and [diamonds four](https://www.iconmonks.co/icon/diamonds-four/) icons, which share the “open source” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the freebsd logo icon
+## When to use the FreeBSD logo icon
 
 * Tech-stack sections, docs, integration lists and developer portfolios
 * Download pages, system requirements and compatibility tables
@@ -63,7 +63,7 @@ Pairs well with the [copyleft](https://www.iconmonks.co/icon/copyleft/), [axis 3
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the freebsd logo icon in your code
+## Use the FreeBSD logo icon in your code
 
 ### React
 
@@ -122,7 +122,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color FreeBSD icon for interfaces. For the official full-color logo, use FreeBSD's own brand assets.
 
-## Collections with the freebsd logo icon
+## Collections with the FreeBSD logo icon
 
 * [operating system icons](https://www.iconmonks.co/topics/operating-system-icons/) 12
 * [open source icons](https://www.iconmonks.co/topics/open-source-icons/) 22
@@ -176,17 +176,21 @@ This is a single-color FreeBSD icon for interfaces. For the official full-color 
 * [file-code](https://www.iconmonks.co/icon/file-code/)
 * [file-java](https://www.iconmonks.co/icon/file-java/)
 
-## Questions about the freebsd logo icon
+## Questions about the FreeBSD logo icon
 
 ### Is this the official FreeBSD logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the FreeBSD mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use FreeBSD's own brand assets and follow its guidelines. The drawing is MIT licensed; the FreeBSD name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the FreeBSD mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use FreeBSD's own brand assets and follow its guidelines. The drawing is MIT licensed. The FreeBSD name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the freebsd logo icon?
+### Can I download the FreeBSD logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the FreeBSD logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the freebsd logo icon should I use?
+### How do I change the color and size of the FreeBSD logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the FreeBSD logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

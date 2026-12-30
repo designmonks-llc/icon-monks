@@ -1,6 +1,6 @@
 ---
-title: "Tether Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Tether logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Tether Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Tether logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/tether-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/tether-logo/
 
 # Tether logo icon
 
-The Tether logo icon is a free single-color icon of the Tether mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Tether name and logo remain trademarks of their owner.
+The Tether logo icon is a free single-color icon of the Tether mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Tether name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/tether-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=tether-logo) 
 
@@ -47,7 +47,7 @@ Download the Tether logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/tether-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/tether-logo-duotone.svg) |
 
-## About the tether logo icon
+## About the Tether logo icon
 
 Use it to stand for tether, usdt and stablecoin. The regular weight is a single path made of 5 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,14 +55,14 @@ Also searched for as “Tether logo SVG”, “Tether icon”, “Tether symbol�
 
 Pairs well with the [money bitcoin](https://www.iconmonks.co/icon/money-bitcoin/), [wallet bitcoin](https://www.iconmonks.co/icon/wallet-bitcoin/) and [blockchain](https://www.iconmonks.co/icon/blockchain/) icons, which share the “crypto” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the tether logo icon
+## When to use the Tether logo icon
 
 * Wallet connect screens, token lists and exchange dashboards
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the tether logo icon in your code
+## Use the Tether logo icon in your code
 
 ### React
 
@@ -121,7 +121,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Tether icon for interfaces. For the official full-color logo, use Tether's own brand assets.
 
-## Collections with the tether logo icon
+## Collections with the Tether logo icon
 
 * [crypto icons](https://www.iconmonks.co/topics/crypto-icons/) 41
 
@@ -173,17 +173,21 @@ This is a single-color Tether icon for interfaces. For the official full-color l
 * [coin-bitcoin-arrow-down](https://www.iconmonks.co/icon/coin-bitcoin-arrow-down/)
 * [coin-bitcoin-arrow-up](https://www.iconmonks.co/icon/coin-bitcoin-arrow-up/)
 
-## Questions about the tether logo icon
+## Questions about the Tether logo icon
 
 ### Is this the official Tether logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Tether mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Tether's own brand assets and follow its guidelines. The drawing is MIT licensed; the Tether name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Tether mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Tether's own brand assets and follow its guidelines. The drawing is MIT licensed. The Tether name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the tether logo icon?
+### Can I download the Tether logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Tether logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the tether logo icon should I use?
+### How do I change the color and size of the Tether logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Tether logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

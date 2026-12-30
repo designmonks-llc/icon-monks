@@ -1,6 +1,6 @@
 ---
-title: "Reebok Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Reebok logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Reebok Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Reebok logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/reebok-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/reebok-logo/
 
 # Reebok logo icon
 
-The Reebok logo icon is a free single-color icon of the Reebok mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Reebok name and logo remain trademarks of their owner.
+The Reebok logo icon is a free single-color icon of the Reebok mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Reebok name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/reebok-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=reebok-logo) 
 
@@ -47,7 +47,7 @@ Download the Reebok logo icon as SVG in light, regular, bold, fill or duotone. P
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/reebok-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/reebok-logo-duotone.svg) |
 
-## About the reebok logo icon
+## About the Reebok logo icon
 
 Use it to stand for reebok, vector and sportswear. The regular weight is a single path made of 4 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Reebok logo SVG”, “Reebok icon”, “Reebok symbol�
 
 Pairs well with the [sneaker](https://www.iconmonks.co/icon/sneaker/), [boot](https://www.iconmonks.co/icon/boot/) and [flip flops](https://www.iconmonks.co/icon/flip-flops/) icons, which share the “footwear” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the reebok logo icon
+## When to use the Reebok logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the reebok logo icon in your code
+## Use the Reebok logo icon in your code
 
 ### React
 
@@ -120,7 +120,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 This is a single-color Reebok icon for interfaces. For the official full-color logo, use Reebok's own brand assets.
 
-## Collections with the reebok logo icon
+## Collections with the Reebok logo icon
 
 * [fitness icons](https://www.iconmonks.co/topics/fitness-icons/) 17
 * [vector icons](https://www.iconmonks.co/topics/vector-icons/) 24
@@ -173,17 +173,21 @@ This is a single-color Reebok icon for interfaces. For the official full-color l
 * [fitness-tracker](https://www.iconmonks.co/icon/fitness-tracker/)
 * [jump-rope](https://www.iconmonks.co/icon/jump-rope/)
 
-## Questions about the reebok logo icon
+## Questions about the Reebok logo icon
 
 ### Is this the official Reebok logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Reebok mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Reebok's own brand assets and follow its guidelines. The drawing is MIT licensed; the Reebok name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Reebok mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Reebok's own brand assets and follow its guidelines. The drawing is MIT licensed. The Reebok name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the reebok logo icon?
+### Can I download the Reebok logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Reebok logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the reebok logo icon should I use?
+### How do I change the color and size of the Reebok logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Reebok logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 

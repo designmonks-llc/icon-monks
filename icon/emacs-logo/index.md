@@ -1,6 +1,6 @@
 ---
-title: "Emacs Logo Icon SVG for UI, Free Download | Icon Monks"
-description: "Get the Emacs logo as a free single-color icon in 5 weights. Download SVG or PNG, or drop it into React, Vue, Flutter, SwiftUI and Jetpack Compose. No sign-up."
+title: "Emacs Logo Icon SVG & PNG, Free Download | Icon Monks"
+description: "Download the Emacs logo icon as free SVG or PNG in 5 weights. A single-color icon, MIT licensed, for React, Vue, Flutter, SwiftUI and Compose. No sign-up."
 url: https://www.iconmonks.co/icon/emacs-logo/
 ---
 
@@ -10,7 +10,7 @@ url: https://www.iconmonks.co/icon/emacs-logo/
 
 # Emacs logo icon
 
-The Emacs logo icon is a free single-color icon of the Emacs mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed; the Emacs name and logo remain trademarks of their owner.
+The Emacs logo icon is a free single-color icon of the Emacs mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Emacs name and logo remain trademarks of their owner.
 
 [Download SVG](https://www.iconmonks.co/svg/regular/emacs-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=emacs-logo) 
 
@@ -47,7 +47,7 @@ Download the Emacs logo icon as SVG in light, regular, bold, fill or duotone. PN
 | Fill    | [SVG](https://www.iconmonks.co/svg/fill/emacs-logo-fill.svg)       |
 | Duotone | [SVG](https://www.iconmonks.co/svg/duotone/emacs-logo-duotone.svg) |
 
-## About the emacs logo icon
+## About the Emacs logo icon
 
 Use it to stand for emacs, gnu and text editor. The regular weight is a single path made of 3 shapes, and the duotone weight adds a 20% tint behind the outline.
 
@@ -55,13 +55,13 @@ Also searched for as “Emacs logo SVG”, “Emacs icon”, “Emacs symbol”,
 
 Pairs well with the [text b slash](https://www.iconmonks.co/icon/text-b-slash/), [box model](https://www.iconmonks.co/icon/box-model/) and [columns slash](https://www.iconmonks.co/icon/columns-slash/) icons, which share the “editor” theme. Use the same weight for all of them so they read as one set.
 
-## When to use the emacs logo icon
+## When to use the Emacs logo icon
 
 * “Sign in with” and “connect” buttons, footers and integration lists
 
 It belongs to the [brands set](https://www.iconmonks.co/categories/brands/), made for sign-in buttons, footers, share menus and integrations. Pair it with the related icons below so a screen stays in one visual style.
 
-## Use the emacs logo icon in your code
+## Use the Emacs logo icon in your code
 
 ### React
 
@@ -167,17 +167,21 @@ This is a single-color Emacs icon for interfaces. For the official full-color lo
 * [baseline-density-medium](https://www.iconmonks.co/icon/baseline-density-medium/)
 * [baseline-density-small](https://www.iconmonks.co/icon/baseline-density-small/)
 
-## Questions about the emacs logo icon
+## Questions about the Emacs logo icon
 
 ### Is this the official Emacs logo?
 
-No. It is a single-color icon drawn by Icon Monks in the proportions of the Emacs mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Emacs's own brand assets and follow its guidelines. The drawing is MIT licensed; the Emacs name and logo stay trademarks of their owner.
+No. It is a single-color icon drawn by Icon Monks in the proportions of the Emacs mark, so it matches the other icons in a toolbar, footer or integration list. For the official full-color logo, use Emacs's own brand assets and follow its guidelines. The drawing is MIT licensed. The Emacs name and logo stay trademarks of their owner.
 
-### How do I change the color and size of the emacs logo icon?
+### Can I download the Emacs logo as an SVG or PNG?
 
-The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props; in the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+Yes. This page has a free SVG download of the Emacs logo icon in each of the five weights: light, regular, bold, fill and duotone. For a PNG, WebP or PDF, open the icon in the icon browser and choose the size and color before you download.
 
-### Which weight of the emacs logo icon should I use?
+### How do I change the color and size of the Emacs logo icon?
+
+The icon draws in currentColor, so it takes the text color around it. In React, Vue and the web component, set the size and color props. In the icon browser, pick a color and size before you download a PNG, WebP, SVG or PDF.
+
+### Which weight of the Emacs logo icon should I use?
 
 Use regular at 24 px for most interfaces, bold at 16 px or on busy screens, light for large display sizes, fill for a selected or active state, and duotone for illustrations and empty states.
 
