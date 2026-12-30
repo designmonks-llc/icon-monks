@@ -40,7 +40,7 @@ Search and download every icon in the icon browser at `https://www.iconmonks.co/
 
 - [React icons](https://www.iconmonks.co/react-icons/): Typed, tree-shakeable components with an IconContext for defaults.
 - [Vue icons](https://www.iconmonks.co/vue-icons/): Vue 3 components with provide/inject defaults.
-- [Web components](https://www.iconmonks.co/web-components/): An `<icon-monks>` element for plain HTML, Angular, Svelte, Astro and WordPress.
+- [Web components](https://www.iconmonks.co/web-components/): Web component icons for plain HTML: 70,000+ free icons through one `<icon-monks>` custom element, with CDN or npm setup, attributes, frameworks and accessibility.
 - [Icon font](https://www.iconmonks.co/icon-font/): Free icon font with 70,000+ icons: 6,054 designs in WOFF2 and OTF, light, regular, bold and fill. Add one CSS link, then size and color icons like text.
 - [SVG icons](https://www.iconmonks.co/svg-icons/): Raw SVG files, sprites, metadata and a toSvg() helper.
 - [Flutter icons](https://www.iconmonks.co/flutter-icons/): IconData constants backed by bundled fonts.
