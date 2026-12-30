@@ -478,7 +478,7 @@ ${HEADER_JS}
     ];
     // open-source-icons supplies a full FAQ so the visible list and FAQPage stay in the approved order.
     // database-icons keeps the three default questions first, then the three added questions.
-    const qa = (t.slug === 'open-source-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons') && extraFaq
+    const qa = (t.slug === 'open-source-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons' || t.slug === 'delete-icons') && extraFaq
       ? (typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)
       : t.slug === 'database-icons' && extraFaq
         ? [...defaultFaq, ...(typeof extraFaq === 'function' ? extraFaq(n, t.members) : extraFaq)]
@@ -487,7 +487,7 @@ ${HEADER_JS}
     const topicDesc = TOPIC_DESC[t.slug] ? TOPIC_DESC[t.slug](n) : t.description ? t.description(n) : `${n} free ${low} icons in five weights, including ${list(top)}. Download SVG or PNG, or use them in React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
     const topicH1 = t.slug === 'open-source-icons' ? 'Open source icons' : `${esc(t.name)} icons`;
     const glance = factTable([
-      ['Icons in this set', t.slug === 'browser-icons' ? `${n} browser icons, from ${count} in Icon Monks` : `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
+      ['Icons in this set', t.slug === 'browser-icons' || t.slug === 'delete-icons' ? `${n} ${t.slug === 'delete-icons' ? 'delete' : 'browser'} icons, from ${count} in Icon Monks` : `${n} ${esc(low)} icons, from ${unique} in Icon Monks`],
       ['Weights', 'Light, regular, bold, fill and duotone'],
       ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
       ['License', t.slug === 'browser-icons' ? 'MIT: free for personal and commercial use, no attribution needed. Brand logos stay trademarks of their owners.' : `MIT: free for personal and commercial use, no attribution needed${t.members.some((i) => i.category === 'Brands') ? '; brand logos stay trademarks of their owners' : ''}`],
@@ -503,7 +503,7 @@ ${HEADER_JS}
       crumbs: [['Topics', 'topics/'], [t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, path]],
       image: card(`topics/${t.slug}`, `${t.name} icons`, `${n} free icons in five weights`, t.members.slice(0, 4).map((i) => i.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: t.slug === 'open-source-icons' ? 'Open source icons' : `${t.name} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
-        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons' ? { description: topicDesc } : {}),
+        ...(t.slug === 'open-source-icons' || t.slug === 'database-icons' || t.slug === 'browser-icons' || t.slug === 'ai-icons' || t.slug === 'delete-icons' ? { description: topicDesc } : {}),
         mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.members.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${t.slug === 'ai-icons' ? iconDisplay(i.name) : title(i.name)} icon` })) } }],
       body: (up) => {
         const related = `${near.length ? `<h2>Related topics</h2>
@@ -527,7 +527,7 @@ ${HEADER_JS}
   <p>If you are comparing sets for a product, read <a href="${up}guides/choose-icon-library/">choosing an open source icon library</a>.</p>
   ${related}` : `
   <p class="actions"><a class="btn primary" href="${up}?q=${encodeURIComponent(t.tag)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download PNG, WebP or PDF.</span></p>
-  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : t.slug === 'browser-icons' ? browserIconGroups(t.members, up, tile) : t.slug === 'ai-icons' ? aiIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
+  ${t.slug === 'database-icons' ? databaseIconGroups(t.members, up, tile) : t.slug === 'browser-icons' ? browserIconGroups(t.members, up, tile) : t.slug === 'ai-icons' ? aiIconGroups(t.members, up, tile) : t.slug === 'delete-icons' ? deleteIconGroups(t.members, up, tile) : `<ul class="tiles">${t.members.map((i) => tile(i, up)).join('')}</ul>`}${TOPIC_AFTER[t.slug] ? `
   ${TOPIC_AFTER[t.slug](n, t.members, up)}` : ''}
   <h2>At a glance</h2>
   ${glance}
@@ -1094,6 +1094,10 @@ const ICON_FAQ = {
   ],
 };
 const ICON_AFTER = {
+  trash: (up) => `<h2>Trash and delete icons that pair with it</h2>
+  <p>These trash can variants sit next to the trash icon in lists, toolbars and file managers. Use the same weight for all of them so the set reads as one drawing.</p>
+  <ul class="cats"><li><a href="${up}icon/trash-x/">trash-x</a></li><li><a href="${up}icon/trash-slash/">trash-slash</a></li><li><a href="${up}icon/trash-clock/">trash-clock</a></li><li><a href="${up}icon/trash-arrow-up/">trash-arrow-up</a></li><li><a href="${up}icon/trash-arrows/">trash-arrows</a></li><li><a href="${up}icon/chat-trash/">chat-trash</a></li></ul>
+  <p>See all <a href="${up}topics/delete-icons/">delete icons</a> for trash cans, erasers, backspace keys and remove marks.</p>`,
   'ai-agent': (up) => `<h2>AI agent and bot icons that pair with it</h2>
   <p>These icons sit next to the AI agent icon in agent builders, chat assistants and automation screens. Use the same weight for all of them so the set reads as one drawing.</p>
   <ul class="cats"><li><a href="${up}icon/robot/">robot</a></li><li><a href="${up}icon/robot-face/">robot-face</a></li><li><a href="${up}icon/chatbot/">chatbot</a></li><li><a href="${up}icon/chat-sparkle/">chat-sparkle</a></li><li><a href="${up}icon/sparkle/">sparkle</a></li><li><a href="${up}icon/badge-ai/">badge-ai</a></li><li><a href="${up}icon/ai-gateway/">ai-gateway</a></li><li><a href="${up}icon/brain-sparkle/">brain-sparkle</a></li><li><a href="${up}icon/user-headset/">user-headset</a></li></ul>
@@ -1248,6 +1252,15 @@ const TOPIC_FAQ = {
     ['Is there a SQL icon?', 'Yes. file-sql is a SQL file icon, and database-code and database-script stand for database queries and SQL scripts.'],
     ['Can I use database icons in Next.js?', 'Yes. Import them from @icon-monks/react. The icons work as React Server Components, so they render to SVG in the server HTML.'],
   ],
+  'delete-icons': [
+    ['What does a delete icon look like?', 'A delete icon is usually a trash can. Other common delete symbols are an x, a minus sign, an eraser and a backspace key. This set includes all of them, plus trash can variants for permanent, scheduled and restored deletes.'],
+    ['What is the difference between a delete icon and a trash icon?', 'A trash icon is the trash can drawing, and it is the most common delete icon. A delete icon can also be an x, a minus or an eraser. Use the trash can for items that move to a trash or recycle bin, and an x or minus for removing an item right away.'],
+    ['Which icon should I use for remove?', 'Use minus, minus-circle or minus-square to remove an item from a list, cart or selection. Use x, x-circle or x-square to close or dismiss something. Use trash when the item is deleted.'],
+    ['Are these delete icons free?', 'Yes. All 41 delete icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.'],
+    ['Can I download the delete icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
+    ['Is there a backspace or clear icon?', 'Yes. backspace deletes the character before the cursor and backspace-reverse deletes the character after it. clear-all dismisses every notification, and clear-formatting removes text styling.'],
+    ['Can I use delete icons in React, Next.js or Flutter?', 'Yes. Install the package for your platform and import the icon by name, for example Trash from @icon-monks/react or IconMonks.trash in Flutter. The React icons also work in Next.js App Router Server Components.'],
+  ],
   'browser-icons': [
     ['What does a browser icon look like?', 'A generic browser icon usually shows a browser window with a top bar and a few window controls. Use the browser icon for any web browser, browser-tabs for several tabs, or a named browser logo when the interface needs to identify one specific browser.'],
     ['What is the difference between a browser icon and a favicon?', 'A browser icon shows a browser window or identifies a browser app. A favicon is the small icon that identifies a website in a browser tab or bookmark list. This set includes favicon as an interface icon for labeling favicon settings.'],
@@ -1303,6 +1316,10 @@ const TOPIC_EXPAND = {
       'v0-logo', 'mcp-logo', 'poe-logo', 'grok-logo', 'luma-logo', 'qwen-logo', 'suno-logo', 'otter-logo', 'claude-logo', 'heygen-logo', 'nvidia-logo', 'ollama-logo', 'chatgpt-logo', 'comfyui-logo', 'kimi-ai-logo', 'mistral-logo', 'pytorch-logo', 'tabnine-logo', 'deepmind-logo', 'deepseek-logo', 'windsurf-logo', 'anthropic-logo', 'fireflies-logo', 'replicate-logo', 'synthesia-logo', 'elevenlabs-logo', 'llamaindex-logo', 'midjourney-logo', 'notebooklm-logo', 'tensorflow-logo', 'hugging-face-logo', 'google-gemini-logo', 'perplexity-ai-logo', 'github-copilot-logo', 'google-assistant-logo', 'cursor-logo',
       'adobe-illustrator-logo', 'file-ai'],
   },
+  'delete-icons': {
+    names: ['trash-x', 'trash-slash', 'trash-clock', 'trash-arrow-up', 'trash-arrows', 'chat-trash', 'backspace-reverse', 'eraser-sparkle', 'clear-all', 'clear-formatting', 'x', 'x-circle', 'x-square', 'minus'],
+    order: ['trash', 'trash-x', 'trash-slash', 'trash-clock', 'trash-arrow-up', 'trash-arrows', 'chat-trash', 'eraser', 'eraser-sparkle', 'backspace', 'backspace-reverse', 'clear-all', 'clear-formatting', 'text-strikethrough', 'x', 'x-circle', 'x-square', 'minus', 'minus-circle', 'minus-square', 'file-x', 'file-minus', 'folder-x', 'folder-minus', 'notebook-x', 'list-x', 'database-x', 'cloud-minus', 'envelope-x', 'bookmark-x', 'book-x', 'book-minus', 'house-x', 'package-x', 'wallet-minus', 'playlist-x', 'playlist-minus', 'timeline-event-x', 'smiley-x', 'pentagon-x', 'pi-minus'],
+  },
   'browser-icons': {
     names: ['browsers', 'tab', 'tabs', 'tab-x', 'bookmark', 'bookmark-plus', 'bookmarks', 'link', 'link-copy', 'puzzle-piece', 'incognito', 'incognito-slash'],
     order: ['browser', 'browsers', 'browser-tabs', 'tab', 'tabs', 'tab-x', 'browser-plus', 'browser-x', 'browser-minus', 'browser-maximize',
@@ -1320,6 +1337,7 @@ const TOPIC_TITLE = {
   'open-source-icons': () => 'Open Source Icons and Open Source Project Logos | Icon Monks',
   'browser-icons': () => 'Browser Icons: 40 Free Web Browser SVG & PNG | Icon Monks',
   'ai-icons': () => '83 Free AI Icons: SVG & PNG for Agents and Apps | Icon Monks',
+  'delete-icons': () => 'Delete Icons: 41 Free Trash & Remove SVG & PNG | Icon Monks',
 };
 const TOPIC_DESC = {
   'database-icons': () => '56 free database icons in five weights for database diagrams, ER diagrams and admin panels. Download SVG or PNG, or use them in React, Next.js and Flutter.',
@@ -1329,6 +1347,7 @@ const TOPIC_DESC = {
   'open-source-icons': () => 'Open source icons from Icon Monks, MIT licensed and free for commercial use: 6,054 icons in five weights, plus 22 logos of open source projects.',
   'browser-icons': () => '40 free browser icons in five weights: browser windows, tabs, bookmarks, private browsing and browser logos. Download SVG or PNG, or use them in React.',
   'ai-icons': () => '83 free AI icons in five weights: AI agents, robots, chatbots, sparkles, brains, chips and AI product logos. Download SVG or PNG, or use them in React.',
+  'delete-icons': () => '41 free delete and remove icons in five weights: trash cans, bins, erasers, backspace and close marks. Download SVG or PNG, or use them in React.',
 };
 const TOPIC_LEDE = {
   'database-icons': () => 'Icon Monks has 56 free database icons, each drawn in five weights: light, regular, bold, fill and duotone. The set includes the database symbol, database actions such as backup, sync, import and export, SQL file and query icons, three ER diagram relation icons, and logos of database products. Download any icon as SVG or PNG, or use it in React, Next.js, Vue, Flutter, SwiftUI and Jetpack Compose. All icons are MIT licensed.',
@@ -1338,6 +1357,7 @@ const TOPIC_LEDE = {
   'open-source-icons': () => 'Icon Monks is a free, open source icon library released under the MIT license. It has 6,054 icons, each drawn in five weights: light, regular, bold, fill and duotone. You can use the icons in personal, client and commercial work with no credit in your interface. This page also collects 22 icons for open source projects, mostly their logos.',
   'browser-icons': () => 'Icon Monks has 40 free browser icons: browser windows, tabs, bookmarks, browser extensions, private browsing and nine browser logos. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the <a href="../../">70,000+ free, open source icons in Icon Monks</a>, and they are MIT licensed.',
   'ai-icons': () => 'Icon Monks has 83 free AI icons for artificial intelligence features: AI agents, robots, chatbots, chat assistants, sparkles for generated content, brains, chips, neural networks and 36 AI product logos. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React, Tailwind CSS and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
+  'delete-icons': () => 'Icon Monks has 41 free delete icons: trash cans, a recycle bin restore icon, erasers, backspace keys, clear marks, and close or remove symbols such as x and minus. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
 };
 const DATABASE_GROUPS = [
   { title: 'Database symbol and actions', names: ['database', 'database-plus', 'database-minus', 'database-x', 'database-check', 'database-slash', 'database-lock', 'database-gear', 'database-clock', 'database-warning', 'database-leak', 'database-power', 'database-heart', 'database-star', 'database-smile', 'database-user', 'database-currency-dollar', 'database-lightning', 'database-pencil', 'database-magnifying-glass', 'database-bitcoin'] },
@@ -1372,6 +1392,19 @@ const browserIconGroups = (members, up, tile) => {
   ${BROWSER_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
   <ul class="tiles${g.logos ? ' named' : ''}">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => g.logos ? logoTile(i) : tile(i, up)).join('')}</ul>${g.logos ? `
   <p>These are single-color icons for interfaces. Brand logos stay trademarks of their owners. For official full-color logos, use each brand's own assets.</p>` : ''}`).join('\n  ')}`;
+};
+const DELETE_GROUPS = [
+  { title: 'Trash cans and bins', names: ['trash', 'trash-x', 'trash-slash', 'trash-clock', 'trash-arrow-up', 'trash-arrows', 'chat-trash'] },
+  { title: 'Erasers, backspace and clear', names: ['eraser', 'eraser-sparkle', 'backspace', 'backspace-reverse', 'clear-all', 'clear-formatting', 'text-strikethrough'] },
+  { title: 'Close, cancel and remove marks', names: ['x', 'x-circle', 'x-square', 'minus', 'minus-circle', 'minus-square'] },
+  { title: 'Delete from files, folders and lists', names: ['file-x', 'file-minus', 'folder-x', 'folder-minus', 'notebook-x', 'list-x', 'database-x', 'cloud-minus', 'envelope-x'] },
+  { title: 'Delete from other objects', names: ['bookmark-x', 'book-x', 'book-minus', 'house-x', 'package-x', 'wallet-minus', 'playlist-x', 'playlist-minus', 'timeline-event-x', 'smiley-x', 'pentagon-x', 'pi-minus'] },
+];
+const deleteIconGroups = (members, up, tile) => {
+  const byMember = Object.fromEntries(members.map((i) => [i.name, i]));
+  return `<h2>Icons in this set</h2>
+  ${DELETE_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
+  <ul class="tiles">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => tile(i, up)).join('')}</ul>`).join('\n  ')}`;
 };
 const AI_GROUPS = [
   { title: 'AI agents, robots and bots', names: ['ai-agent', 'robot', 'robot-face', 'chatbot', 'badge-ai'] },
@@ -1458,6 +1491,69 @@ export default function Agents() {
 }`)}
   <p>React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>. See <a href="${up}guides/nextjs-icons/">Next.js icons</a>, <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a>, <a href="${up}react-icons/">React icons</a> and the <a href="${up}guides/accessible-icons/">accessible icons guide</a>. You can also search icons from an AI coding tool with the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a>.</p>
   <p>Nearby sets include <a href="${up}topics/sparkle-icons/">sparkle icons</a>, <a href="${up}topics/magic-icons/">magic icons</a> and <a href="${up}topics/chat-icons/">chat icons</a>. Open the <a href="${up}icon/ai-agent/">AI agent icon</a>, <a href="${up}icon/sparkle/">sparkle</a>, <a href="${up}icon/chatbot/">chatbot</a> and <a href="${up}icon/robot/">robot</a> pages for SVG and PNG downloads.</p>`;
+  },
+  'cancel-icons': (n, members, up) => `<p>To delete items with a trash can, eraser or backspace key, see <a href="${up}topics/delete-icons/">delete icons</a>.</p>`,
+  'keyboard-icons': (n, members, up) => `<p>For backspace and other delete keys, see <a href="${up}topics/delete-icons/">delete icons</a>.</p>`,
+  'delete-icons': (n, members, up) => {
+    const has = (name) => members.some((i) => i.name === name);
+    const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
+    return `<h2>Which delete icon should you use?</h2>
+  <p>Use the table below.</p>
+  <table class="wide"><thead><tr><th>Need</th><th>Use</th><th>Example</th></tr></thead><tbody>
+    <tr><td>Delete an item that can be restored from a trash or recycle bin</td><td>Trash can</td><td>${icon('trash', 'Trash')}, ${icon('trash-arrows', 'Trash Arrows')}</td></tr>
+    <tr><td>Delete an item permanently</td><td>Trash can with an x</td><td>${icon('trash-x', 'Trash X')}</td></tr>
+    <tr><td>Delete on a schedule</td><td>Trash can with a clock</td><td>${icon('trash-clock', 'Trash Clock')}</td></tr>
+    <tr><td>Close or dismiss a dialog, toast or tab</td><td>X mark</td><td>${icon('x', 'X')}, ${icon('x-square', 'X Square')}</td></tr>
+    <tr><td>Remove an item from a list, cart or selection</td><td>Minus mark</td><td>${icon('minus', 'Minus')}, ${icon('minus-circle', 'Minus Circle')}</td></tr>
+    <tr><td>Erase or clear content</td><td>Eraser or clear mark</td><td>${icon('eraser', 'Eraser')}, ${icon('clear-all', 'Clear All')}</td></tr>
+    <tr><td>Delete the character before the cursor</td><td>Backspace key</td><td>${icon('backspace', 'Backspace')}</td></tr>
+  </tbody></table>
+  <p>Use the trash can when deleted items can be restored, and use an x or minus when the removal happens right away. Keep one delete symbol consistent across a product, and pair every icon-only delete button with an accessible label such as "Delete". Read the <a href="${up}guides/accessible-icons/">accessible icons guide</a>.</p>
+  <h2>Delete icons in apps and websites</h2>
+  <h3>Lists, tables and file managers</h3>
+  <p>Put ${icon('trash')} or ${icon('trash-x')} at the end of a row, in a toolbar or in a context menu. Use ${icon('file-x')}, ${icon('folder-x')} and ${icon('list-x')} when the icon needs to show which kind of item is removed.</p>
+  <h3>Trash, restore and scheduled delete</h3>
+  <p>Use ${icon('trash-arrow-up')} or ${icon('trash-arrows')} for restore and undelete actions, and ${icon('trash-clock')} for items that delete on a schedule. See ${icon('trash')} for the trash can on its own.</p>
+  <h3>Keyboards, editors and notifications</h3>
+  <p>Use ${icon('backspace')} and ${icon('backspace-reverse')} on keyboard layouts, ${icon('eraser')} and ${icon('clear-formatting')} in editors, and ${icon('clear-all')} to dismiss every notification. See <a href="${up}topics/keyboard-icons/">keyboard icons</a> and <a href="${up}topics/cancel-icons/">cancel icons</a> for the nearby sets.</p>
+  <h2>Download delete icons as SVG or PNG</h2>
+  <p>Open any icon page to download SVG in Light, Regular, Bold, Fill or Duotone. Open the icon in the icon browser to choose a size and color and export PNG, WebP or PDF. Use SVG for websites and apps that scale the icon. Use PNG for slides, documents and other places that need an image file. See the <a href="${up}guides/use-icons-in-figma/">Figma guide</a> and the guide to <a href="${up}guides/change-icon-color-and-size/">change icon color and size</a>.</p>
+  <h2>Use delete icons in code</h2>
+  <p>The snippets below use the trash icon and a few related marks. Swap in any other name from the groups above. Install with <code>npm install @icon-monks/react</code>. Setup steps are on the <a href="${up}react-icons/">React icons</a>, <a href="${up}guides/nextjs-icons/">Next.js icons</a> and <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a> pages.</p>
+  <h3>HTML</h3>
+  ${code(`<img src="https://www.iconmonks.co/svg/regular/trash.svg" alt="Delete" width="24" height="24">`)}
+  <h3>Inline SVG</h3>
+  ${code(`<button type="button" aria-label="Delete"><svg width="24" height="24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M63.95 58H40A6 6 0 0 0 37.7 69.54A6 6 0 0 0 40 70H58.32L66 208.18A22 22 0 0 0 88 230H168A21.97 21.97 0 0 0 190 208.18L197.68 70H216A6 6 0 0 0 218.3 58.46A6 6 0 0 0 216 58H192.05A6.04 6.04 0 0 0 191.93 58H166V48A22 22 0 0 0 144 26H112A22 22 0 0 0 90 48V58H64.07A6.05 6.05 0 0 0 63.95 58ZM102 48A10 10 0 0 1 112 38H144A10 10 0 0 1 154 48V58H102V48ZM178.01 207.67A6 6 0 0 0 178 208A10 10 0 0 1 168 218H88A10 10 0 0 1 78 208A6 6 0 0 0 77.99 207.67L70.34 70H185.66L178.01 207.67ZM112.24 99.76A6 6 0 0 0 102 104V184A6 6 0 0 0 113.54 186.3A6 6 0 0 0 114 184V104A6 6 0 0 0 112.24 99.76ZM152.24 99.76A6 6 0 0 0 142 104V184A6 6 0 0 0 153.54 186.3A6 6 0 0 0 154 184V104A6 6 0 0 0 152.24 99.76Z"/></svg></button>`)}
+  <h3>React</h3>
+  ${code(`import { Trash, TrashX, X } from '@icon-monks/react';
+
+export default function RowActions() {
+  return (
+    <div>
+      <button type="button" aria-label="Delete"><Trash size={24} /></button>
+      <button type="button" aria-label="Delete permanently"><TrashX size={24} weight="bold" /></button>
+      <button type="button" aria-label="Close"><X size={24} /></button>
+    </div>
+  );
+}`)}
+  <h3>Tailwind CSS</h3>
+  <p>Import <code>Trash</code> from <code>@icon-monks/react</code>.</p>
+  ${code(`<button type="button" className="inline-flex items-center gap-2 text-slate-700 dark:text-slate-200" aria-label="Delete">
+  <Trash className="size-6 shrink-0" weight="fill" aria-hidden="true" />
+</button>`)}
+  <h3>Next.js</h3>
+  <p>This App Router example is a Server Component. React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>.</p>
+  ${code(`// app/files/page.jsx (a Server Component)
+import { FileX, FolderX, Trash } from '@icon-monks/react';
+
+export default function Files() {
+  return (
+    <ul>
+      <li><FileX size={20} aria-hidden="true" /> report.pdf <Trash size={20} aria-label="Delete report.pdf" /></li>
+      <li><FolderX size={20} aria-hidden="true" /> archive <Trash size={20} aria-label="Delete archive" /></li>
+    </ul>
+  );
+}`)}`;
   },
   'google-icons': (n, members, up) => `<p>For compatibility tables, see the rest of the <a href="${up}topics/browser-icons/">browser icons</a>, with browser windows and nine browser logos.</p>`,
   'bookmark-icons': (n, members, up) => `<p>Bookmark controls often sit in browser toolbars. See <a href="${up}topics/browser-icons/">browser icons</a> for tabs, windows and address controls.</p>`,

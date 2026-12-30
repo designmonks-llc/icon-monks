@@ -50,6 +50,8 @@ url: https://www.iconmonks.co/topics/cancel-icons/
 * [magnifying-glass-x](https://www.iconmonks.co/icon/magnifying-glass-x/)
 * [navigation-arrow-x](https://www.iconmonks.co/icon/navigation-arrow-x/)
 
+To delete items with a trash can, eraser or backspace key, see [delete icons](https://www.iconmonks.co/topics/delete-icons/).
+
 ## At a glance
 
 | Icons in this set | 35 cancel icons, from 6,054 in Icon Monks                                                     |
@@ -62,7 +64,7 @@ url: https://www.iconmonks.co/topics/cancel-icons/
 
 ## Related topics
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 * [calendar icons](https://www.iconmonks.co/topics/calendar-icons/) 43
 * [alert icons](https://www.iconmonks.co/topics/alert-icons/) 52

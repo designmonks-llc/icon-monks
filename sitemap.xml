@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://www.iconmonks.co/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://www.iconmonks.co/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://www.iconmonks.co/showcase/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/icon/a-b-test/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/a-b-test.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/a-b-test.png</image:loc></image:image></url>
   <url><loc>https://www.iconmonks.co/icon/a-b-test-slash/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/a-b-test-slash.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/a-b-test-slash.png</image:loc></image:image></url>
@@ -5593,7 +5593,7 @@
   <url><loc>https://www.iconmonks.co/icon/translate-slash/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/translate-slash.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/translate-slash.png</image:loc></image:image></url>
   <url><loc>https://www.iconmonks.co/icon/transmission-tower/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/transmission-tower.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/transmission-tower.png</image:loc></image:image></url>
   <url><loc>https://www.iconmonks.co/icon/trapezoid/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/trapezoid.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/trapezoid.png</image:loc></image:image></url>
-  <url><loc>https://www.iconmonks.co/icon/trash/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/trash.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/trash.png</image:loc></image:image></url>
+  <url><loc>https://www.iconmonks.co/icon/trash/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/trash.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/trash.png</image:loc></image:image></url>
   <url><loc>https://www.iconmonks.co/icon/trash-arrow-up/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/trash-arrow-up.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/trash-arrow-up.png</image:loc></image:image></url>
   <url><loc>https://www.iconmonks.co/icon/trash-arrows/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/trash-arrows.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/trash-arrows.png</image:loc></image:image></url>
   <url><loc>https://www.iconmonks.co/icon/trash-clock/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://www.iconmonks.co/svg/regular/trash-clock.svg</image:loc></image:image><image:image><image:loc>https://www.iconmonks.co/og/icon/trash-clock.png</image:loc></image:image></url>
@@ -6136,7 +6136,7 @@
   <url><loc>https://www.iconmonks.co/topics/shield-icons/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/heart-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/navigation-icons/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.iconmonks.co/topics/cancel-icons/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.iconmonks.co/topics/cancel-icons/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/pencil-icons/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/calendar-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/gear-icons/</loc><lastmod>2026-12-29</lastmod></url>
@@ -6165,7 +6165,7 @@
   <url><loc>https://www.iconmonks.co/topics/javascript-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/kitchen-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/cursor-icons/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://www.iconmonks.co/topics/delete-icons/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.iconmonks.co/topics/delete-icons/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/drop-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/eye-icons/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/gaming-icons/</loc><lastmod>2026-12-29</lastmod></url>
@@ -6324,7 +6324,7 @@
   <url><loc>https://www.iconmonks.co/topics/triangle-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/caret-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/charging-icons/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.iconmonks.co/topics/keyboard-icons/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.iconmonks.co/topics/keyboard-icons/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/layers-icons/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/moon-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/pen-icons/</loc><lastmod>2026-12-23</lastmod></url>
@@ -6351,7 +6351,7 @@
   <url><loc>https://www.iconmonks.co/topics/wave-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/circled-number-icons/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/topics/adobe-logo-icons/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://www.iconmonks.co/topics/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://www.iconmonks.co/topics/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://www.iconmonks.co/categories/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.iconmonks.co/react-icons/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.iconmonks.co/vue-icons/</loc><lastmod>2026-12-28</lastmod></url>

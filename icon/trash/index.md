@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the trash icon
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 
 ## Tags
 
@@ -154,6 +154,19 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [eraser](https://www.iconmonks.co/icon/eraser/)
 * [file-minus](https://www.iconmonks.co/icon/file-minus/)
 * [folder-minus](https://www.iconmonks.co/icon/folder-minus/)
+
+## Trash and delete icons that pair with it
+
+These trash can variants sit next to the trash icon in lists, toolbars and file managers. Use the same weight for all of them so the set reads as one drawing.
+
+* [trash-x](https://www.iconmonks.co/icon/trash-x/)
+* [trash-slash](https://www.iconmonks.co/icon/trash-slash/)
+* [trash-clock](https://www.iconmonks.co/icon/trash-clock/)
+* [trash-arrow-up](https://www.iconmonks.co/icon/trash-arrow-up/)
+* [trash-arrows](https://www.iconmonks.co/icon/trash-arrows/)
+* [chat-trash](https://www.iconmonks.co/icon/chat-trash/)
+
+See all [delete icons](https://www.iconmonks.co/topics/delete-icons/) for trash cans, erasers, backspace keys and remove marks.
 
 ## Questions about the trash icon
 
