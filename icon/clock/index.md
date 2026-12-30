@@ -163,6 +163,19 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 * [clock-code](https://www.iconmonks.co/icon/clock-code/)
 * [clock-currency-dollar](https://www.iconmonks.co/icon/clock-currency-dollar/)
 
+## Clock and time icons that pair with it
+
+These icons sit next to the clock icon for history, alarms, timers and schedules. Use the same weight for all of them so the set reads as one drawing.
+
+* [clock-counter-clockwise](https://www.iconmonks.co/icon/clock-counter-clockwise/)
+* [alarm](https://www.iconmonks.co/icon/alarm/)
+* [timer](https://www.iconmonks.co/icon/timer/)
+* [stopwatch](https://www.iconmonks.co/icon/stopwatch/)
+* [hourglass](https://www.iconmonks.co/icon/hourglass/)
+* [calendar-clock](https://www.iconmonks.co/icon/calendar-clock/)
+
+See all [time icons](https://www.iconmonks.co/categories/time/) for clocks, calendars, alarms, timers and hourglasses, or browse [clock icons](https://www.iconmonks.co/topics/clock-icons/).
+
 ## Questions about the clock icon
 
 ### Is the clock icon free for commercial use?

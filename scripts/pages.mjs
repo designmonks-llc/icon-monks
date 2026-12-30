@@ -417,35 +417,64 @@ ${HEADER_JS}
   // Category pages.
   for (const c of cats) {
     const list = inCat[c];
-    const path = `categories/${slug(c)}/`;
+    const catSlug = slug(c);
+    const path = `categories/${catSlug}/`;
     const blurb = CATEGORY_BLURBS[c] || `${c.toLowerCase()} interfaces`;
     const noun = c === 'Brands' ? 'brand logos' : `${c.toLowerCase()} icons`;
-    const qa = [
+    const defaultQa = [
       [`Are these ${noun} free?`, `Yes. All ${list.length} ${noun} are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.${c === 'Brands' ? ' The logos themselves are trademarks of their owners, so follow each brand\'s guidelines.' : ''}`],
       [`How do I use these ${noun} in React, Flutter or iOS?`, `Install the package for your platform and import an icon by name, for example ${pascal(preview(list)[0].name)} in React or IconMonks.${camel(preview(list)[0].name)} in Flutter. Each icon page has copy-ready code for React, Vue, web components, the icon font, Flutter, SwiftUI and Jetpack Compose.`],
       [`Can I download all ${noun} at once?`, `Yes. Every icon is in the svg folder of the GitHub repository, and the @icon-monks/core npm package includes all of them plus one SVG sprite per weight.`],
     ];
+    const qa = CAT_FAQ[catSlug] || defaultQa;
+    const catTitle = CAT_TITLE[catSlug] || `${list.length} Free ${c} Icons: SVG, React, Flutter & More | Icon Monks`;
+    const catDesc = CAT_DESC[catSlug] || `Browse ${list.length} free ${c.toLowerCase()} icons in five weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`;
     write(path, page({
       path, depth: 2,
-      title: `${list.length} Free ${c} Icons: SVG, React, Flutter & More | Icon Monks`,
-      description: `Browse ${list.length} free ${c.toLowerCase()} icons in five weights. Download SVG or install for React, Vue, Flutter, SwiftUI and Jetpack Compose. MIT licensed.`,
+      title: catTitle,
+      description: catDesc,
       h1: c === 'Brands' ? 'Brand logos' : `${esc(c)} icons`,
-      lede: `${list.length} free ${c === 'Brands' ? 'brand logos and products' : esc(c.toLowerCase()) + ' icons'} for ${esc(blurb)}. Every icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.`,
+      lede: CAT_LEDE[catSlug] || `${list.length} free ${c === 'Brands' ? 'brand logos and products' : esc(c.toLowerCase()) + ' icons'} for ${esc(blurb)}. Every icon comes in light, regular, bold, fill and duotone, drawn on the same 256-unit grid as the rest of Icon Monks.`,
       crumbs: [['Categories', 'categories/'], [`${c} icons`, path]],
-      image: card(`categories/${slug(c)}`, c === 'Brands' ? 'Brand logos' : `${c} icons`, `${list.length} free icons in five weights`, preview(list).slice(0, 4).map((x) => x.name)),
+      image: card(`categories/${catSlug}`, c === 'Brands' ? 'Brand logos' : `${c} icons`, `${list.length} free icons in five weights`, preview(list).slice(0, 4).map((x) => x.name)),
       jsonld: [faq(qa), { '@type': 'CollectionPage', name: `${c} icons`, url: SITE + path, isPartOf: { '@id': `${SITE}#website` }, dateModified: released,
+        ...(CAT_DESC[catSlug] ? { description: CAT_DESC[catSlug] } : {}),
         mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.slice(0, 100).map((i, k) => ({ '@type': 'ListItem', position: k + 1, url: `${SITE}icon/${i.name}/`, name: `${title(i.name)} icon` })) } }],
-      body: (up) => `
+      body: (up) => {
+        const relatedTime = catSlug === 'time' ? [
+          ['clock-icons', 'Clock icons'],
+          ['calendar-icons', 'Calendar icons'],
+          ['schedule-icons', 'Schedule icons'],
+          ['event-icons', 'Event icons'],
+          ['watch-icons', 'Watch icons'],
+        ].map(([topicSlug, label]) => {
+          const topic = topics.find((o) => o.slug === topicSlug);
+          return topic ? `<li><a href="${up}topics/${topicSlug}/">${label} <span>${topic.members.length}</span></a></li>` : '';
+        }).filter(Boolean).join('') : '';
+        return `
   <p class="actions"><a class="btn primary" href="${up}?category=${encodeURIComponent(c)}">Open in the icon browser</a><span class="hint">Switch weights, change color and download in bulk-friendly formats.</span></p>
-  <ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>${c === 'Health' ? `
+  ${catSlug === 'time' ? timeIconGroups(list, up, tile) : `<ul class="tiles">${list.map((i) => tile(i, up)).join('')}</ul>`}${c === 'Health' ? `
   <p>For clinic, hospital and pharmacy screens, see the <a href="${up}topics/medical-icons/">medical icons</a> topic. It groups the health icons people look for when they search for medical icons, each in five weights.</p>` : ''}${c === 'Interface' ? `
   <p>For tabs, windows and browser toolbars, browse <a href="${up}topics/browser-icons/">browser icons</a>.</p>` : ''}${c === 'Brands' ? `
   <p>For website footers, share menus and link pages, see the <a href="${up}topics/social-media-icons/">social media icons</a> topic. It lists single-color social and messaging marks such as Facebook, Instagram, LinkedIn, YouTube and WhatsApp.</p>
-  <p>For compatibility tables, the <a href="${up}topics/browser-icons/">browser icons</a> collection lists nine browser logos together.</p>` : ''}
+  <p>For compatibility tables, the <a href="${up}topics/browser-icons/">browser icons</a> collection lists nine browser logos together.</p>` : ''}${CAT_AFTER[catSlug] ? `
+  ${CAT_AFTER[catSlug](list, up)}` : ''}${catSlug === 'time' ? `
+  <h2>At a glance</h2>
+  ${factTable([
+    ['Icons in this set', `107 time icons, from ${count} in Icon Monks`],
+    ['Weights', 'Light, regular, bold, fill and duotone'],
+    ['Formats', 'SVG, PNG, WebP, PDF, icon font, and React, Vue, Flutter, SwiftUI and Jetpack Compose packages'],
+    ['License', 'MIT: free for personal and commercial use, no attribution needed'],
+    ['Install (React)', `<code>npm i @icon-monks/react</code>, then <code>import { Alarm } from '@icon-monks/react'</code>`],
+    ['Version', `${VERSION}, released ${released}`],
+  ])}` : ''}${relatedTime ? `
+  <h2>Related time sets</h2>
+  <ul class="cats">${relatedTime}</ul>` : ''}
   <h2>Other categories</h2>
   <ul class="cats">${cats.filter((o) => o !== c).map((o) => `<li><a href="${up}categories/${slug(o)}/">${esc(o)} icons <span>${inCat[o].length}</span></a></li>`).join('')}</ul>
   <h2>Frequently asked questions</h2>
-  <div class="faq">${qa.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>`,
+  <div class="faq">${qa.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join('')}</div>`;
+      },
     }));
   }
   // Topic pages, written after the categories so each can link the sets its icons come from.
@@ -1032,6 +1061,26 @@ const CATEGORY_BLURBS = {
   Weather: 'forecasts, conditions and climate apps', Business: 'finance, offices and productivity', Emoji: 'reactions, feedback and expressive UI',
   Charts: 'dashboards, analytics and data visualization', Education: 'learning platforms, schools and courses', Animals: 'pets, wildlife and playful interfaces',
 };
+const CAT_TITLE = {
+  time: 'Time Icons: 107 Free Clock & Calendar SVG & PNG | Icon Monks',
+};
+const CAT_DESC = {
+  time: '107 free time icons in five weights: clocks, calendars, alarms, timers, stopwatches and hourglasses. Download SVG or PNG, or use them in React.',
+};
+const CAT_LEDE = {
+  time: 'Icon Monks has 107 free time icons: clock faces, clock variants for history, countdown and duration, alarms, timers, stopwatches, hourglasses, calendars, and timeline events. Each icon comes in five weights: Light, Regular (default), Bold, Fill and Duotone. Download any icon as SVG or PNG, or use it in React and Next.js. These icons are part of the 70,000+ free, open source icons in Icon Monks, and they are MIT licensed.',
+};
+const CAT_FAQ = {
+  time: [
+    ['What does a time icon look like?', 'A time icon is usually a clock face. Other common time symbols are a calendar, an alarm clock, a timer, a stopwatch and an hourglass. This category includes all of them, plus clock and calendar variants for history, countdown, reminders and events.'],
+    ['Where is the plain clock icon?', 'The plain clock icon is in the interface category, and the plain calendar icon is in the files category. This page links to both. The clock icons topic lists 70 clock icons, and the calendar icons topic lists 43 calendar icons.'],
+    ['Which icon should I use for history or recent items?', 'Use clock-counter-clockwise, a clock with an arrow that runs backward. Use clock-clockwise for moving forward in time, and clock-dashed for a history toggle.'],
+    ['Are these time icons free?', 'Yes. All 107 time icons are free for personal and commercial use under the MIT license, with no sign-up and no credit needed in your interface.'],
+    ['Can I download the time icons as SVG and PNG?', 'Yes. Open any icon to download it as SVG in five weights, or open it in the icon browser to pick a size and color and export PNG, WebP or PDF.'],
+    ['Is there a timer, stopwatch or hourglass icon?', 'Yes. The category includes timer and timer-slash, stopwatch and stopwatch-slash, and six hourglass icons that show different sand levels or a disabled hourglass.'],
+    ['How do I use these time icons in React, Flutter or iOS?', 'Install the package for your platform and import an icon by name, for example Alarm in React or IconMonks.alarm in Flutter. Each icon page has copy-ready code for React, Vue, web components, the icon font, Flutter, SwiftUI and Jetpack Compose.'],
+  ],
+};
 
 // Hand-written openings for icon pages that Search Console shows on page one or two without clicks: a sentence or
 // two on what the icon is for, in the words people search with, ahead of the generated description.
@@ -1107,6 +1156,18 @@ const ICON_AFTER = {
   <ul class="cats"><li><a href="${up}icon/flowchart-slash/">flowchart-slash</a></li><li><a href="${up}icon/flow-arrow/">flow-arrow</a></li><li><a href="${up}icon/line-elbow/">line-elbow</a></li><li><a href="${up}icon/mind-map/">mind-map</a></li><li><a href="${up}icon/graph/">graph</a></li><li><a href="${up}icon/pipeline/">pipeline</a></li><li><a href="${up}icon/tree-structure/">tree-structure</a></li><li><a href="${up}icon/binary-tree/">binary-tree</a></li></ul>
   <p>Related topics include <a href="${up}topics/graph-icons/">graph icons</a>, <a href="${up}topics/tree-icons/">tree icons</a>, <a href="${up}topics/git-icons/">git icons</a>, <a href="${up}topics/network-icons/">network icons</a> and <a href="${up}topics/database-icons/">database icons</a>.</p>`,
 };
+const appendAfter = (map, key, extra) => {
+  const prev = map[key];
+  map[key] = prev ? (...args) => `${prev(...args)}\n  ${extra(...args)}` : extra;
+};
+appendAfter(ICON_AFTER, 'clock', (up) => `<h2>Clock and time icons that pair with it</h2>
+  <p>These icons sit next to the clock icon for history, alarms, timers and schedules. Use the same weight for all of them so the set reads as one drawing.</p>
+  <ul class="cats"><li><a href="${up}icon/clock-counter-clockwise/">clock-counter-clockwise</a></li><li><a href="${up}icon/alarm/">alarm</a></li><li><a href="${up}icon/timer/">timer</a></li><li><a href="${up}icon/stopwatch/">stopwatch</a></li><li><a href="${up}icon/hourglass/">hourglass</a></li><li><a href="${up}icon/calendar-clock/">calendar-clock</a></li></ul>
+  <p>See all <a href="${up}categories/time/">time icons</a> for clocks, calendars, alarms, timers and hourglasses, or browse <a href="${up}topics/clock-icons/">clock icons</a>.</p>`);
+appendAfter(ICON_AFTER, 'calendar', (up) => `<h2>Calendar and time icons that pair with it</h2>
+  <p>These icons sit next to the calendar icon for events, bookings, schedules and reminders. Use the same weight for all of them so the set reads as one drawing.</p>
+  <ul class="cats"><li><a href="${up}icon/calendar-plus/">calendar-plus</a></li><li><a href="${up}icon/calendar-check/">calendar-check</a></li><li><a href="${up}icon/calendar-dots/">calendar-dots</a></li><li><a href="${up}icon/calendar-clock/">calendar-clock</a></li><li><a href="${up}icon/calendar-x/">calendar-x</a></li><li><a href="${up}icon/alarm/">alarm</a></li></ul>
+  <p>See all <a href="${up}categories/time/">time icons</a> for clocks, calendars, alarms, timers and hourglasses, or browse <a href="${up}topics/calendar-icons/">calendar icons</a>.</p>`);
 // Hand-written openings for the topic pages with the most search impressions, keyed by slug.
 const TOPIC_NOTES = {
   'database-icons': 'Database icons cover the data layer of a product: databases, tables, storage, backups, queries and sync. Use them in admin panels, infrastructure dashboards, data source pickers and settings screens, and pair them with the server, cloud and file icons so the whole stack reads as one set.',
@@ -1406,6 +1467,26 @@ const deleteIconGroups = (members, up, tile) => {
   ${DELETE_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
   <ul class="tiles">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => tile(i, up)).join('')}</ul>`).join('\n  ')}`;
 };
+const TIME_GROUPS = [
+  { title: 'Clocks and clock faces', names: ['clock-24-hours', 'clock-hour-1', 'clock-hour-2', 'clock-hour-3', 'clock-hour-4', 'clock-hour-5', 'clock-hour-6', 'clock-hour-7', 'clock-hour-8', 'clock-hour-9', 'clock-hour-10', 'clock-hour-11', 'clock-hour-12', 'clock-globe', 'mosque-clock'], note: 'clocks' },
+  { title: 'Clock actions, history and status', names: ['clock-arrow-down', 'clock-arrow-up', 'clock-bitcoin', 'clock-check', 'clock-clockwise', 'clock-code', 'clock-countdown', 'clock-counter-clockwise', 'clock-counter-clockwise-slash', 'clock-currency-dollar', 'clock-dashed', 'clock-duration', 'clock-duration-slash', 'clock-gear', 'clock-heart', 'clock-magnifying-glass', 'clock-minus', 'clock-pause', 'clock-pencil', 'clock-play', 'clock-plus', 'clock-push-pin', 'clock-question', 'clock-share', 'clock-shield', 'clock-slash', 'clock-star', 'clock-stop', 'clock-user', 'clock-warning', 'clock-x'] },
+  { title: 'Alarms', names: ['alarm', 'alarm-check', 'alarm-minus', 'alarm-plus', 'alarm-slash', 'alarm-snooze'] },
+  { title: 'Timers, stopwatches and hourglasses', names: ['timer', 'timer-slash', 'stopwatch', 'stopwatch-slash', 'hourglass', 'hourglass-empty', 'hourglass-high', 'hourglass-medium', 'hourglass-low', 'hourglass-slash'] },
+  { title: 'Calendars and dates', names: ['calendar-1', 'calendar-arrow-down', 'calendar-arrow-left', 'calendar-arrow-right', 'calendar-arrow-up', 'calendar-check', 'calendar-clock', 'calendar-code', 'calendar-currency-dollar', 'calendar-dot', 'calendar-dots', 'calendar-gear', 'calendar-heart', 'calendar-lightning', 'calendar-list', 'calendar-lock', 'calendar-magnifying-glass', 'calendar-minus', 'calendar-moon', 'calendar-pause', 'calendar-plus', 'calendar-push-pin', 'calendar-question', 'calendar-range', 'calendar-repeat', 'calendar-sad', 'calendar-share', 'calendar-slash', 'calendar-smile', 'calendar-sparkle', 'calendar-star', 'calendar-stats', 'calendar-user', 'calendar-warning', 'calendar-week', 'calendar-x'] },
+  { title: 'Timelines and events', names: ['timeline-event', 'timeline-event-minus', 'timeline-event-plus', 'timeline-event-warning', 'timeline-event-x'] },
+  { title: 'Speed, sleep and night', names: ['gauge-fast', 'gauge-slow', 'moon-z', 'moon-slash'] },
+];
+const timeIconGroups = (members, up, tile) => {
+  const byMember = Object.fromEntries(members.map((i) => [i.name, i]));
+  const grouped = new Set(TIME_GROUPS.flatMap((g) => g.names));
+  const leftover = members.filter((i) => !grouped.has(i.name));
+  return `<h2>Icons in this set</h2>
+  ${TIME_GROUPS.map((g) => `<h3 class="sub">${esc(g.title)}</h3>
+  <ul class="tiles">${g.names.map((name) => byMember[name]).filter(Boolean).map((i) => tile(i, up)).join('')}</ul>${g.note === 'clocks' ? `
+  <p>The plain <a href="${up}icon/clock/">clock icon</a> is in the interface set, and the plain <a href="${up}icon/calendar/">calendar icon</a> is in the files set.</p>` : ''}`).join('\n  ')}${leftover.length ? `
+  <h3 class="sub">Other time icons</h3>
+  <ul class="tiles">${leftover.map((i) => tile(i, up)).join('')}</ul>` : ''}`;
+};
 const AI_GROUPS = [
   { title: 'AI agents, robots and bots', names: ['ai-agent', 'robot', 'robot-face', 'chatbot', 'badge-ai'] },
   { title: 'Chat and assistants', names: ['chat-sparkle', 'chat', 'chats'] },
@@ -1426,6 +1507,74 @@ const aiIconGroups = (members, up, tile) => {
   <p>More sparkle icons for smart and generated actions are on the <a href="${up}topics/sparkle-icons/">sparkle icons</a> page.</p>` : ''}${g.logos ? `
   <p>These are single-color icons for interfaces. Brand logos stay trademarks of their owners. For official full-color logos, use each brand's own assets.</p>` : ''}${g.adobe ? `
   <p>These two icons carry the AI tag because AI is the Adobe Illustrator file type. Use them for design file lists, and use the icons above for artificial intelligence features.</p>` : ''}`).join('\n  ')}`;
+};
+const CAT_AFTER = {
+  time: (list, up) => {
+    const names = new Set(list.map((i) => i.name));
+    const has = (name) => names.has(name) || name === 'clock' || name === 'calendar';
+    const icon = (name, label) => has(name) ? `<a href="${up}icon/${name}/">${label || name}</a>` : (label || name);
+    return `<h2>Which time icon should you use?</h2>
+  <p>Use the table below.</p>
+  <table class="wide"><thead><tr><th>Need</th><th>Use</th><th>Example</th></tr></thead><tbody>
+    <tr><td>Show the current time or a clock in general</td><td>Plain clock</td><td>${icon('clock', 'Clock')}</td></tr>
+    <tr><td>Show a set hour</td><td>Clock face with that hour</td><td>${icon('clock-hour-3', 'Clock Hour 3')}, ${icon('clock-hour-9', 'Clock Hour 9')}</td></tr>
+    <tr><td>Show world time or a time zone</td><td>Clock with a globe</td><td>${icon('clock-globe', 'Clock Globe')}</td></tr>
+    <tr><td>Show history or recent items</td><td>Clock with a counter-clockwise arrow</td><td>${icon('clock-counter-clockwise', 'Clock Counter Clockwise')}</td></tr>
+    <tr><td>Show a countdown or time left</td><td>Countdown clock or timer</td><td>${icon('clock-countdown', 'Clock Countdown')}, ${icon('timer', 'Timer')}</td></tr>
+    <tr><td>Show elapsed time or a lap</td><td>Stopwatch</td><td>${icon('stopwatch', 'Stopwatch')}</td></tr>
+    <tr><td>Show waiting or loading</td><td>Hourglass</td><td>${icon('hourglass', 'Hourglass')}, ${icon('hourglass-medium', 'Hourglass Medium')}</td></tr>
+    <tr><td>Show a reminder or wake-up alarm</td><td>Alarm clock</td><td>${icon('alarm', 'Alarm')}, ${icon('alarm-snooze', 'Alarm Snooze')}</td></tr>
+    <tr><td>Show a date, event or schedule</td><td>Calendar</td><td>${icon('calendar', 'Calendar')}, ${icon('calendar-dots', 'Calendar Dots')}</td></tr>
+    <tr><td>Show a scheduled appointment with a time</td><td>Calendar with a clock</td><td>${icon('calendar-clock', 'Calendar Clock')}</td></tr>
+    <tr><td>Show a milestone on a timeline</td><td>Timeline event</td><td>${icon('timeline-event', 'Timeline Event')}</td></tr>
+  </tbody></table>
+  <p>Keep one time symbol consistent across a product. Use the clock for time of day, the calendar for dates, and the timer or stopwatch for durations. Pair every icon-only time button with an accessible label such as "History" or "Set alarm". Read the <a href="${up}guides/accessible-icons/">accessible icons guide</a>.</p>
+  <h2>Time icons in apps and websites</h2>
+  <h3>Clocks, history and recent items</h3>
+  <p>Use ${icon('clock-counter-clockwise')} for history and recent activity, ${icon('clock-clockwise')} for moving forward in time, and ${icon('clock-globe')} for time zones. See <a href="${up}topics/clock-icons/">clock icons</a> for the full clock set, including the plain clock.</p>
+  <h3>Calendars, schedules and events</h3>
+  <p>Use ${icon('calendar-plus')} to add an event, ${icon('calendar-check')} for a confirmed booking, ${icon('calendar-x')} to cancel, and ${icon('calendar-user')} for appointments and meetings. See <a href="${up}topics/calendar-icons/">calendar icons</a>, <a href="${up}topics/schedule-icons/">schedule icons</a> and <a href="${up}topics/event-icons/">event icons</a>.</p>
+  <h3>Alarms, timers and countdowns</h3>
+  <p>Use ${icon('alarm')} and ${icon('alarm-snooze')} in clock and reminder apps, ${icon('timer')} and ${icon('clock-countdown')} for countdowns, ${icon('stopwatch')} for laps, and ${icon('hourglass')} for waiting states. See the <a href="${up}icon/timer/">timer icon</a> and the <a href="${up}icon/alarm/">alarm icon</a>.</p>
+  <h2>Download time icons as SVG or PNG</h2>
+  <p>Open any icon page to download SVG in Light, Regular, Bold, Fill or Duotone. Open the icon in the icon browser to choose a size and color and export PNG, WebP or PDF. Use SVG for websites and apps that scale the icon. Use PNG for slides, documents and other places that need an image file. See the <a href="${up}guides/use-icons-in-figma/">Figma guide</a> and the guide to <a href="${up}guides/change-icon-color-and-size/">change icon color and size</a>.</p>
+  <h2>Use time icons in code</h2>
+  <p>The snippets below use the timer icon and a few related time icons. Swap in any other name from the groups above. Install with <code>npm install @icon-monks/react</code>. Setup steps are on the <a href="${up}react-icons/">React icons</a>, <a href="${up}guides/nextjs-icons/">Next.js icons</a> and <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a> pages.</p>
+  <h3>HTML</h3>
+  ${code(`<img src="https://www.iconmonks.co/svg/regular/timer.svg" alt="Timer" width="24" height="24">`)}
+  <h3>Inline SVG</h3>
+  ${code(`<button type="button" aria-label="Start timer"><svg width="24" height="24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M101.7 26.46A6 6 0 0 0 104 38H122V50.19A90 90 0 0 0 38 140A89.96 89.96 0 1 0 163.03 57.08A89.34 89.34 0 0 0 134 50.19V38H152A6 6 0 0 0 154.3 26.46A6 6 0 0 0 152 26H104A6 6 0 0 0 101.7 26.46ZM206 140Q206 172.31 183.15 195.15Q160.31 218 128 218Q95.69 218 72.85 195.15Q50 172.31 50 140Q50 107.69 72.85 84.85Q95.69 62 128 62Q160.31 62 183.15 84.85Q206 107.69 206 140ZM125.02 145.21L167.02 169.21A6 6 0 0 0 175.2 167A54 54 0 0 0 127.95 86A6 6 0 0 0 122 92V140A6 6 0 0 0 125.02 145.21ZM164.71 118.84A41.82 41.82 0 0 1 167.43 155.62L134 136.52V98.35A41.91 41.91 0 0 1 164.71 118.84Z"/></svg></button>`)}
+  <h3>React</h3>
+  ${code(`import { Timer, Alarm, CalendarClock } from '@icon-monks/react';
+
+export default function ScheduleBar() {
+  return (
+    <div>
+      <button type="button" aria-label="Start timer"><Timer size={24} /></button>
+      <button type="button" aria-label="Set alarm"><Alarm size={24} weight="bold" /></button>
+      <button type="button" aria-label="Schedule"><CalendarClock size={24} /></button>
+    </div>
+  );
+}`)}
+  <h3>Tailwind CSS</h3>
+  <p>Import <code>Timer</code> from <code>@icon-monks/react</code>.</p>
+  ${code(`<button type="button" className="inline-flex items-center gap-2 text-slate-700 dark:text-slate-200" aria-label="Start timer">
+  <Timer className="size-6 shrink-0" weight="fill" aria-hidden="true" />
+</button>`)}
+  <h3>Next.js</h3>
+  <p>This App Router example is a Server Component. React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>.</p>
+  ${code(`// app/schedule/page.jsx (a Server Component)
+import { CalendarCheck, ClockCounterClockwise, Timer } from '@icon-monks/react';
+
+export default function Schedule() {
+  return (
+    <ul>
+      <li><CalendarCheck size={20} aria-hidden="true" /> Design review <Timer size={20} aria-label="Time left" /></li>
+      <li><ClockCounterClockwise size={20} aria-hidden="true" /> Recent activity</li>
+    </ul>
+  );
+}`)}`;
+  },
 };
 const TOPIC_AFTER = {
   'sparkle-icons': (n, members, up) => `<p>For AI agents, robots, chatbots and AI product logos, see the full <a href="${up}topics/ai-icons/">AI icons</a> set.</p>`,
@@ -1492,6 +1641,8 @@ export default function Agents() {
   <p>React icons work in Server Components from version 0.4.3 and need no <code>'use client'</code>. See <a href="${up}guides/nextjs-icons/">Next.js icons</a>, <a href="${up}guides/tailwind-css-icons/">Tailwind CSS icons</a>, <a href="${up}react-icons/">React icons</a> and the <a href="${up}guides/accessible-icons/">accessible icons guide</a>. You can also search icons from an AI coding tool with the <a href="${up}guides/icon-mcp-server/">Icon Monks MCP server</a>.</p>
   <p>Nearby sets include <a href="${up}topics/sparkle-icons/">sparkle icons</a>, <a href="${up}topics/magic-icons/">magic icons</a> and <a href="${up}topics/chat-icons/">chat icons</a>. Open the <a href="${up}icon/ai-agent/">AI agent icon</a>, <a href="${up}icon/sparkle/">sparkle</a>, <a href="${up}icon/chatbot/">chatbot</a> and <a href="${up}icon/robot/">robot</a> pages for SVG and PNG downloads.</p>`;
   },
+  'clock-icons': (n, members, up) => `<p>For calendars, alarms, timers and hourglasses in the same set, see the <a href="${up}categories/time/">time icons</a> category.</p>`,
+  'calendar-icons': (n, members, up) => `<p>For clocks, alarms, timers and hourglasses in the same set, see the <a href="${up}categories/time/">time icons</a> category.</p>`,
   'cancel-icons': (n, members, up) => `<p>To delete items with a trash can, eraser or backspace key, see <a href="${up}topics/delete-icons/">delete icons</a>.</p>`,
   'keyboard-icons': (n, members, up) => `<p>For backspace and other delete keys, see <a href="${up}topics/delete-icons/">delete icons</a>.</p>`,
   'delete-icons': (n, members, up) => {
