@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/ink-bottle/
 
 The ink bottle icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/ink-bottle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=ink-bottle) 
+[Download SVG](https://www.iconmonks.co/svg/regular/ink-bottle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=ink-bottle) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/ink-bottle-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=ink-bottle) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=ink-bottle) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the ink bottle icon
 

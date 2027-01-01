@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/coin-euro/
 
 The coin euro icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/coin-euro.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=coin-euro) 
+[Download SVG](https://www.iconmonks.co/svg/regular/coin-euro.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=coin-euro) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/coin-euro-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=coin-euro) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=coin-euro) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the coin euro icon
 

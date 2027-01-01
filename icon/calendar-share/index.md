@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/calendar-share/
 
 The calendar share icon is a free time icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/calendar-share.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=calendar-share) 
+[Download SVG](https://www.iconmonks.co/svg/regular/calendar-share.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=calendar-share) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/calendar-share-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=calendar-share) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=calendar-share) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the calendar share icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/align-box-right-bottom/
 
 The align box right bottom icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/align-box-right-bottom.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=align-box-right-bottom) 
+[Download SVG](https://www.iconmonks.co/svg/regular/align-box-right-bottom.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=align-box-right-bottom) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/align-box-right-bottom-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=align-box-right-bottom) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=align-box-right-bottom) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the align box right bottom icon
 

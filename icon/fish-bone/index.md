@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/fish-bone/
 
 The fish bone icon is a free food icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/fish-bone.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=fish-bone) 
+[Download SVG](https://www.iconmonks.co/svg/regular/fish-bone.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=fish-bone) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/fish-bone-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=fish-bone) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=fish-bone) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the fish bone icon
 

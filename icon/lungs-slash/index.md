@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/lungs-slash/
 
 The lungs slash icon is a free health icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/lungs-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=lungs-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/lungs-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=lungs-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/lungs-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=lungs-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=lungs-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the lungs slash icon
 

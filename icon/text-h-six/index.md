@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/text-h-six/
 
 The text h six icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/text-h-six.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=text-h-six) 
+[Download SVG](https://www.iconmonks.co/svg/regular/text-h-six.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=text-h-six) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/text-h-six-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=text-h-six) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=text-h-six) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the text h six icon
 

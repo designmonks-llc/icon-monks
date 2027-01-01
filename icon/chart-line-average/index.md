@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/chart-line-average/
 
 The chart line average icon is a free charts icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/chart-line-average.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=chart-line-average) 
+[Download SVG](https://www.iconmonks.co/svg/regular/chart-line-average.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=chart-line-average) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/chart-line-average-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=chart-line-average) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=chart-line-average) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the chart line average icon
 

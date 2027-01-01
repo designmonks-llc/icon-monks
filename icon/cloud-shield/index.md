@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/cloud-shield/
 
 The cloud shield icon is a free security icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/cloud-shield.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=cloud-shield) 
+[Download SVG](https://www.iconmonks.co/svg/regular/cloud-shield.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=cloud-shield) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/cloud-shield-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=cloud-shield) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=cloud-shield) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the cloud shield icon
 

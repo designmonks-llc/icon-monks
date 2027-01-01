@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/trolley/
 
 The trolley icon is a free transport icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/trolley.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=trolley) 
+[Download SVG](https://www.iconmonks.co/svg/regular/trolley.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=trolley) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/trolley-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=trolley) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=trolley) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the trolley icon
 

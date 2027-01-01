@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/hand-device-mobile/
 
 The hand device mobile icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/hand-device-mobile.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=hand-device-mobile) 
+[Download SVG](https://www.iconmonks.co/svg/regular/hand-device-mobile.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=hand-device-mobile) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/hand-device-mobile-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=hand-device-mobile) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=hand-device-mobile) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the hand device mobile icon
 

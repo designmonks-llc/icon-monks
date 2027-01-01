@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/axis-y/
 
 The axis y icon is a free charts icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/axis-y.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=axis-y) 
+[Download SVG](https://www.iconmonks.co/svg/regular/axis-y.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=axis-y) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/axis-y-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=axis-y) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=axis-y) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the axis y icon
 

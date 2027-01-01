@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/wrench-adjustable/
 
 The wrench adjustable icon is a free objects icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/wrench-adjustable.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=wrench-adjustable) 
+[Download SVG](https://www.iconmonks.co/svg/regular/wrench-adjustable.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=wrench-adjustable) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/wrench-adjustable-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=wrench-adjustable) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=wrench-adjustable) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the wrench adjustable icon
 

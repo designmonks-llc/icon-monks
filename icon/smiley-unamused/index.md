@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/smiley-unamused/
 
 The smiley unamused icon is a free emoji icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/smiley-unamused.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=smiley-unamused) 
+[Download SVG](https://www.iconmonks.co/svg/regular/smiley-unamused.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=smiley-unamused) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/smiley-unamused-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=smiley-unamused) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=smiley-unamused) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the smiley unamused icon
 

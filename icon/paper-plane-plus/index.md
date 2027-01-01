@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/paper-plane-plus/
 
 The paper plane plus icon is a free communication icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/paper-plane-plus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=paper-plane-plus) 
+[Download SVG](https://www.iconmonks.co/svg/regular/paper-plane-plus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=paper-plane-plus) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/paper-plane-plus-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=paper-plane-plus) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=paper-plane-plus) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the paper plane plus icon
 

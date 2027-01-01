@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/corner-down-right-double/
 
 The corner down right double icon is a free arrows icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/corner-down-right-double.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=corner-down-right-double) 
+[Download SVG](https://www.iconmonks.co/svg/regular/corner-down-right-double.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=corner-down-right-double) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/corner-down-right-double-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=corner-down-right-double) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=corner-down-right-double) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the corner down right double icon
 

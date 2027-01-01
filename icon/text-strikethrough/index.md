@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/text-strikethrough/
 
 The text strikethrough icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/text-strikethrough.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=text-strikethrough) 
+[Download SVG](https://www.iconmonks.co/svg/regular/text-strikethrough.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=text-strikethrough) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/text-strikethrough-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=text-strikethrough) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=text-strikethrough) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the text strikethrough icon
 
@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the text strikethrough icon
 
 * [font icons](https://www.iconmonks.co/topics/font-icons/) 14
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 
 ## Tags
 

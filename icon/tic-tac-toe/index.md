@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/tic-tac-toe/
 
 The tic tac toe icon is a free sports icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/tic-tac-toe.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=tic-tac-toe) 
+[Download SVG](https://www.iconmonks.co/svg/regular/tic-tac-toe.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=tic-tac-toe) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/tic-tac-toe-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=tic-tac-toe) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=tic-tac-toe) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the tic tac toe icon
 

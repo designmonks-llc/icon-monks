@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/circles-three/
 
 The circles three icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/circles-three.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=circles-three) 
+[Download SVG](https://www.iconmonks.co/svg/regular/circles-three.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=circles-three) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/circles-three-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=circles-three) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=circles-three) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the circles three icon
 

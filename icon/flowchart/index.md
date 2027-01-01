@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/flowchart/
 
 The flowchart icon is a free flow chart symbol from Icon Monks, drawn as connected boxes in a process diagram. It comes in five weights: light, regular, bold, fill and duotone, plus a flowchart-slash variant. Download it as SVG or PNG, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. It is MIT licensed.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/flowchart.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=flowchart) 
+[Download SVG](https://www.iconmonks.co/svg/regular/flowchart.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=flowchart) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/flowchart-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=flowchart) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=flowchart) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the flowchart icon
 

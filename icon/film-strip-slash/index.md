@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/film-strip-slash/
 
 The film strip slash icon is a free media icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/film-strip-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=film-strip-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/film-strip-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=film-strip-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/film-strip-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=film-strip-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=film-strip-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the film strip slash icon
 

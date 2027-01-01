@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/sim-card-dual/
 
 The sim card dual icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/sim-card-dual.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=sim-card-dual) 
+[Download SVG](https://www.iconmonks.co/svg/regular/sim-card-dual.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=sim-card-dual) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/sim-card-dual-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=sim-card-dual) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=sim-card-dual) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the sim card dual icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/lock-laminated-open/
 
 The lock laminated open icon is a free security icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/lock-laminated-open.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=lock-laminated-open) 
+[Download SVG](https://www.iconmonks.co/svg/regular/lock-laminated-open.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=lock-laminated-open) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/lock-laminated-open-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=lock-laminated-open) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=lock-laminated-open) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the lock laminated open icon
 

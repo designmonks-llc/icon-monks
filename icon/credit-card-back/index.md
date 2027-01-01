@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/credit-card-back/
 
 The credit card back icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/credit-card-back.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=credit-card-back) 
+[Download SVG](https://www.iconmonks.co/svg/regular/credit-card-back.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=credit-card-back) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/credit-card-back-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=credit-card-back) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=credit-card-back) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the credit card back icon
 

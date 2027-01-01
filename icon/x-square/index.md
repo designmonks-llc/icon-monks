@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/x-square/
 
 The x square icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/x-square.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=x-square) 
+[Download SVG](https://www.iconmonks.co/svg/regular/x-square.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=x-square) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/x-square-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=x-square) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=x-square) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the x square icon
 
@@ -109,6 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the x square icon
 
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 
 ## Tags

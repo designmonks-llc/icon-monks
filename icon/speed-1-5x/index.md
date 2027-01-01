@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/speed-1-5x/
 
 The speed 1 5x icon is a free media icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/speed-1-5x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=speed-1-5x) 
+[Download SVG](https://www.iconmonks.co/svg/regular/speed-1-5x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=speed-1-5x) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/speed-1-5x-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=speed-1-5x) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=speed-1-5x) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the speed 1 5x icon
 

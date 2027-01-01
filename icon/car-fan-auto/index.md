@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/car-fan-auto/
 
 The car fan auto icon is a free transport icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/car-fan-auto.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=car-fan-auto) 
+[Download SVG](https://www.iconmonks.co/svg/regular/car-fan-auto.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=car-fan-auto) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/car-fan-auto-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=car-fan-auto) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=car-fan-auto) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the car fan auto icon
 

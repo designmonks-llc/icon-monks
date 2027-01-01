@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/garage/
 
 The garage icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/garage.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=garage) 
+[Download SVG](https://www.iconmonks.co/svg/regular/garage.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=garage) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/garage-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=garage) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=garage) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the garage icon
 

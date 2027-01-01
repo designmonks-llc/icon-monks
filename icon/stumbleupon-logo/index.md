@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/stumbleupon-logo/
 
 The StumbleUpon logo icon is a free single-color icon of the StumbleUpon mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The StumbleUpon name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/stumbleupon-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=stumbleupon-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/stumbleupon-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=stumbleupon-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/stumbleupon-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=stumbleupon-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=stumbleupon-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the StumbleUpon logo icon
 

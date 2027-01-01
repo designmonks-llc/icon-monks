@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/chat-trash/
 
 The chat trash icon is a free communication icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/chat-trash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=chat-trash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/chat-trash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=chat-trash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/chat-trash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=chat-trash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=chat-trash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the chat trash icon
 
@@ -108,6 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the chat trash icon
 
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [chat icons](https://www.iconmonks.co/topics/chat-icons/) 91
 
 ## Tags

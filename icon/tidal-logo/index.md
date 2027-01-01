@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/tidal-logo/
 
 The Tidal logo icon is a free single-color icon of the Tidal mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Tidal name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/tidal-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=tidal-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/tidal-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=tidal-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/tidal-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=tidal-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=tidal-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Tidal logo icon
 
@@ -123,7 +123,7 @@ This is a single-color Tidal icon for interfaces. For the official full-color lo
 
 ## Collections with the Tidal logo icon
 
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
 

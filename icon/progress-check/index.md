@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/progress-check/
 
 The progress check icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/progress-check.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=progress-check) 
+[Download SVG](https://www.iconmonks.co/svg/regular/progress-check.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=progress-check) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/progress-check-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=progress-check) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=progress-check) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the progress check icon
 

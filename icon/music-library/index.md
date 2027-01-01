@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/music-library/
 
 The music library icon is a free media icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/music-library.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=music-library) 
+[Download SVG](https://www.iconmonks.co/svg/regular/music-library.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=music-library) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/music-library-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=music-library) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=music-library) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the music library icon
 

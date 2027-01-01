@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/margin/
 
 The margin icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/margin.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=margin) 
+[Download SVG](https://www.iconmonks.co/svg/regular/margin.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=margin) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/margin-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=margin) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=margin) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the margin icon
 

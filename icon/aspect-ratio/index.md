@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/aspect-ratio/
 
 The aspect ratio icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/aspect-ratio.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=aspect-ratio) 
+[Download SVG](https://www.iconmonks.co/svg/regular/aspect-ratio.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=aspect-ratio) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/aspect-ratio-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=aspect-ratio) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=aspect-ratio) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the aspect ratio icon
 

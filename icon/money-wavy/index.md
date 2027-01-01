@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/money-wavy/
 
 The money wavy icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/money-wavy.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=money-wavy) 
+[Download SVG](https://www.iconmonks.co/svg/regular/money-wavy.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=money-wavy) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/money-wavy-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=money-wavy) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=money-wavy) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the money wavy icon
 

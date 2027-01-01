@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/chips-bag/
 
 The chips bag icon is a free food icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/chips-bag.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=chips-bag) 
+[Download SVG](https://www.iconmonks.co/svg/regular/chips-bag.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=chips-bag) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/chips-bag-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=chips-bag) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=chips-bag) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the chips bag icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/funnel-code/
 
 The funnel code icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/funnel-code.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=funnel-code) 
+[Download SVG](https://www.iconmonks.co/svg/regular/funnel-code.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=funnel-code) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/funnel-code-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=funnel-code) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=funnel-code) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the funnel code icon
 

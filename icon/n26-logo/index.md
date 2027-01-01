@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/n26-logo/
 
 The N26 logo icon is a free single-color icon of the N26 mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The N26 name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/n26-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=n26-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/n26-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=n26-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/n26-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=n26-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=n26-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the N26 logo icon
 

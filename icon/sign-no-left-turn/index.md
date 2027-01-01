@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/sign-no-left-turn/
 
 The sign no left turn icon is a free maps icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/sign-no-left-turn.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=sign-no-left-turn) 
+[Download SVG](https://www.iconmonks.co/svg/regular/sign-no-left-turn.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=sign-no-left-turn) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/sign-no-left-turn-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=sign-no-left-turn) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=sign-no-left-turn) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the sign no left turn icon
 

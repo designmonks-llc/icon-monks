@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/laptop-slash/
 
 The laptop slash icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/laptop-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=laptop-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/laptop-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=laptop-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/laptop-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=laptop-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=laptop-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the laptop slash icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/tldraw-logo/
 
 The tldraw logo icon is a free single-color icon of the tldraw mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The tldraw name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/tldraw-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=tldraw-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/tldraw-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=tldraw-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/tldraw-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=tldraw-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=tldraw-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the tldraw logo icon
 

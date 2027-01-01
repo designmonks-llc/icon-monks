@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/bunk-bed/
 
 The bunk bed icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/bunk-bed.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bunk-bed) 
+[Download SVG](https://www.iconmonks.co/svg/regular/bunk-bed.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=bunk-bed) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/bunk-bed-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=bunk-bed) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=bunk-bed) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the bunk bed icon
 

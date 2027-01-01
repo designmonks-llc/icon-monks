@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/remote-control/
 
 The remote control icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/remote-control.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=remote-control) 
+[Download SVG](https://www.iconmonks.co/svg/regular/remote-control.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=remote-control) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/remote-control-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=remote-control) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=remote-control) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the remote control icon
 

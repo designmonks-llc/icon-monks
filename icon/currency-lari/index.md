@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/currency-lari/
 
 The currency lari icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/currency-lari.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=currency-lari) 
+[Download SVG](https://www.iconmonks.co/svg/regular/currency-lari.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=currency-lari) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/currency-lari-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=currency-lari) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=currency-lari) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the currency lari icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/arrow-line-up-dashed/
 
 The arrow line up dashed icon is a free arrows icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/arrow-line-up-dashed.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=arrow-line-up-dashed) 
+[Download SVG](https://www.iconmonks.co/svg/regular/arrow-line-up-dashed.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=arrow-line-up-dashed) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/arrow-line-up-dashed-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=arrow-line-up-dashed) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=arrow-line-up-dashed) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the arrow line up dashed icon
 

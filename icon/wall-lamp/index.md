@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/wall-lamp/
 
 The wall lamp icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/wall-lamp.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=wall-lamp) 
+[Download SVG](https://www.iconmonks.co/svg/regular/wall-lamp.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=wall-lamp) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/wall-lamp-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=wall-lamp) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=wall-lamp) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the wall lamp icon
 

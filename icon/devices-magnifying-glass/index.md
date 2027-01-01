@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/devices-magnifying-glass/
 
 The devices magnifying glass icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/devices-magnifying-glass.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=devices-magnifying-glass) 
+[Download SVG](https://www.iconmonks.co/svg/regular/devices-magnifying-glass.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=devices-magnifying-glass) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/devices-magnifying-glass-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=devices-magnifying-glass) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=devices-magnifying-glass) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the devices magnifying glass icon
 

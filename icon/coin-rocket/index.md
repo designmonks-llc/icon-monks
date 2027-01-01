@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/coin-rocket/
 
 The coin rocket icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/coin-rocket.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=coin-rocket) 
+[Download SVG](https://www.iconmonks.co/svg/regular/coin-rocket.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=coin-rocket) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/coin-rocket-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=coin-rocket) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=coin-rocket) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the coin rocket icon
 

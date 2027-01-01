@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/ice-cream-slash/
 
 The ice cream slash icon is a free food icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/ice-cream-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=ice-cream-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/ice-cream-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=ice-cream-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/ice-cream-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=ice-cream-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=ice-cream-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the ice cream slash icon
 

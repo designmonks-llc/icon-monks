@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/apple-music-logo/
 
 The Apple Music logo icon is a free single-color icon of the Apple Music mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Apple Music name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/apple-music-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=apple-music-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/apple-music-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=apple-music-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/apple-music-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=apple-music-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=apple-music-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Apple Music logo icon
 
@@ -123,7 +123,7 @@ This is a single-color Apple Music icon for interfaces. For the official full-co
 
 ## Collections with the Apple Music logo icon
 
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [apple icons](https://www.iconmonks.co/topics/apple-icons/) 28
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
 

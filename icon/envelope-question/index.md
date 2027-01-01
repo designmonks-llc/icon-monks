@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/envelope-question/
 
 The envelope question icon is a free communication icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/envelope-question.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=envelope-question) 
+[Download SVG](https://www.iconmonks.co/svg/regular/envelope-question.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=envelope-question) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/envelope-question-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=envelope-question) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=envelope-question) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the envelope question icon
 

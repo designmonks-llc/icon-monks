@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/aws-lambda-logo/
 
 The AWS Lambda logo icon is a free single-color icon of the AWS Lambda mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The AWS Lambda name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/aws-lambda-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=aws-lambda-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/aws-lambda-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=aws-lambda-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/aws-lambda-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=aws-lambda-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=aws-lambda-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the AWS Lambda logo icon
 

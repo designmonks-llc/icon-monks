@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/envelope-x/
 
 The envelope x icon is a free communication icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/envelope-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=envelope-x) 
+[Download SVG](https://www.iconmonks.co/svg/regular/envelope-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=envelope-x) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/envelope-x-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=envelope-x) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=envelope-x) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the envelope x icon
 
@@ -108,8 +108,8 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the envelope x icon
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
 * [mail icons](https://www.iconmonks.co/topics/mail-icons/) 32
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [envelope icons](https://www.iconmonks.co/topics/envelope-icons/) 44
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/umbrella/
 
 The umbrella icon is a free weather icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/umbrella.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=umbrella) 
+[Download SVG](https://www.iconmonks.co/svg/regular/umbrella.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=umbrella) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/umbrella-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=umbrella) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=umbrella) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the umbrella icon
 

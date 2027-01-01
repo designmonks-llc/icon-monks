@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/fidget-spinner/
 
 The fidget spinner icon is a free objects icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/fidget-spinner.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=fidget-spinner) 
+[Download SVG](https://www.iconmonks.co/svg/regular/fidget-spinner.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=fidget-spinner) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/fidget-spinner-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=fidget-spinner) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=fidget-spinner) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the fidget spinner icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/money-receive-currency-pound/
 
 The money receive currency pound icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/money-receive-currency-pound.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=money-receive-currency-pound) 
+[Download SVG](https://www.iconmonks.co/svg/regular/money-receive-currency-pound.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=money-receive-currency-pound) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/money-receive-currency-pound-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=money-receive-currency-pound) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=money-receive-currency-pound) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the money receive currency pound icon
 

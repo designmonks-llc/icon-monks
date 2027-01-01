@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/triangle-right-angle/
 
 The triangle right angle icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/triangle-right-angle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=triangle-right-angle) 
+[Download SVG](https://www.iconmonks.co/svg/regular/triangle-right-angle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=triangle-right-angle) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/triangle-right-angle-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=triangle-right-angle) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=triangle-right-angle) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the triangle right angle icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/great-wall/
 
 The great wall icon is a free maps icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/great-wall.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=great-wall) 
+[Download SVG](https://www.iconmonks.co/svg/regular/great-wall.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=great-wall) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/great-wall-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=great-wall) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=great-wall) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the great wall icon
 

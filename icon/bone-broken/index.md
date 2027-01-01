@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/bone-broken/
 
 The bone broken icon is a free health icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/bone-broken.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=bone-broken) 
+[Download SVG](https://www.iconmonks.co/svg/regular/bone-broken.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=bone-broken) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/bone-broken-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=bone-broken) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=bone-broken) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the bone broken icon
 

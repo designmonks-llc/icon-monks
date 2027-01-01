@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/clock-countdown/
 
 The clock countdown icon is a free time icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/clock-countdown.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=clock-countdown) 
+[Download SVG](https://www.iconmonks.co/svg/regular/clock-countdown.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=clock-countdown) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/clock-countdown-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=clock-countdown) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=clock-countdown) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the clock countdown icon
 

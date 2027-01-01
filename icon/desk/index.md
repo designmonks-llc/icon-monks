@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/desk/
 
 The desk icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/desk.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=desk) 
+[Download SVG](https://www.iconmonks.co/svg/regular/desk.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=desk) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/desk-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=desk) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=desk) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the desk icon
 

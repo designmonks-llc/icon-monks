@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-php/
 
 The file php icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-php.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-php) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-php.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-php) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-php-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-php) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-php) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file php icon
 
@@ -109,7 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [server icons](https://www.iconmonks.co/topics/server-icons/) 15
 * [script icons](https://www.iconmonks.co/topics/script-icons/) 23
-* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 51
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 
 ## Tags

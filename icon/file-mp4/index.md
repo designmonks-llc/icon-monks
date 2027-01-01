@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-mp4/
 
 The file mp4 icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-mp4.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-mp4) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-mp4.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-mp4) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-mp4-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-mp4) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-mp4) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file mp4 icon
 
@@ -107,7 +107,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the file mp4 icon
 
-* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 51
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
 
 ## Tags

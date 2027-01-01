@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/distribute-horizontal/
 
 The distribute horizontal icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/distribute-horizontal.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=distribute-horizontal) 
+[Download SVG](https://www.iconmonks.co/svg/regular/distribute-horizontal.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=distribute-horizontal) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/distribute-horizontal-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=distribute-horizontal) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=distribute-horizontal) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the distribute horizontal icon
 

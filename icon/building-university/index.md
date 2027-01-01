@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/building-university/
 
 The building university icon is a free education icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/building-university.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=building-university) 
+[Download SVG](https://www.iconmonks.co/svg/regular/building-university.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=building-university) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/building-university-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=building-university) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=building-university) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the building university icon
 

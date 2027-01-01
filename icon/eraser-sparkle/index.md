@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/eraser-sparkle/
 
 The eraser sparkle icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/eraser-sparkle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=eraser-sparkle) 
+[Download SVG](https://www.iconmonks.co/svg/regular/eraser-sparkle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=eraser-sparkle) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/eraser-sparkle-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=eraser-sparkle) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=eraser-sparkle) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the eraser sparkle icon
 
@@ -108,6 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the eraser sparkle icon
 
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [sparkle icons](https://www.iconmonks.co/topics/sparkle-icons/) 60
 
 ## Tags

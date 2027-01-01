@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/ko-fi-logo/
 
 The Ko-fi logo icon is a free single-color icon of the Ko-fi mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Ko-fi name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/ko-fi-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=ko-fi-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/ko-fi-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=ko-fi-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/ko-fi-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=ko-fi-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=ko-fi-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Ko-fi logo icon
 

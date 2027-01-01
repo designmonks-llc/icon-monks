@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-wav/
 
 The file wav icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-wav.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-wav) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-wav.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-wav) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-wav-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-wav) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-wav) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file wav icon
 
@@ -109,7 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [sound icons](https://www.iconmonks.co/topics/sound-icons/) 14
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
-* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 51
 
 ## Tags
 

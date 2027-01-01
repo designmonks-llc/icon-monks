@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/line-join-round/
 
 The line join round icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/line-join-round.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=line-join-round) 
+[Download SVG](https://www.iconmonks.co/svg/regular/line-join-round.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=line-join-round) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/line-join-round-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=line-join-round) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=line-join-round) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the line join round icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/git-pull-request-closed/
 
 The git pull request closed icon is a free development icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/git-pull-request-closed.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=git-pull-request-closed) 
+[Download SVG](https://www.iconmonks.co/svg/regular/git-pull-request-closed.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=git-pull-request-closed) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/git-pull-request-closed-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=git-pull-request-closed) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=git-pull-request-closed) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the git pull request closed icon
 

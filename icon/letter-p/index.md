@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/letter-p/
 
 The letter p icon is a free letters & numbers icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/letter-p.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=letter-p) 
+[Download SVG](https://www.iconmonks.co/svg/regular/letter-p.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=letter-p) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/letter-p-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=letter-p) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=letter-p) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the letter p icon
 

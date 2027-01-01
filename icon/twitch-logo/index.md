@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/twitch-logo/
 
 The Twitch logo icon is a free single-color icon of the Twitch mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Twitch name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/twitch-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=twitch-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/twitch-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=twitch-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/twitch-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=twitch-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=twitch-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Twitch logo icon
 
@@ -125,7 +125,7 @@ This is a single-color Twitch icon for interfaces. For the official full-color l
 ## Collections with the Twitch logo icon
 
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [gaming icons](https://www.iconmonks.co/topics/gaming-icons/) 27
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 

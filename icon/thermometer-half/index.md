@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/thermometer-half/
 
 The thermometer half icon is a free weather icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/thermometer-half.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=thermometer-half) 
+[Download SVG](https://www.iconmonks.co/svg/regular/thermometer-half.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=thermometer-half) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/thermometer-half-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=thermometer-half) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=thermometer-half) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the thermometer half icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/shopping-cart-warning/
 
 The shopping cart warning icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/shopping-cart-warning.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=shopping-cart-warning) 
+[Download SVG](https://www.iconmonks.co/svg/regular/shopping-cart-warning.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=shopping-cart-warning) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/shopping-cart-warning-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=shopping-cart-warning) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=shopping-cart-warning) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the shopping cart warning icon
 

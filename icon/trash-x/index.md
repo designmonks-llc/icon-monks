@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/trash-x/
 
 The trash x icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/trash-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=trash-x) 
+[Download SVG](https://www.iconmonks.co/svg/regular/trash-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=trash-x) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/trash-x-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=trash-x) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=trash-x) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the trash x icon
 
@@ -105,6 +105,10 @@ Icon(IconMonks.Regular.TrashX, contentDescription = null)
 ```
 
 Need setup steps? See the [getting started guide](https://www.iconmonks.co/getting-started/) or the setup page for [React](https://www.iconmonks.co/react-icons/), [Vue](https://www.iconmonks.co/vue-icons/), [Web components](https://www.iconmonks.co/web-components/), [Icon font](https://www.iconmonks.co/icon-font/), [SVG](https://www.iconmonks.co/svg-icons/), [Flutter](https://www.iconmonks.co/flutter-icons/), [SwiftUI](https://www.iconmonks.co/swiftui-icons/) and [Android](https://www.iconmonks.co/jetpack-compose-icons/).
+
+## Collections with the trash x icon
+
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 
 ## Tags
 

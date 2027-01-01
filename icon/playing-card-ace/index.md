@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/playing-card-ace/
 
 The playing card ace icon is a free objects icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/playing-card-ace.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=playing-card-ace) 
+[Download SVG](https://www.iconmonks.co/svg/regular/playing-card-ace.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=playing-card-ace) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/playing-card-ace-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=playing-card-ace) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=playing-card-ace) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the playing card ace icon
 

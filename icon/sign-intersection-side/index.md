@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/sign-intersection-side/
 
 The sign intersection side icon is a free maps icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/sign-intersection-side.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=sign-intersection-side) 
+[Download SVG](https://www.iconmonks.co/svg/regular/sign-intersection-side.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=sign-intersection-side) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/sign-intersection-side-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=sign-intersection-side) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=sign-intersection-side) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the sign intersection side icon
 

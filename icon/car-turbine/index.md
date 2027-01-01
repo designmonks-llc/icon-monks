@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/car-turbine/
 
 The car turbine icon is a free transport icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/car-turbine.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=car-turbine) 
+[Download SVG](https://www.iconmonks.co/svg/regular/car-turbine.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=car-turbine) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/car-turbine-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=car-turbine) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=car-turbine) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the car turbine icon
 

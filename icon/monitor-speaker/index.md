@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/monitor-speaker/
 
 The monitor speaker icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/monitor-speaker.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=monitor-speaker) 
+[Download SVG](https://www.iconmonks.co/svg/regular/monitor-speaker.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=monitor-speaker) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/monitor-speaker-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=monitor-speaker) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=monitor-speaker) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the monitor speaker icon
 

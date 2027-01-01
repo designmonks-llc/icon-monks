@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/warning-octagon/
 
 The warning octagon icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/warning-octagon.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=warning-octagon) 
+[Download SVG](https://www.iconmonks.co/svg/regular/warning-octagon.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=warning-octagon) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/warning-octagon-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=warning-octagon) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=warning-octagon) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the warning octagon icon
 

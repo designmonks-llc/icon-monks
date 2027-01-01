@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/nordvpn-logo/
 
 The NordVPN logo icon is a free single-color icon of the NordVPN mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The NordVPN name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/nordvpn-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=nordvpn-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/nordvpn-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=nordvpn-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/nordvpn-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=nordvpn-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=nordvpn-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the NordVPN logo icon
 

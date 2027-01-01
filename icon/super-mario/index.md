@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/super-mario/
 
 The super mario icon is a free brands icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/super-mario.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=super-mario) 
+[Download SVG](https://www.iconmonks.co/svg/regular/super-mario.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=super-mario) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/super-mario-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=super-mario) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=super-mario) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the super mario icon
 

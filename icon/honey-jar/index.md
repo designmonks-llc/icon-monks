@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/honey-jar/
 
 The honey jar icon is a free food icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/honey-jar.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=honey-jar) 
+[Download SVG](https://www.iconmonks.co/svg/regular/honey-jar.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=honey-jar) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/honey-jar-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=honey-jar) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=honey-jar) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the honey jar icon
 

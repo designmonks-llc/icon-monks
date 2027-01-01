@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/discord-logo/
 
 The Discord logo icon is a free single-color icon of the Discord mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Discord name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/discord-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=discord-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/discord-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=discord-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/discord-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=discord-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=discord-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Discord logo icon
 

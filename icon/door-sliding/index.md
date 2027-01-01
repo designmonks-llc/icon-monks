@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/door-sliding/
 
 The door sliding icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/door-sliding.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=door-sliding) 
+[Download SVG](https://www.iconmonks.co/svg/regular/door-sliding.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=door-sliding) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/door-sliding-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=door-sliding) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=door-sliding) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the door sliding icon
 

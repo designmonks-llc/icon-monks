@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/arduino-logo/
 
 The Arduino logo icon is a free single-color icon of the Arduino mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Arduino name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/arduino-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=arduino-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/arduino-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=arduino-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/arduino-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=arduino-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=arduino-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Arduino logo icon
 

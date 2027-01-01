@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/eraser-slash/
 
 The eraser slash icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/eraser-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=eraser-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/eraser-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=eraser-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/eraser-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=eraser-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=eraser-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the eraser slash icon
 

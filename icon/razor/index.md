@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/razor/
 
 The razor icon is a free objects icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/razor.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=razor) 
+[Download SVG](https://www.iconmonks.co/svg/regular/razor.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=razor) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/razor-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=razor) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=razor) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the razor icon
 

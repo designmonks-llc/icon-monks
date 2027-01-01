@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/rectangle/
 
 The rectangle icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/rectangle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=rectangle) 
+[Download SVG](https://www.iconmonks.co/svg/regular/rectangle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=rectangle) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/rectangle-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=rectangle) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=rectangle) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the rectangle icon
 

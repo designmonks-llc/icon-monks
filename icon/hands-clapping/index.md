@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/hands-clapping/
 
 The hands clapping icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/hands-clapping.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=hands-clapping) 
+[Download SVG](https://www.iconmonks.co/svg/regular/hands-clapping.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=hands-clapping) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/hands-clapping-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=hands-clapping) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=hands-clapping) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the hands clapping icon
 

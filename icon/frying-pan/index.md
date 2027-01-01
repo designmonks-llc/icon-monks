@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/frying-pan/
 
 The frying pan icon is a free food icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/frying-pan.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=frying-pan) 
+[Download SVG](https://www.iconmonks.co/svg/regular/frying-pan.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=frying-pan) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/frying-pan-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=frying-pan) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=frying-pan) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the frying pan icon
 

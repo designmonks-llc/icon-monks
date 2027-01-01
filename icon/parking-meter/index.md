@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/parking-meter/
 
 The parking meter icon is a free transport icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/parking-meter.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=parking-meter) 
+[Download SVG](https://www.iconmonks.co/svg/regular/parking-meter.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=parking-meter) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/parking-meter-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=parking-meter) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=parking-meter) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the parking meter icon
 

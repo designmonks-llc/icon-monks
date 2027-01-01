@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/wallet-check/
 
 The wallet check icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/wallet-check.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=wallet-check) 
+[Download SVG](https://www.iconmonks.co/svg/regular/wallet-check.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=wallet-check) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/wallet-check-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=wallet-check) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=wallet-check) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the wallet check icon
 

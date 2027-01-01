@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/badge-21-plus/
 
 The badge 21 plus icon is a free letters & numbers icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/badge-21-plus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=badge-21-plus) 
+[Download SVG](https://www.iconmonks.co/svg/regular/badge-21-plus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=badge-21-plus) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/badge-21-plus-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=badge-21-plus) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=badge-21-plus) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the badge 21 plus icon
 

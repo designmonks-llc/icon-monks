@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-prohibit/
 
 The file prohibit icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-prohibit.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-prohibit) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-prohibit.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-prohibit) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-prohibit-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-prohibit) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-prohibit) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file prohibit icon
 

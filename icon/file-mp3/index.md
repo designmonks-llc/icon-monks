@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-mp3/
 
 The file mp3 icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-mp3.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-mp3) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-mp3.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-mp3) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-mp3-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-mp3) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-mp3) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file mp3 icon
 
@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the file mp3 icon
 
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
-* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 51
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
 
 ## Tags

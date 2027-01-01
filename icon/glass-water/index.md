@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/glass-water/
 
 The glass water icon is a free food icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/glass-water.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=glass-water) 
+[Download SVG](https://www.iconmonks.co/svg/regular/glass-water.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=glass-water) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/glass-water-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=glass-water) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=glass-water) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the glass water icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/caret-circle-double-left/
 
 The caret circle double left icon is a free arrows icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/caret-circle-double-left.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=caret-circle-double-left) 
+[Download SVG](https://www.iconmonks.co/svg/regular/caret-circle-double-left.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=caret-circle-double-left) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/caret-circle-double-left-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=caret-circle-double-left) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=caret-circle-double-left) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the caret circle double left icon
 

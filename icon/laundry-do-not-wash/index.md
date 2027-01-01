@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/laundry-do-not-wash/
 
 The laundry do not wash icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/laundry-do-not-wash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=laundry-do-not-wash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/laundry-do-not-wash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=laundry-do-not-wash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/laundry-do-not-wash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=laundry-do-not-wash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=laundry-do-not-wash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the laundry do not wash icon
 

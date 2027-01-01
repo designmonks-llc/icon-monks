@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/list-x/
 
 The list x icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/list-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=list-x) 
+[Download SVG](https://www.iconmonks.co/svg/regular/list-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=list-x) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/list-x-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=list-x) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=list-x) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the list x icon
 
@@ -107,8 +107,8 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the list x icon
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
 * [list icons](https://www.iconmonks.co/topics/list-icons/) 38
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 
 ## Tags
 

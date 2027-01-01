@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/gamepad-button-shape/
 
 The gamepad button shape icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/gamepad-button-shape.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=gamepad-button-shape) 
+[Download SVG](https://www.iconmonks.co/svg/regular/gamepad-button-shape.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=gamepad-button-shape) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/gamepad-button-shape-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=gamepad-button-shape) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=gamepad-button-shape) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the gamepad button shape icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/lit-logo/
 
 The Lit logo icon is a free single-color icon of the Lit mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Lit name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/lit-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=lit-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/lit-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=lit-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/lit-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=lit-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=lit-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Lit logo icon
 

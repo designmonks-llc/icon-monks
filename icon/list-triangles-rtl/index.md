@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/list-triangles-rtl/
 
 The list triangles rtl icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/list-triangles-rtl.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=list-triangles-rtl) 
+[Download SVG](https://www.iconmonks.co/svg/regular/list-triangles-rtl.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=list-triangles-rtl) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/list-triangles-rtl-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=list-triangles-rtl) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=list-triangles-rtl) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the list triangles rtl icon
 

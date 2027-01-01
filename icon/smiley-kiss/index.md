@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/smiley-kiss/
 
 The smiley kiss icon is a free emoji icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/smiley-kiss.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=smiley-kiss) 
+[Download SVG](https://www.iconmonks.co/svg/regular/smiley-kiss.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=smiley-kiss) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/smiley-kiss-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=smiley-kiss) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=smiley-kiss) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the smiley kiss icon
 

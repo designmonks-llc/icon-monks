@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/fold-down/
 
 The fold down icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/fold-down.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=fold-down) 
+[Download SVG](https://www.iconmonks.co/svg/regular/fold-down.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=fold-down) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/fold-down-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=fold-down) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=fold-down) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the fold down icon
 
