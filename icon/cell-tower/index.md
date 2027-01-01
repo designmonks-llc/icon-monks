@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/cell-tower/
 
 The cell tower icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/cell-tower.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=cell-tower) 
+[Download SVG](https://www.iconmonks.co/svg/regular/cell-tower.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=cell-tower) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/cell-tower-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=cell-tower) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=cell-tower) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the cell tower icon
 

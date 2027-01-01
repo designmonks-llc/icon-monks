@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/financial-report/
 
 The financial report icon is a free business icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/financial-report.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=financial-report) 
+[Download SVG](https://www.iconmonks.co/svg/regular/financial-report.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=financial-report) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/financial-report-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=financial-report) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=financial-report) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the financial report icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/periscope-logo/
 
 The Periscope logo icon is a free single-color icon of the Periscope mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Periscope name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/periscope-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=periscope-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/periscope-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=periscope-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/periscope-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=periscope-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=periscope-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Periscope logo icon
 
@@ -124,6 +124,7 @@ This is a single-color Periscope icon for interfaces. For the official full-colo
 ## Collections with the Periscope logo icon
 
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
 
 ## Tags

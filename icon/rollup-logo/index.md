@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/rollup-logo/
 
 The Rollup logo icon is a free single-color icon of the Rollup mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Rollup name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/rollup-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=rollup-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/rollup-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=rollup-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/rollup-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=rollup-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=rollup-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Rollup logo icon
 

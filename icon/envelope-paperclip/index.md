@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/envelope-paperclip/
 
 The envelope paperclip icon is a free communication icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/envelope-paperclip.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=envelope-paperclip) 
+[Download SVG](https://www.iconmonks.co/svg/regular/envelope-paperclip.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=envelope-paperclip) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/envelope-paperclip-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=envelope-paperclip) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=envelope-paperclip) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the envelope paperclip icon
 

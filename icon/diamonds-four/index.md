@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/diamonds-four/
 
 The diamonds four icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/diamonds-four.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=diamonds-four) 
+[Download SVG](https://www.iconmonks.co/svg/regular/diamonds-four.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=diamonds-four) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/diamonds-four-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=diamonds-four) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=diamonds-four) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the diamonds four icon
 

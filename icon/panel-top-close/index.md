@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/panel-top-close/
 
 The panel top close icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/panel-top-close.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=panel-top-close) 
+[Download SVG](https://www.iconmonks.co/svg/regular/panel-top-close.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=panel-top-close) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/panel-top-close-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=panel-top-close) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=panel-top-close) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the panel top close icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/database-x/
 
 The database x icon is a free development icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/database-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=database-x) 
+[Download SVG](https://www.iconmonks.co/svg/regular/database-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=database-x) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/database-x-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=database-x) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=database-x) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the database x icon
 
@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the database x icon
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [storage icons](https://www.iconmonks.co/topics/storage-icons/) 47
 * [database icons](https://www.iconmonks.co/topics/database-icons/) 56
 

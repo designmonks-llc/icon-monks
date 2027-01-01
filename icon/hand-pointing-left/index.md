@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/hand-pointing-left/
 
 The hand pointing left icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/hand-pointing-left.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=hand-pointing-left) 
+[Download SVG](https://www.iconmonks.co/svg/regular/hand-pointing-left.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=hand-pointing-left) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/hand-pointing-left-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=hand-pointing-left) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=hand-pointing-left) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the hand pointing left icon
 

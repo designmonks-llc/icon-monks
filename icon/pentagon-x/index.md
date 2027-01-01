@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/pentagon-x/
 
 The pentagon x icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/pentagon-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=pentagon-x) 
+[Download SVG](https://www.iconmonks.co/svg/regular/pentagon-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=pentagon-x) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/pentagon-x-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=pentagon-x) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=pentagon-x) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the pentagon x icon
 
@@ -107,8 +107,8 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the pentagon x icon
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
 * [cancel icons](https://www.iconmonks.co/topics/cancel-icons/) 35
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 
 ## Tags
 

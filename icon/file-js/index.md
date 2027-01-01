@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-js/
 
 The file js icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-js.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-js) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-js.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-js) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-js-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-js) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-js) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file js icon
 
@@ -109,7 +109,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 * [script icons](https://www.iconmonks.co/topics/script-icons/) 23
 * [javascript icons](https://www.iconmonks.co/topics/javascript-icons/) 28
-* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 51
 * [code icons](https://www.iconmonks.co/topics/code-icons/) 111
 
 ## Tags

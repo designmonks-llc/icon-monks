@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/tesla-logo/
 
 The Tesla logo icon is a free single-color icon of the Tesla mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Tesla name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/tesla-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=tesla-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/tesla-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=tesla-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/tesla-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=tesla-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=tesla-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Tesla logo icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-x/
 
 The file x icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-x) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-x) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-x-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-x) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-x) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file x icon
 
@@ -107,7 +107,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the file x icon
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [error icons](https://www.iconmonks.co/topics/error-icons/) 53
 * [document icons](https://www.iconmonks.co/topics/document-icons/) 91
 

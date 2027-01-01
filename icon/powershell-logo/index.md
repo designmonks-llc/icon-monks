@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/powershell-logo/
 
 The PowerShell logo icon is a free single-color icon of the PowerShell mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The PowerShell name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/powershell-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=powershell-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/powershell-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=powershell-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/powershell-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=powershell-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=powershell-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the PowerShell logo icon
 

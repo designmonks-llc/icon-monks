@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/augmented-reality-slash/
 
 The augmented reality slash icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/augmented-reality-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=augmented-reality-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/augmented-reality-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=augmented-reality-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/augmented-reality-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=augmented-reality-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=augmented-reality-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the augmented reality slash icon
 

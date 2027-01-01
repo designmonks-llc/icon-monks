@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/dropbox-logo/
 
 The Dropbox logo icon is a free single-color icon of the Dropbox mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Dropbox name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/dropbox-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=dropbox-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/dropbox-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=dropbox-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/dropbox-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=dropbox-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=dropbox-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Dropbox logo icon
 

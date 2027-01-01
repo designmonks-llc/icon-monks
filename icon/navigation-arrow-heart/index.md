@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/navigation-arrow-heart/
 
 The navigation arrow heart icon is a free maps icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/navigation-arrow-heart.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=navigation-arrow-heart) 
+[Download SVG](https://www.iconmonks.co/svg/regular/navigation-arrow-heart.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=navigation-arrow-heart) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/navigation-arrow-heart-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=navigation-arrow-heart) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=navigation-arrow-heart) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the navigation arrow heart icon
 

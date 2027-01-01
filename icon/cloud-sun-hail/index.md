@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/cloud-sun-hail/
 
 The cloud sun hail icon is a free weather icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/cloud-sun-hail.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=cloud-sun-hail) 
+[Download SVG](https://www.iconmonks.co/svg/regular/cloud-sun-hail.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=cloud-sun-hail) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/cloud-sun-hail-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=cloud-sun-hail) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=cloud-sun-hail) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the cloud sun hail icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/note-blank/
 
 The note blank icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/note-blank.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=note-blank) 
+[Download SVG](https://www.iconmonks.co/svg/regular/note-blank.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=note-blank) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/note-blank-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=note-blank) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=note-blank) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the note blank icon
 

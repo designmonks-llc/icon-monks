@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-ttf/
 
 The file ttf icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-ttf.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-ttf) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-ttf.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-ttf) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-ttf-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-ttf) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-ttf) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file ttf icon
 
@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the file ttf icon
 
 * [font icons](https://www.iconmonks.co/topics/font-icons/) 14
-* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 51
 
 ## Tags
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/devices-slash/
 
 The devices slash icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/devices-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=devices-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/devices-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=devices-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/devices-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=devices-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=devices-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the devices slash icon
 

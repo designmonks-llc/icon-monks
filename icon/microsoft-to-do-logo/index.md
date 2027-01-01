@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/microsoft-to-do-logo/
 
 The Microsoft To Do logo icon is a free single-color icon of the Microsoft To Do mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Microsoft To Do name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/microsoft-to-do-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=microsoft-to-do-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/microsoft-to-do-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=microsoft-to-do-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/microsoft-to-do-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=microsoft-to-do-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=microsoft-to-do-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Microsoft To Do logo icon
 

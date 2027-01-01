@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/folder-image/
 
 The folder image icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/folder-image.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=folder-image) 
+[Download SVG](https://www.iconmonks.co/svg/regular/folder-image.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=folder-image) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/folder-image-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=folder-image) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=folder-image) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the folder image icon
 

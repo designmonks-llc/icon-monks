@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/code-variable-x/
 
 The code variable x icon is a free development icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/code-variable-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=code-variable-x) 
+[Download SVG](https://www.iconmonks.co/svg/regular/code-variable-x.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=code-variable-x) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/code-variable-x-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=code-variable-x) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=code-variable-x) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the code variable x icon
 

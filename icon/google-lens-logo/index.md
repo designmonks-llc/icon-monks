@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/google-lens-logo/
 
 The Google Lens logo icon is a free single-color icon of the Google Lens mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Google Lens name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/google-lens-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=google-lens-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/google-lens-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=google-lens-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/google-lens-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=google-lens-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=google-lens-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Google Lens logo icon
 

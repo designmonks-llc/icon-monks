@@ -726,7 +726,7 @@ function renderGrid() {
     return;
   }
   $('grid').innerHTML = ''; drawn = 0;
-  // Draw far enough to include an icon named in the link (?icon=), once; otherwise just the first chunk.
+  // Draw far enough to include an icon named in the link (?icon= or #icon=), once; otherwise just the first chunk.
   drawMore(jumpTo ? shown.findIndex((i) => i.name === jumpTo) + 1 : 0);
   jumpTo = '';
   // With no search or category the line shows the headline count; filtering shows the real numbers.
@@ -965,11 +965,26 @@ $('cat').insertAdjacentHTML('beforeend', Object.keys(cats).sort().map((c) => `<o
 const params = (() => { try { return new URLSearchParams(location.search); } catch { return new URLSearchParams(); } })();
 if (params.get('q')) { state.q = params.get('q'); $('q').value = state.q; }
 if (cats[params.get('category')]) { state.cat = params.get('category'); $('cat').value = state.cat; }
+function iconFromHash() {
+  try { return new URLSearchParams(String(location.hash || '').replace(/^#/, '')).get('icon') || ''; }
+  catch { return ''; }
+}
 if (byName[params.get('icon')]) {
   state.selected = jumpTo = params.get('icon');
-  // A shared ?icon= link is the same content as that icon's own page, so point search engines there.
-  const canon = document.querySelector('link[rel="canonical"]');
-  if (canon && HAS_PAGES) canon.href = new URL(`icon/${state.selected}/`, location.href).href;
+} else if (byName[iconFromHash()]) {
+  // #icon=<slug> opens the same detail panel as ?icon=<slug>, and keeps the homepage canonical.
+  state.selected = jumpTo = iconFromHash();
+}
+// Query ?icon= URLs stay usable for people, but they should not compete with /icon/<slug>/ in search.
+if (params.has('icon')) {
+  let robots = document.querySelector('meta[name="robots"]');
+  if (!robots) {
+    robots = document.createElement('meta');
+    robots.setAttribute('name', 'robots');
+    (document.head || document.documentElement).appendChild(robots);
+  }
+  robots.setAttribute('content', 'noindex, follow');
+  document.querySelector('link[rel="canonical"]')?.remove();
 }
 if (WEIGHTS.includes(params.get('weight'))) state.weight = params.get('weight');
 let urlTimer;
@@ -995,6 +1010,16 @@ if (state.selected) loadWeight(state.weight).then(() => {
   select(state.selected);
   document.querySelector(`.tile[data-name="${state.selected}"]`)?.scrollIntoView({ block: 'center' });
 }, () => {});
+window.addEventListener('hashchange', () => {
+  const name = iconFromHash();
+  if (!byName[name]) return;
+  jumpTo = name;
+  renderGrid();
+  loadWeight(state.weight).then(() => {
+    select(name);
+    document.querySelector(`.tile[data-name="${name}"]`)?.scrollIntoView({ block: 'center' });
+  }, () => {});
+});
 // Specimen: one icon stepping through the five weights (paths ship with the page). It rests when motion is reduced,
 // and switches to whichever icon is selected below.
 const SPEC = DATA.specimen;

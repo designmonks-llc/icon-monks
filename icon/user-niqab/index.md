@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/user-niqab/
 
 The user niqab icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/user-niqab.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=user-niqab) 
+[Download SVG](https://www.iconmonks.co/svg/regular/user-niqab.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=user-niqab) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/user-niqab-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=user-niqab) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=user-niqab) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the user niqab icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/stack-lightning/
 
 The stack lightning icon is a free science icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/stack-lightning.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=stack-lightning) 
+[Download SVG](https://www.iconmonks.co/svg/regular/stack-lightning.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=stack-lightning) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/stack-lightning-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=stack-lightning) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=stack-lightning) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the stack lightning icon
 

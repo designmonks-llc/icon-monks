@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/pi-minus/
 
 The pi minus icon is a free letters & numbers icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/pi-minus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=pi-minus) 
+[Download SVG](https://www.iconmonks.co/svg/regular/pi-minus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=pi-minus) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/pi-minus-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=pi-minus) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=pi-minus) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the pi minus icon
 
@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the pi minus icon
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [math icons](https://www.iconmonks.co/topics/math-icons/) 60
 
 ## Tags

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/inner-shadow-right/
 
 The inner shadow right icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/inner-shadow-right.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=inner-shadow-right) 
+[Download SVG](https://www.iconmonks.co/svg/regular/inner-shadow-right.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=inner-shadow-right) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/inner-shadow-right-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=inner-shadow-right) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=inner-shadow-right) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the inner shadow right icon
 

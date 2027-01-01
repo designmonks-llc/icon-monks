@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/file-xls/
 
 The file xls icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/file-xls.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=file-xls) 
+[Download SVG](https://www.iconmonks.co/svg/regular/file-xls.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=file-xls) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/file-xls-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=file-xls) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=file-xls) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the file xls icon
 
@@ -108,7 +108,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the file xls icon
 
 * [spreadsheet icons](https://www.iconmonks.co/topics/spreadsheet-icons/) 26
-* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 47
+* [file type icons](https://www.iconmonks.co/topics/file-type-icons/) 51
 
 ## Tags
 

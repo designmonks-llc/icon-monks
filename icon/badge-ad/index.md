@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/badge-ad/
 
 The badge ad icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/badge-ad.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=badge-ad) 
+[Download SVG](https://www.iconmonks.co/svg/regular/badge-ad.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=badge-ad) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/badge-ad-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=badge-ad) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=badge-ad) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the badge ad icon
 

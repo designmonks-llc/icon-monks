@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/youtube-logo/
 
 The YouTube logo icon is a free single-color icon of the YouTube mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The YouTube name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/youtube-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=youtube-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/youtube-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=youtube-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/youtube-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=youtube-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=youtube-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the YouTube logo icon
 
@@ -124,7 +124,7 @@ This is a single-color YouTube icon for interfaces. For the official full-color 
 ## Collections with the YouTube logo icon
 
 * [play icons](https://www.iconmonks.co/topics/play-icons/) 18
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [social media icons](https://www.iconmonks.co/topics/social-media-icons/) 49
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/ai-agent/
 
 The AI agent icon is a free robot head with a sparkle from Icon Monks, used for AI agents, agentic AI and autonomous assistants. It comes in five weights: light, regular, bold, fill and duotone. Download it as SVG or PNG with a transparent background, or use it in React, Vue, Flutter, SwiftUI and Jetpack Compose. It is MIT licensed.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/ai-agent.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=ai-agent) 
+[Download SVG](https://www.iconmonks.co/svg/regular/ai-agent.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=ai-agent) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/ai-agent-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=ai-agent) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=ai-agent) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the AI agent icon
 

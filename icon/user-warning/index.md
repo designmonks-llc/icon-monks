@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/user-warning/
 
 The user warning icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/user-warning.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=user-warning) 
+[Download SVG](https://www.iconmonks.co/svg/regular/user-warning.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=user-warning) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/user-warning-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=user-warning) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=user-warning) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the user warning icon
 

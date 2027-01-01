@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/arrow-square-left/
 
 The arrow square left icon is a free arrows icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/arrow-square-left.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=arrow-square-left) 
+[Download SVG](https://www.iconmonks.co/svg/regular/arrow-square-left.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=arrow-square-left) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/arrow-square-left-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=arrow-square-left) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=arrow-square-left) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the arrow square left icon
 

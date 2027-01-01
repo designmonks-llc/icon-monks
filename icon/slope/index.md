@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/slope/
 
 The slope icon is a free science icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/slope.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=slope) 
+[Download SVG](https://www.iconmonks.co/svg/regular/slope.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=slope) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/slope-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=slope) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=slope) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the slope icon
 

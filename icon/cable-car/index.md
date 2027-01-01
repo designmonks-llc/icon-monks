@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/cable-car/
 
 The cable car icon is a free transport icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/cable-car.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=cable-car) 
+[Download SVG](https://www.iconmonks.co/svg/regular/cable-car.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=cable-car) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/cable-car-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=cable-car) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=cable-car) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the cable car icon
 

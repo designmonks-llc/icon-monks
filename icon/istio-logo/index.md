@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/istio-logo/
 
 The Istio logo icon is a free single-color icon of the Istio mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Istio name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/istio-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=istio-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/istio-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=istio-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/istio-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=istio-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=istio-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Istio logo icon
 

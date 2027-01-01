@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/replay-30/
 
 The replay 30 icon is a free media icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/replay-30.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=replay-30) 
+[Download SVG](https://www.iconmonks.co/svg/regular/replay-30.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=replay-30) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/replay-30-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=replay-30) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=replay-30) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the replay 30 icon
 

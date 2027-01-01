@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/sublime-text-logo/
 
 The Sublime Text logo icon is a free single-color icon of the Sublime Text mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Sublime Text name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/sublime-text-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=sublime-text-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/sublime-text-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=sublime-text-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/sublime-text-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=sublime-text-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=sublime-text-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Sublime Text logo icon
 

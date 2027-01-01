@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/piano-keys/
 
 The piano keys icon is a free media icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/piano-keys.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=piano-keys) 
+[Download SVG](https://www.iconmonks.co/svg/regular/piano-keys.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=piano-keys) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/piano-keys-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=piano-keys) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=piano-keys) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the piano keys icon
 

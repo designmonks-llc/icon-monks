@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/vimeo-logo/
 
 The Vimeo logo icon is a free single-color icon of the Vimeo mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Vimeo name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/vimeo-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=vimeo-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/vimeo-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=vimeo-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/vimeo-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=vimeo-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=vimeo-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Vimeo logo icon
 
@@ -123,7 +123,7 @@ This is a single-color Vimeo icon for interfaces. For the official full-color lo
 
 ## Collections with the Vimeo logo icon
 
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
 
 ## Tags

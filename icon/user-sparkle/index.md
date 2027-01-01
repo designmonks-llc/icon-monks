@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/user-sparkle/
 
 The user sparkle icon is a free people icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/user-sparkle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=user-sparkle) 
+[Download SVG](https://www.iconmonks.co/svg/regular/user-sparkle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=user-sparkle) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/user-sparkle-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=user-sparkle) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=user-sparkle) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the user sparkle icon
 

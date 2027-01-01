@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/book-minus/
 
 The book minus icon is a free education icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/book-minus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=book-minus) 
+[Download SVG](https://www.iconmonks.co/svg/regular/book-minus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=book-minus) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/book-minus-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=book-minus) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=book-minus) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the book minus icon
 
@@ -108,8 +108,8 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 ## Collections with the book minus icon
 
 * [library icons](https://www.iconmonks.co/topics/library-icons/) 19
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
 * [book icons](https://www.iconmonks.co/topics/book-icons/) 29
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 
 ## Tags
 

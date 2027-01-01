@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/book-arrow-up/
 
 The book arrow up icon is a free education icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/book-arrow-up.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=book-arrow-up) 
+[Download SVG](https://www.iconmonks.co/svg/regular/book-arrow-up.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=book-arrow-up) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/book-arrow-up-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=book-arrow-up) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=book-arrow-up) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the book arrow up icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/map-pin-gear/
 
 The map pin gear icon is a free maps icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/map-pin-gear.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=map-pin-gear) 
+[Download SVG](https://www.iconmonks.co/svg/regular/map-pin-gear.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=map-pin-gear) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/map-pin-gear-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=map-pin-gear) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=map-pin-gear) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the map pin gear icon
 

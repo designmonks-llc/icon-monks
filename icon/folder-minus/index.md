@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/folder-minus/
 
 The folder minus icon is a free files icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/folder-minus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=folder-minus) 
+[Download SVG](https://www.iconmonks.co/svg/regular/folder-minus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=folder-minus) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/folder-minus-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=folder-minus) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=folder-minus) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the folder minus icon
 
@@ -105,7 +105,7 @@ Need setup steps? See the [getting started guide](https://www.iconmonks.co/getti
 
 ## Collections with the folder minus icon
 
-* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 27
+* [delete icons](https://www.iconmonks.co/topics/delete-icons/) 41
 * [folder icons](https://www.iconmonks.co/topics/folder-icons/) 46
 
 ## Tags

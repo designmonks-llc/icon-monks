@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/blend-mode/
 
 The blend mode icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/blend-mode.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=blend-mode) 
+[Download SVG](https://www.iconmonks.co/svg/regular/blend-mode.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=blend-mode) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/blend-mode-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=blend-mode) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=blend-mode) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the blend mode icon
 

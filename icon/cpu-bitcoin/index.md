@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/cpu-bitcoin/
 
 The cpu bitcoin icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/cpu-bitcoin.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=cpu-bitcoin) 
+[Download SVG](https://www.iconmonks.co/svg/regular/cpu-bitcoin.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=cpu-bitcoin) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/cpu-bitcoin-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=cpu-bitcoin) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=cpu-bitcoin) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the cpu bitcoin icon
 

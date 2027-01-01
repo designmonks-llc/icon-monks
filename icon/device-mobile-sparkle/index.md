@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/device-mobile-sparkle/
 
 The device mobile sparkle icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/device-mobile-sparkle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=device-mobile-sparkle) 
+[Download SVG](https://www.iconmonks.co/svg/regular/device-mobile-sparkle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=device-mobile-sparkle) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/device-mobile-sparkle-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=device-mobile-sparkle) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=device-mobile-sparkle) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the device mobile sparkle icon
 

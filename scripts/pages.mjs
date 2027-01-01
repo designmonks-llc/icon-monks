@@ -374,13 +374,13 @@ ${HEADER_JS}
     <img src="${up}${svgFile(i.name, 'regular')}" alt="${esc(logo ? `${brand} logo` : `${T} icon`)} SVG, regular weight" width="192" height="192" fetchpriority="high">
     <figcaption>
       <a class="btn primary" href="${up}${svgFile(i.name, 'regular')}" download>Download SVG</a>
-      <a class="btn" href="${up}?icon=${i.name}">PNG, WebP or PDF</a>
+      <a class="btn" href="${up}#icon=${i.name}">PNG, WebP or PDF</a>
     </figcaption>
   </figure>
   <section class="weights" aria-label="Weights">
     ${data.weights.map((w) => `<figure><img src="${up}${svgFile(i.name, w)}" alt="${esc(T)} icon, ${w} weight" width="64" height="64"><figcaption>${w[0].toUpperCase() + w.slice(1)}</figcaption><a class="dl" href="${up}${svgFile(i.name, w)}" download>SVG</a></figure>`).join('\n    ')}
   </section>
-  <p class="actions"><a class="btn primary" href="${up}?icon=${i.name}">Open in the icon browser</a><span class="hint">Customize size and color, then download PNG, WebP or PDF.</span></p>${logo ? `
+  <p class="actions"><a class="btn primary" href="${up}#icon=${i.name}">Open in the icon browser</a><span class="hint">Customize size and color, then download PNG, WebP or PDF.</span></p>${logo ? `
   <h2>Download the ${esc(brand)} logo icon</h2>
   <p>Download the ${esc(brand)} logo icon as SVG in light, regular, bold, fill or duotone. PNG, WebP or PDF are available through the icon browser.</p>
   ${factTable(data.weights.map((w) => [w[0].toUpperCase() + w.slice(1), `<a href="${up}${svgFile(i.name, w)}" download>SVG</a>`]))}` : ''}

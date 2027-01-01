@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/drop-lightning/
 
 The drop lightning icon is a free nature icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/drop-lightning.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=drop-lightning) 
+[Download SVG](https://www.iconmonks.co/svg/regular/drop-lightning.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=drop-lightning) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/drop-lightning-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=drop-lightning) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=drop-lightning) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the drop lightning icon
 

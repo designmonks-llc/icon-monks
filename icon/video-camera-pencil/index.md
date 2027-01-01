@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/video-camera-pencil/
 
 The video camera pencil icon is a free media icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/video-camera-pencil.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=video-camera-pencil) 
+[Download SVG](https://www.iconmonks.co/svg/regular/video-camera-pencil.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=video-camera-pencil) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/video-camera-pencil-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=video-camera-pencil) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=video-camera-pencil) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the video camera pencil icon
 

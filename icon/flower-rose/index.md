@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/flower-rose/
 
 The flower rose icon is a free nature icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/flower-rose.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=flower-rose) 
+[Download SVG](https://www.iconmonks.co/svg/regular/flower-rose.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=flower-rose) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/flower-rose-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=flower-rose) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=flower-rose) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the flower rose icon
 

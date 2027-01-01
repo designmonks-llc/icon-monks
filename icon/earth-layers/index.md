@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/earth-layers/
 
 The earth layers icon is a free science icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/earth-layers.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=earth-layers) 
+[Download SVG](https://www.iconmonks.co/svg/regular/earth-layers.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=earth-layers) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/earth-layers-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=earth-layers) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=earth-layers) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the earth layers icon
 

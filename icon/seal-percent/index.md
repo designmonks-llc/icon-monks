@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/seal-percent/
 
 The seal percent icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/seal-percent.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=seal-percent) 
+[Download SVG](https://www.iconmonks.co/svg/regular/seal-percent.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=seal-percent) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/seal-percent-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=seal-percent) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=seal-percent) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the seal percent icon
 

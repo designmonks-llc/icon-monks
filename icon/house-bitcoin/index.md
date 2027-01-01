@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/house-bitcoin/
 
 The house bitcoin icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/house-bitcoin.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=house-bitcoin) 
+[Download SVG](https://www.iconmonks.co/svg/regular/house-bitcoin.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=house-bitcoin) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/house-bitcoin-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=house-bitcoin) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=house-bitcoin) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the house bitcoin icon
 

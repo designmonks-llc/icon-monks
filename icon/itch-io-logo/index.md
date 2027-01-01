@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/itch-io-logo/
 
 The itch.io logo icon is a free single-color icon of the itch.io mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The itch.io name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/itch-io-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=itch-io-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/itch-io-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=itch-io-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/itch-io-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=itch-io-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=itch-io-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the itch.io logo icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/rows-three/
 
 The rows three icon is a free editor icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/rows-three.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=rows-three) 
+[Download SVG](https://www.iconmonks.co/svg/regular/rows-three.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=rows-three) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/rows-three-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=rows-three) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=rows-three) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the rows three icon
 

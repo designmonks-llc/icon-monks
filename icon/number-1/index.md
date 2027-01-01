@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/number-1/
 
 The number 1 icon is a free letters & numbers icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/number-1.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=number-1) 
+[Download SVG](https://www.iconmonks.co/svg/regular/number-1.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=number-1) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/number-1-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=number-1) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=number-1) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the number 1 icon
 

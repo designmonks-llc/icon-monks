@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/laundry-gentle/
 
 The laundry gentle icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/laundry-gentle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=laundry-gentle) 
+[Download SVG](https://www.iconmonks.co/svg/regular/laundry-gentle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=laundry-gentle) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/laundry-gentle-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=laundry-gentle) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=laundry-gentle) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the laundry gentle icon
 

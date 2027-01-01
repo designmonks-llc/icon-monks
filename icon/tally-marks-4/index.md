@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/tally-marks-4/
 
 The tally marks 4 icon is a free symbols icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/tally-marks-4.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=tally-marks-4) 
+[Download SVG](https://www.iconmonks.co/svg/regular/tally-marks-4.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=tally-marks-4) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/tally-marks-4-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=tally-marks-4) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=tally-marks-4) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the tally marks 4 icon
 

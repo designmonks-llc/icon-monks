@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/stroke-curved/
 
 The stroke curved icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/stroke-curved.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=stroke-curved) 
+[Download SVG](https://www.iconmonks.co/svg/regular/stroke-curved.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=stroke-curved) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/stroke-curved-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=stroke-curved) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=stroke-curved) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the stroke curved icon
 

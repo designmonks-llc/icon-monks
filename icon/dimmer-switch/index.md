@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/dimmer-switch/
 
 The dimmer switch icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/dimmer-switch.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=dimmer-switch) 
+[Download SVG](https://www.iconmonks.co/svg/regular/dimmer-switch.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=dimmer-switch) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/dimmer-switch-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=dimmer-switch) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=dimmer-switch) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the dimmer switch icon
 

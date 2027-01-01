@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/flipkart-logo/
 
 The Flipkart logo icon is a free single-color icon of the Flipkart mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Flipkart name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/flipkart-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=flipkart-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/flipkart-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=flipkart-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/flipkart-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=flipkart-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=flipkart-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Flipkart logo icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/receipt-currency-franc/
 
 The receipt currency franc icon is a free commerce icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/receipt-currency-franc.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=receipt-currency-franc) 
+[Download SVG](https://www.iconmonks.co/svg/regular/receipt-currency-franc.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=receipt-currency-franc) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/receipt-currency-franc-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=receipt-currency-franc) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=receipt-currency-franc) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the receipt currency franc icon
 

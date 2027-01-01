@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/crunchyroll-logo/
 
 The Crunchyroll logo icon is a free single-color icon of the Crunchyroll mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Crunchyroll name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/crunchyroll-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=crunchyroll-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/crunchyroll-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=crunchyroll-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/crunchyroll-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=crunchyroll-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=crunchyroll-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Crunchyroll logo icon
 
@@ -123,7 +123,7 @@ This is a single-color Crunchyroll icon for interfaces. For the official full-co
 
 ## Collections with the Crunchyroll logo icon
 
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [video icons](https://www.iconmonks.co/topics/video-icons/) 60
 
 ## Tags

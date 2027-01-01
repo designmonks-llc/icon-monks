@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/broom/
 
 The broom icon is a free home icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/broom.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=broom) 
+[Download SVG](https://www.iconmonks.co/svg/regular/broom.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=broom) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/broom-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=broom) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=broom) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the broom icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/spotify-logo/
 
 The Spotify logo icon is a free single-color icon of the Spotify mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Spotify name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/spotify-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=spotify-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/spotify-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=spotify-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/spotify-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=spotify-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=spotify-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Spotify logo icon
 
@@ -124,7 +124,7 @@ This is a single-color Spotify icon for interfaces. For the official full-color 
 ## Collections with the Spotify logo icon
 
 * [playlist icons](https://www.iconmonks.co/topics/playlist-icons/) 12
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 * [audio icons](https://www.iconmonks.co/topics/audio-icons/) 42
 * [music icons](https://www.iconmonks.co/topics/music-icons/) 78
 

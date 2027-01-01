@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/obs-logo/
 
 The OBS logo icon is a free single-color icon of the OBS mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The OBS name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/obs-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=obs-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/obs-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=obs-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/obs-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=obs-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=obs-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the OBS logo icon
 
@@ -124,7 +124,7 @@ This is a single-color OBS icon for interfaces. For the official full-color logo
 ## Collections with the OBS logo icon
 
 * [broadcast icons](https://www.iconmonks.co/topics/broadcast-icons/) 12
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 
 ## Tags
 

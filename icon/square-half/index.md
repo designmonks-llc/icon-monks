@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/square-half/
 
 The square half icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/square-half.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=square-half) 
+[Download SVG](https://www.iconmonks.co/svg/regular/square-half.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=square-half) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/square-half-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=square-half) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=square-half) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the square half icon
 

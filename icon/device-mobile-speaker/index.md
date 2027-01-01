@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/device-mobile-speaker/
 
 The device mobile speaker icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/device-mobile-speaker.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=device-mobile-speaker) 
+[Download SVG](https://www.iconmonks.co/svg/regular/device-mobile-speaker.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=device-mobile-speaker) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/device-mobile-speaker-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=device-mobile-speaker) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=device-mobile-speaker) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the device mobile speaker icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/building-office-minus/
 
 The building office minus icon is a free business icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/building-office-minus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=building-office-minus) 
+[Download SVG](https://www.iconmonks.co/svg/regular/building-office-minus.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=building-office-minus) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/building-office-minus-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=building-office-minus) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=building-office-minus) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the building office minus icon
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/gimp-logo/
 
 The GIMP logo icon is a free single-color icon of the GIMP mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The GIMP name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/gimp-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=gimp-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/gimp-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=gimp-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/gimp-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=gimp-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=gimp-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the GIMP logo icon
 

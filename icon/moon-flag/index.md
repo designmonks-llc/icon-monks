@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/moon-flag/
 
 The moon flag icon is a free science icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/moon-flag.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=moon-flag) 
+[Download SVG](https://www.iconmonks.co/svg/regular/moon-flag.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=moon-flag) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/moon-flag-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=moon-flag) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=moon-flag) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the moon flag icon
 

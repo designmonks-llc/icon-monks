@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/buildings/
 
 The buildings icon is a free business icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/buildings.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=buildings) 
+[Download SVG](https://www.iconmonks.co/svg/regular/buildings.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=buildings) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/buildings-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=buildings) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=buildings) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the buildings icon
 

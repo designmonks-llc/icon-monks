@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/map-trifold-share/
 
 The map trifold share icon is a free maps icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/map-trifold-share.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=map-trifold-share) 
+[Download SVG](https://www.iconmonks.co/svg/regular/map-trifold-share.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=map-trifold-share) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/map-trifold-share-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=map-trifold-share) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=map-trifold-share) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the map trifold share icon
 

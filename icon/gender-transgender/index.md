@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/gender-transgender/
 
 The gender transgender icon is a free symbols icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/gender-transgender.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=gender-transgender) 
+[Download SVG](https://www.iconmonks.co/svg/regular/gender-transgender.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=gender-transgender) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/gender-transgender-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=gender-transgender) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=gender-transgender) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the gender transgender icon
 

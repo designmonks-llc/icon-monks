@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/subaru-logo/
 
 The Subaru logo icon is a free single-color icon of the Subaru mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Subaru name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/subaru-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=subaru-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/subaru-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=subaru-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/subaru-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=subaru-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=subaru-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Subaru logo icon
 

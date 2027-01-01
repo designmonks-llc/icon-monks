@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/arrow-clockwise-circle/
 
 The arrow clockwise circle icon is a free arrows icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/arrow-clockwise-circle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=arrow-clockwise-circle) 
+[Download SVG](https://www.iconmonks.co/svg/regular/arrow-clockwise-circle.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=arrow-clockwise-circle) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/arrow-clockwise-circle-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=arrow-clockwise-circle) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=arrow-clockwise-circle) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the arrow clockwise circle icon
 

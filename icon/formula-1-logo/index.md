@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/formula-1-logo/
 
 The Formula 1 logo icon is a free single-color icon of the Formula 1 mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Formula 1 name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/formula-1-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=formula-1-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/formula-1-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=formula-1-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/formula-1-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=formula-1-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=formula-1-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Formula 1 logo icon
 

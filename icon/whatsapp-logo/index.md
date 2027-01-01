@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/whatsapp-logo/
 
 The WhatsApp logo icon is a free single-color icon of the WhatsApp mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The WhatsApp name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/whatsapp-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=whatsapp-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/whatsapp-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=whatsapp-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/whatsapp-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=whatsapp-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=whatsapp-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the WhatsApp logo icon
 

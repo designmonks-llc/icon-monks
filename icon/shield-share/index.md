@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/shield-share/
 
 The shield share icon is a free security icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/shield-share.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=shield-share) 
+[Download SVG](https://www.iconmonks.co/svg/regular/shield-share.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=shield-share) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/shield-share-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=shield-share) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=shield-share) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the shield share icon
 

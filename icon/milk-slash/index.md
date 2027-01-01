@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/milk-slash/
 
 The milk slash icon is a free food icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/milk-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=milk-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/milk-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=milk-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/milk-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=milk-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=milk-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the milk slash icon
 

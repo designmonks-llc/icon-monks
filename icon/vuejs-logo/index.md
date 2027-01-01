@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/vuejs-logo/
 
 The Vue.js logo icon is a free single-color icon of the Vue.js mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Vue.js name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/vuejs-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=vuejs-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/vuejs-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=vuejs-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/vuejs-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=vuejs-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=vuejs-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Vue.js logo icon
 

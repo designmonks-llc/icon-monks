@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/moped-front/
 
 The moped front icon is a free transport icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/moped-front.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=moped-front) 
+[Download SVG](https://www.iconmonks.co/svg/regular/moped-front.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=moped-front) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/moped-front-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=moped-front) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=moped-front) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the moped front icon
 

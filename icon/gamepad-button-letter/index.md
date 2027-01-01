@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/gamepad-button-letter/
 
 The gamepad button letter icon is a free devices icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/gamepad-button-letter.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=gamepad-button-letter) 
+[Download SVG](https://www.iconmonks.co/svg/regular/gamepad-button-letter.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=gamepad-button-letter) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/gamepad-button-letter-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=gamepad-button-letter) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=gamepad-button-letter) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the gamepad button letter icon
 

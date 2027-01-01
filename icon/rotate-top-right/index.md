@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/rotate-top-right/
 
 The rotate top right icon is a free design icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/rotate-top-right.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=rotate-top-right) 
+[Download SVG](https://www.iconmonks.co/svg/regular/rotate-top-right.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=rotate-top-right) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/rotate-top-right-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=rotate-top-right) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=rotate-top-right) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the rotate top right icon
 

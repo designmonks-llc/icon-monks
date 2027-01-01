@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/mist/
 
 The mist icon is a free weather icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/mist.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=mist) 
+[Download SVG](https://www.iconmonks.co/svg/regular/mist.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=mist) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/mist-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=mist) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=mist) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the mist icon
 

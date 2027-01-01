@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/direction-horizontal/
 
 The direction horizontal icon is a free arrows icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/direction-horizontal.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=direction-horizontal) 
+[Download SVG](https://www.iconmonks.co/svg/regular/direction-horizontal.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=direction-horizontal) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/direction-horizontal-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=direction-horizontal) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=direction-horizontal) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the direction horizontal icon
 

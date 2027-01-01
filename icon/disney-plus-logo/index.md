@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/disney-plus-logo/
 
 The Disney+ logo icon is a free single-color icon of the Disney+ mark for interfaces, drawn by Icon Monks and matched to the rest of the set in five weights so it sits next to other icons in sign-in buttons, footers and integration lists. The drawing is MIT licensed. The Disney+ name and logo remain trademarks of their owner.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/disney-plus-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=disney-plus-logo) 
+[Download SVG](https://www.iconmonks.co/svg/regular/disney-plus-logo.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=disney-plus-logo) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/disney-plus-logo-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=disney-plus-logo) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=disney-plus-logo) Customize size and color, then download PNG, WebP or PDF.
 
 ## Download the Disney+ logo icon
 
@@ -123,7 +123,7 @@ This is a single-color Disney+ icon for interfaces. For the official full-color 
 
 ## Collections with the Disney+ logo icon
 
-* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 22
+* [streaming icons](https://www.iconmonks.co/topics/streaming-icons/) 25
 
 ## Tags
 

@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/squares-four-slash/
 
 The squares four slash icon is a free interface icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/squares-four-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=squares-four-slash) 
+[Download SVG](https://www.iconmonks.co/svg/regular/squares-four-slash.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=squares-four-slash) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/squares-four-slash-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=squares-four-slash) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=squares-four-slash) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the squares four slash icon
 

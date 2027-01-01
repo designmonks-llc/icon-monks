@@ -12,7 +12,7 @@ url: https://www.iconmonks.co/icon/device-mobile-fingerprint/
 
 The device mobile fingerprint icon is a free security icon from Icon Monks, drawn as one clean path on a 256-unit grid in five weights. It is free for personal and commercial use under the MIT license.
 
-[Download SVG](https://www.iconmonks.co/svg/regular/device-mobile-fingerprint.svg) [PNG, WebP or PDF](https://www.iconmonks.co/?icon=device-mobile-fingerprint) 
+[Download SVG](https://www.iconmonks.co/svg/regular/device-mobile-fingerprint.svg) [PNG, WebP or PDF](https://www.iconmonks.co/#icon=device-mobile-fingerprint) 
 
 Light
 
@@ -34,7 +34,7 @@ Duotone
 
 [SVG](https://www.iconmonks.co/svg/duotone/device-mobile-fingerprint-duotone.svg)
 
-[Open in the icon browser](https://www.iconmonks.co/?icon=device-mobile-fingerprint) Customize size and color, then download PNG, WebP or PDF.
+[Open in the icon browser](https://www.iconmonks.co/#icon=device-mobile-fingerprint) Customize size and color, then download PNG, WebP or PDF.
 
 ## About the device mobile fingerprint icon
 
